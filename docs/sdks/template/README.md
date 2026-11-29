@@ -38,10 +38,10 @@ res = s.template.create_compute_template(compute_template: Models::Shared::Compu
   dockerfile: "FROM ubuntu:24.04\nRUN apt-get update",
   gpu_count: 2.0,
   gpu_model: Models::Shared::ComputeTemplateGpuModel::NVIDIA_GH200,
-  id: 'b4d41f26-ff8c-4f11-8baa-5882d9985675',
+  id: 'c66647d4-5f85-4fe0-b594-7645b8223ab3',
   image: 'jaunty-tarragon/demum:5.2',
   is_public: false,
-  last_used_at: DateTime.iso8601('2026-04-24T20:38:52.427Z'),
+  last_used_at: DateTime.iso8601('2026-04-25T17:01:37.770Z'),
   memory_mb: 8192.0,
   metadata: [],
   name: 'online-matrix',
@@ -49,7 +49,7 @@ res = s.template.create_compute_template(compute_template: Models::Shared::Compu
     8080.0,
   ],
   status: Models::Shared::ComputeTemplateStatus::OTHER,
-  updated_at: DateTime.iso8601('2025-03-05T06:51:03.575Z')
+  updated_at: DateTime.iso8601('2025-03-05T19:54:30.837Z')
 ), connection_id: '<id>')
 
 unless res.compute_template.nil?
@@ -363,10 +363,10 @@ req = Models::Operations::PatchComputeTemplateRequest.new(
     dockerfile: "FROM ubuntu:24.04\nRUN apt-get update",
     gpu_count: 2.0,
     gpu_model: Models::Shared::ComputeTemplateGpuModel::NVIDIA_GH200,
-    id: '88f3a7cb-f34e-44f7-85d7-12c70d7af06c',
+    id: '56e3249f-1e56-4146-9738-2bae66f8dba8',
     image: 'jaunty-tarragon/demum:5.2',
     is_public: false,
-    last_used_at: DateTime.iso8601('2026-04-24T20:38:52.442Z'),
+    last_used_at: DateTime.iso8601('2026-04-25T17:01:37.782Z'),
     memory_mb: 8192.0,
     metadata: [],
     name: 'online-matrix',
@@ -374,7 +374,7 @@ req = Models::Operations::PatchComputeTemplateRequest.new(
       8080.0,
     ],
     status: Models::Shared::ComputeTemplateStatus::OTHER,
-    updated_at: DateTime.iso8601('2025-03-05T06:51:03.584Z')
+    updated_at: DateTime.iso8601('2025-03-05T19:54:30.844Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -469,10 +469,10 @@ req = Models::Operations::UpdateComputeTemplateRequest.new(
     dockerfile: "FROM ubuntu:24.04\nRUN apt-get update",
     gpu_count: 2.0,
     gpu_model: Models::Shared::ComputeTemplateGpuModel::NVIDIA_GH200,
-    id: '88f3a7cb-f34e-44f7-85d7-12c70d7af06c',
+    id: '56e3249f-1e56-4146-9738-2bae66f8dba8',
     image: 'jaunty-tarragon/demum:5.2',
     is_public: false,
-    last_used_at: DateTime.iso8601('2026-04-24T20:38:52.442Z'),
+    last_used_at: DateTime.iso8601('2026-04-25T17:01:37.782Z'),
     memory_mb: 8192.0,
     metadata: [],
     name: 'online-matrix',
@@ -480,7 +480,7 @@ req = Models::Operations::UpdateComputeTemplateRequest.new(
       8080.0,
     ],
     status: Models::Shared::ComputeTemplateStatus::OTHER,
-    updated_at: DateTime.iso8601('2025-03-05T06:51:03.584Z')
+    updated_at: DateTime.iso8601('2025-03-05T19:54:30.844Z')
   ),
   connection_id: '<id>',
   id: '<id>'

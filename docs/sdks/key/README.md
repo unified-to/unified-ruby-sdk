@@ -29,11 +29,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.key.create_compute_key(compute_key: Models::Shared::ComputeKey.new(
   created_at: DateTime.iso8601('2023-08-19T14:31:46.492Z'),
-  id: 'd626965f-12ce-48e7-a4e2-cc43a51fab11',
+  id: 'c4d83a27-ef94-4655-b66e-9d7d442b6f7e',
   metadata: [],
   name: 'huels-secret',
   type: Models::Shared::ComputeKeyType::SECRET,
-  updated_at: DateTime.iso8601('2024-10-20T13:43:22.860Z')
+  updated_at: DateTime.iso8601('2024-10-20T22:22:53.101Z')
 ), connection_id: '<id>')
 
 unless res.compute_key.nil?
@@ -168,11 +168,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchComputeKeyRequest.new(
   compute_key: Models::Shared::ComputeKey.new(
     created_at: DateTime.iso8601('2023-08-19T14:31:46.492Z'),
-    id: '6f4cfe05-d74f-49a1-aec6-36693dcc47da',
+    id: '7d35a0f8-6c85-45d7-82c7-ff8f381dad77',
     metadata: [],
     name: 'huels-secret',
     type: Models::Shared::ComputeKeyType::SECRET,
-    updated_at: DateTime.iso8601('2024-10-20T13:43:22.867Z')
+    updated_at: DateTime.iso8601('2024-10-20T22:22:53.105Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -262,11 +262,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateComputeKeyRequest.new(
   compute_key: Models::Shared::ComputeKey.new(
     created_at: DateTime.iso8601('2023-08-19T14:31:46.492Z'),
-    id: '6f4cfe05-d74f-49a1-aec6-36693dcc47da',
+    id: '7d35a0f8-6c85-45d7-82c7-ff8f381dad77',
     metadata: [],
     name: 'huels-secret',
     type: Models::Shared::ComputeKeyType::SECRET,
-    updated_at: DateTime.iso8601('2024-10-20T13:43:22.867Z')
+    updated_at: DateTime.iso8601('2024-10-20T22:22:53.105Z')
   ),
   connection_id: '<id>',
   id: '<id>'

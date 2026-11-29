@@ -34,6 +34,7 @@ module UnifiedRubySDK
           EXCHANGE_RATE = new('exchange_rate')
           STATUS = new('status')
           METADATA = new('metadata')
+          RECONCILE_STATUS = new('reconcile_status')
           RAW = new('raw')
         end
       end

@@ -31,7 +31,7 @@ res = s.service.create_compute_service(compute_service: Models::Shared::ComputeS
   branch: 'main',
   build_command: 'npm run build',
   created_at: DateTime.iso8601('2023-10-04T02:06:29.391Z'),
-  id: '7b935278-2906-404e-88a0-8d4e65c93b6d',
+  id: '82eaea4e-bd8b-4cfa-b9a0-b47840761a65',
   instance_count: 6.0,
   max_instance_count: 6.0,
   metadata: [],
@@ -42,7 +42,7 @@ res = s.service.create_compute_service(compute_service: Models::Shared::ComputeS
   runtime: 'python',
   status: Models::Shared::ComputeServiceStatus::SUSPENDED,
   type: Models::Shared::ComputeServiceType::OTHER,
-  updated_at: DateTime.iso8601('2025-04-23T10:16:23.116Z'),
+  updated_at: DateTime.iso8601('2025-04-23T22:12:17.376Z'),
   url: 'https://infatuated-operating.warlike-publication.name'
 ), connection_id: '<id>')
 
@@ -180,7 +180,7 @@ req = Models::Operations::PatchComputeServiceRequest.new(
     branch: 'main',
     build_command: 'npm run build',
     created_at: DateTime.iso8601('2023-10-04T02:06:29.391Z'),
-    id: '57a64663-7d89-43de-b5f7-5fcf20839f12',
+    id: '572fba3f-dfe3-4e0b-b841-fd43443aaf4c',
     instance_count: 6.0,
     max_instance_count: 6.0,
     metadata: [],
@@ -191,7 +191,7 @@ req = Models::Operations::PatchComputeServiceRequest.new(
     runtime: 'python',
     status: Models::Shared::ComputeServiceStatus::SUSPENDED,
     type: Models::Shared::ComputeServiceType::OTHER,
-    updated_at: DateTime.iso8601('2025-04-23T10:16:23.123Z'),
+    updated_at: DateTime.iso8601('2025-04-23T22:12:17.383Z'),
     url: 'https://infatuated-operating.warlike-publication.name'
   ),
   connection_id: '<id>',
@@ -284,7 +284,7 @@ req = Models::Operations::UpdateComputeServiceRequest.new(
     branch: 'main',
     build_command: 'npm run build',
     created_at: DateTime.iso8601('2023-10-04T02:06:29.391Z'),
-    id: '57a64663-7d89-43de-b5f7-5fcf20839f12',
+    id: '572fba3f-dfe3-4e0b-b841-fd43443aaf4c',
     instance_count: 6.0,
     max_instance_count: 6.0,
     metadata: [],
@@ -295,7 +295,7 @@ req = Models::Operations::UpdateComputeServiceRequest.new(
     runtime: 'python',
     status: Models::Shared::ComputeServiceStatus::SUSPENDED,
     type: Models::Shared::ComputeServiceType::OTHER,
-    updated_at: DateTime.iso8601('2025-04-23T10:16:23.123Z'),
+    updated_at: DateTime.iso8601('2025-04-23T22:12:17.383Z'),
     url: 'https://infatuated-operating.warlike-publication.name'
   ),
   connection_id: '<id>',

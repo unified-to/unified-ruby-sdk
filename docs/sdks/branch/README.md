@@ -29,11 +29,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.branch.create_repo_branch(repo_branch: Models::Shared::RepoBranch.new(
   created_at: DateTime.iso8601('2019-02-24T09:33:48.540Z'),
-  id: '24b7518e-35ba-4cf9-b764-4e2b02003b5c',
+  id: '05d8c417-442b-46e9-9150-fb52846d4d9d',
   metadata: [],
   name: 'feed-generate',
   repo_id: '<id>',
-  updated_at: DateTime.iso8601('2020-01-11T15:29:17.524Z')
+  updated_at: DateTime.iso8601('2020-01-11T18:13:56.408Z')
 ), connection_id: '<id>')
 
 unless res.repo_branch.nil?
@@ -168,11 +168,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchRepoBranchRequest.new(
   repo_branch: Models::Shared::RepoBranch.new(
     created_at: DateTime.iso8601('2019-02-24T09:33:48.540Z'),
-    id: 'e4adb6e7-cc11-4472-b39b-27187216d9f9',
+    id: '1cddf7d3-ad01-4be7-9054-c0ae3209d0e7',
     metadata: [],
     name: 'feed-generate',
     repo_id: '<id>',
-    updated_at: DateTime.iso8601('2020-01-11T15:29:17.525Z')
+    updated_at: DateTime.iso8601('2020-01-11T18:13:56.409Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -262,11 +262,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateRepoBranchRequest.new(
   repo_branch: Models::Shared::RepoBranch.new(
     created_at: DateTime.iso8601('2019-02-24T09:33:48.540Z'),
-    id: 'e4adb6e7-cc11-4472-b39b-27187216d9f9',
+    id: '1cddf7d3-ad01-4be7-9054-c0ae3209d0e7',
     metadata: [],
     name: 'feed-generate',
     repo_id: '<id>',
-    updated_at: DateTime.iso8601('2020-01-11T15:29:17.525Z')
+    updated_at: DateTime.iso8601('2020-01-11T18:13:56.409Z')
   ),
   connection_id: '<id>',
   id: '<id>'

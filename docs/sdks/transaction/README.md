@@ -29,12 +29,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.transaction.create_accounting_transaction(accounting_transaction: Models::Shared::AccountingTransaction.new(
   created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-  id: 'd4669198-fb91-413e-8131-b12ce3f6c599',
+  id: '7bb0e91b-e47f-49f5-ad00-fce9c3b896bc',
   lineitems: [
     Models::Shared::AccountingTransactionLineItem.new(
       category_ids: [],
       description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-      id: '4a72a3e8-4191-453b-93bd-c262c31f58b0',
+      id: 'b64ebc69-2c13-40ad-a293-9cf082a8fef9',
       name: 'Table',
       total_amount: 10_184.0,
       unit_amount: 536.0,
@@ -42,11 +42,12 @@ res = s.transaction.create_accounting_transaction(accounting_transaction: Models
     ),
   ],
   memo: 'withdrawal confirmed at Doyle, White and Conroy for FJD 391.94, card ending in ****0497 associated with account ***6676.',
+  reconcile_status: Models::Shared::ReconcileStatus::CLEARED,
   status: Models::Shared::AccountingTransactionStatus::PENDING,
   tax_amount: 0.0,
   total_amount: 10_184.0,
   transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-  updated_at: DateTime.iso8601('2019-10-14T12:46:21.812Z')
+  updated_at: DateTime.iso8601('2019-10-14T12:56:55.126Z')
 ), connection_id: '<id>')
 
 unless res.accounting_transaction.nil?
@@ -181,12 +182,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAccountingTransactionRequest.new(
   accounting_transaction: Models::Shared::AccountingTransaction.new(
     created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    id: '9e567731-22e8-47c9-a45e-5ffe13ee1a60',
+    id: '015b953a-8e4a-4910-b67b-c89293e132c9',
     lineitems: [
       Models::Shared::AccountingTransactionLineItem.new(
         category_ids: [],
         description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-        id: '1ce0e7a7-2c0c-427e-af65-999d51fe6487',
+        id: '8f6d5027-51f5-4e77-b545-a279fdc1f0c2',
         name: 'Table',
         total_amount: 10_184.0,
         unit_amount: 536.0,
@@ -194,11 +195,12 @@ req = Models::Operations::PatchAccountingTransactionRequest.new(
       ),
     ],
     memo: 'withdrawal confirmed at Doyle, White and Conroy for FJD 391.94, card ending in ****0497 associated with account ***6676.',
+    reconcile_status: Models::Shared::ReconcileStatus::CLEARED,
     status: Models::Shared::AccountingTransactionStatus::PENDING,
     tax_amount: 0.0,
     total_amount: 10_184.0,
     transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    updated_at: DateTime.iso8601('2019-10-14T12:46:21.812Z')
+    updated_at: DateTime.iso8601('2019-10-14T12:56:55.126Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -288,12 +290,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAccountingTransactionRequest.new(
   accounting_transaction: Models::Shared::AccountingTransaction.new(
     created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    id: '9e567731-22e8-47c9-a45e-5ffe13ee1a60',
+    id: '015b953a-8e4a-4910-b67b-c89293e132c9',
     lineitems: [
       Models::Shared::AccountingTransactionLineItem.new(
         category_ids: [],
         description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-        id: '1ce0e7a7-2c0c-427e-af65-999d51fe6487',
+        id: '8f6d5027-51f5-4e77-b545-a279fdc1f0c2',
         name: 'Table',
         total_amount: 10_184.0,
         unit_amount: 536.0,
@@ -301,11 +303,12 @@ req = Models::Operations::UpdateAccountingTransactionRequest.new(
       ),
     ],
     memo: 'withdrawal confirmed at Doyle, White and Conroy for FJD 391.94, card ending in ****0497 associated with account ***6676.',
+    reconcile_status: Models::Shared::ReconcileStatus::CLEARED,
     status: Models::Shared::AccountingTransactionStatus::PENDING,
     tax_amount: 0.0,
     total_amount: 10_184.0,
     transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    updated_at: DateTime.iso8601('2019-10-14T12:46:21.812Z')
+    updated_at: DateTime.iso8601('2019-10-14T12:56:55.126Z')
   ),
   connection_id: '<id>',
   id: '<id>'

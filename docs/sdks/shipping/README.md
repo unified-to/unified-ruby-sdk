@@ -40,17 +40,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.shipping.create_shipping_label(shipping_label: Models::Shared::ShippingLabel.new(
   created_at: DateTime.iso8601('2022-11-18T16:45:38.067Z'),
-  id: 'ce8c8f9d-1644-4f51-a8b2-4d5317185cb6',
+  id: '45dd1cf1-855d-46d7-ba35-f4de5cb62ba8',
   is_voided: false,
   label_cost: 40.83_653_403_213_248,
   label_cost_currency: 'USD',
   label_format: Models::Shared::LabelFormat::PNG,
-  label_url: 'https://labels.example.com/ce8c8f9d-1644-4f51-a8b2-4d5317185cb6.pdf',
+  label_url: 'https://labels.example.com/45dd1cf1-855d-46d7-ba35-f4de5cb62ba8.pdf',
   metadata: [],
   service_code: 'GIz',
   status: Models::Shared::ShippingLabelStatus::EXCEPTION,
   tracking_number: '0FOIBUJ6DZYJ',
-  updated_at: DateTime.iso8601('2024-05-12T21:44:43.157Z')
+  updated_at: DateTime.iso8601('2024-05-13T06:39:17.978Z')
 ), connection_id: '<id>')
 
 unless res.shipping_label.nil?
@@ -96,7 +96,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.shipping.create_shipping_rate(shipping_rate: Models::Shared::ShippingRate.new(
   currency: 'USD',
-  id: 'd6e6bc50-725f-43a0-841a-53d5b04077cc',
+  id: '6db1e0bf-78af-44a6-91ec-68cbc44f416d',
   metadata: [],
   rates: [
     Models::Shared::ShippingRateRate.new(
@@ -158,7 +158,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.shipping.create_shipping_shipment(shipping_shipment: Models::Shared::ShippingShipment.new(
   created_at: DateTime.iso8601('2022-09-12T03:11:28.960Z'),
-  id: '2c36ed06-db46-4194-b303-ec86704bccf0',
+  id: 'c2fba9d6-2d9a-4658-962f-e21e5b7500eb',
   is_return: false,
   lineitems: [],
   metadata: [],
@@ -168,7 +168,7 @@ res = s.shipping.create_shipping_shipment(shipping_shipment: Models::Shared::Shi
   service_code: 'OVERNIGHT',
   shipped_at: DateTime.iso8601('2022-09-12T07:26:48.479Z'),
   status: Models::Shared::ShippingShipmentStatus::DELIVERED,
-  updated_at: DateTime.iso8601('2022-11-16T21:47:46.219Z')
+  updated_at: DateTime.iso8601('2022-11-16T22:49:53.141Z')
 ), connection_id: '<id>')
 
 unless res.shipping_shipment.nil?
@@ -564,17 +564,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchShippingLabelRequest.new(
   shipping_label: Models::Shared::ShippingLabel.new(
     created_at: DateTime.iso8601('2022-11-18T16:45:38.067Z'),
-    id: 'ec6f93e6-e538-4a76-9733-7bf77fd6899d',
+    id: 'c064edbf-43d5-4c6e-87e5-29f1aba7be3d',
     is_voided: false,
     label_cost: 40.83_653_403_213_248,
     label_cost_currency: 'USD',
     label_format: Models::Shared::LabelFormat::PNG,
-    label_url: 'https://labels.example.com/ec6f93e6-e538-4a76-9733-7bf77fd6899d.pdf',
+    label_url: 'https://labels.example.com/c064edbf-43d5-4c6e-87e5-29f1aba7be3d.pdf',
     metadata: [],
     service_code: 'GIz',
     status: Models::Shared::ShippingLabelStatus::EXCEPTION,
     tracking_number: '0FOIBUJ6DZYJ',
-    updated_at: DateTime.iso8601('2024-05-12T21:44:43.162Z')
+    updated_at: DateTime.iso8601('2024-05-13T06:39:17.981Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -623,7 +623,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchShippingShipmentRequest.new(
   shipping_shipment: Models::Shared::ShippingShipment.new(
     created_at: DateTime.iso8601('2022-09-12T03:11:28.960Z'),
-    id: 'cbf66040-8c28-4395-a68e-34a1f897a2cb',
+    id: 'a66c46be-a27d-49b9-a522-eb6fa130c03e',
     is_return: false,
     lineitems: [],
     metadata: [],
@@ -633,7 +633,7 @@ req = Models::Operations::PatchShippingShipmentRequest.new(
     service_code: 'OVERNIGHT',
     shipped_at: DateTime.iso8601('2022-09-12T07:26:48.479Z'),
     status: Models::Shared::ShippingShipmentStatus::DELIVERED,
-    updated_at: DateTime.iso8601('2022-11-16T21:47:46.223Z')
+    updated_at: DateTime.iso8601('2022-11-16T22:49:53.144Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -764,17 +764,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateShippingLabelRequest.new(
   shipping_label: Models::Shared::ShippingLabel.new(
     created_at: DateTime.iso8601('2022-11-18T16:45:38.067Z'),
-    id: 'ec6f93e6-e538-4a76-9733-7bf77fd6899d',
+    id: 'c064edbf-43d5-4c6e-87e5-29f1aba7be3d',
     is_voided: false,
     label_cost: 40.83_653_403_213_248,
     label_cost_currency: 'USD',
     label_format: Models::Shared::LabelFormat::PNG,
-    label_url: 'https://labels.example.com/ec6f93e6-e538-4a76-9733-7bf77fd6899d.pdf',
+    label_url: 'https://labels.example.com/c064edbf-43d5-4c6e-87e5-29f1aba7be3d.pdf',
     metadata: [],
     service_code: 'GIz',
     status: Models::Shared::ShippingLabelStatus::EXCEPTION,
     tracking_number: '0FOIBUJ6DZYJ',
-    updated_at: DateTime.iso8601('2024-05-12T21:44:43.162Z')
+    updated_at: DateTime.iso8601('2024-05-13T06:39:17.981Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -823,7 +823,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateShippingShipmentRequest.new(
   shipping_shipment: Models::Shared::ShippingShipment.new(
     created_at: DateTime.iso8601('2022-09-12T03:11:28.960Z'),
-    id: 'cbf66040-8c28-4395-a68e-34a1f897a2cb',
+    id: 'a66c46be-a27d-49b9-a522-eb6fa130c03e',
     is_return: false,
     lineitems: [],
     metadata: [],
@@ -833,7 +833,7 @@ req = Models::Operations::UpdateShippingShipmentRequest.new(
     service_code: 'OVERNIGHT',
     shipped_at: DateTime.iso8601('2022-09-12T07:26:48.479Z'),
     status: Models::Shared::ShippingShipmentStatus::DELIVERED,
-    updated_at: DateTime.iso8601('2022-11-16T21:47:46.223Z')
+    updated_at: DateTime.iso8601('2022-11-16T22:49:53.144Z')
   ),
   connection_id: '<id>',
   id: '<id>'

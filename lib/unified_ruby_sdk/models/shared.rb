@@ -1793,6 +1793,7 @@ module UnifiedRubySDK
       autoload :RadiusUnit, 'unified_ruby_sdk/models/shared/radius_unit.rb'
       autoload :Reason, 'unified_ruby_sdk/models/shared/reason.rb'
       autoload :Recommendation, 'unified_ruby_sdk/models/shared/recommendation.rb'
+      autoload :ReconcileStatus, 'unified_ruby_sdk/models/shared/reconcile_status.rb'
       autoload :RegistrationStatus, 'unified_ruby_sdk/models/shared/registration_status.rb'
       autoload :Relation, 'unified_ruby_sdk/models/shared/relation.rb'
       autoload :Relationship, 'unified_ruby_sdk/models/shared/relationship.rb'

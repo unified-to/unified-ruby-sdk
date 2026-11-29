@@ -29,12 +29,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.domain.create_compute_domain(compute_domain: Models::Shared::ComputeDomain.new(
   created_at: DateTime.iso8601('2019-11-22T16:38:26.009Z'),
-  id: '74f7b706-f725-4349-8b1e-4c6c5e4116af',
+  id: 'aba7e3ac-1d41-4c7f-8f2c-c8f4ed746d19',
   is_primary: false,
   metadata: [],
   name: 'steel-hovercraft.humiliating-lender.com',
   status: Models::Shared::ComputeDomainStatus::PENDING,
-  updated_at: DateTime.iso8601('2023-11-25T08:23:02.709Z')
+  updated_at: DateTime.iso8601('2023-11-25T22:12:37.945Z')
 ), connection_id: '<id>')
 
 unless res.compute_domain.nil?
@@ -169,12 +169,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchComputeDomainRequest.new(
   compute_domain: Models::Shared::ComputeDomain.new(
     created_at: DateTime.iso8601('2019-11-22T16:38:26.009Z'),
-    id: '6a21929e-c131-46e8-940d-d0913524bcd8',
+    id: '22f7860f-519c-45bc-82b4-4a38749ac85a',
     is_primary: false,
     metadata: [],
     name: 'steel-hovercraft.humiliating-lender.com',
     status: Models::Shared::ComputeDomainStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-11-25T08:23:02.714Z')
+    updated_at: DateTime.iso8601('2023-11-25T22:12:37.950Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -264,12 +264,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateComputeDomainRequest.new(
   compute_domain: Models::Shared::ComputeDomain.new(
     created_at: DateTime.iso8601('2019-11-22T16:38:26.009Z'),
-    id: '6a21929e-c131-46e8-940d-d0913524bcd8',
+    id: '22f7860f-519c-45bc-82b4-4a38749ac85a',
     is_primary: false,
     metadata: [],
     name: 'steel-hovercraft.humiliating-lender.com',
     status: Models::Shared::ComputeDomainStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-11-25T08:23:02.714Z')
+    updated_at: DateTime.iso8601('2023-11-25T22:12:37.950Z')
   ),
   connection_id: '<id>',
   id: '<id>'

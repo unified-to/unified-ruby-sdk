@@ -28,23 +28,23 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.repairorder.create_dms_repairorder(dms_repairorder: Models::Shared::DmsRepairorder.new(
   balance_amount: 3193.86,
-  completed_at: DateTime.iso8601('2026-11-14T20:31:17.647Z'),
+  completed_at: DateTime.iso8601('2026-11-15T20:30:48.277Z'),
   created_at: DateTime.iso8601('2022-10-25T15:50:48.007Z'),
   currency: 'USD',
   discount_amount: 0.0,
   estimate_amount: 3264.0,
-  id: 'ca22ea94-d52c-42b9-908b-bd1d49bb3384',
+  id: '0d7b7925-d3a0-4964-995e-539d619a91e0',
   jobs: [
     Models::Shared::DmsRepairorderJob.new(
       actual_hours: 3.6,
       cause: 'Scheduled maintenance',
       complaint: 'Due for service',
       correction: 'Aufero cumque vicinus aptus assumenda quis aptus.',
-      id: 'e6e34191-b603-4579-8d0e-b0c703c50913',
+      id: '5a51efb5-3cd8-491e-93ae-d252c5e5083e',
       labor_amount: 681.6,
       labors: [
         Models::Shared::DmsRepairorderLabor.new(
-          id: '12f8fff0-e687-41bc-8973-9cc56a8227e2',
+          id: 'a2b26d1e-bd11-4be2-8ef1-0b2afb4a5742',
           pay_type: Models::Shared::DmsRepairorderLaborPayType::WARRANTY,
           rate_amount: 213.0,
           sold_hours: 3.2,
@@ -67,11 +67,11 @@ res = s.repairorder.create_dms_repairorder(dms_repairorder: Models::Shared::DmsR
       cause: 'Worn brake pads',
       complaint: 'Vibration at highway speed',
       correction: 'Somnus avaritia utroque vulnero ullam ancilla.',
-      id: '659a2ea4-e51d-45f4-9e07-6973a1986ed1',
+      id: 'fcbdc5cd-07a0-4fb0-a70e-d75d456c65fd',
       labor_amount: 446.4,
       labors: [
         Models::Shared::DmsRepairorderLabor.new(
-          id: 'de0390c5-df31-4fa2-a2c7-d2231368f3af',
+          id: 'e4d9efa8-1466-4cf3-8254-2591c2a23250',
           pay_type: Models::Shared::DmsRepairorderLaborPayType::WARRANTY,
           rate_amount: 144.0,
           sold_hours: 3.1,
@@ -83,7 +83,7 @@ res = s.repairorder.create_dms_repairorder(dms_repairorder: Models::Shared::DmsR
       number: 'B',
       parts: [
         Models::Shared::DmsPartline.new(
-          id: '83286632-8a86-4a27-91b4-46066e9ccb62',
+          id: '0e9bbb31-b4cd-4ce8-9e0a-d61a1944f378',
           pay_type: Models::Shared::DmsPartlinePayType::WARRANTY,
           quantity: 4.0,
           quantity_ordered: 4.0,
@@ -91,7 +91,7 @@ res = s.repairorder.create_dms_repairorder(dms_repairorder: Models::Shared::DmsR
           unit_price_amount: 222.61
         ),
         Models::Shared::DmsPartline.new(
-          id: 'fd9b437e-7971-4ea4-8bdf-b6015e261b1a',
+          id: 'a157905c-f176-4129-b0d0-5cdefe11cbf9',
           pay_type: Models::Shared::DmsPartlinePayType::WARRANTY,
           quantity: 2.0,
           quantity_ordered: 2.0,
@@ -111,11 +111,11 @@ res = s.repairorder.create_dms_repairorder(dms_repairorder: Models::Shared::DmsR
       cause: 'Scheduled maintenance',
       complaint: 'Noise when braking',
       correction: 'Degero theca natus.',
-      id: '499ac9ef-56b8-4ed7-9fb7-7fc1ac665bae',
+      id: '65448449-1b75-4322-9727-92f0f2d85d2d',
       labor_amount: 232.4,
       labors: [
         Models::Shared::DmsRepairorderLabor.new(
-          id: 'a4732ded-1dce-4df4-9f00-911437eac059',
+          id: 'd29d4afa-d12f-47bf-9994-752c186e3069',
           pay_type: Models::Shared::DmsRepairorderLaborPayType::CUSTOMER,
           rate_amount: 166.0,
           sold_hours: 1.4,
@@ -127,7 +127,7 @@ res = s.repairorder.create_dms_repairorder(dms_repairorder: Models::Shared::DmsR
       number: 'C',
       parts: [
         Models::Shared::DmsPartline.new(
-          id: 'fc4e60cc-ed7b-41ef-bc90-1b9ebc550a71',
+          id: '4131d176-c22b-4c84-b35a-33c92c839091',
           pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
           quantity: 1.0,
           quantity_ordered: 1.0,
@@ -135,7 +135,7 @@ res = s.repairorder.create_dms_repairorder(dms_repairorder: Models::Shared::DmsR
           unit_price_amount: 216.02
         ),
         Models::Shared::DmsPartline.new(
-          id: '533a5c08-f8f9-49d0-95e9-c0b9a5acf8b3',
+          id: 'f214ee1d-79bc-48bc-87ec-00eef8ebbed7',
           pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
           quantity: 2.0,
           quantity_ordered: 2.0,
@@ -158,10 +158,10 @@ res = s.repairorder.create_dms_repairorder(dms_repairorder: Models::Shared::DmsR
   odometer_in: 7776.0,
   odometer_out: 7776.0,
   odometer_unit: Models::Shared::DmsRepairorderOdometerUnit::MILES,
-  opened_at: DateTime.iso8601('2025-02-08T23:02:53.871Z'),
+  opened_at: DateTime.iso8601('2025-02-09T12:36:38.060Z'),
   parts_amount: 1680.8_000_000_000_002,
   pay_type: Models::Shared::DmsRepairorderPayType::WARRANTY,
-  promised_at: DateTime.iso8601('2025-02-10T07:02:53.871Z'),
+  promised_at: DateTime.iso8601('2025-02-10T20:36:38.060Z'),
   purchase_order_number: '182743',
   status: Models::Shared::DmsRepairorderStatus::COMPLETED,
   sublet_amount: 0.0,
@@ -188,7 +188,7 @@ res = s.repairorder.create_dms_repairorder(dms_repairorder: Models::Shared::DmsR
     ),
   ],
   transport_type: Models::Shared::DmsRepairorderTransportType::LOANER,
-  updated_at: DateTime.iso8601('2025-11-29T11:40:37.815Z')
+  updated_at: DateTime.iso8601('2025-11-30T05:59:37.945Z')
 ), connection_id: '<id>')
 
 unless res.dms_repairorder.nil?
@@ -323,23 +323,23 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchDmsRepairorderRequest.new(
   dms_repairorder: Models::Shared::DmsRepairorder.new(
     balance_amount: 3193.86,
-    completed_at: DateTime.iso8601('2026-11-14T20:31:17.702Z'),
+    completed_at: DateTime.iso8601('2026-11-15T20:30:48.307Z'),
     created_at: DateTime.iso8601('2022-10-25T15:50:48.007Z'),
     currency: 'USD',
     discount_amount: 0.0,
     estimate_amount: 3264.0,
-    id: '8a1a76ae-bd85-49f7-86ba-1a1d05f85b3c',
+    id: 'c6e155ed-fc7d-4d54-9399-980af7b2e7ae',
     jobs: [
       Models::Shared::DmsRepairorderJob.new(
         actual_hours: 3.6,
         cause: 'Scheduled maintenance',
         complaint: 'Due for service',
         correction: 'Aufero cumque vicinus aptus assumenda quis aptus.',
-        id: 'b9cecaed-2043-442c-a422-6bc4341bd3ae',
+        id: '46a855f0-a204-4c02-9c01-0e225fed6d17',
         labor_amount: 681.6,
         labors: [
           Models::Shared::DmsRepairorderLabor.new(
-            id: '7c865390-c20a-47b6-a4ec-3cff9faa270b',
+            id: '8b241614-303b-42ea-940e-4cb9edabea2a',
             pay_type: Models::Shared::DmsRepairorderLaborPayType::WARRANTY,
             rate_amount: 213.0,
             sold_hours: 3.2,
@@ -362,11 +362,11 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
         cause: 'Worn brake pads',
         complaint: 'Vibration at highway speed',
         correction: 'Somnus avaritia utroque vulnero ullam ancilla.',
-        id: '7ead4c92-c24e-4b7a-8ad3-a019528a5565',
+        id: 'e3f9ef3f-b9db-46ea-b8af-387dd7526c0e',
         labor_amount: 446.4,
         labors: [
           Models::Shared::DmsRepairorderLabor.new(
-            id: 'ae8450dd-c9da-4de9-8c75-78daf73d6b1d',
+            id: 'b96f6570-aad6-4828-97a1-6b94ed101813',
             pay_type: Models::Shared::DmsRepairorderLaborPayType::WARRANTY,
             rate_amount: 144.0,
             sold_hours: 3.1,
@@ -378,7 +378,7 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
         number: 'B',
         parts: [
           Models::Shared::DmsPartline.new(
-            id: '06173ad0-2a41-4163-b31f-77e9304c094f',
+            id: 'ba0e1476-c3ac-4eed-82ba-9ebd6cfcefaa',
             pay_type: Models::Shared::DmsPartlinePayType::WARRANTY,
             quantity: 4.0,
             quantity_ordered: 4.0,
@@ -386,7 +386,7 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
             unit_price_amount: 222.61
           ),
           Models::Shared::DmsPartline.new(
-            id: '60660713-d52b-4294-a9f8-e9d88844c842',
+            id: '7c96e67b-a466-44d1-bdb7-1f0aa2a7920e',
             pay_type: Models::Shared::DmsPartlinePayType::WARRANTY,
             quantity: 2.0,
             quantity_ordered: 2.0,
@@ -406,11 +406,11 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
         cause: 'Scheduled maintenance',
         complaint: 'Noise when braking',
         correction: 'Degero theca natus.',
-        id: '6dd97c4b-9018-4162-9f39-a3142bd8b8e1',
+        id: '279258fe-d373-43a1-a747-49f152caca2a',
         labor_amount: 232.4,
         labors: [
           Models::Shared::DmsRepairorderLabor.new(
-            id: 'be71c310-2a02-4cba-ab02-55a6a8c07cdd',
+            id: 'a9c8caeb-f700-4bee-81db-86a1809a9165',
             pay_type: Models::Shared::DmsRepairorderLaborPayType::CUSTOMER,
             rate_amount: 166.0,
             sold_hours: 1.4,
@@ -422,7 +422,7 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
         number: 'C',
         parts: [
           Models::Shared::DmsPartline.new(
-            id: 'ecd8655b-bb22-401b-a16b-35996860a6db',
+            id: '6f43d56d-4c10-48d4-999f-43b9e63a91a4',
             pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
             quantity: 1.0,
             quantity_ordered: 1.0,
@@ -430,7 +430,7 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
             unit_price_amount: 216.02
           ),
           Models::Shared::DmsPartline.new(
-            id: 'cf8ac799-9e6c-46ee-85a8-f60d5d60fcb6',
+            id: 'a262288a-89cf-47f1-9d2a-8765c6e4dc72',
             pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
             quantity: 2.0,
             quantity_ordered: 2.0,
@@ -453,10 +453,10 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
     odometer_in: 7776.0,
     odometer_out: 7776.0,
     odometer_unit: Models::Shared::DmsRepairorderOdometerUnit::MILES,
-    opened_at: DateTime.iso8601('2025-02-08T23:02:53.902Z'),
+    opened_at: DateTime.iso8601('2025-02-09T12:36:38.077Z'),
     parts_amount: 1680.8_000_000_000_002,
     pay_type: Models::Shared::DmsRepairorderPayType::WARRANTY,
-    promised_at: DateTime.iso8601('2025-02-10T07:02:53.902Z'),
+    promised_at: DateTime.iso8601('2025-02-10T20:36:38.077Z'),
     purchase_order_number: '182743',
     status: Models::Shared::DmsRepairorderStatus::COMPLETED,
     sublet_amount: 0.0,
@@ -483,7 +483,7 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
       ),
     ],
     transport_type: Models::Shared::DmsRepairorderTransportType::LOANER,
-    updated_at: DateTime.iso8601('2025-11-29T11:40:37.857Z')
+    updated_at: DateTime.iso8601('2025-11-30T05:59:37.968Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -532,23 +532,23 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateDmsRepairorderRequest.new(
   dms_repairorder: Models::Shared::DmsRepairorder.new(
     balance_amount: 3193.86,
-    completed_at: DateTime.iso8601('2026-11-14T20:31:17.702Z'),
+    completed_at: DateTime.iso8601('2026-11-15T20:30:48.307Z'),
     created_at: DateTime.iso8601('2022-10-25T15:50:48.007Z'),
     currency: 'USD',
     discount_amount: 0.0,
     estimate_amount: 3264.0,
-    id: '8a1a76ae-bd85-49f7-86ba-1a1d05f85b3c',
+    id: 'c6e155ed-fc7d-4d54-9399-980af7b2e7ae',
     jobs: [
       Models::Shared::DmsRepairorderJob.new(
         actual_hours: 3.6,
         cause: 'Scheduled maintenance',
         complaint: 'Due for service',
         correction: 'Aufero cumque vicinus aptus assumenda quis aptus.',
-        id: 'b9cecaed-2043-442c-a422-6bc4341bd3ae',
+        id: '46a855f0-a204-4c02-9c01-0e225fed6d17',
         labor_amount: 681.6,
         labors: [
           Models::Shared::DmsRepairorderLabor.new(
-            id: '7c865390-c20a-47b6-a4ec-3cff9faa270b',
+            id: '8b241614-303b-42ea-940e-4cb9edabea2a',
             pay_type: Models::Shared::DmsRepairorderLaborPayType::WARRANTY,
             rate_amount: 213.0,
             sold_hours: 3.2,
@@ -571,11 +571,11 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
         cause: 'Worn brake pads',
         complaint: 'Vibration at highway speed',
         correction: 'Somnus avaritia utroque vulnero ullam ancilla.',
-        id: '7ead4c92-c24e-4b7a-8ad3-a019528a5565',
+        id: 'e3f9ef3f-b9db-46ea-b8af-387dd7526c0e',
         labor_amount: 446.4,
         labors: [
           Models::Shared::DmsRepairorderLabor.new(
-            id: 'ae8450dd-c9da-4de9-8c75-78daf73d6b1d',
+            id: 'b96f6570-aad6-4828-97a1-6b94ed101813',
             pay_type: Models::Shared::DmsRepairorderLaborPayType::WARRANTY,
             rate_amount: 144.0,
             sold_hours: 3.1,
@@ -587,7 +587,7 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
         number: 'B',
         parts: [
           Models::Shared::DmsPartline.new(
-            id: '06173ad0-2a41-4163-b31f-77e9304c094f',
+            id: 'ba0e1476-c3ac-4eed-82ba-9ebd6cfcefaa',
             pay_type: Models::Shared::DmsPartlinePayType::WARRANTY,
             quantity: 4.0,
             quantity_ordered: 4.0,
@@ -595,7 +595,7 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
             unit_price_amount: 222.61
           ),
           Models::Shared::DmsPartline.new(
-            id: '60660713-d52b-4294-a9f8-e9d88844c842',
+            id: '7c96e67b-a466-44d1-bdb7-1f0aa2a7920e',
             pay_type: Models::Shared::DmsPartlinePayType::WARRANTY,
             quantity: 2.0,
             quantity_ordered: 2.0,
@@ -615,11 +615,11 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
         cause: 'Scheduled maintenance',
         complaint: 'Noise when braking',
         correction: 'Degero theca natus.',
-        id: '6dd97c4b-9018-4162-9f39-a3142bd8b8e1',
+        id: '279258fe-d373-43a1-a747-49f152caca2a',
         labor_amount: 232.4,
         labors: [
           Models::Shared::DmsRepairorderLabor.new(
-            id: 'be71c310-2a02-4cba-ab02-55a6a8c07cdd',
+            id: 'a9c8caeb-f700-4bee-81db-86a1809a9165',
             pay_type: Models::Shared::DmsRepairorderLaborPayType::CUSTOMER,
             rate_amount: 166.0,
             sold_hours: 1.4,
@@ -631,7 +631,7 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
         number: 'C',
         parts: [
           Models::Shared::DmsPartline.new(
-            id: 'ecd8655b-bb22-401b-a16b-35996860a6db',
+            id: '6f43d56d-4c10-48d4-999f-43b9e63a91a4',
             pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
             quantity: 1.0,
             quantity_ordered: 1.0,
@@ -639,7 +639,7 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
             unit_price_amount: 216.02
           ),
           Models::Shared::DmsPartline.new(
-            id: 'cf8ac799-9e6c-46ee-85a8-f60d5d60fcb6',
+            id: 'a262288a-89cf-47f1-9d2a-8765c6e4dc72',
             pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
             quantity: 2.0,
             quantity_ordered: 2.0,
@@ -662,10 +662,10 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
     odometer_in: 7776.0,
     odometer_out: 7776.0,
     odometer_unit: Models::Shared::DmsRepairorderOdometerUnit::MILES,
-    opened_at: DateTime.iso8601('2025-02-08T23:02:53.902Z'),
+    opened_at: DateTime.iso8601('2025-02-09T12:36:38.077Z'),
     parts_amount: 1680.8_000_000_000_002,
     pay_type: Models::Shared::DmsRepairorderPayType::WARRANTY,
-    promised_at: DateTime.iso8601('2025-02-10T07:02:53.902Z'),
+    promised_at: DateTime.iso8601('2025-02-10T20:36:38.077Z'),
     purchase_order_number: '182743',
     status: Models::Shared::DmsRepairorderStatus::COMPLETED,
     sublet_amount: 0.0,
@@ -692,7 +692,7 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
       ),
     ],
     transport_type: Models::Shared::DmsRepairorderTransportType::LOANER,
-    updated_at: DateTime.iso8601('2025-11-29T11:40:37.857Z')
+    updated_at: DateTime.iso8601('2025-11-30T05:59:37.968Z')
   ),
   connection_id: '<id>',
   id: '<id>'

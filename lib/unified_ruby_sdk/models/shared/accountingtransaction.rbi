@@ -40,6 +40,8 @@ class UnifiedRubySDK::Models::Shared::AccountingTransaction
   def project_id=(str_); end
   def raw(); end
   def raw=(str_); end
+  def reconcile_status(); end
+  def reconcile_status=(str_); end
   def reference(); end
   def reference=(str_); end
   def split_account_id(); end

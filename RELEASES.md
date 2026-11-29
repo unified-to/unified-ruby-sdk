@@ -3663,3 +3663,11 @@ Based on:
 - Speakeasy CLI 1.813.0 (2.969.4) https://github.com/speakeasy-api/speakeasy
 ### Generated
 - [ruby v0.69.13] .
+
+## 2026-11-29 00:20:01
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.813.0 (2.969.4) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [ruby v0.69.14] .

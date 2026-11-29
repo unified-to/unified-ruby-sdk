@@ -37,13 +37,13 @@ res = s.expense.create_accounting_expense(accounting_expense: Models::Shared::Ac
   attachments: [
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://avaricious-larva.biz',
-      id: '97f40486-abcd-4ad8-bfc2-b56cdb90d96c',
+      id: '180aaf15-bff5-4523-b1a8-19dd8cb37866',
       mime_type: 'application/pdf',
       name: 'receipt-9696.pdf'
     ),
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://precious-comparison.net/',
-      id: 'b584132f-8f9b-4458-9a8d-1643da402a60',
+      id: '046e77d8-a2d9-4398-90e5-9e1e684be393',
       mime_type: 'application/pdf',
       name: 'receipt-9696-1.pdf'
     ),
@@ -52,10 +52,10 @@ res = s.expense.create_accounting_expense(accounting_expense: Models::Shared::Ac
   created_at: DateTime.iso8601('2020-06-11T03:39:37.305Z'),
   currency: 'GBP',
   external_number: 'EXP-38303',
-  id: '8ec7f796-30b8-45e6-bca7-854ea9a9d2a0',
+  id: 'a6bdc30e-605a-4fc6-9b45-2d5ac11ae18a',
   lineitems: [
     Models::Shared::AccountingLineitem.new(
-      id: '60eeffe7-7507-4d00-95c9-b96987b51e19',
+      id: '647685bc-2eb4-4201-9e3c-40a84a07dd0d',
       item_name: 'Client dinner',
       tax_amount: 0.0,
       total_amount: 364.74,
@@ -63,7 +63,7 @@ res = s.expense.create_accounting_expense(accounting_expense: Models::Shared::Ac
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: '5916c7d3-da8e-404a-b8e1-1957e1b653e5',
+      id: '878e5e95-67b1-4909-af01-15ee57821780',
       item_name: 'Client dinner',
       tax_amount: 0.0,
       total_amount: 258.35,
@@ -71,7 +71,7 @@ res = s.expense.create_accounting_expense(accounting_expense: Models::Shared::Ac
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: 'cb104d32-e9fc-4549-a467-56659a20a47c',
+      id: '09751f74-bcdb-4608-a3d5-f7c8ad173ee3',
       item_name: 'Conference ticket',
       notes: 'Sint spiculum carcer ago charisma.',
       tax_amount: 0.0,
@@ -80,7 +80,7 @@ res = s.expense.create_accounting_expense(accounting_expense: Models::Shared::Ac
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: '8cf27a7c-279d-4b31-9290-22dc5aa2c584',
+      id: '602754cf-7bdd-4883-819d-a0a422887767',
       item_name: 'Hotel',
       tax_amount: 0.0,
       total_amount: 157.04,
@@ -88,7 +88,7 @@ res = s.expense.create_accounting_expense(accounting_expense: Models::Shared::Ac
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: '4f1c086a-aba2-4f9a-9023-56df4ea75c65',
+      id: '293e6a8a-2a70-4c97-8362-b5942c88a686',
       item_name: 'Hotel',
       tax_amount: 0.0,
       total_amount: 164.02,
@@ -104,7 +104,7 @@ res = s.expense.create_accounting_expense(accounting_expense: Models::Shared::Ac
   tax_amount: 0.0,
   total_amount: 972.29,
   type: Models::Shared::AccountingExpenseType::COMPANY,
-  updated_at: DateTime.iso8601('2020-09-03T15:56:53.454Z')
+  updated_at: DateTime.iso8601('2020-09-03T16:48:52.776Z')
 ), connection_id: '<id>')
 
 unless res.accounting_expense.nil?
@@ -153,7 +153,7 @@ res = s.expense.create_legal_expense(legal_expense: Models::Shared::LegalExpense
   created_at: DateTime.iso8601('2020-11-08T00:41:42.356Z'),
   currency: 'GBP',
   description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-  id: '768cb745-6879-4238-9cd8-0b326ca56284',
+  id: '6a621199-29bc-4855-a3bb-3960e007ee0b',
   incurred_at: DateTime.iso8601('2020-11-08T00:41:42.356Z'),
   is_billed: false,
   metadata: [],
@@ -161,7 +161,7 @@ res = s.expense.create_legal_expense(legal_expense: Models::Shared::LegalExpense
   quantity: 3.0,
   total_amount: 300.0,
   type: Models::Shared::LegalExpenseType::OTHER,
-  updated_at: DateTime.iso8601('2024-04-21T15:34:22.554Z')
+  updated_at: DateTime.iso8601('2024-04-22T05:22:25.461Z')
 ), connection_id: '<id>')
 
 unless res.legal_expense.nil?
@@ -385,13 +385,13 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://avaricious-larva.biz',
-        id: '2b8227c1-2ac6-49b9-b294-725ee06f19b8',
+        id: 'c8664b91-3c40-48b6-8461-87fdbffb0050',
         mime_type: 'application/pdf',
         name: 'receipt-9696.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://precious-comparison.net/',
-        id: '09fb78c4-1565-4b45-8b02-b26fdb56b5f5',
+        id: '8d2ea09e-62d3-46ad-a230-da7136af7c03',
         mime_type: 'application/pdf',
         name: 'receipt-9696-1.pdf'
       ),
@@ -400,10 +400,10 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
     created_at: DateTime.iso8601('2020-06-11T03:39:37.305Z'),
     currency: 'GBP',
     external_number: 'EXP-38303',
-    id: '05e51bf8-f42f-4ec0-a1f4-5beec05fa1e9',
+    id: 'a8e58ab7-9375-4b51-8269-0567eccb8507',
     lineitems: [
       Models::Shared::AccountingLineitem.new(
-        id: '459ae45b-f6e8-4974-8dfc-9327f50aa7d5',
+        id: '80de8ce3-2414-47eb-bf7e-4189534be21e',
         item_name: 'Client dinner',
         tax_amount: 0.0,
         total_amount: 364.74,
@@ -411,7 +411,7 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'a54020c1-431d-4d12-8c97-d6e81a1edee2',
+        id: 'f851d09a-5b72-40f8-acb6-e3931bedc27b',
         item_name: 'Client dinner',
         tax_amount: 0.0,
         total_amount: 258.35,
@@ -419,7 +419,7 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '30c377fb-c825-4796-9b1d-d645466789d7',
+        id: 'f2b4c6bf-ea8a-48b0-9c31-f0d72a628da9',
         item_name: 'Conference ticket',
         notes: 'Sint spiculum carcer ago charisma.',
         tax_amount: 0.0,
@@ -428,7 +428,7 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '0890c3d2-9e2d-477d-b59a-b33853c2b614',
+        id: '01273a4a-4b8b-44bd-9d63-e0a35a1f19c7',
         item_name: 'Hotel',
         tax_amount: 0.0,
         total_amount: 157.04,
@@ -436,7 +436,7 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '049ca3d7-6a7e-4a0e-95a0-fb5d22276d3e',
+        id: '981119b5-e23b-470a-8b7e-c223ed9a0153',
         item_name: 'Hotel',
         tax_amount: 0.0,
         total_amount: 164.02,
@@ -452,7 +452,7 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
     tax_amount: 0.0,
     total_amount: 972.29,
     type: Models::Shared::AccountingExpenseType::COMPANY,
-    updated_at: DateTime.iso8601('2020-09-03T15:56:53.455Z')
+    updated_at: DateTime.iso8601('2020-09-03T16:48:52.777Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -504,7 +504,7 @@ req = Models::Operations::PatchLegalExpenseRequest.new(
     created_at: DateTime.iso8601('2020-11-08T00:41:42.356Z'),
     currency: 'GBP',
     description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-    id: '2868d749-af5b-45ee-ae3e-3ad272b17e2b',
+    id: '85ceb226-5f08-4b66-8a25-051d701083c6',
     incurred_at: DateTime.iso8601('2020-11-08T00:41:42.356Z'),
     is_billed: false,
     metadata: [],
@@ -512,7 +512,7 @@ req = Models::Operations::PatchLegalExpenseRequest.new(
     quantity: 3.0,
     total_amount: 300.0,
     type: Models::Shared::LegalExpenseType::OTHER,
-    updated_at: DateTime.iso8601('2024-04-21T15:34:22.566Z')
+    updated_at: DateTime.iso8601('2024-04-22T05:22:25.467Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -645,13 +645,13 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://avaricious-larva.biz',
-        id: '2b8227c1-2ac6-49b9-b294-725ee06f19b8',
+        id: 'c8664b91-3c40-48b6-8461-87fdbffb0050',
         mime_type: 'application/pdf',
         name: 'receipt-9696.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://precious-comparison.net/',
-        id: '09fb78c4-1565-4b45-8b02-b26fdb56b5f5',
+        id: '8d2ea09e-62d3-46ad-a230-da7136af7c03',
         mime_type: 'application/pdf',
         name: 'receipt-9696-1.pdf'
       ),
@@ -660,10 +660,10 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
     created_at: DateTime.iso8601('2020-06-11T03:39:37.305Z'),
     currency: 'GBP',
     external_number: 'EXP-38303',
-    id: '05e51bf8-f42f-4ec0-a1f4-5beec05fa1e9',
+    id: 'a8e58ab7-9375-4b51-8269-0567eccb8507',
     lineitems: [
       Models::Shared::AccountingLineitem.new(
-        id: '459ae45b-f6e8-4974-8dfc-9327f50aa7d5',
+        id: '80de8ce3-2414-47eb-bf7e-4189534be21e',
         item_name: 'Client dinner',
         tax_amount: 0.0,
         total_amount: 364.74,
@@ -671,7 +671,7 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'a54020c1-431d-4d12-8c97-d6e81a1edee2',
+        id: 'f851d09a-5b72-40f8-acb6-e3931bedc27b',
         item_name: 'Client dinner',
         tax_amount: 0.0,
         total_amount: 258.35,
@@ -679,7 +679,7 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '30c377fb-c825-4796-9b1d-d645466789d7',
+        id: 'f2b4c6bf-ea8a-48b0-9c31-f0d72a628da9',
         item_name: 'Conference ticket',
         notes: 'Sint spiculum carcer ago charisma.',
         tax_amount: 0.0,
@@ -688,7 +688,7 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '0890c3d2-9e2d-477d-b59a-b33853c2b614',
+        id: '01273a4a-4b8b-44bd-9d63-e0a35a1f19c7',
         item_name: 'Hotel',
         tax_amount: 0.0,
         total_amount: 157.04,
@@ -696,7 +696,7 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '049ca3d7-6a7e-4a0e-95a0-fb5d22276d3e',
+        id: '981119b5-e23b-470a-8b7e-c223ed9a0153',
         item_name: 'Hotel',
         tax_amount: 0.0,
         total_amount: 164.02,
@@ -712,7 +712,7 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
     tax_amount: 0.0,
     total_amount: 972.29,
     type: Models::Shared::AccountingExpenseType::COMPANY,
-    updated_at: DateTime.iso8601('2020-09-03T15:56:53.455Z')
+    updated_at: DateTime.iso8601('2020-09-03T16:48:52.777Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -764,7 +764,7 @@ req = Models::Operations::UpdateLegalExpenseRequest.new(
     created_at: DateTime.iso8601('2020-11-08T00:41:42.356Z'),
     currency: 'GBP',
     description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-    id: '2868d749-af5b-45ee-ae3e-3ad272b17e2b',
+    id: '85ceb226-5f08-4b66-8a25-051d701083c6',
     incurred_at: DateTime.iso8601('2020-11-08T00:41:42.356Z'),
     is_billed: false,
     metadata: [],
@@ -772,7 +772,7 @@ req = Models::Operations::UpdateLegalExpenseRequest.new(
     quantity: 3.0,
     total_amount: 300.0,
     type: Models::Shared::LegalExpenseType::OTHER,
-    updated_at: DateTime.iso8601('2024-04-21T15:34:22.566Z')
+    updated_at: DateTime.iso8601('2024-04-22T05:22:25.467Z')
   ),
   connection_id: '<id>',
   id: '<id>'
