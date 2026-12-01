@@ -30,7 +30,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.memory.create_genai_memory(genai_memory: Models::Shared::GenaiMemory.new(
   content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
   created_at: DateTime.iso8601('2021-10-22T04:14:41.668Z'),
-  id: '547b9ac1-8024-4b24-ac3e-937738ab2c5f',
+  id: 'e18759f3-d753-4ee9-8634-9bbb065e704f',
   metadata: [
     Models::Shared::GenaiMetadata.new(
       extra_data: {
@@ -45,7 +45,7 @@ res = s.memory.create_genai_memory(genai_memory: Models::Shared::GenaiMemory.new
   ],
   name: 'tabella.md',
   type: Models::Shared::GenaiMemoryType::MEMORY,
-  updated_at: DateTime.iso8601('2023-05-07T16:08:44.631Z'),
+  updated_at: DateTime.iso8601('2023-05-08T06:15:21.736Z'),
   user_identifier: '70613433-847d-4db6-a8ea-96a2d7513dad'
 ), connection_id: '<id>')
 
@@ -182,7 +182,7 @@ req = Models::Operations::PatchGenaiMemoryRequest.new(
   genai_memory: Models::Shared::GenaiMemory.new(
     content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
     created_at: DateTime.iso8601('2021-10-22T04:14:41.668Z'),
-    id: 'ada4e3e2-eedf-4cd0-b155-674589f7e222',
+    id: 'f47f921c-31be-4c5d-8b89-45033fd5b15f',
     metadata: [
       Models::Shared::GenaiMetadata.new(
         extra_data: {
@@ -197,7 +197,7 @@ req = Models::Operations::PatchGenaiMemoryRequest.new(
     ],
     name: 'tabella.md',
     type: Models::Shared::GenaiMemoryType::MEMORY,
-    updated_at: DateTime.iso8601('2023-05-07T16:08:44.635Z'),
+    updated_at: DateTime.iso8601('2023-05-08T06:15:21.740Z'),
     user_identifier: '70613433-847d-4db6-a8ea-96a2d7513dad'
   ),
   connection_id: '<id>',
@@ -289,7 +289,7 @@ req = Models::Operations::UpdateGenaiMemoryRequest.new(
   genai_memory: Models::Shared::GenaiMemory.new(
     content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
     created_at: DateTime.iso8601('2021-10-22T04:14:41.668Z'),
-    id: 'ada4e3e2-eedf-4cd0-b155-674589f7e222',
+    id: 'f47f921c-31be-4c5d-8b89-45033fd5b15f',
     metadata: [
       Models::Shared::GenaiMetadata.new(
         extra_data: {
@@ -304,7 +304,7 @@ req = Models::Operations::UpdateGenaiMemoryRequest.new(
     ],
     name: 'tabella.md',
     type: Models::Shared::GenaiMemoryType::MEMORY,
-    updated_at: DateTime.iso8601('2023-05-07T16:08:44.635Z'),
+    updated_at: DateTime.iso8601('2023-05-08T06:15:21.740Z'),
     user_identifier: '70613433-847d-4db6-a8ea-96a2d7513dad'
   ),
   connection_id: '<id>',

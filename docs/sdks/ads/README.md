@@ -75,11 +75,11 @@ res = s.ads.create_ads_ad(ads_ad: Models::Shared::AdsAd.new(
   creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
   description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
   final_url: 'https://tight-horde.biz',
-  id: '2ea5dce4-8934-454f-9d87-2af5ede28ef6',
+  id: '24b47eb2-f546-4ca0-816a-78cbfa061b0a',
   metadata: [],
   name: 'Rau, Runolfsson and Leannon',
   status: Models::Shared::AdsAdStatus::ARCHIVED,
-  updated_at: DateTime.iso8601('2024-07-04T11:37:39.935Z')
+  updated_at: DateTime.iso8601('2024-07-05T06:41:43.030Z')
 ), connection_id: '<id>')
 
 unless res.ads_ad.nil?
@@ -126,12 +126,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.ads.create_ads_asset(ads_asset: Models::Shared::AdsAsset.new(
   created_at: DateTime.iso8601('2020-03-27T20:14:38.603Z'),
   height: 400.0,
-  id: '15e12c7b-eeee-4079-a89f-f0b11ce46e28',
+  id: 'a931539f-59bc-4716-ac00-2fa60757bc0e',
   metadata: [],
   mime_type: 'IMAGE_PNG',
   name: 'Gibson and Sons',
   type: Models::Shared::AdsAssetType::IMAGE,
-  updated_at: DateTime.iso8601('2022-04-06T00:43:16.970Z'),
+  updated_at: DateTime.iso8601('2022-04-06T14:54:07.010Z'),
   url: 'https://soulful-mom.net',
   width: 600.0
 ), connection_id: '<id>')
@@ -184,18 +184,18 @@ res = s.ads.create_ads_campaign(ads_campaign: Models::Shared::AdsCampaign.new(
   created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
   currency: 'USD',
   effective_status: Models::Shared::EffectiveStatus::NOT_ELIGIBLE,
-  end_at: DateTime.iso8601('2025-06-27T17:49:35.523Z'),
-  id: 'b7ff75e3-d12f-4f1c-ae50-329713dd6452',
+  end_at: DateTime.iso8601('2025-06-29T01:53:26.291Z'),
+  id: 'b2488b36-2a71-4a6c-b45f-826212a2ebbc',
   labels: [
     'adsuesco',
   ],
   metadata: [],
   name: 'Davis-Ziemann - Gerhold',
-  start_at: DateTime.iso8601('2022-07-22T22:17:37.974Z'),
+  start_at: DateTime.iso8601('2022-07-23T00:03:49.494Z'),
   status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
   targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
   total_spend_amount: 2349.8_642_875_347_286,
-  updated_at: DateTime.iso8601('2026-02-02T13:01:05.400Z')
+  updated_at: DateTime.iso8601('2026-02-04T03:18:02.118Z')
 ), connection_id: '<id>')
 
 unless res.ads_campaign.nil?
@@ -241,7 +241,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.ads.create_ads_creative(ads_creative: Models::Shared::AdsCreative.new(
   created_at: DateTime.iso8601('2020-02-17T11:24:51.093Z'),
-  id: '6c2b4a84-8618-4904-af5b-3d565da3694a',
+  id: 'c8b09252-1582-49cc-8e17-437508188e67',
   labels: [
     'ventosus',
     'in',
@@ -250,7 +250,7 @@ res = s.ads.create_ads_creative(ads_creative: Models::Shared::AdsCreative.new(
   metadata: [],
   name: 'Sauer, Stiedemann and Bauch',
   status: Models::Shared::AdsCreativeStatus::PAUSED,
-  updated_at: DateTime.iso8601('2021-07-05T16:59:20.654Z')
+  updated_at: DateTime.iso8601('2021-07-06T02:30:30.605Z')
 ), connection_id: '<id>')
 
 unless res.ads_creative.nil?
@@ -301,15 +301,15 @@ res = s.ads.create_ads_group(ads_group: Models::Shared::AdsGroup.new(
   created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
   currency: 'USD',
   effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-  end_at: DateTime.iso8601('2026-08-01T07:51:33.171Z'),
-  id: 'cb0e864d-91a9-432e-864f-a77935b2db16',
+  end_at: DateTime.iso8601('2026-08-03T04:30:03.213Z'),
+  id: '715f48f1-cc90-4880-9064-e1f03d5466ee',
   language_locale: 'fr-FR',
   metadata: [],
   name: 'Shanahan, Schumm and Emard',
-  start_at: DateTime.iso8601('2026-02-13T01:13:48.990Z'),
+  start_at: DateTime.iso8601('2026-02-14T18:53:00.262Z'),
   status: Models::Shared::AdsGroupStatus::PROCESSING,
   targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-  updated_at: DateTime.iso8601('2022-01-26T15:46:58.570Z')
+  updated_at: DateTime.iso8601('2022-01-27T07:20:06.859Z')
 ), connection_id: '<id>')
 
 unless res.ads_group.nil?
@@ -355,11 +355,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.ads.create_ads_insertionorder(ads_insertionorder: Models::Shared::AdsInsertionorder.new(
   created_at: DateTime.iso8601('2021-04-10T06:57:36.611Z'),
-  id: 'e4dbc66d-d7e2-497a-a44c-c23db8498f34',
+  id: 'ad6d5a67-d027-4f09-be1a-b697d43bb950',
   metadata: [],
   name: 'Barton, Gorczany and Marks',
   status: Models::Shared::AdsInsertionorderStatus::UNSPECIFIED,
-  updated_at: DateTime.iso8601('2021-04-29T04:23:12.304Z')
+  updated_at: DateTime.iso8601('2021-04-29T04:48:56.938Z')
 ), connection_id: '<id>')
 
 unless res.ads_insertionorder.nil?
@@ -407,13 +407,13 @@ res = s.ads.create_ads_organization(ads_organization: Models::Shared::AdsOrganiz
   account_number: 'TgWQyrQXzW',
   created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
   currency: 'USD',
-  id: '3e2c5020-d3cc-4a21-84f6-b011a6e2a27f',
+  id: '4522ce36-de29-41d1-bcac-9e84eb2e0120',
   managers: [],
   metadata: [],
   name: 'Ullrich, Collier and Metz',
   status: Models::Shared::AdsOrganizationStatus::PROCESSING,
   timezone: 'Pacific/Kanton',
-  updated_at: DateTime.iso8601('2026-05-03T15:07:27.813Z')
+  updated_at: DateTime.iso8601('2026-05-05T09:39:28.015Z')
 ), connection_id: '<id>')
 
 unless res.ads_organization.nil?
@@ -1381,11 +1381,11 @@ req = Models::Operations::PatchAdsAdRequest.new(
     creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
     final_url: 'https://tight-horde.biz',
-    id: 'c83f96a0-2291-41f3-832d-80c619fb486e',
+    id: '058455c8-4e35-418f-8ed0-d6d56b028fb9',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-04T11:37:39.942Z')
+    updated_at: DateTime.iso8601('2024-07-05T06:41:43.041Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1439,18 +1439,18 @@ req = Models::Operations::PatchAdsCampaignRequest.new(
     created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
     currency: 'USD',
     effective_status: Models::Shared::EffectiveStatus::NOT_ELIGIBLE,
-    end_at: DateTime.iso8601('2025-06-27T17:49:35.594Z'),
-    id: 'a3770b0a-9e77-40eb-939e-2457c567420d',
+    end_at: DateTime.iso8601('2025-06-29T01:53:26.384Z'),
+    id: 'c6072bd5-8fb9-47d0-bea1-d819ace1098e',
     labels: [
       'adsuesco',
     ],
     metadata: [],
     name: 'Davis-Ziemann - Gerhold',
-    start_at: DateTime.iso8601('2022-07-22T22:17:37.978Z'),
+    start_at: DateTime.iso8601('2022-07-23T00:03:49.499Z'),
     status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
     targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
     total_spend_amount: 2349.8_642_875_347_286,
-    updated_at: DateTime.iso8601('2026-02-02T13:01:05.486Z')
+    updated_at: DateTime.iso8601('2026-02-04T03:18:02.229Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1499,7 +1499,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAdsCreativeRequest.new(
   ads_creative: Models::Shared::AdsCreative.new(
     created_at: DateTime.iso8601('2020-02-17T11:24:51.093Z'),
-    id: 'aa9b81fc-e986-46f8-bc9c-5067d67affb6',
+    id: '894f3ada-2f0c-41e1-899d-b904a0a3dc32',
     labels: [
       'ventosus',
       'in',
@@ -1508,7 +1508,7 @@ req = Models::Operations::PatchAdsCreativeRequest.new(
     metadata: [],
     name: 'Sauer, Stiedemann and Bauch',
     status: Models::Shared::AdsCreativeStatus::PAUSED,
-    updated_at: DateTime.iso8601('2021-07-05T16:59:20.659Z')
+    updated_at: DateTime.iso8601('2021-07-06T02:30:30.612Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1562,15 +1562,15 @@ req = Models::Operations::PatchAdsGroupRequest.new(
     created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-    end_at: DateTime.iso8601('2026-08-01T07:51:33.279Z'),
-    id: '20364478-5b2b-484a-80f0-9bb02ce0572d',
+    end_at: DateTime.iso8601('2026-08-03T04:30:03.363Z'),
+    id: 'e38ca2d8-23e2-4f69-a822-9b62d0156f0d',
     language_locale: 'fr-FR',
     metadata: [],
     name: 'Shanahan, Schumm and Emard',
-    start_at: DateTime.iso8601('2026-02-13T01:13:49.091Z'),
+    start_at: DateTime.iso8601('2026-02-14T18:53:00.402Z'),
     status: Models::Shared::AdsGroupStatus::PROCESSING,
     targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-    updated_at: DateTime.iso8601('2022-01-26T15:46:58.608Z')
+    updated_at: DateTime.iso8601('2022-01-27T07:20:06.911Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1619,11 +1619,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAdsInsertionorderRequest.new(
   ads_insertionorder: Models::Shared::AdsInsertionorder.new(
     created_at: DateTime.iso8601('2021-04-10T06:57:36.611Z'),
-    id: '8c95d76b-0b7f-47ef-bf1d-4a2c3cf03581',
+    id: '6d6bb5a3-859d-48b8-8f98-221bbcf26264',
     metadata: [],
     name: 'Barton, Gorczany and Marks',
     status: Models::Shared::AdsInsertionorderStatus::UNSPECIFIED,
-    updated_at: DateTime.iso8601('2021-04-29T04:23:12.304Z')
+    updated_at: DateTime.iso8601('2021-04-29T04:48:56.938Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1674,13 +1674,13 @@ req = Models::Operations::PatchAdsOrganizationRequest.new(
     account_number: 'TgWQyrQXzW',
     created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
     currency: 'USD',
-    id: '316272f0-a5b2-4e82-90d0-601bf3180bc9',
+    id: '0df60252-25b2-4d12-bf96-42f5b9744f66',
     managers: [],
     metadata: [],
     name: 'Ullrich, Collier and Metz',
     status: Models::Shared::AdsOrganizationStatus::PROCESSING,
     timezone: 'Pacific/Kanton',
-    updated_at: DateTime.iso8601('2026-05-03T15:07:27.824Z')
+    updated_at: DateTime.iso8601('2026-05-05T09:39:28.026Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1981,11 +1981,11 @@ req = Models::Operations::UpdateAdsAdRequest.new(
     creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
     final_url: 'https://tight-horde.biz',
-    id: 'c83f96a0-2291-41f3-832d-80c619fb486e',
+    id: '058455c8-4e35-418f-8ed0-d6d56b028fb9',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-04T11:37:39.942Z')
+    updated_at: DateTime.iso8601('2024-07-05T06:41:43.041Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2039,18 +2039,18 @@ req = Models::Operations::UpdateAdsCampaignRequest.new(
     created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
     currency: 'USD',
     effective_status: Models::Shared::EffectiveStatus::NOT_ELIGIBLE,
-    end_at: DateTime.iso8601('2025-06-27T17:49:35.594Z'),
-    id: 'a3770b0a-9e77-40eb-939e-2457c567420d',
+    end_at: DateTime.iso8601('2025-06-29T01:53:26.384Z'),
+    id: 'c6072bd5-8fb9-47d0-bea1-d819ace1098e',
     labels: [
       'adsuesco',
     ],
     metadata: [],
     name: 'Davis-Ziemann - Gerhold',
-    start_at: DateTime.iso8601('2022-07-22T22:17:37.978Z'),
+    start_at: DateTime.iso8601('2022-07-23T00:03:49.499Z'),
     status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
     targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
     total_spend_amount: 2349.8_642_875_347_286,
-    updated_at: DateTime.iso8601('2026-02-02T13:01:05.486Z')
+    updated_at: DateTime.iso8601('2026-02-04T03:18:02.229Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2099,7 +2099,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAdsCreativeRequest.new(
   ads_creative: Models::Shared::AdsCreative.new(
     created_at: DateTime.iso8601('2020-02-17T11:24:51.093Z'),
-    id: 'aa9b81fc-e986-46f8-bc9c-5067d67affb6',
+    id: '894f3ada-2f0c-41e1-899d-b904a0a3dc32',
     labels: [
       'ventosus',
       'in',
@@ -2108,7 +2108,7 @@ req = Models::Operations::UpdateAdsCreativeRequest.new(
     metadata: [],
     name: 'Sauer, Stiedemann and Bauch',
     status: Models::Shared::AdsCreativeStatus::PAUSED,
-    updated_at: DateTime.iso8601('2021-07-05T16:59:20.659Z')
+    updated_at: DateTime.iso8601('2021-07-06T02:30:30.612Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2162,15 +2162,15 @@ req = Models::Operations::UpdateAdsGroupRequest.new(
     created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-    end_at: DateTime.iso8601('2026-08-01T07:51:33.279Z'),
-    id: '20364478-5b2b-484a-80f0-9bb02ce0572d',
+    end_at: DateTime.iso8601('2026-08-03T04:30:03.363Z'),
+    id: 'e38ca2d8-23e2-4f69-a822-9b62d0156f0d',
     language_locale: 'fr-FR',
     metadata: [],
     name: 'Shanahan, Schumm and Emard',
-    start_at: DateTime.iso8601('2026-02-13T01:13:49.091Z'),
+    start_at: DateTime.iso8601('2026-02-14T18:53:00.402Z'),
     status: Models::Shared::AdsGroupStatus::PROCESSING,
     targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-    updated_at: DateTime.iso8601('2022-01-26T15:46:58.608Z')
+    updated_at: DateTime.iso8601('2022-01-27T07:20:06.911Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2219,11 +2219,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAdsInsertionorderRequest.new(
   ads_insertionorder: Models::Shared::AdsInsertionorder.new(
     created_at: DateTime.iso8601('2021-04-10T06:57:36.611Z'),
-    id: '8c95d76b-0b7f-47ef-bf1d-4a2c3cf03581',
+    id: '6d6bb5a3-859d-48b8-8f98-221bbcf26264',
     metadata: [],
     name: 'Barton, Gorczany and Marks',
     status: Models::Shared::AdsInsertionorderStatus::UNSPECIFIED,
-    updated_at: DateTime.iso8601('2021-04-29T04:23:12.304Z')
+    updated_at: DateTime.iso8601('2021-04-29T04:48:56.938Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2274,13 +2274,13 @@ req = Models::Operations::UpdateAdsOrganizationRequest.new(
     account_number: 'TgWQyrQXzW',
     created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
     currency: 'USD',
-    id: '316272f0-a5b2-4e82-90d0-601bf3180bc9',
+    id: '0df60252-25b2-4d12-bf96-42f5b9744f66',
     managers: [],
     metadata: [],
     name: 'Ullrich, Collier and Metz',
     status: Models::Shared::AdsOrganizationStatus::PROCESSING,
     timezone: 'Pacific/Kanton',
-    updated_at: DateTime.iso8601('2026-05-03T15:07:27.824Z')
+    updated_at: DateTime.iso8601('2026-05-05T09:39:28.026Z')
   ),
   connection_id: '<id>',
   id: '<id>'

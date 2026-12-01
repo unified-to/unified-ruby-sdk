@@ -37,12 +37,12 @@ res = s.paymentterm.create_accounting_paymentterm(accounting_paymentterm: Models
   discount_percent: 5.0,
   due_days: 57.0,
   due_next_month_days: 9.0,
-  id: 'b6145448-e358-4dea-b75d-fcd993d8b575',
+  id: '2e3cee88-fa59-4658-86fb-93a09d7415e5',
   is_active: false,
   metadata: [],
   name: 'Net 30',
   type: Models::Shared::AccountingPaymenttermType::NET_15,
-  updated_at: DateTime.iso8601('2026-02-10T13:57:20.130Z')
+  updated_at: DateTime.iso8601('2026-02-12T05:37:42.272Z')
 ), connection_id: '<id>')
 
 unless res.accounting_paymentterm.nil?
@@ -185,12 +185,12 @@ req = Models::Operations::PatchAccountingPaymenttermRequest.new(
     discount_percent: 5.0,
     due_days: 57.0,
     due_next_month_days: 9.0,
-    id: '1341ada9-6ff2-44ce-94ec-f6194be7855a',
+    id: '1b12f844-c19f-4510-8a27-c930467edf5e',
     is_active: false,
     metadata: [],
     name: 'Net 30',
     type: Models::Shared::AccountingPaymenttermType::NET_15,
-    updated_at: DateTime.iso8601('2026-02-10T13:57:20.140Z')
+    updated_at: DateTime.iso8601('2026-02-12T05:37:42.285Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -288,12 +288,12 @@ req = Models::Operations::UpdateAccountingPaymenttermRequest.new(
     discount_percent: 5.0,
     due_days: 57.0,
     due_next_month_days: 9.0,
-    id: '1341ada9-6ff2-44ce-94ec-f6194be7855a',
+    id: '1b12f844-c19f-4510-8a27-c930467edf5e',
     is_active: false,
     metadata: [],
     name: 'Net 30',
     type: Models::Shared::AccountingPaymenttermType::NET_15,
-    updated_at: DateTime.iso8601('2026-02-10T13:57:20.140Z')
+    updated_at: DateTime.iso8601('2026-02-12T05:37:42.285Z')
   ),
   connection_id: '<id>',
   id: '<id>'

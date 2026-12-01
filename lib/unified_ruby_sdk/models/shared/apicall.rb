@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :status, ::String, { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('status'), required: true } }
         # The type of API Call being logged
         field :type, Models::Shared::ApiCallType, { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('type'), required: true, 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::ApiCallType, false) } }
+        # How the call was authenticated
+        field :auth_method, Crystalline::Nilable.new(Models::Shared::AuthMethod), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('auth_method'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AuthMethod, true) } }
 
         field :connection_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('connection_id') } }
         # The date that this object was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -40,6 +42,8 @@ module UnifiedRubySDK
         field :ip_address, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('ip_address') } }
 
         field :is_billable, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_billable') } }
+        # The ID of the API key that made this call (never the key itself)
+        field :key_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('key_id') } }
         # Names of the query-string parameters sent with this API call (eg. updated_gte, offset). Values are not stored.
         field :query_params, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('query_params') } }
         # The size of the response
@@ -48,6 +52,8 @@ module UnifiedRubySDK
         field :unified_response_time, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('unified_response_time') } }
 
         field :user_agent, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_agent') } }
+        # The workspace user ID for the caller when known (omitted for service keys) (reference to HrisEmployee)
+        field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
         field :webhook_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('webhook_id') } }
         # (reference to KmsSpace)
@@ -55,14 +61,15 @@ module UnifiedRubySDK
 
         field :environment, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('environment') } }
 
-        sig { params(integration_type: ::String, method: ::String, name: ::String, path: ::String, status: ::String, type: Models::Shared::ApiCallType, connection_id: T.nilable(::String), created_at: T.nilable(::DateTime), endapi_response_time: T.nilable(::Float), error: T.nilable(::String), external_xref: T.nilable(::String), id: T.nilable(::String), ip_address: T.nilable(::String), is_billable: T.nilable(T::Boolean), query_params: T.nilable(T::Array[::String]), size: T.nilable(::Float), unified_response_time: T.nilable(::Float), user_agent: T.nilable(::String), webhook_id: T.nilable(::String), workspace_id: T.nilable(::String), environment: T.nilable(::String)).void }
-        def initialize(integration_type:, method:, name:, path:, status:, type:, connection_id: nil, created_at: nil, endapi_response_time: nil, error: nil, external_xref: nil, id: nil, ip_address: nil, is_billable: nil, query_params: nil, size: nil, unified_response_time: nil, user_agent: nil, webhook_id: nil, workspace_id: nil, environment: 'Production')
+        sig { params(integration_type: ::String, method: ::String, name: ::String, path: ::String, status: ::String, type: Models::Shared::ApiCallType, auth_method: T.nilable(Models::Shared::AuthMethod), connection_id: T.nilable(::String), created_at: T.nilable(::DateTime), endapi_response_time: T.nilable(::Float), error: T.nilable(::String), external_xref: T.nilable(::String), id: T.nilable(::String), ip_address: T.nilable(::String), is_billable: T.nilable(T::Boolean), key_id: T.nilable(::String), query_params: T.nilable(T::Array[::String]), size: T.nilable(::Float), unified_response_time: T.nilable(::Float), user_agent: T.nilable(::String), user_id: T.nilable(::String), webhook_id: T.nilable(::String), workspace_id: T.nilable(::String), environment: T.nilable(::String)).void }
+        def initialize(integration_type:, method:, name:, path:, status:, type:, auth_method: nil, connection_id: nil, created_at: nil, endapi_response_time: nil, error: nil, external_xref: nil, id: nil, ip_address: nil, is_billable: nil, key_id: nil, query_params: nil, size: nil, unified_response_time: nil, user_agent: nil, user_id: nil, webhook_id: nil, workspace_id: nil, environment: 'Production')
           @integration_type = integration_type
           @method = method
           @name = name
           @path = path
           @status = status
           @type = type
+          @auth_method = auth_method
           @connection_id = connection_id
           @created_at = created_at
           @endapi_response_time = endapi_response_time
@@ -71,10 +78,12 @@ module UnifiedRubySDK
           @id = id
           @ip_address = ip_address
           @is_billable = is_billable
+          @key_id = key_id
           @query_params = query_params
           @size = size
           @unified_response_time = unified_response_time
           @user_agent = user_agent
+          @user_id = user_id
           @webhook_id = webhook_id
           @workspace_id = workspace_id
           @environment = environment
@@ -89,6 +98,7 @@ module UnifiedRubySDK
           return false unless @path == other.path
           return false unless @status == other.status
           return false unless @type == other.type
+          return false unless @auth_method == other.auth_method
           return false unless @connection_id == other.connection_id
           return false unless @created_at == other.created_at
           return false unless @endapi_response_time == other.endapi_response_time
@@ -97,10 +107,12 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @ip_address == other.ip_address
           return false unless @is_billable == other.is_billable
+          return false unless @key_id == other.key_id
           return false unless @query_params == other.query_params
           return false unless @size == other.size
           return false unless @unified_response_time == other.unified_response_time
           return false unless @user_agent == other.user_agent
+          return false unless @user_id == other.user_id
           return false unless @webhook_id == other.webhook_id
           return false unless @workspace_id == other.workspace_id
           return false unless @environment == other.environment

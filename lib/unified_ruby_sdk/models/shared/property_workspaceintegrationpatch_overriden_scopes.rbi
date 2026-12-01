@@ -788,6 +788,14 @@ class UnifiedRubySDK::Models::Shared::PropertyWorkspaceIntegrationPatchOverriden
   def printing_template_write=(str_); end
   def property_availability_read(); end
   def property_availability_read=(str_); end
+  def property_building_read(); end
+  def property_building_read=(str_); end
+  def property_building_write(); end
+  def property_building_write=(str_); end
+  def property_charge_read(); end
+  def property_charge_read=(str_); end
+  def property_charge_write(); end
+  def property_charge_write=(str_); end
   def property_conversation_read(); end
   def property_conversation_read=(str_); end
   def property_conversation_write(); end
@@ -796,10 +804,22 @@ class UnifiedRubySDK::Models::Shared::PropertyWorkspaceIntegrationPatchOverriden
   def property_guest_read=(str_); end
   def property_guest_write(); end
   def property_guest_write=(str_); end
+  def property_lease_read(); end
+  def property_lease_read=(str_); end
+  def property_lease_write(); end
+  def property_lease_write=(str_); end
   def property_listing_read(); end
   def property_listing_read=(str_); end
   def property_listing_write(); end
   def property_listing_write=(str_); end
+  def property_payment_read(); end
+  def property_payment_read=(str_); end
+  def property_payment_write(); end
+  def property_payment_write=(str_); end
+  def property_prospect_read(); end
+  def property_prospect_read=(str_); end
+  def property_prospect_write(); end
+  def property_prospect_write=(str_); end
   def property_quote_read(); end
   def property_quote_read=(str_); end
   def property_quote_write(); end
@@ -808,12 +828,24 @@ class UnifiedRubySDK::Models::Shared::PropertyWorkspaceIntegrationPatchOverriden
   def property_reservation_read=(str_); end
   def property_reservation_write(); end
   def property_reservation_write=(str_); end
+  def property_resident_read(); end
+  def property_resident_read=(str_); end
+  def property_resident_write(); end
+  def property_resident_write=(str_); end
   def property_review_read(); end
   def property_review_read=(str_); end
   def property_review_write(); end
   def property_review_write=(str_); end
+  def property_unit_read(); end
+  def property_unit_read=(str_); end
+  def property_unit_write(); end
+  def property_unit_write=(str_); end
   def property_unittype_read(); end
   def property_unittype_read=(str_); end
+  def property_workorder_read(); end
+  def property_workorder_read=(str_); end
+  def property_workorder_write(); end
+  def property_workorder_write=(str_); end
   def qms_action_read(); end
   def qms_action_read=(str_); end
   def qms_action_write(); end

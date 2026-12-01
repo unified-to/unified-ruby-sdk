@@ -20,6 +20,8 @@ class UnifiedRubySDK::Models::Shared::ApiCall
   def status=(str_); end
   def type(); end
   def type=(str_); end
+  def auth_method(); end
+  def auth_method=(str_); end
   def connection_id(); end
   def connection_id=(str_); end
   def created_at(); end
@@ -36,6 +38,8 @@ class UnifiedRubySDK::Models::Shared::ApiCall
   def ip_address=(str_); end
   def is_billable(); end
   def is_billable=(str_); end
+  def key_id(); end
+  def key_id=(str_); end
   def query_params(); end
   def query_params=(str_); end
   def size(); end
@@ -44,6 +48,8 @@ class UnifiedRubySDK::Models::Shared::ApiCall
   def unified_response_time=(str_); end
   def user_agent(); end
   def user_agent=(str_); end
+  def user_id(); end
+  def user_id=(str_); end
   def webhook_id(); end
   def webhook_id=(str_); end
   def workspace_id(); end

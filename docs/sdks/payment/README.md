@@ -7,25 +7,31 @@
 * [create_payment_link](#create_payment_link) - Create a link
 * [create_payment_payment](#create_payment_payment) - Create a payment
 * [create_payment_subscription](#create_payment_subscription) - Create a subscription
+* [create_property_payment](#create_property_payment) - Create a payment
 * [get_payment_link](#get_payment_link) - Retrieve a link
 * [get_payment_payment](#get_payment_payment) - Retrieve a payment
 * [get_payment_payout](#get_payment_payout) - Retrieve a payout
 * [get_payment_refund](#get_payment_refund) - Retrieve a refund
 * [get_payment_subscription](#get_payment_subscription) - Retrieve a subscription
+* [get_property_payment](#get_property_payment) - Retrieve a payment
 * [list_payment_links](#list_payment_links) - List all links
 * [list_payment_payments](#list_payment_payments) - List all payments
 * [list_payment_payouts](#list_payment_payouts) - List all payouts
 * [list_payment_refunds](#list_payment_refunds) - List all refunds
 * [list_payment_subscriptions](#list_payment_subscriptions) - List all subscriptions
+* [list_property_payments](#list_property_payments) - List all payments
 * [patch_payment_link](#patch_payment_link) - Update a link
 * [patch_payment_payment](#patch_payment_payment) - Update a payment
 * [patch_payment_subscription](#patch_payment_subscription) - Update a subscription
+* [patch_property_payment](#patch_property_payment) - Update a payment
 * [remove_payment_link](#remove_payment_link) - Remove a link
 * [remove_payment_payment](#remove_payment_payment) - Remove a payment
 * [remove_payment_subscription](#remove_payment_subscription) - Remove a subscription
+* [remove_property_payment](#remove_property_payment) - Remove a payment
 * [update_payment_link](#update_payment_link) - Update a link
 * [update_payment_payment](#update_payment_payment) - Update a payment
 * [update_payment_subscription](#update_payment_subscription) - Update a subscription
+* [update_property_payment](#update_property_payment) - Update a payment
 
 ## create_payment_link
 
@@ -51,13 +57,13 @@ res = s.payment.create_payment_link(payment_link: Models::Shared::PaymentLink.ne
   created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
   currency: 'CAD',
   description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-  id: '79ce1506-db3e-4230-a807-ec9571751c04',
+  id: '98ddc26f-9bd0-44fe-9787-3e7f47f27caa',
   is_active: true,
   is_chargeable_now: true,
   lineitems: [
     Models::Shared::PaymentLineitem.new(
       created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-      id: '006e4591-e024-46be-803c-8a5d163a8da7',
+      id: 'ae944977-f0ce-438c-8dea-0b3484745309',
       item_description: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
       item_name: 'Electronic Metal Tuna',
       tax_amount: 0.0,
@@ -69,7 +75,7 @@ res = s.payment.create_payment_link(payment_link: Models::Shared::PaymentLink.ne
     Models::Shared::PaymentLineitem.new(
       created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
       discount_amount: 424.32,
-      id: '624557e0-e45c-4315-9352-ce607ed4aa53',
+      id: 'c7590d97-e17e-4ec7-a56c-15ad9d2f108f',
       item_description: 'Soft Computer designed with Bronze for junior performance',
       item_name: 'Rustic Concrete Shoes',
       notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -81,7 +87,7 @@ res = s.payment.create_payment_link(payment_link: Models::Shared::PaymentLink.ne
     ),
     Models::Shared::PaymentLineitem.new(
       created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-      id: '02084da2-945e-4222-b06e-10b93e321d43',
+      id: '7c003149-b6bf-4a50-94c6-8f518c97f15e',
       item_description: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
       item_name: 'Intelligent Marble Keyboard',
       notes: 'Damnatio aut bene.',
@@ -94,8 +100,8 @@ res = s.payment.create_payment_link(payment_link: Models::Shared::PaymentLink.ne
   ],
   metadata: [],
   success_url: 'https://finished-retention.com',
-  updated_at: DateTime.iso8601('2024-04-23T07:34:45.079Z'),
-  url: 'https://pay.example.com/79ce1506-db3e-4230-a807-ec9571751c04'
+  updated_at: DateTime.iso8601('2024-04-23T19:27:45.712Z'),
+  url: 'https://pay.example.com/98ddc26f-9bd0-44fe-9787-3e7f47f27caa'
 ), connection_id: '<id>')
 
 unless res.payment_link.nil?
@@ -147,7 +153,7 @@ res = s.payment.create_payment_payment(payment_payment: Models::Shared::PaymentP
   created_at: DateTime.iso8601('2022-03-10T00:19:42.086Z'),
   currency: 'EUR',
   fee_amount: 2055.82,
-  id: '70288823-6e00-48a3-93f8-26a836eea808',
+  id: 'fe064102-4871-4853-8259-daf0d445ec1f',
   metadata: [],
   net_amount: 68_824.18,
   notes: 'Auctus patruus causa vulnus decet thymum curvo eligendi.',
@@ -159,7 +165,7 @@ res = s.payment.create_payment_payment(payment_payment: Models::Shared::PaymentP
   tip_amount: 0.0,
   total_amount: 70_880.0,
   type: Models::Shared::PaymentPaymentType::INVOICE,
-  updated_at: DateTime.iso8601('2025-11-07T07:14:01.653Z')
+  updated_at: DateTime.iso8601('2025-11-08T19:30:25.042Z')
 ), connection_id: '<id>')
 
 unless res.payment_payment.nil?
@@ -210,7 +216,7 @@ res = s.payment.create_payment_subscription(payment_subscription: Models::Shared
   current_period_start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
   day_of_month: 8.0,
   description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-  id: '3c35122a-fea4-4a5d-8f4f-bb499ee883af',
+  id: 'feedf309-2e49-4c18-a67a-f4ff3d464a14',
   interval: 1.0,
   interval_unit: Models::Shared::IntervalUnit::YEAR,
   lineitems: [],
@@ -219,7 +225,7 @@ res = s.payment.create_payment_subscription(payment_subscription: Models::Shared
   start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
   status: Models::Shared::PaymentSubscriptionStatus::ACTIVE,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2023-10-09T03:35:06.907Z')
+  updated_at: DateTime.iso8601('2023-10-09T09:06:41.365Z')
 ), connection_id: '<id>')
 
 unless res.payment_subscription.nil?
@@ -240,6 +246,60 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::CreatePaymentSubscriptionResponse)](../../models/operations/createpaymentsubscriptionresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_property_payment
+
+Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createPropertyPayment" method="post" path="/property/{connection_id}/payment" example="property_payment" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.payment.create_property_payment(property_payment: Models::Shared::PropertyPayment.new(
+  created_at: DateTime.iso8601('2021-04-12T17:20:54.352Z'),
+  currency: 'USD',
+  id: 'a5270623-69d9-4e24-ba9a-ba79fc25e866',
+  metadata: [],
+  method: Models::Shared::Method::DEBIT_CARD,
+  notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
+  paid_at: DateTime.iso8601('2023-12-18T07:11:07.579Z'),
+  status: Models::Shared::PropertyPaymentStatus::OTHER,
+  total_amount: 4484.0,
+  updated_at: DateTime.iso8601('2021-12-21T09:25:04.758Z')
+), connection_id: '<id>')
+
+unless res.property_payment.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `property_payment`                                                                                                                               | [Models::Shared::PropertyPayment](../../models/shared/propertypayment.md)                                                                        | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreatePropertyPaymentQueryParamFields](../../models/operations/createpropertypaymentqueryparamfields.md)>          | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreatePropertyPaymentResponse)](../../models/operations/createpropertypaymentresponse.md)**
 
 ### Errors
 
@@ -455,6 +515,49 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::GetPaymentSubscriptionResponse)](../../models/operations/getpaymentsubscriptionresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_property_payment
+
+Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getPropertyPayment" method="get" path="/property/{connection_id}/payment/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.payment.get_property_payment(connection_id: '<id>', id: '<id>')
+
+unless res.property_payment.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Payment                                                                                                                                |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetPropertyPaymentQueryParamFields](../../models/operations/getpropertypaymentqueryparamfields.md)>                | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetPropertyPaymentResponse)](../../models/operations/getpropertypaymentresponse.md)**
 
 ### Errors
 
@@ -682,6 +785,50 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## list_property_payments
+
+Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listPropertyPayments" method="get" path="/property/{connection_id}/payment" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListPropertyPaymentsRequest.new(
+  connection_id: '<id>'
+)
+res = s.payment.list_property_payments(request: req)
+
+unless res.property_payments.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                 | Type                                                                                                      | Required                                                                                                  | Description                                                                                               |
+| --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                 | [Models::Operations::ListPropertyPaymentsRequest](../../models/operations/listpropertypaymentsrequest.md) | :heavy_check_mark:                                                                                        | The request object to use for the request.                                                                |
+
+### Response
+
+**[T.nilable(Models::Operations::ListPropertyPaymentsResponse)](../../models/operations/listpropertypaymentsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## patch_payment_link
 
 Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
@@ -708,13 +855,13 @@ req = Models::Operations::PatchPaymentLinkRequest.new(
     created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
     currency: 'CAD',
     description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-    id: 'e32cef24-2d4c-44cb-83c5-be65f1cb026c',
+    id: '5f0aa960-52da-4b21-92f8-4aeeeeeffaf1',
     is_active: true,
     is_chargeable_now: true,
     lineitems: [
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-        id: '83c2215d-a235-4c71-a10a-63da555cd2c8',
+        id: '29408970-5cda-4c8c-a264-4e9e37128c79',
         item_description: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
         item_name: 'Electronic Metal Tuna',
         tax_amount: 0.0,
@@ -726,7 +873,7 @@ req = Models::Operations::PatchPaymentLinkRequest.new(
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
         discount_amount: 424.32,
-        id: '4fc074c7-28c2-481b-a4e9-bde89d13d02f',
+        id: '5a3f09f3-8a6b-4fac-a57e-7ea3c8fe65d7',
         item_description: 'Soft Computer designed with Bronze for junior performance',
         item_name: 'Rustic Concrete Shoes',
         notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -738,7 +885,7 @@ req = Models::Operations::PatchPaymentLinkRequest.new(
       ),
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-        id: '4afe5e28-8f00-400c-9c16-88effcae48f2',
+        id: 'b92c2053-5190-453c-b48e-6849dc135f83',
         item_description: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
         item_name: 'Intelligent Marble Keyboard',
         notes: 'Damnatio aut bene.',
@@ -751,8 +898,8 @@ req = Models::Operations::PatchPaymentLinkRequest.new(
     ],
     metadata: [],
     success_url: 'https://finished-retention.com',
-    updated_at: DateTime.iso8601('2024-04-23T07:34:45.085Z'),
-    url: 'https://pay.example.com/e32cef24-2d4c-44cb-83c5-be65f1cb026c'
+    updated_at: DateTime.iso8601('2024-04-23T19:27:45.719Z'),
+    url: 'https://pay.example.com/5f0aa960-52da-4b21-92f8-4aeeeeeffaf1'
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -807,7 +954,7 @@ req = Models::Operations::PatchPaymentPaymentRequest.new(
     created_at: DateTime.iso8601('2022-03-10T00:19:42.086Z'),
     currency: 'EUR',
     fee_amount: 2055.82,
-    id: 'c8453553-37d9-46cd-a6ce-79f23b514f40',
+    id: '1343f080-8052-4b20-942e-1681b352778b',
     metadata: [],
     net_amount: 68_824.18,
     notes: 'Auctus patruus causa vulnus decet thymum curvo eligendi.',
@@ -819,7 +966,7 @@ req = Models::Operations::PatchPaymentPaymentRequest.new(
     tip_amount: 0.0,
     total_amount: 70_880.0,
     type: Models::Shared::PaymentPaymentType::INVOICE,
-    updated_at: DateTime.iso8601('2025-11-07T07:14:01.676Z')
+    updated_at: DateTime.iso8601('2025-11-08T19:30:25.060Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -873,7 +1020,7 @@ req = Models::Operations::PatchPaymentSubscriptionRequest.new(
     current_period_start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
     day_of_month: 8.0,
     description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-    id: '09741da3-25f5-4447-b787-caeea52bf250',
+    id: 'd5387c38-7ae0-4e43-bf7a-1d7be0fee0f1',
     interval: 1.0,
     interval_unit: Models::Shared::IntervalUnit::YEAR,
     lineitems: [],
@@ -882,7 +1029,7 @@ req = Models::Operations::PatchPaymentSubscriptionRequest.new(
     start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
     status: Models::Shared::PaymentSubscriptionStatus::ACTIVE,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-09T03:35:06.910Z')
+    updated_at: DateTime.iso8601('2023-10-09T09:06:41.368Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -904,6 +1051,63 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::PatchPaymentSubscriptionResponse)](../../models/operations/patchpaymentsubscriptionresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_property_payment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchPropertyPayment" method="patch" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchPropertyPaymentRequest.new(
+  property_payment: Models::Shared::PropertyPayment.new(
+    created_at: DateTime.iso8601('2021-04-12T17:20:54.352Z'),
+    currency: 'USD',
+    id: '8a326a70-919e-4ae9-bfb8-729626762b79',
+    metadata: [],
+    method: Models::Shared::Method::DEBIT_CARD,
+    notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
+    paid_at: DateTime.iso8601('2023-12-18T07:11:07.579Z'),
+    status: Models::Shared::PropertyPaymentStatus::OTHER,
+    total_amount: 4484.0,
+    updated_at: DateTime.iso8601('2021-12-21T09:25:04.760Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.payment.patch_property_payment(request: req)
+
+unless res.property_payment.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                 | Type                                                                                                      | Required                                                                                                  | Description                                                                                               |
+| --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                 | [Models::Operations::PatchPropertyPaymentRequest](../../models/operations/patchpropertypaymentrequest.md) | :heavy_check_mark:                                                                                        | The request object to use for the request.                                                                |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchPropertyPaymentResponse)](../../models/operations/patchpropertypaymentresponse.md)**
 
 ### Errors
 
@@ -1034,6 +1238,47 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## remove_property_payment
+
+Deletes the PropertyPayment identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removePropertyPayment" method="delete" path="/property/{connection_id}/payment/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.payment.remove_property_payment(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter            | Type                 | Required             | Description          |
+| -------------------- | -------------------- | -------------------- | -------------------- |
+| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
+| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Payment    |
+
+### Response
+
+**[T.nilable(Models::Operations::RemovePropertyPaymentResponse)](../../models/operations/removepropertypaymentresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## update_payment_link
 
 Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
@@ -1060,13 +1305,13 @@ req = Models::Operations::UpdatePaymentLinkRequest.new(
     created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
     currency: 'CAD',
     description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-    id: 'e32cef24-2d4c-44cb-83c5-be65f1cb026c',
+    id: '5f0aa960-52da-4b21-92f8-4aeeeeeffaf1',
     is_active: true,
     is_chargeable_now: true,
     lineitems: [
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-        id: '83c2215d-a235-4c71-a10a-63da555cd2c8',
+        id: '29408970-5cda-4c8c-a264-4e9e37128c79',
         item_description: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
         item_name: 'Electronic Metal Tuna',
         tax_amount: 0.0,
@@ -1078,7 +1323,7 @@ req = Models::Operations::UpdatePaymentLinkRequest.new(
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
         discount_amount: 424.32,
-        id: '4fc074c7-28c2-481b-a4e9-bde89d13d02f',
+        id: '5a3f09f3-8a6b-4fac-a57e-7ea3c8fe65d7',
         item_description: 'Soft Computer designed with Bronze for junior performance',
         item_name: 'Rustic Concrete Shoes',
         notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -1090,7 +1335,7 @@ req = Models::Operations::UpdatePaymentLinkRequest.new(
       ),
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-        id: '4afe5e28-8f00-400c-9c16-88effcae48f2',
+        id: 'b92c2053-5190-453c-b48e-6849dc135f83',
         item_description: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
         item_name: 'Intelligent Marble Keyboard',
         notes: 'Damnatio aut bene.',
@@ -1103,8 +1348,8 @@ req = Models::Operations::UpdatePaymentLinkRequest.new(
     ],
     metadata: [],
     success_url: 'https://finished-retention.com',
-    updated_at: DateTime.iso8601('2024-04-23T07:34:45.085Z'),
-    url: 'https://pay.example.com/e32cef24-2d4c-44cb-83c5-be65f1cb026c'
+    updated_at: DateTime.iso8601('2024-04-23T19:27:45.719Z'),
+    url: 'https://pay.example.com/5f0aa960-52da-4b21-92f8-4aeeeeeffaf1'
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1159,7 +1404,7 @@ req = Models::Operations::UpdatePaymentPaymentRequest.new(
     created_at: DateTime.iso8601('2022-03-10T00:19:42.086Z'),
     currency: 'EUR',
     fee_amount: 2055.82,
-    id: 'c8453553-37d9-46cd-a6ce-79f23b514f40',
+    id: '1343f080-8052-4b20-942e-1681b352778b',
     metadata: [],
     net_amount: 68_824.18,
     notes: 'Auctus patruus causa vulnus decet thymum curvo eligendi.',
@@ -1171,7 +1416,7 @@ req = Models::Operations::UpdatePaymentPaymentRequest.new(
     tip_amount: 0.0,
     total_amount: 70_880.0,
     type: Models::Shared::PaymentPaymentType::INVOICE,
-    updated_at: DateTime.iso8601('2025-11-07T07:14:01.676Z')
+    updated_at: DateTime.iso8601('2025-11-08T19:30:25.060Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1225,7 +1470,7 @@ req = Models::Operations::UpdatePaymentSubscriptionRequest.new(
     current_period_start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
     day_of_month: 8.0,
     description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-    id: '09741da3-25f5-4447-b787-caeea52bf250',
+    id: 'd5387c38-7ae0-4e43-bf7a-1d7be0fee0f1',
     interval: 1.0,
     interval_unit: Models::Shared::IntervalUnit::YEAR,
     lineitems: [],
@@ -1234,7 +1479,7 @@ req = Models::Operations::UpdatePaymentSubscriptionRequest.new(
     start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
     status: Models::Shared::PaymentSubscriptionStatus::ACTIVE,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-09T03:35:06.910Z')
+    updated_at: DateTime.iso8601('2023-10-09T09:06:41.368Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1256,6 +1501,63 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::UpdatePaymentSubscriptionResponse)](../../models/operations/updatepaymentsubscriptionresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_property_payment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updatePropertyPayment" method="put" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdatePropertyPaymentRequest.new(
+  property_payment: Models::Shared::PropertyPayment.new(
+    created_at: DateTime.iso8601('2021-04-12T17:20:54.352Z'),
+    currency: 'USD',
+    id: '8a326a70-919e-4ae9-bfb8-729626762b79',
+    metadata: [],
+    method: Models::Shared::Method::DEBIT_CARD,
+    notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
+    paid_at: DateTime.iso8601('2023-12-18T07:11:07.579Z'),
+    status: Models::Shared::PropertyPaymentStatus::OTHER,
+    total_amount: 4484.0,
+    updated_at: DateTime.iso8601('2021-12-21T09:25:04.760Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.payment.update_property_payment(request: req)
+
+unless res.property_payment.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                   | [Models::Operations::UpdatePropertyPaymentRequest](../../models/operations/updatepropertypaymentrequest.md) | :heavy_check_mark:                                                                                          | The request object to use for the request.                                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdatePropertyPaymentResponse)](../../models/operations/updatepropertypaymentresponse.md)**
 
 ### Errors
 

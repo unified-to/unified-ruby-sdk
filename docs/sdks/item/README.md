@@ -33,7 +33,7 @@ res = s.item.create_commerce_item(commerce_item: Models::Shared::CommerceItem.ne
   description: 'Abeo surculus custodia ventus solio.',
   duration: 104.0,
   global_code: '978-0-85270-680-0',
-  id: '36512578-0b16-40d3-a86f-2a2b6d0e377d',
+  id: '2726a410-9ccf-4862-94c0-62ee16513492',
   is_active: false,
   is_featured: false,
   is_taxable: true,
@@ -42,10 +42,10 @@ res = s.item.create_commerce_item(commerce_item: Models::Shared::CommerceItem.ne
     Models::Shared::CommerceItemMedia.new(
       alt: 'Eveniet acies.',
       height: 876.0,
-      id: '94803cef-3726-4ca2-aa37-4ccb5e97a9c7',
+      id: '76d41bdd-4b85-4ed2-ad0d-50e903fad98f',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '2e43dd35-494c-4603-89b0-c12e10a974c0',
+          id: '5ff53492-e3fd-4c60-8b50-807d2812b999',
           slug: 'candidus',
           value: 'doloremque'
         ),
@@ -58,10 +58,10 @@ res = s.item.create_commerce_item(commerce_item: Models::Shared::CommerceItem.ne
     Models::Shared::CommerceItemMedia.new(
       alt: 'Comedo.',
       height: 651.0,
-      id: 'bbece09a-f15f-4264-adef-c375431e56b5',
+      id: '479552f5-a64a-4d7c-9acb-33a6c5162617',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '339d61dd-715d-4f93-9ecd-557ca54e1c78',
+          id: 'e2504d7a-f065-48ea-b5ce-7feffdef1918',
           slug: 'bis',
           value: 'somniculosus'
         ),
@@ -78,7 +78,7 @@ res = s.item.create_commerce_item(commerce_item: Models::Shared::CommerceItem.ne
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CommerceMetadataFormat::TEXT,
-      id: 'b8d02344-b787-4241-a1ba-b90dde3911b1',
+      id: 'c8610bfa-eb44-4229-bbdd-bd870c77c684',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'abstergo'
@@ -101,7 +101,7 @@ res = s.item.create_commerce_item(commerce_item: Models::Shared::CommerceItem.ne
   ],
   total_stock: 682.0,
   type: 'SERVICE',
-  updated_at: DateTime.iso8601('2022-05-04T13:10:08.829Z'),
+  updated_at: DateTime.iso8601('2022-05-05T07:11:49.510Z'),
   vendor_name: 'Rohan - Pouros',
   weight: 37.0,
   weight_unit: Models::Shared::WeightUnit::OZ
@@ -243,7 +243,7 @@ req = Models::Operations::PatchCommerceItemRequest.new(
     description: 'Abeo surculus custodia ventus solio.',
     duration: 104.0,
     global_code: '978-0-85270-680-0',
-    id: '6b7b5ae7-dc8e-4d6d-8fd0-4651acb8b297',
+    id: 'b9fb1f36-e6e3-475d-a330-dc4f87aa57b7',
     is_active: false,
     is_featured: false,
     is_taxable: true,
@@ -252,10 +252,10 @@ req = Models::Operations::PatchCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Eveniet acies.',
         height: 876.0,
-        id: '1061cbf3-253d-4eb9-b679-219298b2181e',
+        id: 'd8e05102-2347-4488-b306-a2b8c823869a',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '71241292-8e3e-46df-abad-eedb7aaa0a3b',
+            id: '0d4ff3dc-9a4a-4dad-b84e-424dc75f8d82',
             slug: 'candidus',
             value: 'doloremque'
           ),
@@ -268,10 +268,10 @@ req = Models::Operations::PatchCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Comedo.',
         height: 651.0,
-        id: 'f49c47a0-9dc6-496f-85b2-540324ee8f31',
+        id: 'f8d09407-f177-43a6-84a7-1629bdc2434e',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '050c8675-8c7b-4a8e-880a-91b4b8bdebba',
+            id: '7e8d75c4-c2b9-4a9e-9c8d-b081e87309e7',
             slug: 'bis',
             value: 'somniculosus'
           ),
@@ -288,7 +288,7 @@ req = Models::Operations::PatchCommerceItemRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: '48f44b22-e7d2-4011-86ea-7dfcdcfb7183',
+        id: '3971773c-c645-4882-a710-aef9327b755d',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'abstergo'
@@ -311,7 +311,7 @@ req = Models::Operations::PatchCommerceItemRequest.new(
     ],
     total_stock: 682.0,
     type: 'SERVICE',
-    updated_at: DateTime.iso8601('2022-05-04T13:10:08.840Z'),
+    updated_at: DateTime.iso8601('2022-05-05T07:11:49.524Z'),
     vendor_name: 'Rohan - Pouros',
     weight: 37.0,
     weight_unit: Models::Shared::WeightUnit::OZ
@@ -408,7 +408,7 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
     description: 'Abeo surculus custodia ventus solio.',
     duration: 104.0,
     global_code: '978-0-85270-680-0',
-    id: '6b7b5ae7-dc8e-4d6d-8fd0-4651acb8b297',
+    id: 'b9fb1f36-e6e3-475d-a330-dc4f87aa57b7',
     is_active: false,
     is_featured: false,
     is_taxable: true,
@@ -417,10 +417,10 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Eveniet acies.',
         height: 876.0,
-        id: '1061cbf3-253d-4eb9-b679-219298b2181e',
+        id: 'd8e05102-2347-4488-b306-a2b8c823869a',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '71241292-8e3e-46df-abad-eedb7aaa0a3b',
+            id: '0d4ff3dc-9a4a-4dad-b84e-424dc75f8d82',
             slug: 'candidus',
             value: 'doloremque'
           ),
@@ -433,10 +433,10 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Comedo.',
         height: 651.0,
-        id: 'f49c47a0-9dc6-496f-85b2-540324ee8f31',
+        id: 'f8d09407-f177-43a6-84a7-1629bdc2434e',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '050c8675-8c7b-4a8e-880a-91b4b8bdebba',
+            id: '7e8d75c4-c2b9-4a9e-9c8d-b081e87309e7',
             slug: 'bis',
             value: 'somniculosus'
           ),
@@ -453,7 +453,7 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: '48f44b22-e7d2-4011-86ea-7dfcdcfb7183',
+        id: '3971773c-c645-4882-a710-aef9327b755d',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'abstergo'
@@ -476,7 +476,7 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
     ],
     total_stock: 682.0,
     type: 'SERVICE',
-    updated_at: DateTime.iso8601('2022-05-04T13:10:08.840Z'),
+    updated_at: DateTime.iso8601('2022-05-05T07:11:49.524Z'),
     vendor_name: 'Rohan - Pouros',
     weight: 37.0,
     weight_unit: Models::Shared::WeightUnit::OZ

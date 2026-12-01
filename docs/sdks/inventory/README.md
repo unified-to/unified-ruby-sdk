@@ -31,9 +31,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.inventory.create_commerce_inventory(commerce_inventory: Models::Shared::CommerceInventory.new(
   available: 337.0,
-  id: '7565f1ec-3020-4548-9800-5de23d802ea2',
+  id: 'a030521c-9877-4c70-94ca-962cf8fbfc45',
   metadata: [],
-  updated_at: DateTime.iso8601('2025-12-21T20:28:18.290Z')
+  updated_at: DateTime.iso8601('2025-12-23T10:08:37.644Z')
 ), connection_id: '<id>')
 
 unless res.commerce_inventory.nil?
@@ -255,9 +255,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchCommerceInventoryRequest.new(
   commerce_inventory: Models::Shared::CommerceInventory.new(
     available: 337.0,
-    id: 'e14fc8bd-3b27-41d9-b8a6-a64a555727db',
+    id: '57a41c76-6623-4888-a1bd-e6cdda4c2798',
     metadata: [],
-    updated_at: DateTime.iso8601('2025-12-21T20:28:18.297Z')
+    updated_at: DateTime.iso8601('2025-12-23T10:08:37.656Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -347,9 +347,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateCommerceInventoryRequest.new(
   commerce_inventory: Models::Shared::CommerceInventory.new(
     available: 337.0,
-    id: 'e14fc8bd-3b27-41d9-b8a6-a64a555727db',
+    id: '57a41c76-6623-4888-a1bd-e6cdda4c2798',
     metadata: [],
-    updated_at: DateTime.iso8601('2025-12-21T20:28:18.297Z')
+    updated_at: DateTime.iso8601('2025-12-23T10:08:37.656Z')
   ),
   connection_id: '<id>',
   id: '<id>'

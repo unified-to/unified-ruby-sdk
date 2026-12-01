@@ -30,10 +30,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.webinar.create_calendar_webinar(calendar_webinar: Models::Shared::CalendarWebinar.new(
   conference: [],
   created_at: DateTime.iso8601('2022-07-06T11:45:14.631Z'),
-  end_at: DateTime.iso8601('2025-11-27T20:29:54.870Z'),
+  end_at: DateTime.iso8601('2025-11-29T08:35:48.948Z'),
   has_polls: false,
   has_recording: false,
-  id: 'c654ae54-9035-4118-a71a-61e4cdcb48c9',
+  id: 'b49df354-6073-43c0-a931-2c9745d823f8',
   is_auto_approve: false,
   is_enabled: true,
   is_webcast: false,
@@ -43,13 +43,13 @@ res = s.webinar.create_calendar_webinar(calendar_webinar: Models::Shared::Calend
   recurrence: [
     Models::Shared::CalendarEventRecurrence.new(
       count: 10.0,
-      end_at: DateTime.iso8601('2023-09-11T02:26:20.108Z'),
+      end_at: DateTime.iso8601('2023-09-11T15:00:00.468Z'),
       excluded_dates: [
-        '2025-03-08T17:45:25.443Z',
+        '2025-03-09T22:10:08.038Z',
       ],
       frequency: Models::Shared::CalendarEventRecurrenceFrequency::MONTHLY,
       included_dates: [
-        '2024-05-14T18:13:22.708Z',
+        '2024-05-15T13:57:45.611Z',
       ],
       interval: 8.0,
       on_days: [
@@ -440,16 +440,16 @@ res = s.webinar.create_calendar_webinar(calendar_webinar: Models::Shared::Calend
     ),
     Models::Shared::CalendarEventRecurrence.new(
       count: 3.0,
-      end_at: DateTime.iso8601('2022-10-02T19:43:31.957Z'),
+      end_at: DateTime.iso8601('2022-10-02T22:17:46.594Z'),
       excluded_dates: [
-        '2024-09-21T09:06:27.536Z',
-        '2024-09-05T10:51:17.108Z',
+        '2024-09-22T08:37:10.863Z',
+        '2024-09-06T09:54:11.727Z',
       ],
       frequency: Models::Shared::CalendarEventRecurrenceFrequency::DAILY,
       included_dates: [
-        '2024-04-09T19:15:28.356Z',
-        '2026-02-14T10:38:12.532Z',
-        '2023-08-24T07:38:07.360Z',
+        '2024-04-10T13:58:48.796Z',
+        '2026-02-16T01:01:20.459Z',
+        '2023-08-24T19:40:44.529Z',
       ],
       interval: 1.0,
       on_days: [
@@ -593,16 +593,16 @@ res = s.webinar.create_calendar_webinar(calendar_webinar: Models::Shared::Calend
     ),
     Models::Shared::CalendarEventRecurrence.new(
       count: 8.0,
-      end_at: DateTime.iso8601('2026-09-01T09:46:27.330Z'),
+      end_at: DateTime.iso8601('2026-09-03T05:57:00.899Z'),
       excluded_dates: [
-        '2023-06-27T05:53:54.449Z',
-        '2023-06-16T00:11:17.161Z',
+        '2023-06-27T16:15:07.324Z',
+        '2023-06-16T10:12:52.627Z',
       ],
       frequency: Models::Shared::CalendarEventRecurrenceFrequency::WEEKLY,
       included_dates: [
-        '2024-04-18T00:55:53.920Z',
-        '2023-08-30T06:32:01.583Z',
-        '2024-10-17T04:56:48.810Z',
+        '2024-04-18T19:53:37.296Z',
+        '2023-08-30T18:45:02.568Z',
+        '2024-10-18T05:12:38.017Z',
       ],
       interval: 8.0,
       on_days: [
@@ -755,11 +755,11 @@ res = s.webinar.create_calendar_webinar(calendar_webinar: Models::Shared::Calend
   registrant_password: '0W7J6Dhk',
   require_address: false,
   require_job_title: false,
-  start_at: DateTime.iso8601('2025-05-26T04:42:41.997Z'),
+  start_at: DateTime.iso8601('2025-05-27T11:24:24.543Z'),
   status: Models::Shared::CalendarWebinarStatus::TENTATIVE,
   subject: 'Ex cubo ancilla cresco textor.',
   timezone: 'Pacific/Pohnpei',
-  updated_at: DateTime.iso8601('2026-11-08T00:27:42.944Z'),
+  updated_at: DateTime.iso8601('2026-11-09T22:36:20.281Z'),
   web_url: 'https://nervous-perp.name/'
 ), connection_id: '<id>')
 
@@ -896,10 +896,10 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
   calendar_webinar: Models::Shared::CalendarWebinar.new(
     conference: [],
     created_at: DateTime.iso8601('2022-07-06T11:45:14.631Z'),
-    end_at: DateTime.iso8601('2025-11-27T20:29:54.892Z'),
+    end_at: DateTime.iso8601('2025-11-29T08:35:48.984Z'),
     has_polls: false,
     has_recording: false,
-    id: 'd011ad5e-64ba-4980-999e-925d873a3efc',
+    id: '50db3512-e626-44c1-9ef8-3d9b1df4d1c7',
     is_auto_approve: false,
     is_enabled: true,
     is_webcast: false,
@@ -909,13 +909,13 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 10.0,
-        end_at: DateTime.iso8601('2023-09-11T02:26:20.115Z'),
+        end_at: DateTime.iso8601('2023-09-11T15:00:00.480Z'),
         excluded_dates: [
-          '2025-03-08T17:45:25.461Z',
+          '2025-03-09T22:10:08.066Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::MONTHLY,
         included_dates: [
-          '2024-05-14T18:13:22.720Z',
+          '2024-05-15T13:57:45.631Z',
         ],
         interval: 8.0,
         on_days: [
@@ -1306,16 +1306,16 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
       ),
       Models::Shared::CalendarEventRecurrence.new(
         count: 3.0,
-        end_at: DateTime.iso8601('2022-10-02T19:43:31.958Z'),
+        end_at: DateTime.iso8601('2022-10-02T22:17:46.597Z'),
         excluded_dates: [
-          '2024-09-21T09:06:27.550Z',
-          '2024-09-05T10:51:17.122Z',
+          '2024-09-22T08:37:10.886Z',
+          '2024-09-06T09:54:11.750Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::DAILY,
         included_dates: [
-          '2024-04-09T19:15:28.367Z',
-          '2026-02-14T10:38:12.556Z',
-          '2023-08-24T07:38:07.368Z',
+          '2024-04-10T13:58:48.814Z',
+          '2026-02-16T01:01:20.497Z',
+          '2023-08-24T19:40:44.541Z',
         ],
         interval: 1.0,
         on_days: [
@@ -1459,16 +1459,16 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
       ),
       Models::Shared::CalendarEventRecurrence.new(
         count: 8.0,
-        end_at: DateTime.iso8601('2026-09-01T09:46:27.357Z'),
+        end_at: DateTime.iso8601('2026-09-03T05:57:00.943Z'),
         excluded_dates: [
-          '2023-06-27T05:53:54.455Z',
-          '2023-06-16T00:11:17.167Z',
+          '2023-06-27T16:15:07.334Z',
+          '2023-06-16T10:12:52.637Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::WEEKLY,
         included_dates: [
-          '2024-04-18T00:55:53.932Z',
-          '2023-08-30T06:32:01.591Z',
-          '2024-10-17T04:56:48.825Z',
+          '2024-04-18T19:53:37.315Z',
+          '2023-08-30T18:45:02.580Z',
+          '2024-10-18T05:12:38.040Z',
         ],
         interval: 8.0,
         on_days: [
@@ -1621,11 +1621,11 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
     registrant_password: '0W7J6Dhk',
     require_address: false,
     require_job_title: false,
-    start_at: DateTime.iso8601('2025-05-26T04:42:42.016Z'),
+    start_at: DateTime.iso8601('2025-05-27T11:24:24.574Z'),
     status: Models::Shared::CalendarWebinarStatus::TENTATIVE,
     subject: 'Ex cubo ancilla cresco textor.',
     timezone: 'Pacific/Pohnpei',
-    updated_at: DateTime.iso8601('2026-11-08T00:27:42.972Z'),
+    updated_at: DateTime.iso8601('2026-11-09T22:36:20.327Z'),
     web_url: 'https://nervous-perp.name/'
   ),
   connection_id: '<id>',
@@ -1717,10 +1717,10 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
   calendar_webinar: Models::Shared::CalendarWebinar.new(
     conference: [],
     created_at: DateTime.iso8601('2022-07-06T11:45:14.631Z'),
-    end_at: DateTime.iso8601('2025-11-27T20:29:54.892Z'),
+    end_at: DateTime.iso8601('2025-11-29T08:35:48.984Z'),
     has_polls: false,
     has_recording: false,
-    id: 'd011ad5e-64ba-4980-999e-925d873a3efc',
+    id: '50db3512-e626-44c1-9ef8-3d9b1df4d1c7',
     is_auto_approve: false,
     is_enabled: true,
     is_webcast: false,
@@ -1730,13 +1730,13 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 10.0,
-        end_at: DateTime.iso8601('2023-09-11T02:26:20.115Z'),
+        end_at: DateTime.iso8601('2023-09-11T15:00:00.480Z'),
         excluded_dates: [
-          '2025-03-08T17:45:25.461Z',
+          '2025-03-09T22:10:08.066Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::MONTHLY,
         included_dates: [
-          '2024-05-14T18:13:22.720Z',
+          '2024-05-15T13:57:45.631Z',
         ],
         interval: 8.0,
         on_days: [
@@ -2127,16 +2127,16 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
       ),
       Models::Shared::CalendarEventRecurrence.new(
         count: 3.0,
-        end_at: DateTime.iso8601('2022-10-02T19:43:31.958Z'),
+        end_at: DateTime.iso8601('2022-10-02T22:17:46.597Z'),
         excluded_dates: [
-          '2024-09-21T09:06:27.550Z',
-          '2024-09-05T10:51:17.122Z',
+          '2024-09-22T08:37:10.886Z',
+          '2024-09-06T09:54:11.750Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::DAILY,
         included_dates: [
-          '2024-04-09T19:15:28.367Z',
-          '2026-02-14T10:38:12.556Z',
-          '2023-08-24T07:38:07.368Z',
+          '2024-04-10T13:58:48.814Z',
+          '2026-02-16T01:01:20.497Z',
+          '2023-08-24T19:40:44.541Z',
         ],
         interval: 1.0,
         on_days: [
@@ -2280,16 +2280,16 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
       ),
       Models::Shared::CalendarEventRecurrence.new(
         count: 8.0,
-        end_at: DateTime.iso8601('2026-09-01T09:46:27.357Z'),
+        end_at: DateTime.iso8601('2026-09-03T05:57:00.943Z'),
         excluded_dates: [
-          '2023-06-27T05:53:54.455Z',
-          '2023-06-16T00:11:17.167Z',
+          '2023-06-27T16:15:07.334Z',
+          '2023-06-16T10:12:52.637Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::WEEKLY,
         included_dates: [
-          '2024-04-18T00:55:53.932Z',
-          '2023-08-30T06:32:01.591Z',
-          '2024-10-17T04:56:48.825Z',
+          '2024-04-18T19:53:37.315Z',
+          '2023-08-30T18:45:02.580Z',
+          '2024-10-18T05:12:38.040Z',
         ],
         interval: 8.0,
         on_days: [
@@ -2442,11 +2442,11 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
     registrant_password: '0W7J6Dhk',
     require_address: false,
     require_job_title: false,
-    start_at: DateTime.iso8601('2025-05-26T04:42:42.016Z'),
+    start_at: DateTime.iso8601('2025-05-27T11:24:24.574Z'),
     status: Models::Shared::CalendarWebinarStatus::TENTATIVE,
     subject: 'Ex cubo ancilla cresco textor.',
     timezone: 'Pacific/Pohnpei',
-    updated_at: DateTime.iso8601('2026-11-08T00:27:42.972Z'),
+    updated_at: DateTime.iso8601('2026-11-09T22:36:20.327Z'),
     web_url: 'https://nervous-perp.name/'
   ),
   connection_id: '<id>',

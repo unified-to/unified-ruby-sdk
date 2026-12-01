@@ -65,7 +65,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
   gender: Models::Shared::HrisEmployeeGender::MALE,
   has_mfa: true,
   hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-  id: 'bde06cd8-ad31-44b6-9452-e2f87b90639e',
+  id: 'd0e3a284-ff9f-44c0-8f14-47432d199939',
   image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
   language_locale: 'in',
   last_name: 'Padberg',
@@ -77,7 +77,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::HrisMetadataFormat::TEXT,
-      id: '41acadf0-0075-48b7-9e16-be208f71f7a1',
+      id: '6a50cbc6-59be-4935-b5fa-e6df72058140',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'teneo'
@@ -127,7 +127,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
   timeoff_days_used: 9.0,
   timezone: 'America/Nome',
   title: 'Corporate Functionality Executive',
-  updated_at: DateTime.iso8601('2020-07-23T19:00:28.816Z')
+  updated_at: DateTime.iso8601('2020-07-24T00:32:19.733Z')
 ), connection_id: '<id>')
 
 unless res.hris_employee.nil?
@@ -298,7 +298,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     gender: Models::Shared::HrisEmployeeGender::MALE,
     has_mfa: true,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: '18c6066d-b14b-4349-ab6e-273da57fdfef',
+    id: '86757c86-7e27-423e-89d7-21dc6ff4fbe8',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
     language_locale: 'in',
     last_name: 'Padberg',
@@ -310,7 +310,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: 'd0a5d294-309d-4818-89dd-88487a5a5625',
+        id: 'df633e5a-c6fe-42c8-8736-4dd3de582bfd',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'teneo'
@@ -360,7 +360,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     timeoff_days_used: 9.0,
     timezone: 'America/Nome',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2020-07-23T19:00:28.823Z')
+    updated_at: DateTime.iso8601('2020-07-24T00:32:19.744Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -486,7 +486,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     gender: Models::Shared::HrisEmployeeGender::MALE,
     has_mfa: true,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: '18c6066d-b14b-4349-ab6e-273da57fdfef',
+    id: '86757c86-7e27-423e-89d7-21dc6ff4fbe8',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
     language_locale: 'in',
     last_name: 'Padberg',
@@ -498,7 +498,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: 'd0a5d294-309d-4818-89dd-88487a5a5625',
+        id: 'df633e5a-c6fe-42c8-8736-4dd3de582bfd',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'teneo'
@@ -548,7 +548,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     timeoff_days_used: 9.0,
     timezone: 'America/Nome',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2020-07-23T19:00:28.823Z')
+    updated_at: DateTime.iso8601('2020-07-24T00:32:19.744Z')
   ),
   connection_id: '<id>',
   id: '<id>'

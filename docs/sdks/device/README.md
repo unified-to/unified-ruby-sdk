@@ -36,7 +36,7 @@ res = s.device.create_hris_device(hris_device: Models::Shared::HrisDevice.new(
   has_hd_encrypted: true,
   has_password_manager: true,
   has_screenlock: false,
-  id: 'c31655f6-59c9-4ad1-b340-ad9fd8de1f40',
+  id: 'c8939fc3-6171-4e5b-bf34-3327fe3616a8',
   is_missing: false,
   manufacturer: 'Erdman - Huels',
   metadata: [],
@@ -44,7 +44,7 @@ res = s.device.create_hris_device(hris_device: Models::Shared::HrisDevice.new(
   name: 'nedra-laptop',
   os: 'program',
   os_version: '4.14.16',
-  updated_at: DateTime.iso8601('2023-06-29T21:45:33.598Z'),
+  updated_at: DateTime.iso8601('2023-06-30T23:38:16.156Z'),
   version: '2.15.16'
 ), connection_id: '<id>')
 
@@ -187,7 +187,7 @@ req = Models::Operations::PatchHrisDeviceRequest.new(
     has_hd_encrypted: true,
     has_password_manager: true,
     has_screenlock: false,
-    id: 'cfb4a11f-400e-4207-be7c-feb6639211e3',
+    id: '677086a1-b851-4419-8b01-838bd491096c',
     is_missing: false,
     manufacturer: 'Erdman - Huels',
     metadata: [],
@@ -195,7 +195,7 @@ req = Models::Operations::PatchHrisDeviceRequest.new(
     name: 'nedra-laptop',
     os: 'program',
     os_version: '4.14.16',
-    updated_at: DateTime.iso8601('2023-06-29T21:45:33.604Z'),
+    updated_at: DateTime.iso8601('2023-06-30T23:38:16.165Z'),
     version: '2.15.16'
   ),
   connection_id: '<id>',
@@ -293,7 +293,7 @@ req = Models::Operations::UpdateHrisDeviceRequest.new(
     has_hd_encrypted: true,
     has_password_manager: true,
     has_screenlock: false,
-    id: 'cfb4a11f-400e-4207-be7c-feb6639211e3',
+    id: '677086a1-b851-4419-8b01-838bd491096c',
     is_missing: false,
     manufacturer: 'Erdman - Huels',
     metadata: [],
@@ -301,7 +301,7 @@ req = Models::Operations::UpdateHrisDeviceRequest.new(
     name: 'nedra-laptop',
     os: 'program',
     os_version: '4.14.16',
-    updated_at: DateTime.iso8601('2023-06-29T21:45:33.604Z'),
+    updated_at: DateTime.iso8601('2023-06-30T23:38:16.165Z'),
     version: '2.15.16'
   ),
   connection_id: '<id>',

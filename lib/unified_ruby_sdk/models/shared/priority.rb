@@ -7,13 +7,14 @@
 module UnifiedRubySDK
   module Models
     module Shared
-
+      # Priority - the work order priority
       class Priority
         include ::Crystalline::Enum
         enums do
-          HIGH = new('HIGH')
-          MEDIUM = new('MEDIUM')
           LOW = new('LOW')
+          MEDIUM = new('MEDIUM')
+          HIGH = new('HIGH')
+          EMERGENCY = new('EMERGENCY')
         end
         open!
       end

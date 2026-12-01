@@ -5,40 +5,88 @@
 ### Available Operations
 
 * [create_analytics_property](#create_analytics_property) - Create a property
+* [create_property_building](#create_property_building) - Create a building
+* [create_property_charge](#create_property_charge) - Create a charge
 * [create_property_conversation](#create_property_conversation) - Create a conversation
 * [create_property_guest](#create_property_guest) - Create a guest
+* [create_property_lease](#create_property_lease) - Create a lease
 * [create_property_listing](#create_property_listing) - Create a listing
+* [create_property_payment](#create_property_payment) - Create a payment
+* [create_property_prospect](#create_property_prospect) - Create a prospect
 * [create_property_quote](#create_property_quote) - Create a quote
 * [create_property_reservation](#create_property_reservation) - Create a reservation
+* [create_property_resident](#create_property_resident) - Create a resident
+* [create_property_unit](#create_property_unit) - Create an unit
+* [create_property_workorder](#create_property_workorder) - Create a workorder
 * [get_analytics_property](#get_analytics_property) - Retrieve a property
+* [get_property_building](#get_property_building) - Retrieve a building
+* [get_property_charge](#get_property_charge) - Retrieve a charge
 * [get_property_conversation](#get_property_conversation) - Retrieve a conversation
 * [get_property_guest](#get_property_guest) - Retrieve a guest
+* [get_property_lease](#get_property_lease) - Retrieve a lease
 * [get_property_listing](#get_property_listing) - Retrieve a listing
+* [get_property_payment](#get_property_payment) - Retrieve a payment
+* [get_property_prospect](#get_property_prospect) - Retrieve a prospect
 * [get_property_reservation](#get_property_reservation) - Retrieve a reservation
+* [get_property_resident](#get_property_resident) - Retrieve a resident
 * [get_property_review](#get_property_review) - Retrieve a review
+* [get_property_unit](#get_property_unit) - Retrieve an unit
 * [get_property_unittype](#get_property_unittype) - Retrieve an unittype
+* [get_property_workorder](#get_property_workorder) - Retrieve a workorder
 * [list_analytics_properties](#list_analytics_properties) - List all properties
 * [list_property_availabilities](#list_property_availabilities) - List all availabilities
+* [list_property_buildings](#list_property_buildings) - List all buildings
+* [list_property_charges](#list_property_charges) - List all charges
 * [list_property_conversations](#list_property_conversations) - List all conversations
 * [list_property_guests](#list_property_guests) - List all guests
+* [list_property_leases](#list_property_leases) - List all leases
 * [list_property_listings](#list_property_listings) - List all listings
+* [list_property_payments](#list_property_payments) - List all payments
+* [list_property_prospects](#list_property_prospects) - List all prospects
 * [list_property_reservations](#list_property_reservations) - List all reservations
+* [list_property_residents](#list_property_residents) - List all residents
 * [list_property_reviews](#list_property_reviews) - List all reviews
+* [list_property_units](#list_property_units) - List all units
 * [list_property_unittypes](#list_property_unittypes) - List all unittypes
+* [list_property_workorders](#list_property_workorders) - List all workorders
 * [patch_analytics_property](#patch_analytics_property) - Update a property
+* [patch_property_building](#patch_property_building) - Update a building
+* [patch_property_charge](#patch_property_charge) - Update a charge
 * [patch_property_guest](#patch_property_guest) - Update a guest
+* [patch_property_lease](#patch_property_lease) - Update a lease
 * [patch_property_listing](#patch_property_listing) - Update a listing
+* [patch_property_payment](#patch_property_payment) - Update a payment
+* [patch_property_prospect](#patch_property_prospect) - Update a prospect
 * [patch_property_reservation](#patch_property_reservation) - Update a reservation
+* [patch_property_resident](#patch_property_resident) - Update a resident
 * [patch_property_review](#patch_property_review) - Update a review
+* [patch_property_unit](#patch_property_unit) - Update an unit
+* [patch_property_workorder](#patch_property_workorder) - Update a workorder
 * [remove_analytics_property](#remove_analytics_property) - Remove a property
+* [remove_property_building](#remove_property_building) - Remove a building
+* [remove_property_charge](#remove_property_charge) - Remove a charge
 * [remove_property_guest](#remove_property_guest) - Remove a guest
+* [remove_property_lease](#remove_property_lease) - Remove a lease
 * [remove_property_listing](#remove_property_listing) - Remove a listing
+* [remove_property_payment](#remove_property_payment) - Remove a payment
+* [remove_property_prospect](#remove_property_prospect) - Remove a prospect
 * [remove_property_reservation](#remove_property_reservation) - Remove a reservation
+* [remove_property_resident](#remove_property_resident) - Remove a resident
+* [remove_property_unit](#remove_property_unit) - Remove an unit
+* [remove_property_workorder](#remove_property_workorder) - Remove a workorder
 * [update_analytics_property](#update_analytics_property) - Update a property
+* [update_property_building](#update_property_building) - Update a building
+* [update_property_charge](#update_property_charge) - Update a charge
 * [update_property_guest](#update_property_guest) - Update a guest
+* [update_property_lease](#update_property_lease) - Update a lease
 * [update_property_listing](#update_property_listing) - Update a listing
+* [update_property_payment](#update_property_payment) - Update a payment
+* [update_property_prospect](#update_property_prospect) - Update a prospect
 * [update_property_reservation](#update_property_reservation) - Update a reservation
+* [update_property_resident](#update_property_resident) - Update a resident
 * [update_property_review](#update_property_review) - Update a review
+* [update_property_unit](#update_property_unit) - Update an unit
+* [update_property_workorder](#update_property_workorder) - Update a workorder
 
 ## create_analytics_property
 
@@ -59,10 +107,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.property.create_analytics_property(analytics_property: Models::Shared::AnalyticsProperty.new(
   created_at: DateTime.iso8601('2021-09-05T19:04:58.430Z'),
   currency: 'USD',
-  id: '6299baab-241a-47ab-9180-87b4c26a5007',
+  id: '65c44cfe-2a55-4a55-bc02-c7184c856523',
   name: 'Graham - Glover',
   timezone: 'UTC',
-  updated_at: DateTime.iso8601('2021-09-15T00:58:17.583Z')
+  updated_at: DateTime.iso8601('2021-09-15T01:11:52.231Z')
 ), connection_id: '<id>')
 
 unless res.analytics_property.nil?
@@ -90,6 +138,143 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## create_property_building
+
+Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Returns the created PropertyBuilding.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createPropertyBuilding" method="post" path="/property/{connection_id}/building" example="property_building" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.create_property_building(property_building: Models::Shared::PropertyBuilding.new(
+  address: Models::Shared::PropertyPropertyBuildingAddress.new(
+    address1: '29067 West Street',
+    city: 'West Noemy',
+    country: 'United States',
+    country_code: 'US',
+    postal_code: '72912-3359',
+    region: 'Arkansas',
+    region_code: 'NJ'
+  ),
+  created_at: DateTime.iso8601('2023-05-07T18:53:59.761Z'),
+  description: 'Auctus asporto deserunt uredo vae adsidue mollitia laboriosam temeritas cerno. Venustas maiores consectetur. Cito somnus provident.',
+  emails: [
+    Models::Shared::PropertyEmail.new(
+      email: 'Nathan_Walter@gmail.com',
+      type: Models::Shared::PropertyEmailType::WORK
+    ),
+  ],
+  id: '52f13b79-809f-4d68-a033-32e92e0895bf',
+  image_urls: [
+    'https://picsum.photos/seed/iKwTH/3933/54',
+  ],
+  is_active: false,
+  latitude: -57.9167,
+  longitude: 167.1389,
+  metadata: [],
+  name: 'Murphy Ways Lofts',
+  telephones: [
+    Models::Shared::PropertyTelephone.new(
+      telephone: '+19309710348',
+      type: Models::Shared::PropertyTelephoneType::WORK
+    ),
+  ],
+  timezone: 'America/Los_Angeles',
+  type: Models::Shared::PropertyBuildingType::STUDENT,
+  unit_count: 132.0,
+  updated_at: DateTime.iso8601('2026-09-16T21:59:54.832Z'),
+  year_built: 1963.0
+), connection_id: '<id>')
+
+unless res.property_building.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `property_building`                                                                                                                              | [Models::Shared::PropertyBuilding](../../models/shared/propertybuilding.md)                                                                      | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreatePropertyBuildingQueryParamFields](../../models/operations/createpropertybuildingqueryparamfields.md)>        | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreatePropertyBuildingResponse)](../../models/operations/createpropertybuildingresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_property_charge
+
+Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Returns the created PropertyCharge.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createPropertyCharge" method="post" path="/property/{connection_id}/charge" example="property_charge" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.create_property_charge(property_charge: Models::Shared::PropertyCharge.new(
+  balance_amount: 2174.0,
+  created_at: DateTime.iso8601('2020-02-13T15:06:35.052Z'),
+  currency: 'USD',
+  due_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
+  id: 'b6437854-1e57-4d72-a930-8bba6f73d694',
+  is_recurring: true,
+  metadata: [],
+  name: 'Rent',
+  posted_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
+  total_amount: 2174.0,
+  type: Models::Shared::PropertyChargeType::RENT,
+  updated_at: DateTime.iso8601('2021-08-04T04:08:17.536Z')
+), connection_id: '<id>')
+
+unless res.property_charge.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `property_charge`                                                                                                                                | [Models::Shared::PropertyCharge](../../models/shared/propertycharge.md)                                                                          | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreatePropertyChargeQueryParamFields](../../models/operations/createpropertychargequeryparamfields.md)>            | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreatePropertyChargeResponse)](../../models/operations/createpropertychargeresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## create_property_conversation
 
 Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Returns the created PropertyConversation.
@@ -109,13 +294,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.property.create_property_conversation(property_conversation: Models::Shared::PropertyConversation.new(
   created_at: DateTime.iso8601('2022-06-20T00:02:46.530Z'),
   guest_name: 'Maida Funk',
-  id: '31d288f1-6d9c-4a86-a06a-6c76248dffa5',
+  id: '584b70c5-ad88-4357-9841-1be778a51faa',
   is_unread: false,
   messages: [
     Models::Shared::PropertyMessage.new(
       attachments: [],
-      created_at: DateTime.iso8601('2025-05-11T22:44:56.114Z'),
-      id: '56bd9e1e-b1e2-4cc0-aba8-b291bbaf263d',
+      created_at: DateTime.iso8601('2025-05-13T05:11:48.670Z'),
+      id: '69ba9aba-5469-4b84-aedc-6e68d1874a38',
       is_automatic: false,
       message: 'Sophismata admitto colo.',
       sender_name: 'Maida Funk',
@@ -123,8 +308,8 @@ res = s.property.create_property_conversation(property_conversation: Models::Sha
     ),
     Models::Shared::PropertyMessage.new(
       attachments: [],
-      created_at: DateTime.iso8601('2026-06-01T08:11:32.224Z'),
-      id: '7758d2a5-ee3b-40e0-8ee2-a2eb6ff8fb07',
+      created_at: DateTime.iso8601('2026-06-03T01:44:32.731Z'),
+      id: 'fa3cf19d-0840-4d66-b2df-89b69fa862a9',
       message: 'Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.',
       sender_name: 'Alysson Sanford',
       sender_type: Models::Shared::SenderType::HOST
@@ -132,7 +317,7 @@ res = s.property.create_property_conversation(property_conversation: Models::Sha
   ],
   metadata: [],
   source: 'Airbnb',
-  updated_at: DateTime.iso8601('2026-06-01T08:11:32.224Z')
+  updated_at: DateTime.iso8601('2026-06-03T01:44:32.731Z')
 ), connection_id: '<id>')
 
 unless res.property_conversation.nil?
@@ -194,7 +379,7 @@ res = s.property.create_property_guest(property_guest: Models::Shared::PropertyG
     ),
   ],
   first_name: 'Ed',
-  id: '92516751-27f2-4b0d-a788-2cd4a0da1289',
+  id: 'a857a597-22fd-4d81-9045-49dbac52f933',
   image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
   language: 'es',
   last_name: 'Pacocha',
@@ -208,7 +393,7 @@ res = s.property.create_property_guest(property_guest: Models::Shared::PropertyG
       type: Models::Shared::PropertyTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2025-07-25T16:16:13.810Z')
+  updated_at: DateTime.iso8601('2025-07-27T02:43:57.202Z')
 ), connection_id: '<id>')
 
 unless res.property_guest.nil?
@@ -229,6 +414,63 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::CreatePropertyGuestResponse)](../../models/operations/createpropertyguestresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_property_lease
+
+Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Returns the created PropertyLease.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createPropertyLease" method="post" path="/property/{connection_id}/lease" example="property_lease" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.create_property_lease(property_lease: Models::Shared::PropertyLease.new(
+  balance_amount: 0.0,
+  created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
+  currency: 'USD',
+  end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
+  id: 'ccc8b3cf-9f03-4e0a-a4ca-788b3dfa33f2',
+  is_month_to_month: true,
+  metadata: [],
+  move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
+  notes: 'Ascisco aliquam vulariter brevis amissio.',
+  rent_amount: 974.0,
+  start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
+  status: Models::Shared::PropertyLeaseStatus::ACTIVE,
+  updated_at: DateTime.iso8601('2024-01-23T12:38:49.453Z')
+), connection_id: '<id>')
+
+unless res.property_lease.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `property_lease`                                                                                                                                 | [Models::Shared::PropertyLease](../../models/shared/propertylease.md)                                                                            | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreatePropertyLeaseQueryParamFields](../../models/operations/createpropertyleasequeryparamfields.md)>              | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreatePropertyLeaseResponse)](../../models/operations/createpropertyleaseresponse.md)**
 
 ### Errors
 
@@ -284,7 +526,7 @@ res = s.property.create_property_listing(property_listing: Models::Shared::Prope
   currency: 'USD',
   description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
   house_rules: 'No smoking. No parties or events.',
-  id: '3123f53b-2303-482f-a818-09680e9dfd5b',
+  id: '8fd71ab4-c148-4493-a104-749bec72774e',
   image_urls: [
     'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
     'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -301,7 +543,7 @@ res = s.property.create_property_listing(property_listing: Models::Shared::Prope
   start_price_amount: 470.0,
   timezone: 'America/Los_Angeles',
   type: Models::Shared::PropertyListingType::ROOM,
-  updated_at: DateTime.iso8601('2026-10-06T03:18:33.229Z'),
+  updated_at: DateTime.iso8601('2026-10-08T00:53:34.072Z'),
   web_url: 'https://oval-junior.info'
 ), connection_id: '<id>')
 
@@ -323,6 +565,128 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::CreatePropertyListingResponse)](../../models/operations/createpropertylistingresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_property_payment
+
+Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createPropertyPayment" method="post" path="/property/{connection_id}/payment" example="property_payment" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.create_property_payment(property_payment: Models::Shared::PropertyPayment.new(
+  created_at: DateTime.iso8601('2021-04-12T17:20:54.352Z'),
+  currency: 'USD',
+  id: 'a5270623-69d9-4e24-ba9a-ba79fc25e866',
+  metadata: [],
+  method: Models::Shared::Method::DEBIT_CARD,
+  notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
+  paid_at: DateTime.iso8601('2023-12-18T07:11:07.579Z'),
+  status: Models::Shared::PropertyPaymentStatus::OTHER,
+  total_amount: 4484.0,
+  updated_at: DateTime.iso8601('2021-12-21T09:25:04.758Z')
+), connection_id: '<id>')
+
+unless res.property_payment.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `property_payment`                                                                                                                               | [Models::Shared::PropertyPayment](../../models/shared/propertypayment.md)                                                                        | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreatePropertyPaymentQueryParamFields](../../models/operations/createpropertypaymentqueryparamfields.md)>          | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreatePropertyPaymentResponse)](../../models/operations/createpropertypaymentresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_property_prospect
+
+Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Returns the created PropertyProspect.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createPropertyProspect" method="post" path="/property/{connection_id}/prospect" example="property_prospect" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.create_property_prospect(property_prospect: Models::Shared::PropertyProspect.new(
+  created_at: DateTime.iso8601('2020-10-31T22:28:29.008Z'),
+  currency: 'USD',
+  desired_move_in_at: DateTime.iso8601('2024-01-28T11:44:15.995Z'),
+  emails: [
+    Models::Shared::PropertyEmail.new(
+      email: 'kristian.howe@outlook.com',
+      type: Models::Shared::PropertyEmailType::HOME
+    ),
+  ],
+  first_name: 'Kristian',
+  id: 'f7385b3a-312a-4fac-923d-6a5651cf1e88',
+  last_name: 'Howe',
+  max_rent_amount: 1113.0,
+  metadata: [],
+  name: 'Kristian Howe',
+  source: 'Walk-in',
+  status: Models::Shared::PropertyProspectStatus::LEASED,
+  telephones: [
+    Models::Shared::PropertyTelephone.new(
+      telephone: '+12616412510',
+      type: Models::Shared::PropertyTelephoneType::MOBILE
+    ),
+  ],
+  updated_at: DateTime.iso8601('2026-10-27T01:42:42.235Z')
+), connection_id: '<id>')
+
+unless res.property_prospect.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `property_prospect`                                                                                                                              | [Models::Shared::PropertyProspect](../../models/shared/propertyprospect.md)                                                                      | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreatePropertyProspectQueryParamFields](../../models/operations/createpropertyprospectqueryparamfields.md)>        | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreatePropertyProspectResponse)](../../models/operations/createpropertyprospectresponse.md)**
 
 ### Errors
 
@@ -352,9 +716,9 @@ res = s.property.create_property_quote(property_quote: Models::Shared::PropertyQ
   created_at: DateTime.iso8601('2020-12-18T19:14:11.415Z'),
   currency: 'USD',
   deposit_amount: 594.54,
-  end_at: DateTime.iso8601('2026-12-13'),
+  end_at: DateTime.iso8601('2026-12-15'),
   guests: 2.0,
-  id: '767f8245-85b2-4249-b4c0-1683723386bb',
+  id: '425ef6ef-7bce-43ac-99e0-dcf2303e8cee',
   line_items: [
     Models::Shared::PropertyLineitem.new(
       amount: 1665.0,
@@ -376,7 +740,7 @@ res = s.property.create_property_quote(property_quote: Models::Shared::PropertyQ
       type: Models::Shared::PropertyLineitemType::TAX
     ),
   ],
-  start_at: DateTime.iso8601('2026-12-04'),
+  start_at: DateTime.iso8601('2026-12-06'),
   total_amount: 1981.8
 ), connection_id: '<id>')
 
@@ -433,7 +797,7 @@ res = s.property.create_property_reservation(property_reservation: Models::Share
   guest_email: 'mariam.metz@hotmail.com',
   guest_name: 'Mariam Metz',
   guests: 6.0,
-  id: '559eecff-5db5-452f-b4df-b486b5913eda',
+  id: '869efa0c-1818-42c8-b8aa-abfaca35b088',
   line_items: [
     Models::Shared::PropertyLineitem.new(
       amount: 1980.0,
@@ -470,7 +834,7 @@ res = s.property.create_property_reservation(property_reservation: Models::Share
   start_at: DateTime.iso8601('2022-09-25T17:17:08.838Z'),
   status: Models::Shared::PropertyReservationStatus::PENDING,
   total_amount: 2181.6,
-  updated_at: DateTime.iso8601('2022-11-19T13:11:59.902Z'),
+  updated_at: DateTime.iso8601('2022-11-19T18:01:54.718Z'),
   web_url: 'https://winged-lox.name/'
 ), connection_id: '<id>')
 
@@ -492,6 +856,198 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::CreatePropertyReservationResponse)](../../models/operations/createpropertyreservationresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_property_resident
+
+Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Returns the created PropertyResident.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createPropertyResident" method="post" path="/property/{connection_id}/resident" example="property_resident" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.create_property_resident(property_resident: Models::Shared::PropertyResident.new(
+  balance_amount: 1150.0,
+  created_at: DateTime.iso8601('2020-07-09T03:49:17.269Z'),
+  currency: 'USD',
+  emails: [
+    Models::Shared::PropertyEmail.new(
+      email: 'sallie.daniel@hotmail.com',
+      type: Models::Shared::PropertyEmailType::HOME
+    ),
+  ],
+  first_name: 'Sallie',
+  id: '30cd6672-5c73-40a2-941f-7453a89a393e',
+  last_name: 'Daniel',
+  metadata: [],
+  move_in_at: DateTime.iso8601('2022-12-15T17:17:10.101Z'),
+  name: 'Sallie Daniel',
+  notes: 'Ait canto arguo optio ventus adiuvo odio abeo.',
+  status: Models::Shared::PropertyResidentStatus::OTHER,
+  telephones: [
+    Models::Shared::PropertyTelephone.new(
+      telephone: '+13365370073',
+      type: Models::Shared::PropertyTelephoneType::MOBILE
+    ),
+  ],
+  type: Models::Shared::PropertyResidentType::CO_RESIDENT,
+  updated_at: DateTime.iso8601('2021-12-27T14:50:43.438Z')
+), connection_id: '<id>')
+
+unless res.property_resident.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `property_resident`                                                                                                                              | [Models::Shared::PropertyResident](../../models/shared/propertyresident.md)                                                                      | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreatePropertyResidentQueryParamFields](../../models/operations/createpropertyresidentqueryparamfields.md)>        | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreatePropertyResidentResponse)](../../models/operations/createpropertyresidentresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_property_unit
+
+Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Returns the created PropertyUnit.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createPropertyUnit" method="post" path="/property/{connection_id}/unit" example="property_unit" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.create_property_unit(property_unit: Models::Shared::PropertyUnit.new(
+  amenities: [
+    'Dishwasher',
+    'In-unit laundry',
+    'Balcony',
+  ],
+  bathrooms: 3.0,
+  bedrooms: 2.0,
+  created_at: DateTime.iso8601('2022-05-30T23:01:41.452Z'),
+  currency: 'USD',
+  description: 'Conqueror optio vix fuga voveo.',
+  floor: '2',
+  id: 'f4a44780-a617-4a85-8c68-1335cc0c632f',
+  image_urls: [],
+  is_available: false,
+  market_rent_amount: 3829.0,
+  metadata: [],
+  name: '1946',
+  square_feet: 598.0,
+  status: Models::Shared::PropertyUnitStatus::UNAVAILABLE,
+  updated_at: DateTime.iso8601('2026-04-08T03:56:38.065Z')
+), connection_id: '<id>')
+
+unless res.property_unit.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `property_unit`                                                                                                                                  | [Models::Shared::PropertyUnit](../../models/shared/propertyunit.md)                                                                              | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreatePropertyUnitQueryParamFields](../../models/operations/createpropertyunitqueryparamfields.md)>                | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreatePropertyUnitResponse)](../../models/operations/createpropertyunitresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_property_workorder
+
+Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Returns the created PropertyWorkorder.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createPropertyWorkorder" method="post" path="/property/{connection_id}/workorder" example="property_workorder" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.create_property_workorder(property_workorder: Models::Shared::PropertyWorkorder.new(
+  category: 'General',
+  completed_at: DateTime.iso8601('2021-12-10T12:29:50.481Z'),
+  cost_amount: 1363.0,
+  created_at: DateTime.iso8601('2020-02-29T13:01:14.602Z'),
+  currency: 'USD',
+  description: 'Substantia confido accommodo verumtamen valetudo numquam.',
+  due_at: DateTime.iso8601('2024-01-05T21:50:39.334Z'),
+  id: 'ff0c2789-9c64-4899-873d-6543aab1e3e2',
+  is_entry_permitted: false,
+  metadata: [],
+  name: 'Broken dishwasher',
+  priority: Models::Shared::Priority::HIGH,
+  scheduled_at: DateTime.iso8601('2024-01-02T03:43:37.840Z'),
+  status: Models::Shared::PropertyWorkorderStatus::COMPLETED,
+  updated_at: DateTime.iso8601('2020-11-26T21:50:57.213Z')
+), connection_id: '<id>')
+
+unless res.property_workorder.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `property_workorder`                                                                                                                             | [Models::Shared::PropertyWorkorder](../../models/shared/propertyworkorder.md)                                                                    | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreatePropertyWorkorderQueryParamFields](../../models/operations/createpropertyworkorderqueryparamfields.md)>      | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreatePropertyWorkorderResponse)](../../models/operations/createpropertyworkorderresponse.md)**
 
 ### Errors
 
@@ -535,6 +1091,92 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::GetAnalyticsPropertyResponse)](../../models/operations/getanalyticspropertyresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_property_building
+
+Retrieves a single PropertyBuilding by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getPropertyBuilding" method="get" path="/property/{connection_id}/building/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.get_property_building(connection_id: '<id>', id: '<id>')
+
+unless res.property_building.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Building                                                                                                                               |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetPropertyBuildingQueryParamFields](../../models/operations/getpropertybuildingqueryparamfields.md)>              | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetPropertyBuildingResponse)](../../models/operations/getpropertybuildingresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_property_charge
+
+Retrieves a single PropertyCharge by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getPropertyCharge" method="get" path="/property/{connection_id}/charge/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.get_property_charge(connection_id: '<id>', id: '<id>')
+
+unless res.property_charge.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Charge                                                                                                                                 |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetPropertyChargeQueryParamFields](../../models/operations/getpropertychargequeryparamfields.md)>                  | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetPropertyChargeResponse)](../../models/operations/getpropertychargeresponse.md)**
 
 ### Errors
 
@@ -628,6 +1270,49 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## get_property_lease
+
+Retrieves a single PropertyLease by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getPropertyLease" method="get" path="/property/{connection_id}/lease/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.get_property_lease(connection_id: '<id>', id: '<id>')
+
+unless res.property_lease.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Lease                                                                                                                                  |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetPropertyLeaseQueryParamFields](../../models/operations/getpropertyleasequeryparamfields.md)>                    | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetPropertyLeaseResponse)](../../models/operations/getpropertyleaseresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## get_property_listing
 
 Retrieves a single PropertyListing by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
@@ -664,6 +1349,92 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::GetPropertyListingResponse)](../../models/operations/getpropertylistingresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_property_payment
+
+Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getPropertyPayment" method="get" path="/property/{connection_id}/payment/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.get_property_payment(connection_id: '<id>', id: '<id>')
+
+unless res.property_payment.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Payment                                                                                                                                |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetPropertyPaymentQueryParamFields](../../models/operations/getpropertypaymentqueryparamfields.md)>                | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetPropertyPaymentResponse)](../../models/operations/getpropertypaymentresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_property_prospect
+
+Retrieves a single PropertyProspect by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getPropertyProspect" method="get" path="/property/{connection_id}/prospect/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.get_property_prospect(connection_id: '<id>', id: '<id>')
+
+unless res.property_prospect.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Prospect                                                                                                                               |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetPropertyProspectQueryParamFields](../../models/operations/getpropertyprospectqueryparamfields.md)>              | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetPropertyProspectResponse)](../../models/operations/getpropertyprospectresponse.md)**
 
 ### Errors
 
@@ -714,6 +1485,49 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## get_property_resident
+
+Retrieves a single PropertyResident by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getPropertyResident" method="get" path="/property/{connection_id}/resident/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.get_property_resident(connection_id: '<id>', id: '<id>')
+
+unless res.property_resident.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Resident                                                                                                                               |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetPropertyResidentQueryParamFields](../../models/operations/getpropertyresidentqueryparamfields.md)>              | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetPropertyResidentResponse)](../../models/operations/getpropertyresidentresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## get_property_review
 
 Retrieves a single PropertyReview by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
@@ -757,6 +1571,49 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## get_property_unit
+
+Retrieves a single PropertyUnit by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getPropertyUnit" method="get" path="/property/{connection_id}/unit/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.get_property_unit(connection_id: '<id>', id: '<id>')
+
+unless res.property_unit.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Unit                                                                                                                                   |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetPropertyUnitQueryParamFields](../../models/operations/getpropertyunitqueryparamfields.md)>                      | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetPropertyUnitResponse)](../../models/operations/getpropertyunitresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## get_property_unittype
 
 Retrieves a single PropertyUnittype by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
@@ -793,6 +1650,49 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::GetPropertyUnittypeResponse)](../../models/operations/getpropertyunittyperesponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_property_workorder
+
+Retrieves a single PropertyWorkorder by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getPropertyWorkorder" method="get" path="/property/{connection_id}/workorder/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.get_property_workorder(connection_id: '<id>', id: '<id>')
+
+unless res.property_workorder.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Workorder                                                                                                                              |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetPropertyWorkorderQueryParamFields](../../models/operations/getpropertyworkorderqueryparamfields.md)>            | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetPropertyWorkorderResponse)](../../models/operations/getpropertyworkorderresponse.md)**
 
 ### Errors
 
@@ -888,6 +1788,94 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## list_property_buildings
+
+Returns a list of PropertyBuildings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listPropertyBuildings" method="get" path="/property/{connection_id}/building" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListPropertyBuildingsRequest.new(
+  connection_id: '<id>'
+)
+res = s.property.list_property_buildings(request: req)
+
+unless res.property_buildings.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                   | [Models::Operations::ListPropertyBuildingsRequest](../../models/operations/listpropertybuildingsrequest.md) | :heavy_check_mark:                                                                                          | The request object to use for the request.                                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::ListPropertyBuildingsResponse)](../../models/operations/listpropertybuildingsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## list_property_charges
+
+Returns a list of PropertyCharges. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listPropertyCharges" method="get" path="/property/{connection_id}/charge" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListPropertyChargesRequest.new(
+  connection_id: '<id>'
+)
+res = s.property.list_property_charges(request: req)
+
+unless res.property_charges.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                               | Type                                                                                                    | Required                                                                                                | Description                                                                                             |
+| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                               | [Models::Operations::ListPropertyChargesRequest](../../models/operations/listpropertychargesrequest.md) | :heavy_check_mark:                                                                                      | The request object to use for the request.                                                              |
+
+### Response
+
+**[T.nilable(Models::Operations::ListPropertyChargesResponse)](../../models/operations/listpropertychargesresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## list_property_conversations
 
 Returns a list of PropertyConversations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -976,6 +1964,50 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## list_property_leases
+
+Returns a list of PropertyLeases. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listPropertyLeases" method="get" path="/property/{connection_id}/lease" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListPropertyLeasesRequest.new(
+  connection_id: '<id>'
+)
+res = s.property.list_property_leases(request: req)
+
+unless res.property_leases.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                             | Type                                                                                                  | Required                                                                                              | Description                                                                                           |
+| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `request`                                                                                             | [Models::Operations::ListPropertyLeasesRequest](../../models/operations/listpropertyleasesrequest.md) | :heavy_check_mark:                                                                                    | The request object to use for the request.                                                            |
+
+### Response
+
+**[T.nilable(Models::Operations::ListPropertyLeasesResponse)](../../models/operations/listpropertyleasesresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## list_property_listings
 
 Returns a list of PropertyListings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -1013,6 +2045,94 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::ListPropertyListingsResponse)](../../models/operations/listpropertylistingsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## list_property_payments
+
+Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listPropertyPayments" method="get" path="/property/{connection_id}/payment" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListPropertyPaymentsRequest.new(
+  connection_id: '<id>'
+)
+res = s.property.list_property_payments(request: req)
+
+unless res.property_payments.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                 | Type                                                                                                      | Required                                                                                                  | Description                                                                                               |
+| --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                 | [Models::Operations::ListPropertyPaymentsRequest](../../models/operations/listpropertypaymentsrequest.md) | :heavy_check_mark:                                                                                        | The request object to use for the request.                                                                |
+
+### Response
+
+**[T.nilable(Models::Operations::ListPropertyPaymentsResponse)](../../models/operations/listpropertypaymentsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## list_property_prospects
+
+Returns a list of PropertyProspects. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listPropertyProspects" method="get" path="/property/{connection_id}/prospect" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListPropertyProspectsRequest.new(
+  connection_id: '<id>'
+)
+res = s.property.list_property_prospects(request: req)
+
+unless res.property_prospects.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                   | [Models::Operations::ListPropertyProspectsRequest](../../models/operations/listpropertyprospectsrequest.md) | :heavy_check_mark:                                                                                          | The request object to use for the request.                                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::ListPropertyProspectsResponse)](../../models/operations/listpropertyprospectsresponse.md)**
 
 ### Errors
 
@@ -1064,6 +2184,50 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## list_property_residents
+
+Returns a list of PropertyResidents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listPropertyResidents" method="get" path="/property/{connection_id}/resident" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListPropertyResidentsRequest.new(
+  connection_id: '<id>'
+)
+res = s.property.list_property_residents(request: req)
+
+unless res.property_residents.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                   | [Models::Operations::ListPropertyResidentsRequest](../../models/operations/listpropertyresidentsrequest.md) | :heavy_check_mark:                                                                                          | The request object to use for the request.                                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::ListPropertyResidentsResponse)](../../models/operations/listpropertyresidentsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## list_property_reviews
 
 Returns a list of PropertyReviews. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -1101,6 +2265,50 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::ListPropertyReviewsResponse)](../../models/operations/listpropertyreviewsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## list_property_units
+
+Returns a list of PropertyUnits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listPropertyUnits" method="get" path="/property/{connection_id}/unit" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListPropertyUnitsRequest.new(
+  connection_id: '<id>'
+)
+res = s.property.list_property_units(request: req)
+
+unless res.property_units.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                           | Type                                                                                                | Required                                                                                            | Description                                                                                         |
+| --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| `request`                                                                                           | [Models::Operations::ListPropertyUnitsRequest](../../models/operations/listpropertyunitsrequest.md) | :heavy_check_mark:                                                                                  | The request object to use for the request.                                                          |
+
+### Response
+
+**[T.nilable(Models::Operations::ListPropertyUnitsResponse)](../../models/operations/listpropertyunitsresponse.md)**
 
 ### Errors
 
@@ -1152,6 +2360,50 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## list_property_workorders
+
+Returns a list of PropertyWorkorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listPropertyWorkorders" method="get" path="/property/{connection_id}/workorder" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListPropertyWorkordersRequest.new(
+  connection_id: '<id>'
+)
+res = s.property.list_property_workorders(request: req)
+
+unless res.property_workorders.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                     | Type                                                                                                          | Required                                                                                                      | Description                                                                                                   |
+| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                     | [Models::Operations::ListPropertyWorkordersRequest](../../models/operations/listpropertyworkordersrequest.md) | :heavy_check_mark:                                                                                            | The request object to use for the request.                                                                    |
+
+### Response
+
+**[T.nilable(Models::Operations::ListPropertyWorkordersResponse)](../../models/operations/listpropertyworkordersresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## patch_analytics_property
 
 Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
@@ -1173,10 +2425,10 @@ req = Models::Operations::PatchAnalyticsPropertyRequest.new(
   analytics_property: Models::Shared::AnalyticsProperty.new(
     created_at: DateTime.iso8601('2021-09-05T19:04:58.430Z'),
     currency: 'USD',
-    id: 'd7b145ee-098f-4969-b39a-fd56e3c2d8d3',
+    id: '8a59d58d-d3f8-4d41-9935-ca7464e57b62',
     name: 'Graham - Glover',
     timezone: 'UTC',
-    updated_at: DateTime.iso8601('2021-09-15T00:58:17.583Z')
+    updated_at: DateTime.iso8601('2021-09-15T01:11:52.231Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1198,6 +2450,149 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::PatchAnalyticsPropertyResponse)](../../models/operations/patchanalyticspropertyresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_property_building
+
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchPropertyBuilding" method="patch" path="/property/{connection_id}/building/{id}" example="property_building" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchPropertyBuildingRequest.new(
+  property_building: Models::Shared::PropertyBuilding.new(
+    address: Models::Shared::PropertyPropertyBuildingAddress.new(
+      address1: '29067 West Street',
+      city: 'West Noemy',
+      country: 'United States',
+      country_code: 'US',
+      postal_code: '72912-3359',
+      region: 'Arkansas',
+      region_code: 'NJ'
+    ),
+    created_at: DateTime.iso8601('2023-05-07T18:53:59.761Z'),
+    description: 'Auctus asporto deserunt uredo vae adsidue mollitia laboriosam temeritas cerno. Venustas maiores consectetur. Cito somnus provident.',
+    emails: [
+      Models::Shared::PropertyEmail.new(
+        email: 'Nathan_Walter@gmail.com',
+        type: Models::Shared::PropertyEmailType::WORK
+      ),
+    ],
+    id: '0bdeec4d-15b5-4f72-b6cc-b82946c0b158',
+    image_urls: [
+      'https://picsum.photos/seed/iKwTH/3933/54',
+    ],
+    is_active: false,
+    latitude: -57.9167,
+    longitude: 167.1389,
+    metadata: [],
+    name: 'Murphy Ways Lofts',
+    telephones: [
+      Models::Shared::PropertyTelephone.new(
+        telephone: '+19309710348',
+        type: Models::Shared::PropertyTelephoneType::WORK
+      ),
+    ],
+    timezone: 'America/Los_Angeles',
+    type: Models::Shared::PropertyBuildingType::STUDENT,
+    unit_count: 132.0,
+    updated_at: DateTime.iso8601('2026-09-16T21:59:54.852Z'),
+    year_built: 1963.0
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.patch_property_building(request: req)
+
+unless res.property_building.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                   | [Models::Operations::PatchPropertyBuildingRequest](../../models/operations/patchpropertybuildingrequest.md) | :heavy_check_mark:                                                                                          | The request object to use for the request.                                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchPropertyBuildingResponse)](../../models/operations/patchpropertybuildingresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_property_charge
+
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchPropertyCharge" method="patch" path="/property/{connection_id}/charge/{id}" example="property_charge" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchPropertyChargeRequest.new(
+  property_charge: Models::Shared::PropertyCharge.new(
+    balance_amount: 2174.0,
+    created_at: DateTime.iso8601('2020-02-13T15:06:35.052Z'),
+    currency: 'USD',
+    due_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
+    id: '0fdd5ac6-d4cf-401a-8fea-b7fbf2facec0',
+    is_recurring: true,
+    metadata: [],
+    name: 'Rent',
+    posted_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
+    total_amount: 2174.0,
+    type: Models::Shared::PropertyChargeType::RENT,
+    updated_at: DateTime.iso8601('2021-08-04T04:08:17.538Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.patch_property_charge(request: req)
+
+unless res.property_charge.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                               | Type                                                                                                    | Required                                                                                                | Description                                                                                             |
+| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                               | [Models::Operations::PatchPropertyChargeRequest](../../models/operations/patchpropertychargerequest.md) | :heavy_check_mark:                                                                                      | The request object to use for the request.                                                              |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchPropertyChargeResponse)](../../models/operations/patchpropertychargeresponse.md)**
 
 ### Errors
 
@@ -1241,7 +2636,7 @@ req = Models::Operations::PatchPropertyGuestRequest.new(
       ),
     ],
     first_name: 'Ed',
-    id: 'ff9b9e70-cfd0-4d54-9c80-3380e51c8fd9',
+    id: 'c00e55a6-6ea2-4122-b4cf-6ee5a2bb5aaf',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
     language: 'es',
     last_name: 'Pacocha',
@@ -1255,7 +2650,7 @@ req = Models::Operations::PatchPropertyGuestRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2025-07-25T16:16:13.824Z')
+    updated_at: DateTime.iso8601('2025-07-27T02:43:57.214Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1277,6 +2672,66 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::PatchPropertyGuestResponse)](../../models/operations/patchpropertyguestresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_property_lease
+
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchPropertyLease" method="patch" path="/property/{connection_id}/lease/{id}" example="property_lease" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchPropertyLeaseRequest.new(
+  property_lease: Models::Shared::PropertyLease.new(
+    balance_amount: 0.0,
+    created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
+    currency: 'USD',
+    end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
+    id: '50bf40be-eab5-4762-943d-ff69ae837044',
+    is_month_to_month: true,
+    metadata: [],
+    move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
+    notes: 'Ascisco aliquam vulariter brevis amissio.',
+    rent_amount: 974.0,
+    start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
+    status: Models::Shared::PropertyLeaseStatus::ACTIVE,
+    updated_at: DateTime.iso8601('2024-01-23T12:38:49.455Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.patch_property_lease(request: req)
+
+unless res.property_lease.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                             | Type                                                                                                  | Required                                                                                              | Description                                                                                           |
+| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `request`                                                                                             | [Models::Operations::PatchPropertyLeaseRequest](../../models/operations/patchpropertyleaserequest.md) | :heavy_check_mark:                                                                                    | The request object to use for the request.                                                            |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchPropertyLeaseResponse)](../../models/operations/patchpropertyleaseresponse.md)**
 
 ### Errors
 
@@ -1334,7 +2789,7 @@ req = Models::Operations::PatchPropertyListingRequest.new(
     currency: 'USD',
     description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
     house_rules: 'No smoking. No parties or events.',
-    id: '328f74bc-3b6c-46c6-b64b-516cfdc16bc8',
+    id: '81084822-ca64-4307-982f-f09a14b80046',
     image_urls: [
       'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
       'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -1351,7 +2806,7 @@ req = Models::Operations::PatchPropertyListingRequest.new(
     start_price_amount: 470.0,
     timezone: 'America/Los_Angeles',
     type: Models::Shared::PropertyListingType::ROOM,
-    updated_at: DateTime.iso8601('2026-10-06T03:18:33.249Z'),
+    updated_at: DateTime.iso8601('2026-10-08T00:53:34.094Z'),
     web_url: 'https://oval-junior.info'
   ),
   connection_id: '<id>',
@@ -1374,6 +2829,134 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::PatchPropertyListingResponse)](../../models/operations/patchpropertylistingresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_property_payment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchPropertyPayment" method="patch" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchPropertyPaymentRequest.new(
+  property_payment: Models::Shared::PropertyPayment.new(
+    created_at: DateTime.iso8601('2021-04-12T17:20:54.352Z'),
+    currency: 'USD',
+    id: '8a326a70-919e-4ae9-bfb8-729626762b79',
+    metadata: [],
+    method: Models::Shared::Method::DEBIT_CARD,
+    notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
+    paid_at: DateTime.iso8601('2023-12-18T07:11:07.579Z'),
+    status: Models::Shared::PropertyPaymentStatus::OTHER,
+    total_amount: 4484.0,
+    updated_at: DateTime.iso8601('2021-12-21T09:25:04.760Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.patch_property_payment(request: req)
+
+unless res.property_payment.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                 | Type                                                                                                      | Required                                                                                                  | Description                                                                                               |
+| --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                 | [Models::Operations::PatchPropertyPaymentRequest](../../models/operations/patchpropertypaymentrequest.md) | :heavy_check_mark:                                                                                        | The request object to use for the request.                                                                |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchPropertyPaymentResponse)](../../models/operations/patchpropertypaymentresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_property_prospect
+
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchPropertyProspect" method="patch" path="/property/{connection_id}/prospect/{id}" example="property_prospect" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchPropertyProspectRequest.new(
+  property_prospect: Models::Shared::PropertyProspect.new(
+    created_at: DateTime.iso8601('2020-10-31T22:28:29.008Z'),
+    currency: 'USD',
+    desired_move_in_at: DateTime.iso8601('2024-01-28T11:44:15.995Z'),
+    emails: [
+      Models::Shared::PropertyEmail.new(
+        email: 'kristian.howe@outlook.com',
+        type: Models::Shared::PropertyEmailType::HOME
+      ),
+    ],
+    first_name: 'Kristian',
+    id: '428b939a-e551-425b-80d4-23c51cac6b40',
+    last_name: 'Howe',
+    max_rent_amount: 1113.0,
+    metadata: [],
+    name: 'Kristian Howe',
+    source: 'Walk-in',
+    status: Models::Shared::PropertyProspectStatus::LEASED,
+    telephones: [
+      Models::Shared::PropertyTelephone.new(
+        telephone: '+12616412510',
+        type: Models::Shared::PropertyTelephoneType::MOBILE
+      ),
+    ],
+    updated_at: DateTime.iso8601('2026-10-27T01:42:42.254Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.patch_property_prospect(request: req)
+
+unless res.property_prospect.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                   | [Models::Operations::PatchPropertyProspectRequest](../../models/operations/patchpropertyprospectrequest.md) | :heavy_check_mark:                                                                                          | The request object to use for the request.                                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchPropertyProspectResponse)](../../models/operations/patchpropertyprospectresponse.md)**
 
 ### Errors
 
@@ -1411,7 +2994,7 @@ req = Models::Operations::PatchPropertyReservationRequest.new(
     guest_email: 'mariam.metz@hotmail.com',
     guest_name: 'Mariam Metz',
     guests: 6.0,
-    id: 'aa8d1e23-74bf-47a4-9c0f-a3845b98b606',
+    id: '255926bf-bc56-4802-8f8d-cf7c6c2449ee',
     line_items: [
       Models::Shared::PropertyLineitem.new(
         amount: 1980.0,
@@ -1448,7 +3031,7 @@ req = Models::Operations::PatchPropertyReservationRequest.new(
     start_at: DateTime.iso8601('2022-09-25T17:17:08.838Z'),
     status: Models::Shared::PropertyReservationStatus::PENDING,
     total_amount: 2181.6,
-    updated_at: DateTime.iso8601('2022-11-19T13:11:59.904Z'),
+    updated_at: DateTime.iso8601('2022-11-19T18:01:54.721Z'),
     web_url: 'https://winged-lox.name/'
   ),
   connection_id: '<id>',
@@ -1471,6 +3054,78 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::PatchPropertyReservationResponse)](../../models/operations/patchpropertyreservationresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_property_resident
+
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchPropertyResident" method="patch" path="/property/{connection_id}/resident/{id}" example="property_resident" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchPropertyResidentRequest.new(
+  property_resident: Models::Shared::PropertyResident.new(
+    balance_amount: 1150.0,
+    created_at: DateTime.iso8601('2020-07-09T03:49:17.269Z'),
+    currency: 'USD',
+    emails: [
+      Models::Shared::PropertyEmail.new(
+        email: 'sallie.daniel@hotmail.com',
+        type: Models::Shared::PropertyEmailType::HOME
+      ),
+    ],
+    first_name: 'Sallie',
+    id: '379faef0-2845-4258-a0a5-407431a64fc2',
+    last_name: 'Daniel',
+    metadata: [],
+    move_in_at: DateTime.iso8601('2022-12-15T17:17:10.101Z'),
+    name: 'Sallie Daniel',
+    notes: 'Ait canto arguo optio ventus adiuvo odio abeo.',
+    status: Models::Shared::PropertyResidentStatus::OTHER,
+    telephones: [
+      Models::Shared::PropertyTelephone.new(
+        telephone: '+13365370073',
+        type: Models::Shared::PropertyTelephoneType::MOBILE
+      ),
+    ],
+    type: Models::Shared::PropertyResidentType::CO_RESIDENT,
+    updated_at: DateTime.iso8601('2021-12-27T14:50:43.443Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.patch_property_resident(request: req)
+
+unless res.property_resident.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                   | [Models::Operations::PatchPropertyResidentRequest](../../models/operations/patchpropertyresidentrequest.md) | :heavy_check_mark:                                                                                          | The request object to use for the request.                                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchPropertyResidentResponse)](../../models/operations/patchpropertyresidentresponse.md)**
 
 ### Errors
 
@@ -1529,13 +3184,13 @@ req = Models::Operations::PatchPropertyReviewRequest.new(
     ],
     content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
     created_at: DateTime.iso8601('2022-10-17T11:17:07.682Z'),
-    id: '408a632d-87cc-463f-bed6-9bc7fa20775b',
+    id: '28c8a1a2-845f-4f6e-8e3c-19265be84670',
     is_public: true,
     metadata: [],
     private_feedback: 'Patria stella magni.',
     rating: 3.0,
     source: 'Airbnb',
-    updated_at: DateTime.iso8601('2026-03-15T05:39:01.968Z')
+    updated_at: DateTime.iso8601('2026-03-16T20:21:29.951Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1557,6 +3212,135 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::PatchPropertyReviewResponse)](../../models/operations/patchpropertyreviewresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_property_unit
+
+Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchPropertyUnit" method="patch" path="/property/{connection_id}/unit/{id}" example="property_unit" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchPropertyUnitRequest.new(
+  property_unit: Models::Shared::PropertyUnit.new(
+    amenities: [
+      'Dishwasher',
+      'In-unit laundry',
+      'Balcony',
+    ],
+    bathrooms: 3.0,
+    bedrooms: 2.0,
+    created_at: DateTime.iso8601('2022-05-30T23:01:41.452Z'),
+    currency: 'USD',
+    description: 'Conqueror optio vix fuga voveo.',
+    floor: '2',
+    id: '0b6d6acb-6036-4d9a-97cb-61fe2f77b116',
+    image_urls: [],
+    is_available: false,
+    market_rent_amount: 3829.0,
+    metadata: [],
+    name: '1946',
+    square_feet: 598.0,
+    status: Models::Shared::PropertyUnitStatus::UNAVAILABLE,
+    updated_at: DateTime.iso8601('2026-04-08T03:56:38.083Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.patch_property_unit(request: req)
+
+unless res.property_unit.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                           | Type                                                                                                | Required                                                                                            | Description                                                                                         |
+| --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| `request`                                                                                           | [Models::Operations::PatchPropertyUnitRequest](../../models/operations/patchpropertyunitrequest.md) | :heavy_check_mark:                                                                                  | The request object to use for the request.                                                          |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchPropertyUnitResponse)](../../models/operations/patchpropertyunitresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_property_workorder
+
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchPropertyWorkorder" method="patch" path="/property/{connection_id}/workorder/{id}" example="property_workorder" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchPropertyWorkorderRequest.new(
+  property_workorder: Models::Shared::PropertyWorkorder.new(
+    category: 'General',
+    completed_at: DateTime.iso8601('2021-12-10T12:29:50.484Z'),
+    cost_amount: 1363.0,
+    created_at: DateTime.iso8601('2020-02-29T13:01:14.602Z'),
+    currency: 'USD',
+    description: 'Substantia confido accommodo verumtamen valetudo numquam.',
+    due_at: DateTime.iso8601('2024-01-05T21:50:39.334Z'),
+    id: 'd50555bb-5385-4fc8-ad24-de980421b7a4',
+    is_entry_permitted: false,
+    metadata: [],
+    name: 'Broken dishwasher',
+    priority: Models::Shared::Priority::HIGH,
+    scheduled_at: DateTime.iso8601('2024-01-02T03:43:37.840Z'),
+    status: Models::Shared::PropertyWorkorderStatus::COMPLETED,
+    updated_at: DateTime.iso8601('2020-11-26T21:50:57.215Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.patch_property_workorder(request: req)
+
+unless res.property_workorder.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                     | Type                                                                                                          | Required                                                                                                      | Description                                                                                                   |
+| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                     | [Models::Operations::PatchPropertyWorkorderRequest](../../models/operations/patchpropertyworkorderrequest.md) | :heavy_check_mark:                                                                                            | The request object to use for the request.                                                                    |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchPropertyWorkorderResponse)](../../models/operations/patchpropertyworkorderresponse.md)**
 
 ### Errors
 
@@ -1605,6 +3389,88 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## remove_property_building
+
+Deletes the PropertyBuilding identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removePropertyBuilding" method="delete" path="/property/{connection_id}/building/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.remove_property_building(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter            | Type                 | Required             | Description          |
+| -------------------- | -------------------- | -------------------- | -------------------- |
+| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
+| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Building   |
+
+### Response
+
+**[T.nilable(Models::Operations::RemovePropertyBuildingResponse)](../../models/operations/removepropertybuildingresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## remove_property_charge
+
+Deletes the PropertyCharge identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removePropertyCharge" method="delete" path="/property/{connection_id}/charge/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.remove_property_charge(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter            | Type                 | Required             | Description          |
+| -------------------- | -------------------- | -------------------- | -------------------- |
+| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
+| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Charge     |
+
+### Response
+
+**[T.nilable(Models::Operations::RemovePropertyChargeResponse)](../../models/operations/removepropertychargeresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## remove_property_guest
 
 Deletes the PropertyGuest identified by `id`.
@@ -1639,6 +3505,47 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::RemovePropertyGuestResponse)](../../models/operations/removepropertyguestresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## remove_property_lease
+
+Deletes the PropertyLease identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removePropertyLease" method="delete" path="/property/{connection_id}/lease/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.remove_property_lease(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter            | Type                 | Required             | Description          |
+| -------------------- | -------------------- | -------------------- | -------------------- |
+| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
+| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Lease      |
+
+### Response
+
+**[T.nilable(Models::Operations::RemovePropertyLeaseResponse)](../../models/operations/removepropertyleaseresponse.md)**
 
 ### Errors
 
@@ -1687,6 +3594,88 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## remove_property_payment
+
+Deletes the PropertyPayment identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removePropertyPayment" method="delete" path="/property/{connection_id}/payment/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.remove_property_payment(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter            | Type                 | Required             | Description          |
+| -------------------- | -------------------- | -------------------- | -------------------- |
+| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
+| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Payment    |
+
+### Response
+
+**[T.nilable(Models::Operations::RemovePropertyPaymentResponse)](../../models/operations/removepropertypaymentresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## remove_property_prospect
+
+Deletes the PropertyProspect identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removePropertyProspect" method="delete" path="/property/{connection_id}/prospect/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.remove_property_prospect(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter            | Type                 | Required             | Description          |
+| -------------------- | -------------------- | -------------------- | -------------------- |
+| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
+| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Prospect   |
+
+### Response
+
+**[T.nilable(Models::Operations::RemovePropertyProspectResponse)](../../models/operations/removepropertyprospectresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## remove_property_reservation
 
 Deletes the PropertyReservation identified by `id`.
@@ -1728,6 +3717,129 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## remove_property_resident
+
+Deletes the PropertyResident identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removePropertyResident" method="delete" path="/property/{connection_id}/resident/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.remove_property_resident(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter            | Type                 | Required             | Description          |
+| -------------------- | -------------------- | -------------------- | -------------------- |
+| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
+| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Resident   |
+
+### Response
+
+**[T.nilable(Models::Operations::RemovePropertyResidentResponse)](../../models/operations/removepropertyresidentresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## remove_property_unit
+
+Deletes the PropertyUnit identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removePropertyUnit" method="delete" path="/property/{connection_id}/unit/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.remove_property_unit(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter            | Type                 | Required             | Description          |
+| -------------------- | -------------------- | -------------------- | -------------------- |
+| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
+| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Unit       |
+
+### Response
+
+**[T.nilable(Models::Operations::RemovePropertyUnitResponse)](../../models/operations/removepropertyunitresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## remove_property_workorder
+
+Deletes the PropertyWorkorder identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removePropertyWorkorder" method="delete" path="/property/{connection_id}/workorder/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.remove_property_workorder(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter            | Type                 | Required             | Description          |
+| -------------------- | -------------------- | -------------------- | -------------------- |
+| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
+| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Workorder  |
+
+### Response
+
+**[T.nilable(Models::Operations::RemovePropertyWorkorderResponse)](../../models/operations/removepropertyworkorderresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## update_analytics_property
 
 Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
@@ -1749,10 +3861,10 @@ req = Models::Operations::UpdateAnalyticsPropertyRequest.new(
   analytics_property: Models::Shared::AnalyticsProperty.new(
     created_at: DateTime.iso8601('2021-09-05T19:04:58.430Z'),
     currency: 'USD',
-    id: 'd7b145ee-098f-4969-b39a-fd56e3c2d8d3',
+    id: '8a59d58d-d3f8-4d41-9935-ca7464e57b62',
     name: 'Graham - Glover',
     timezone: 'UTC',
-    updated_at: DateTime.iso8601('2021-09-15T00:58:17.583Z')
+    updated_at: DateTime.iso8601('2021-09-15T01:11:52.231Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1774,6 +3886,149 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::UpdateAnalyticsPropertyResponse)](../../models/operations/updateanalyticspropertyresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_property_building
+
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updatePropertyBuilding" method="put" path="/property/{connection_id}/building/{id}" example="property_building" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdatePropertyBuildingRequest.new(
+  property_building: Models::Shared::PropertyBuilding.new(
+    address: Models::Shared::PropertyPropertyBuildingAddress.new(
+      address1: '29067 West Street',
+      city: 'West Noemy',
+      country: 'United States',
+      country_code: 'US',
+      postal_code: '72912-3359',
+      region: 'Arkansas',
+      region_code: 'NJ'
+    ),
+    created_at: DateTime.iso8601('2023-05-07T18:53:59.761Z'),
+    description: 'Auctus asporto deserunt uredo vae adsidue mollitia laboriosam temeritas cerno. Venustas maiores consectetur. Cito somnus provident.',
+    emails: [
+      Models::Shared::PropertyEmail.new(
+        email: 'Nathan_Walter@gmail.com',
+        type: Models::Shared::PropertyEmailType::WORK
+      ),
+    ],
+    id: '0bdeec4d-15b5-4f72-b6cc-b82946c0b158',
+    image_urls: [
+      'https://picsum.photos/seed/iKwTH/3933/54',
+    ],
+    is_active: false,
+    latitude: -57.9167,
+    longitude: 167.1389,
+    metadata: [],
+    name: 'Murphy Ways Lofts',
+    telephones: [
+      Models::Shared::PropertyTelephone.new(
+        telephone: '+19309710348',
+        type: Models::Shared::PropertyTelephoneType::WORK
+      ),
+    ],
+    timezone: 'America/Los_Angeles',
+    type: Models::Shared::PropertyBuildingType::STUDENT,
+    unit_count: 132.0,
+    updated_at: DateTime.iso8601('2026-09-16T21:59:54.852Z'),
+    year_built: 1963.0
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.update_property_building(request: req)
+
+unless res.property_building.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                     | Type                                                                                                          | Required                                                                                                      | Description                                                                                                   |
+| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                     | [Models::Operations::UpdatePropertyBuildingRequest](../../models/operations/updatepropertybuildingrequest.md) | :heavy_check_mark:                                                                                            | The request object to use for the request.                                                                    |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdatePropertyBuildingResponse)](../../models/operations/updatepropertybuildingresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_property_charge
+
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updatePropertyCharge" method="put" path="/property/{connection_id}/charge/{id}" example="property_charge" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdatePropertyChargeRequest.new(
+  property_charge: Models::Shared::PropertyCharge.new(
+    balance_amount: 2174.0,
+    created_at: DateTime.iso8601('2020-02-13T15:06:35.052Z'),
+    currency: 'USD',
+    due_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
+    id: '0fdd5ac6-d4cf-401a-8fea-b7fbf2facec0',
+    is_recurring: true,
+    metadata: [],
+    name: 'Rent',
+    posted_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
+    total_amount: 2174.0,
+    type: Models::Shared::PropertyChargeType::RENT,
+    updated_at: DateTime.iso8601('2021-08-04T04:08:17.538Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.update_property_charge(request: req)
+
+unless res.property_charge.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                 | Type                                                                                                      | Required                                                                                                  | Description                                                                                               |
+| --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                 | [Models::Operations::UpdatePropertyChargeRequest](../../models/operations/updatepropertychargerequest.md) | :heavy_check_mark:                                                                                        | The request object to use for the request.                                                                |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdatePropertyChargeResponse)](../../models/operations/updatepropertychargeresponse.md)**
 
 ### Errors
 
@@ -1817,7 +4072,7 @@ req = Models::Operations::UpdatePropertyGuestRequest.new(
       ),
     ],
     first_name: 'Ed',
-    id: 'ff9b9e70-cfd0-4d54-9c80-3380e51c8fd9',
+    id: 'c00e55a6-6ea2-4122-b4cf-6ee5a2bb5aaf',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
     language: 'es',
     last_name: 'Pacocha',
@@ -1831,7 +4086,7 @@ req = Models::Operations::UpdatePropertyGuestRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2025-07-25T16:16:13.824Z')
+    updated_at: DateTime.iso8601('2025-07-27T02:43:57.214Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1853,6 +4108,66 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::UpdatePropertyGuestResponse)](../../models/operations/updatepropertyguestresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_property_lease
+
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updatePropertyLease" method="put" path="/property/{connection_id}/lease/{id}" example="property_lease" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdatePropertyLeaseRequest.new(
+  property_lease: Models::Shared::PropertyLease.new(
+    balance_amount: 0.0,
+    created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
+    currency: 'USD',
+    end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
+    id: '50bf40be-eab5-4762-943d-ff69ae837044',
+    is_month_to_month: true,
+    metadata: [],
+    move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
+    notes: 'Ascisco aliquam vulariter brevis amissio.',
+    rent_amount: 974.0,
+    start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
+    status: Models::Shared::PropertyLeaseStatus::ACTIVE,
+    updated_at: DateTime.iso8601('2024-01-23T12:38:49.455Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.update_property_lease(request: req)
+
+unless res.property_lease.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                               | Type                                                                                                    | Required                                                                                                | Description                                                                                             |
+| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                               | [Models::Operations::UpdatePropertyLeaseRequest](../../models/operations/updatepropertyleaserequest.md) | :heavy_check_mark:                                                                                      | The request object to use for the request.                                                              |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdatePropertyLeaseResponse)](../../models/operations/updatepropertyleaseresponse.md)**
 
 ### Errors
 
@@ -1910,7 +4225,7 @@ req = Models::Operations::UpdatePropertyListingRequest.new(
     currency: 'USD',
     description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
     house_rules: 'No smoking. No parties or events.',
-    id: '328f74bc-3b6c-46c6-b64b-516cfdc16bc8',
+    id: '81084822-ca64-4307-982f-f09a14b80046',
     image_urls: [
       'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
       'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -1927,7 +4242,7 @@ req = Models::Operations::UpdatePropertyListingRequest.new(
     start_price_amount: 470.0,
     timezone: 'America/Los_Angeles',
     type: Models::Shared::PropertyListingType::ROOM,
-    updated_at: DateTime.iso8601('2026-10-06T03:18:33.249Z'),
+    updated_at: DateTime.iso8601('2026-10-08T00:53:34.094Z'),
     web_url: 'https://oval-junior.info'
   ),
   connection_id: '<id>',
@@ -1950,6 +4265,134 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::UpdatePropertyListingResponse)](../../models/operations/updatepropertylistingresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_property_payment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updatePropertyPayment" method="put" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdatePropertyPaymentRequest.new(
+  property_payment: Models::Shared::PropertyPayment.new(
+    created_at: DateTime.iso8601('2021-04-12T17:20:54.352Z'),
+    currency: 'USD',
+    id: '8a326a70-919e-4ae9-bfb8-729626762b79',
+    metadata: [],
+    method: Models::Shared::Method::DEBIT_CARD,
+    notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
+    paid_at: DateTime.iso8601('2023-12-18T07:11:07.579Z'),
+    status: Models::Shared::PropertyPaymentStatus::OTHER,
+    total_amount: 4484.0,
+    updated_at: DateTime.iso8601('2021-12-21T09:25:04.760Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.update_property_payment(request: req)
+
+unless res.property_payment.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                   | [Models::Operations::UpdatePropertyPaymentRequest](../../models/operations/updatepropertypaymentrequest.md) | :heavy_check_mark:                                                                                          | The request object to use for the request.                                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdatePropertyPaymentResponse)](../../models/operations/updatepropertypaymentresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_property_prospect
+
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updatePropertyProspect" method="put" path="/property/{connection_id}/prospect/{id}" example="property_prospect" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdatePropertyProspectRequest.new(
+  property_prospect: Models::Shared::PropertyProspect.new(
+    created_at: DateTime.iso8601('2020-10-31T22:28:29.008Z'),
+    currency: 'USD',
+    desired_move_in_at: DateTime.iso8601('2024-01-28T11:44:15.995Z'),
+    emails: [
+      Models::Shared::PropertyEmail.new(
+        email: 'kristian.howe@outlook.com',
+        type: Models::Shared::PropertyEmailType::HOME
+      ),
+    ],
+    first_name: 'Kristian',
+    id: '428b939a-e551-425b-80d4-23c51cac6b40',
+    last_name: 'Howe',
+    max_rent_amount: 1113.0,
+    metadata: [],
+    name: 'Kristian Howe',
+    source: 'Walk-in',
+    status: Models::Shared::PropertyProspectStatus::LEASED,
+    telephones: [
+      Models::Shared::PropertyTelephone.new(
+        telephone: '+12616412510',
+        type: Models::Shared::PropertyTelephoneType::MOBILE
+      ),
+    ],
+    updated_at: DateTime.iso8601('2026-10-27T01:42:42.254Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.update_property_prospect(request: req)
+
+unless res.property_prospect.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                     | Type                                                                                                          | Required                                                                                                      | Description                                                                                                   |
+| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                     | [Models::Operations::UpdatePropertyProspectRequest](../../models/operations/updatepropertyprospectrequest.md) | :heavy_check_mark:                                                                                            | The request object to use for the request.                                                                    |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdatePropertyProspectResponse)](../../models/operations/updatepropertyprospectresponse.md)**
 
 ### Errors
 
@@ -1987,7 +4430,7 @@ req = Models::Operations::UpdatePropertyReservationRequest.new(
     guest_email: 'mariam.metz@hotmail.com',
     guest_name: 'Mariam Metz',
     guests: 6.0,
-    id: 'aa8d1e23-74bf-47a4-9c0f-a3845b98b606',
+    id: '255926bf-bc56-4802-8f8d-cf7c6c2449ee',
     line_items: [
       Models::Shared::PropertyLineitem.new(
         amount: 1980.0,
@@ -2024,7 +4467,7 @@ req = Models::Operations::UpdatePropertyReservationRequest.new(
     start_at: DateTime.iso8601('2022-09-25T17:17:08.838Z'),
     status: Models::Shared::PropertyReservationStatus::PENDING,
     total_amount: 2181.6,
-    updated_at: DateTime.iso8601('2022-11-19T13:11:59.904Z'),
+    updated_at: DateTime.iso8601('2022-11-19T18:01:54.721Z'),
     web_url: 'https://winged-lox.name/'
   ),
   connection_id: '<id>',
@@ -2047,6 +4490,78 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::UpdatePropertyReservationResponse)](../../models/operations/updatepropertyreservationresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_property_resident
+
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updatePropertyResident" method="put" path="/property/{connection_id}/resident/{id}" example="property_resident" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdatePropertyResidentRequest.new(
+  property_resident: Models::Shared::PropertyResident.new(
+    balance_amount: 1150.0,
+    created_at: DateTime.iso8601('2020-07-09T03:49:17.269Z'),
+    currency: 'USD',
+    emails: [
+      Models::Shared::PropertyEmail.new(
+        email: 'sallie.daniel@hotmail.com',
+        type: Models::Shared::PropertyEmailType::HOME
+      ),
+    ],
+    first_name: 'Sallie',
+    id: '379faef0-2845-4258-a0a5-407431a64fc2',
+    last_name: 'Daniel',
+    metadata: [],
+    move_in_at: DateTime.iso8601('2022-12-15T17:17:10.101Z'),
+    name: 'Sallie Daniel',
+    notes: 'Ait canto arguo optio ventus adiuvo odio abeo.',
+    status: Models::Shared::PropertyResidentStatus::OTHER,
+    telephones: [
+      Models::Shared::PropertyTelephone.new(
+        telephone: '+13365370073',
+        type: Models::Shared::PropertyTelephoneType::MOBILE
+      ),
+    ],
+    type: Models::Shared::PropertyResidentType::CO_RESIDENT,
+    updated_at: DateTime.iso8601('2021-12-27T14:50:43.443Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.update_property_resident(request: req)
+
+unless res.property_resident.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                     | Type                                                                                                          | Required                                                                                                      | Description                                                                                                   |
+| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                     | [Models::Operations::UpdatePropertyResidentRequest](../../models/operations/updatepropertyresidentrequest.md) | :heavy_check_mark:                                                                                            | The request object to use for the request.                                                                    |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdatePropertyResidentResponse)](../../models/operations/updatepropertyresidentresponse.md)**
 
 ### Errors
 
@@ -2105,13 +4620,13 @@ req = Models::Operations::UpdatePropertyReviewRequest.new(
     ],
     content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
     created_at: DateTime.iso8601('2022-10-17T11:17:07.682Z'),
-    id: '408a632d-87cc-463f-bed6-9bc7fa20775b',
+    id: '28c8a1a2-845f-4f6e-8e3c-19265be84670',
     is_public: true,
     metadata: [],
     private_feedback: 'Patria stella magni.',
     rating: 3.0,
     source: 'Airbnb',
-    updated_at: DateTime.iso8601('2026-03-15T05:39:01.968Z')
+    updated_at: DateTime.iso8601('2026-03-16T20:21:29.951Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2133,6 +4648,135 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::UpdatePropertyReviewResponse)](../../models/operations/updatepropertyreviewresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_property_unit
+
+Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updatePropertyUnit" method="put" path="/property/{connection_id}/unit/{id}" example="property_unit" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdatePropertyUnitRequest.new(
+  property_unit: Models::Shared::PropertyUnit.new(
+    amenities: [
+      'Dishwasher',
+      'In-unit laundry',
+      'Balcony',
+    ],
+    bathrooms: 3.0,
+    bedrooms: 2.0,
+    created_at: DateTime.iso8601('2022-05-30T23:01:41.452Z'),
+    currency: 'USD',
+    description: 'Conqueror optio vix fuga voveo.',
+    floor: '2',
+    id: '0b6d6acb-6036-4d9a-97cb-61fe2f77b116',
+    image_urls: [],
+    is_available: false,
+    market_rent_amount: 3829.0,
+    metadata: [],
+    name: '1946',
+    square_feet: 598.0,
+    status: Models::Shared::PropertyUnitStatus::UNAVAILABLE,
+    updated_at: DateTime.iso8601('2026-04-08T03:56:38.083Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.update_property_unit(request: req)
+
+unless res.property_unit.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                             | Type                                                                                                  | Required                                                                                              | Description                                                                                           |
+| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `request`                                                                                             | [Models::Operations::UpdatePropertyUnitRequest](../../models/operations/updatepropertyunitrequest.md) | :heavy_check_mark:                                                                                    | The request object to use for the request.                                                            |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdatePropertyUnitResponse)](../../models/operations/updatepropertyunitresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_property_workorder
+
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updatePropertyWorkorder" method="put" path="/property/{connection_id}/workorder/{id}" example="property_workorder" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdatePropertyWorkorderRequest.new(
+  property_workorder: Models::Shared::PropertyWorkorder.new(
+    category: 'General',
+    completed_at: DateTime.iso8601('2021-12-10T12:29:50.484Z'),
+    cost_amount: 1363.0,
+    created_at: DateTime.iso8601('2020-02-29T13:01:14.602Z'),
+    currency: 'USD',
+    description: 'Substantia confido accommodo verumtamen valetudo numquam.',
+    due_at: DateTime.iso8601('2024-01-05T21:50:39.334Z'),
+    id: 'd50555bb-5385-4fc8-ad24-de980421b7a4',
+    is_entry_permitted: false,
+    metadata: [],
+    name: 'Broken dishwasher',
+    priority: Models::Shared::Priority::HIGH,
+    scheduled_at: DateTime.iso8601('2024-01-02T03:43:37.840Z'),
+    status: Models::Shared::PropertyWorkorderStatus::COMPLETED,
+    updated_at: DateTime.iso8601('2020-11-26T21:50:57.215Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.property.update_property_workorder(request: req)
+
+unless res.property_workorder.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                       | Type                                                                                                            | Required                                                                                                        | Description                                                                                                     |
+| --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                       | [Models::Operations::UpdatePropertyWorkorderRequest](../../models/operations/updatepropertyworkorderrequest.md) | :heavy_check_mark:                                                                                              | The request object to use for the request.                                                                      |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdatePropertyWorkorderResponse)](../../models/operations/updatepropertyworkorderresponse.md)**
 
 ### Errors
 

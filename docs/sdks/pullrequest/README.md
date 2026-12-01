@@ -28,9 +28,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.pullrequest.create_repo_pullrequest(repo_pullrequest: Models::Shared::RepoPullrequest.new(
-  closed_at: DateTime.iso8601('2025-05-24T20:29:19.013Z'),
+  closed_at: DateTime.iso8601('2025-05-26T00:22:25.811Z'),
   created_at: DateTime.iso8601('2023-02-27T09:37:13.663Z'),
-  id: '1f1d4249-b784-44e1-926c-5b7e383b6a02',
+  id: 'bd9da467-e4df-4cad-b835-61cb95035884',
   labels: [
     'crudelis',
     'uxor',
@@ -39,7 +39,7 @@ res = s.pullrequest.create_repo_pullrequest(repo_pullrequest: Models::Shared::Re
   notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
   status: Models::Shared::RepoPullrequestStatus::APPROVED,
   title: 'compress redundant application',
-  updated_at: DateTime.iso8601('2026-02-17T05:05:24.296Z')
+  updated_at: DateTime.iso8601('2026-02-18T18:07:46.684Z')
 ), connection_id: '<id>')
 
 unless res.repo_pullrequest.nil?
@@ -173,9 +173,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchRepoPullrequestRequest.new(
   repo_pullrequest: Models::Shared::RepoPullrequest.new(
-    closed_at: DateTime.iso8601('2025-05-24T20:29:19.021Z'),
+    closed_at: DateTime.iso8601('2025-05-26T00:22:25.819Z'),
     created_at: DateTime.iso8601('2023-02-27T09:37:13.663Z'),
-    id: '41940ab9-ecd4-4e87-9016-2618ae32a56b',
+    id: '6aec8d46-8596-4a95-89ed-0d6c1e5f7f77',
     labels: [
       'crudelis',
       'uxor',
@@ -184,7 +184,7 @@ req = Models::Operations::PatchRepoPullrequestRequest.new(
     notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
     status: Models::Shared::RepoPullrequestStatus::APPROVED,
     title: 'compress redundant application',
-    updated_at: DateTime.iso8601('2026-02-17T05:05:24.307Z')
+    updated_at: DateTime.iso8601('2026-02-18T18:07:46.695Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -273,9 +273,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateRepoPullrequestRequest.new(
   repo_pullrequest: Models::Shared::RepoPullrequest.new(
-    closed_at: DateTime.iso8601('2025-05-24T20:29:19.021Z'),
+    closed_at: DateTime.iso8601('2025-05-26T00:22:25.819Z'),
     created_at: DateTime.iso8601('2023-02-27T09:37:13.663Z'),
-    id: '41940ab9-ecd4-4e87-9016-2618ae32a56b',
+    id: '6aec8d46-8596-4a95-89ed-0d6c1e5f7f77',
     labels: [
       'crudelis',
       'uxor',
@@ -284,7 +284,7 @@ req = Models::Operations::UpdateRepoPullrequestRequest.new(
     notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
     status: Models::Shared::RepoPullrequestStatus::APPROVED,
     title: 'compress redundant application',
-    updated_at: DateTime.iso8601('2026-02-17T05:05:24.307Z')
+    updated_at: DateTime.iso8601('2026-02-18T18:07:46.695Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -34,6 +34,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def list_bill_id=(str_); end
   def list_branch_id(); end
   def list_branch_id=(str_); end
+  def list_building_id(); end
+  def list_building_id=(str_); end
   def list_calendar_id(); end
   def list_calendar_id=(str_); end
   def list_call_id(); end
@@ -116,6 +118,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def list_label_id=(str_); end
   def list_lead_id(); end
   def list_lead_id=(str_); end
+  def list_lease_id(); end
+  def list_lease_id=(str_); end
   def list_limit(); end
   def list_limit=(str_); end
   def list_link_id(); end
@@ -182,6 +186,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def list_repo_id=(str_); end
   def list_reservation_id(); end
   def list_reservation_id=(str_); end
+  def list_resident_id(); end
+  def list_resident_id=(str_); end
   def list_role_id(); end
   def list_role_id=(str_); end
   def list_room_id(); end
@@ -228,6 +234,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def list_ticket_id=(str_); end
   def list_type(); end
   def list_type=(str_); end
+  def list_unit_id(); end
+  def list_unit_id=(str_); end
   def list_unittype_id(); end
   def list_unittype_id=(str_); end
   def list_updated_gte(); end
@@ -324,6 +332,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def virtual_webhook_bill_id=(str_); end
   def virtual_webhook_branch_id(); end
   def virtual_webhook_branch_id=(str_); end
+  def virtual_webhook_building_id(); end
+  def virtual_webhook_building_id=(str_); end
   def virtual_webhook_calendar_id(); end
   def virtual_webhook_calendar_id=(str_); end
   def virtual_webhook_call_id(); end
@@ -384,6 +394,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def virtual_webhook_label_id=(str_); end
   def virtual_webhook_lead_id(); end
   def virtual_webhook_lead_id=(str_); end
+  def virtual_webhook_lease_id(); end
+  def virtual_webhook_lease_id=(str_); end
   def virtual_webhook_limit(); end
   def virtual_webhook_limit=(str_); end
   def virtual_webhook_link_id(); end
@@ -432,6 +444,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def virtual_webhook_repo_id=(str_); end
   def virtual_webhook_reservation_id(); end
   def virtual_webhook_reservation_id=(str_); end
+  def virtual_webhook_resident_id(); end
+  def virtual_webhook_resident_id=(str_); end
   def virtual_webhook_saleschannel_id(); end
   def virtual_webhook_saleschannel_id=(str_); end
   def virtual_webhook_session_id(); end
@@ -456,6 +470,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def virtual_webhook_ticket_id=(str_); end
   def virtual_webhook_type(); end
   def virtual_webhook_type=(str_); end
+  def virtual_webhook_unit_id(); end
+  def virtual_webhook_unit_id=(str_); end
   def virtual_webhook_updated_gte(); end
   def virtual_webhook_updated_gte=(str_); end
   def virtual_webhook_user_id(); end

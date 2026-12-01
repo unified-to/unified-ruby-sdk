@@ -29,19 +29,19 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.deal.create_crm_deal(crm_deal: Models::Shared::CrmDeal.new(
   amount: 98_162.0,
-  closed_at: DateTime.iso8601('2024-03-18T12:25:39.263Z'),
-  closing_at: DateTime.iso8601('2025-09-26T02:10:07.006Z'),
+  closed_at: DateTime.iso8601('2024-03-18T22:07:39.664Z'),
+  closing_at: DateTime.iso8601('2025-09-27T08:47:44.413Z'),
   created_at: DateTime.iso8601('2023-07-04T12:48:48.470Z'),
   currency: 'USD',
   description: 'Trans tubineus adfectus cubo causa suus.',
-  id: '7245d87e-d3b5-4fa9-8060-e12777f1ad85',
+  id: 'bcd5f46f-837a-4315-9cbe-9399c9dce212',
   metadata: [
     Models::Shared::CrmMetadata.new(
       extra_data: {
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CrmMetadataFormat::TEXT,
-      id: 'e576add1-840c-41a9-b097-1cd15932c1e5',
+      id: '69eaddfa-cac6-475b-bc09-8a1326029b4c',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'tandem'
@@ -54,7 +54,7 @@ res = s.deal.create_crm_deal(crm_deal: Models::Shared::CrmDeal.new(
     'sol',
     'odit',
   ],
-  updated_at: DateTime.iso8601('2024-10-26T23:04:56.023Z'),
+  updated_at: DateTime.iso8601('2024-10-27T17:08:46.175Z'),
   won_reason: 'Libero soleo cetera unus caterva.'
 ), connection_id: '<id>')
 
@@ -190,19 +190,19 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchCrmDealRequest.new(
   crm_deal: Models::Shared::CrmDeal.new(
     amount: 98_162.0,
-    closed_at: DateTime.iso8601('2024-03-18T12:25:39.266Z'),
-    closing_at: DateTime.iso8601('2025-09-26T02:10:07.015Z'),
+    closed_at: DateTime.iso8601('2024-03-18T22:07:39.668Z'),
+    closing_at: DateTime.iso8601('2025-09-27T08:47:44.425Z'),
     created_at: DateTime.iso8601('2023-07-04T12:48:48.470Z'),
     currency: 'USD',
     description: 'Trans tubineus adfectus cubo causa suus.',
-    id: '8c9ecfd5-bd1d-4cb5-8e2a-34c0494fc811',
+    id: '94efd9a7-972c-4337-8058-f615e084bf10',
     metadata: [
       Models::Shared::CrmMetadata.new(
         extra_data: {
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '932544ee-3578-4d4b-a99d-419a05e3f604',
+        id: '506a3db6-0c1b-4911-b741-082d059444a9',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'tandem'
@@ -215,7 +215,7 @@ req = Models::Operations::PatchCrmDealRequest.new(
       'sol',
       'odit',
     ],
-    updated_at: DateTime.iso8601('2024-10-26T23:04:56.029Z'),
+    updated_at: DateTime.iso8601('2024-10-27T17:08:46.182Z'),
     won_reason: 'Libero soleo cetera unus caterva.'
   ),
   connection_id: '<id>',
@@ -306,19 +306,19 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateCrmDealRequest.new(
   crm_deal: Models::Shared::CrmDeal.new(
     amount: 98_162.0,
-    closed_at: DateTime.iso8601('2024-03-18T12:25:39.266Z'),
-    closing_at: DateTime.iso8601('2025-09-26T02:10:07.015Z'),
+    closed_at: DateTime.iso8601('2024-03-18T22:07:39.668Z'),
+    closing_at: DateTime.iso8601('2025-09-27T08:47:44.425Z'),
     created_at: DateTime.iso8601('2023-07-04T12:48:48.470Z'),
     currency: 'USD',
     description: 'Trans tubineus adfectus cubo causa suus.',
-    id: '8c9ecfd5-bd1d-4cb5-8e2a-34c0494fc811',
+    id: '94efd9a7-972c-4337-8058-f615e084bf10',
     metadata: [
       Models::Shared::CrmMetadata.new(
         extra_data: {
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '932544ee-3578-4d4b-a99d-419a05e3f604',
+        id: '506a3db6-0c1b-4911-b741-082d059444a9',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'tandem'
@@ -331,7 +331,7 @@ req = Models::Operations::UpdateCrmDealRequest.new(
       'sol',
       'odit',
     ],
-    updated_at: DateTime.iso8601('2024-10-26T23:04:56.029Z'),
+    updated_at: DateTime.iso8601('2024-10-27T17:08:46.182Z'),
     won_reason: 'Libero soleo cetera unus caterva.'
   ),
   connection_id: '<id>',
