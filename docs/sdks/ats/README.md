@@ -74,7 +74,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.ats.create_ats_activity(ats_activity: Models::Shared::AtsActivity.new(
   created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
   description: 'Reprehenderit.',
-  id: '799c473a-e1bd-4843-a51e-43b5a308ed91',
+  id: 'a59003bd-beec-4b38-86f6-d213bd721ff2',
   is_private: false,
   metadata: [
     Models::Shared::AtsMetadata.new(
@@ -82,7 +82,7 @@ res = s.ats.create_ats_activity(ats_activity: Models::Shared::AtsActivity.new(
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '0a27b28a-3948-42c6-bae2-f42ef98070be',
+      id: '90fda63c-2144-429f-95b4-812f5d97067f',
       namespace: 'activity',
       slug: 'verto',
       value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -91,7 +91,7 @@ res = s.ats.create_ats_activity(ats_activity: Models::Shared::AtsActivity.new(
   sub_type: 'TASK',
   title: 'Amplus sapiente cimentarius.',
   type: Models::Shared::AtsActivityType::TASK,
-  updated_at: DateTime.iso8601('2026-05-09T22:07:49.314Z')
+  updated_at: DateTime.iso8601('2026-05-10T19:50:11.945Z')
 ), connection_id: '<id>')
 
 unless res.ats_activity.nil?
@@ -137,17 +137,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.ats.create_ats_application(ats_application: Models::Shared::AtsApplication.new(
   answers: [],
-  applied_at: DateTime.iso8601('2025-10-26T08:42:04.051Z'),
+  applied_at: DateTime.iso8601('2025-10-27T00:53:20.875Z'),
   created_at: DateTime.iso8601('2023-10-17T07:19:48.787Z'),
-  hired_at: DateTime.iso8601('2026-06-16T17:42:31.460Z'),
-  id: '2e8e8316-b0bf-4714-ad89-7d8158fac7a4',
+  hired_at: DateTime.iso8601('2026-06-17T15:00:05.747Z'),
+  id: 'e78ab43f-ec0f-4b38-96ff-157f5a6ccc7f',
   metadata: [
     Models::Shared::AtsMetadata.new(
       extra_data: {
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '2aa20df1-23a4-4cbd-bd63-a9a5b66cb87d',
+      id: '862fa088-dfdb-4f7d-95da-8f35e88654bc',
       namespace: 'application',
       slug: 'arguo',
       value: 'Defessus occaecati adflicto caecus claustrum annus addo.'
@@ -156,12 +156,12 @@ res = s.ats.create_ats_application(ats_application: Models::Shared::AtsApplicati
   offers: [],
   original_status: 'caput',
   original_substatus: 'admiratio',
-  rejected_at: DateTime.iso8601('2026-11-21T04:02:18.052Z'),
+  rejected_at: DateTime.iso8601('2026-11-22T04:46:29.414Z'),
   rejected_reason: 'Talio credo vomica allatus stella.',
   source: 'alii',
   status: Models::Shared::AtsApplicationStatus::REVIEWING,
   summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-  updated_at: DateTime.iso8601('2026-11-28T06:23:44.199Z')
+  updated_at: DateTime.iso8601('2026-11-29T07:17:14.520Z')
 ), connection_id: '<id>')
 
 unless res.ats_application.nil?
@@ -258,7 +258,7 @@ res = s.ats.create_ats_candidate(ats_candidate: Models::Shared::AtsCandidate.new
   ],
   first_name: 'Alyce',
   has_do_not_contact: false,
-  id: '3f6c340c-0963-43c1-b03f-bcab91bfe019',
+  id: 'f5528c5f-fa57-4a72-a0c5-4a1a5b2696fb',
   image_url: 'https://avatars.githubusercontent.com/u/99913246',
   is_private: true,
   job_ids: [],
@@ -272,7 +272,7 @@ res = s.ats.create_ats_candidate(ats_candidate: Models::Shared::AtsCandidate.new
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '1beb9298-b1f2-4850-8572-f461c7cab992',
+      id: '6c0d4d20-dc10-4f2b-805f-541bf344661e',
       namespace: 'custom',
       slug: 'custom_field',
       value: 'chirographum'
@@ -299,7 +299,7 @@ res = s.ats.create_ats_candidate(ats_candidate: Models::Shared::AtsCandidate.new
     ),
   ],
   title: 'Internal Paradigm Consultant',
-  updated_at: DateTime.iso8601('2024-05-06T00:26:47.554Z'),
+  updated_at: DateTime.iso8601('2024-05-06T04:52:40.859Z'),
   web_url: 'https://light-meander.com/'
 ), connection_id: '<id>')
 
@@ -352,10 +352,10 @@ res = s.ats.create_ats_company(ats_company: Models::Shared::AtsCompany.new(
       type: Models::Shared::AtsFeeType::CONTINGENCY
     ),
   ],
-  id: 'f557a73a-d7ca-409d-8d6e-7ee8409492af',
+  id: '8b7fceb3-df08-49e7-b56d-d1e091525e45',
   name: 'Streich, Mohr and Barton',
   phone: '245-586-5728 x0090',
-  updated_at: DateTime.iso8601('2020-10-09T01:47:15.986Z'),
+  updated_at: DateTime.iso8601('2020-10-09T06:35:52.751Z'),
   website_url: 'https://www.streichmohr.com'
 ), connection_id: '<id>')
 
@@ -404,10 +404,10 @@ res = s.ats.create_ats_document(ats_document: Models::Shared::AtsDocument.new(
   created_at: DateTime.iso8601('2021-08-20T08:00:27.437Z'),
   document_url: 'https://thin-video.org/',
   filename: 'reggie_langosh_resume.pdf',
-  id: '47362193-364c-435f-8baf-dfde1e54a05a',
+  id: '505d143b-1b24-4075-8b12-4772f3e7dc27',
   metadata: [],
   type: Models::Shared::AtsDocumentType::COVER_LETTER,
-  updated_at: DateTime.iso8601('2022-12-17T11:51:38.792Z')
+  updated_at: DateTime.iso8601('2022-12-17T18:07:27.731Z')
 ), connection_id: '<id>')
 
 unless res.ats_document.nil?
@@ -454,13 +454,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.ats.create_ats_interview(ats_interview: Models::Shared::AtsInterview.new(
   created_at: DateTime.iso8601('2021-11-28T03:14:47.774Z'),
   end_at: DateTime.iso8601('2021-12-08T06:33:19.583Z'),
-  id: '0c4401d6-619a-4256-a244-e16a2811a617',
+  id: 'e73d0af6-631a-4fa8-b594-0ade26a1d0a2',
   location: '9604 S Pine Street',
   meeting_url: 'https://gummy-battle.name/',
   metadata: [],
   start_at: DateTime.iso8601('2021-12-08T06:03:19.583Z'),
   status: Models::Shared::AtsInterviewStatus::SCHEDULED,
-  updated_at: DateTime.iso8601('2023-10-08T22:10:35.566Z')
+  updated_at: DateTime.iso8601('2023-10-09T07:27:03.283Z')
 ), connection_id: '<id>')
 
 unless res.ats_interview.nil?
@@ -542,7 +542,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
     ),
   ],
   hiring_managers: [],
-  id: '9a3d3472-f698-4dff-9f19-5df2dcc294df',
+  id: '28392e41-ebfd-4cb7-a459-e774405d5d62',
   industry: 'Refined Ceramic Keyboard',
   language_locale: 'en',
   metadata: [
@@ -551,7 +551,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: 'fc217e67-757a-4937-a518-5822994d33c9',
+      id: '0ead96dc-8bdd-4fee-b6b5-aca220f725a4',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'cursus'
@@ -564,7 +564,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
   openings: [
     Models::Shared::AtsJobOpening.new(
       close_reason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-      opened_at: DateTime.iso8601('2026-07-14T08:09:35.604Z'),
+      opened_at: DateTime.iso8601('2026-07-15T06:21:11.842Z'),
       status: Models::Shared::AtsJobOpeningStatus::OPEN
     ),
   ],
@@ -578,14 +578,14 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
         region: 'Utah',
         region_code: 'NE'
       ),
-      created_at: DateTime.iso8601('2026-09-09T07:31:33.336Z'),
+      created_at: DateTime.iso8601('2026-09-10T06:50:40.080Z'),
       description: 'Sublime.',
-      id: '92995377-2cf4-4169-9998-c42fb9174a9c',
+      id: 'eb6cc38a-e4fd-434c-81ce-f93ad2c61cb2',
       is_active: false,
       location: '5699 Purdy Motorway',
       name: 'Legacy Implementation Orchestrator',
       posting_url: 'https://elementary-privilege.com/',
-      updated_at: DateTime.iso8601('2026-10-06T12:04:17.273Z')
+      updated_at: DateTime.iso8601('2026-10-07T11:55:37.033Z')
     ),
   ],
   public_job_urls: [
@@ -595,7 +595,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
   questions: [
     Models::Shared::AtsJobQuestion.new(
       description: 'Capitulus.',
-      id: '90b5188a-7f2b-42bf-95b6-9a202e08ea97',
+      id: '673274e3-d6e1-45d0-932d-49d509fe907e',
       max_length: 214.0,
       min_length: 1.0,
       options: [
@@ -608,7 +608,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
       type: Models::Shared::AtsJobQuestionType::TEXT
     ),
     Models::Shared::AtsJobQuestion.new(
-      id: '4aac0718-8024-4723-8593-1200888b3257',
+      id: '1f1e307f-8434-4733-b4b0-c3cd311d3439',
       max_length: 309.0,
       min_length: 1.0,
       options: [
@@ -621,7 +621,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
     ),
     Models::Shared::AtsJobQuestion.new(
       description: 'Confero trepide.',
-      id: 'd7af9555-c664-4c33-a17f-8777f22025bb',
+      id: 'b5f717d0-1efd-4518-804a-d6ad3907c771',
       max_length: 428.0,
       min_length: 1.0,
       options: [
@@ -639,7 +639,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
   ],
   status: Models::Shared::AtsJobStatus::ARCHIVED,
   summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-  updated_at: DateTime.iso8601('2026-04-01T11:38:45.894Z')
+  updated_at: DateTime.iso8601('2026-04-02T07:47:18.636Z')
 ), connection_id: '<id>')
 
 unless res.ats_job.nil?
@@ -686,7 +686,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.ats.create_ats_scorecard(ats_scorecard: Models::Shared::AtsScorecard.new(
   comment: 'Aliquam.',
   created_at: DateTime.iso8601('2022-02-20T17:09:45.498Z'),
-  id: '58de0486-4a9b-477d-a30d-19b4f319a97b',
+  id: '597fbb25-9870-4b68-84d9-193a81587856',
   metadata: [],
   questions: [
     Models::Shared::AtsScorecardQuestion.new(
@@ -700,7 +700,7 @@ res = s.ats.create_ats_scorecard(ats_scorecard: Models::Shared::AtsScorecard.new
     ),
   ],
   recommendation: Models::Shared::Recommendation::STRONG_YES,
-  updated_at: DateTime.iso8601('2023-06-16T20:55:55.742Z')
+  updated_at: DateTime.iso8601('2023-06-17T03:48:53.623Z')
 ), connection_id: '<id>')
 
 unless res.ats_scorecard.nil?
@@ -1532,7 +1532,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
   ats_activity: Models::Shared::AtsActivity.new(
     created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
     description: 'Reprehenderit.',
-    id: 'b1e4d741-4f91-4553-882a-31e0883fc1b8',
+    id: 'e981caca-f708-45a7-82e8-434a6eff4e3d',
     is_private: false,
     metadata: [
       Models::Shared::AtsMetadata.new(
@@ -1540,7 +1540,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '39b61a92-4869-445a-865c-a2913675f6ee',
+        id: 'f1159ce9-a5a3-4d31-9474-960e9c7027ab',
         namespace: 'activity',
         slug: 'verto',
         value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -1549,7 +1549,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
     sub_type: 'TASK',
     title: 'Amplus sapiente cimentarius.',
     type: Models::Shared::AtsActivityType::TASK,
-    updated_at: DateTime.iso8601('2026-05-09T22:07:49.328Z')
+    updated_at: DateTime.iso8601('2026-05-10T19:50:11.959Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1598,17 +1598,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAtsApplicationRequest.new(
   ats_application: Models::Shared::AtsApplication.new(
     answers: [],
-    applied_at: DateTime.iso8601('2025-10-26T08:42:04.066Z'),
+    applied_at: DateTime.iso8601('2025-10-27T00:53:20.892Z'),
     created_at: DateTime.iso8601('2023-10-17T07:19:48.787Z'),
-    hired_at: DateTime.iso8601('2026-06-16T17:42:31.480Z'),
-    id: '62d7e3eb-863e-41af-ac80-5c016d048cd7',
+    hired_at: DateTime.iso8601('2026-06-17T15:00:05.770Z'),
+    id: 'e18260fc-c67c-4bd1-899a-9287e32e4dca',
     metadata: [
       Models::Shared::AtsMetadata.new(
         extra_data: {
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '880ae84c-161d-44e1-9e99-a4becf812f35',
+        id: '6167311c-02e4-4f73-a7e0-81b6eda76fae',
         namespace: 'application',
         slug: 'arguo',
         value: 'Defessus occaecati adflicto caecus claustrum annus addo.'
@@ -1617,12 +1617,12 @@ req = Models::Operations::PatchAtsApplicationRequest.new(
     offers: [],
     original_status: 'caput',
     original_substatus: 'admiratio',
-    rejected_at: DateTime.iso8601('2026-11-21T04:02:18.075Z'),
+    rejected_at: DateTime.iso8601('2026-11-22T04:46:29.440Z'),
     rejected_reason: 'Talio credo vomica allatus stella.',
     source: 'alii',
     status: Models::Shared::AtsApplicationStatus::REVIEWING,
     summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-    updated_at: DateTime.iso8601('2026-11-28T06:23:44.222Z')
+    updated_at: DateTime.iso8601('2026-11-29T07:17:14.546Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1722,7 +1722,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
     ],
     first_name: 'Alyce',
     has_do_not_contact: false,
-    id: 'c31c8c1f-3a20-4264-862b-f14d0ef487ca',
+    id: 'fc63c9cc-97a3-4b4a-a45a-f141d1704b03',
     image_url: 'https://avatars.githubusercontent.com/u/99913246',
     is_private: true,
     job_ids: [],
@@ -1736,7 +1736,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: 'e77da3ec-f363-47ac-b102-b88bfb352f52',
+        id: 'b8687c88-3263-4904-a7ff-8b26649b10e6',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'chirographum'
@@ -1763,7 +1763,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
       ),
     ],
     title: 'Internal Paradigm Consultant',
-    updated_at: DateTime.iso8601('2024-05-06T00:26:47.559Z'),
+    updated_at: DateTime.iso8601('2024-05-06T04:52:40.863Z'),
     web_url: 'https://light-meander.com/'
   ),
   connection_id: '<id>',
@@ -1819,10 +1819,10 @@ req = Models::Operations::PatchAtsCompanyRequest.new(
         type: Models::Shared::AtsFeeType::CONTINGENCY
       ),
     ],
-    id: 'a3c5fee5-a4f6-4bc4-892e-adceda208a58',
+    id: 'a906675b-7aa1-4c63-bb03-0a359b4d3232',
     name: 'Streich, Mohr and Barton',
     phone: '245-586-5728 x0090',
-    updated_at: DateTime.iso8601('2020-10-09T01:47:15.990Z'),
+    updated_at: DateTime.iso8601('2020-10-09T06:35:52.754Z'),
     website_url: 'https://www.streichmohr.com'
   ),
   connection_id: '<id>',
@@ -1874,10 +1874,10 @@ req = Models::Operations::PatchAtsDocumentRequest.new(
     created_at: DateTime.iso8601('2021-08-20T08:00:27.437Z'),
     document_url: 'https://thin-video.org/',
     filename: 'reggie_langosh_resume.pdf',
-    id: '0bab3250-a79e-4022-8353-ad0f7ed379bf',
+    id: 'da8f0bfc-a70a-498a-b26f-e2f0f503c533',
     metadata: [],
     type: Models::Shared::AtsDocumentType::COVER_LETTER,
-    updated_at: DateTime.iso8601('2022-12-17T11:51:38.795Z')
+    updated_at: DateTime.iso8601('2022-12-17T18:07:27.734Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1927,13 +1927,13 @@ req = Models::Operations::PatchAtsInterviewRequest.new(
   ats_interview: Models::Shared::AtsInterview.new(
     created_at: DateTime.iso8601('2021-11-28T03:14:47.774Z'),
     end_at: DateTime.iso8601('2021-12-08T06:33:19.583Z'),
-    id: '079d5f7f-c020-411a-83a3-1f419fead7d9',
+    id: '73c1abb3-3836-4efe-bb0a-d44c821b319c',
     location: '9604 S Pine Street',
     meeting_url: 'https://gummy-battle.name/',
     metadata: [],
     start_at: DateTime.iso8601('2021-12-08T06:03:19.583Z'),
     status: Models::Shared::AtsInterviewStatus::SCHEDULED,
-    updated_at: DateTime.iso8601('2023-10-08T22:10:35.570Z')
+    updated_at: DateTime.iso8601('2023-10-09T07:27:03.287Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2018,7 +2018,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
       ),
     ],
     hiring_managers: [],
-    id: '731330d6-ec9f-45dc-b8d2-0113e7c64b7c',
+    id: '55d7bc41-6b68-436d-a2d2-1e8a3f3f64d1',
     industry: 'Refined Ceramic Keyboard',
     language_locale: 'en',
     metadata: [
@@ -2027,7 +2027,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: 'b9fb76c2-1133-4445-b16a-e6910aa41d86',
+        id: '38a2f628-f62e-4978-894b-106ac6248aed',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'cursus'
@@ -2040,7 +2040,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
     openings: [
       Models::Shared::AtsJobOpening.new(
         close_reason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-        opened_at: DateTime.iso8601('2026-07-14T08:09:35.636Z'),
+        opened_at: DateTime.iso8601('2026-07-15T06:21:11.881Z'),
         status: Models::Shared::AtsJobOpeningStatus::OPEN
       ),
     ],
@@ -2054,14 +2054,14 @@ req = Models::Operations::PatchAtsJobRequest.new(
           region: 'Utah',
           region_code: 'NE'
         ),
-        created_at: DateTime.iso8601('2026-09-09T07:31:33.370Z'),
+        created_at: DateTime.iso8601('2026-09-10T06:50:40.121Z'),
         description: 'Sublime.',
-        id: 'a6613911-ea19-41aa-804a-5713819c41ba',
+        id: 'bdcf04e8-d087-41d4-b503-aa44f09ebaa4',
         is_active: false,
         location: '5699 Purdy Motorway',
         name: 'Legacy Implementation Orchestrator',
         posting_url: 'https://elementary-privilege.com/',
-        updated_at: DateTime.iso8601('2026-10-06T12:04:17.308Z')
+        updated_at: DateTime.iso8601('2026-10-07T11:55:37.075Z')
       ),
     ],
     public_job_urls: [
@@ -2071,7 +2071,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
     questions: [
       Models::Shared::AtsJobQuestion.new(
         description: 'Capitulus.',
-        id: 'e42cfeb9-2f39-42ac-a228-96ca894277ae',
+        id: '8ff4af15-782c-4f26-bfd5-89a0bfa86a64',
         max_length: 214.0,
         min_length: 1.0,
         options: [
@@ -2084,7 +2084,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
         type: Models::Shared::AtsJobQuestionType::TEXT
       ),
       Models::Shared::AtsJobQuestion.new(
-        id: '89f22863-ec04-4b0b-b9f2-a6f0f22ae587',
+        id: '2c94b039-5335-48fb-867a-272e5b9c1207',
         max_length: 309.0,
         min_length: 1.0,
         options: [
@@ -2097,7 +2097,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
       ),
       Models::Shared::AtsJobQuestion.new(
         description: 'Confero trepide.',
-        id: 'bbacc120-98f4-4ce7-bd43-c1cf79e1e98c',
+        id: '82cfac83-6687-4fc3-8ee4-661a74c045d5',
         max_length: 428.0,
         min_length: 1.0,
         options: [
@@ -2115,7 +2115,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
     ],
     status: Models::Shared::AtsJobStatus::ARCHIVED,
     summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-    updated_at: DateTime.iso8601('2026-04-01T11:38:45.923Z')
+    updated_at: DateTime.iso8601('2026-04-02T07:47:18.670Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2165,7 +2165,7 @@ req = Models::Operations::PatchAtsScorecardRequest.new(
   ats_scorecard: Models::Shared::AtsScorecard.new(
     comment: 'Aliquam.',
     created_at: DateTime.iso8601('2022-02-20T17:09:45.498Z'),
-    id: '1b3d3397-6a31-4d2b-ab40-f58a1694912a',
+    id: '5d78bd65-b94a-4640-8d2a-943129eeb2a7',
     metadata: [],
     questions: [
       Models::Shared::AtsScorecardQuestion.new(
@@ -2179,7 +2179,7 @@ req = Models::Operations::PatchAtsScorecardRequest.new(
       ),
     ],
     recommendation: Models::Shared::Recommendation::STRONG_YES,
-    updated_at: DateTime.iso8601('2023-06-16T20:55:55.745Z')
+    updated_at: DateTime.iso8601('2023-06-17T03:48:53.627Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2234,10 +2234,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Activity   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Activity                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2275,10 +2276,11 @@ end
 
 ### Parameters
 
-| Parameter             | Type                  | Required              | Description           |
-| --------------------- | --------------------- | --------------------- | --------------------- |
-| `connection_id`       | *::String*            | :heavy_check_mark:    | ID of the connection  |
-| `id`                  | *::String*            | :heavy_check_mark:    | ID of the Application |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Application                                                                                                                                                                                                                         |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2316,10 +2318,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Candidate  |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Candidate                                                                                                                                                                                                                           |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2357,10 +2360,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Company    |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Company                                                                                                                                                                                                                             |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2398,10 +2402,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Document   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Document                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2439,10 +2444,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Interview  |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Interview                                                                                                                                                                                                                           |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2480,10 +2486,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Job        |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Job                                                                                                                                                                                                                                 |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2521,10 +2528,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Scorecard  |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Scorecard                                                                                                                                                                                                                           |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2557,7 +2565,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
   ats_activity: Models::Shared::AtsActivity.new(
     created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
     description: 'Reprehenderit.',
-    id: 'b1e4d741-4f91-4553-882a-31e0883fc1b8',
+    id: 'e981caca-f708-45a7-82e8-434a6eff4e3d',
     is_private: false,
     metadata: [
       Models::Shared::AtsMetadata.new(
@@ -2565,7 +2573,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '39b61a92-4869-445a-865c-a2913675f6ee',
+        id: 'f1159ce9-a5a3-4d31-9474-960e9c7027ab',
         namespace: 'activity',
         slug: 'verto',
         value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -2574,7 +2582,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
     sub_type: 'TASK',
     title: 'Amplus sapiente cimentarius.',
     type: Models::Shared::AtsActivityType::TASK,
-    updated_at: DateTime.iso8601('2026-05-09T22:07:49.328Z')
+    updated_at: DateTime.iso8601('2026-05-10T19:50:11.959Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2623,17 +2631,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAtsApplicationRequest.new(
   ats_application: Models::Shared::AtsApplication.new(
     answers: [],
-    applied_at: DateTime.iso8601('2025-10-26T08:42:04.066Z'),
+    applied_at: DateTime.iso8601('2025-10-27T00:53:20.892Z'),
     created_at: DateTime.iso8601('2023-10-17T07:19:48.787Z'),
-    hired_at: DateTime.iso8601('2026-06-16T17:42:31.480Z'),
-    id: '62d7e3eb-863e-41af-ac80-5c016d048cd7',
+    hired_at: DateTime.iso8601('2026-06-17T15:00:05.770Z'),
+    id: 'e18260fc-c67c-4bd1-899a-9287e32e4dca',
     metadata: [
       Models::Shared::AtsMetadata.new(
         extra_data: {
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '880ae84c-161d-44e1-9e99-a4becf812f35',
+        id: '6167311c-02e4-4f73-a7e0-81b6eda76fae',
         namespace: 'application',
         slug: 'arguo',
         value: 'Defessus occaecati adflicto caecus claustrum annus addo.'
@@ -2642,12 +2650,12 @@ req = Models::Operations::UpdateAtsApplicationRequest.new(
     offers: [],
     original_status: 'caput',
     original_substatus: 'admiratio',
-    rejected_at: DateTime.iso8601('2026-11-21T04:02:18.075Z'),
+    rejected_at: DateTime.iso8601('2026-11-22T04:46:29.440Z'),
     rejected_reason: 'Talio credo vomica allatus stella.',
     source: 'alii',
     status: Models::Shared::AtsApplicationStatus::REVIEWING,
     summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-    updated_at: DateTime.iso8601('2026-11-28T06:23:44.222Z')
+    updated_at: DateTime.iso8601('2026-11-29T07:17:14.546Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2747,7 +2755,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
     ],
     first_name: 'Alyce',
     has_do_not_contact: false,
-    id: 'c31c8c1f-3a20-4264-862b-f14d0ef487ca',
+    id: 'fc63c9cc-97a3-4b4a-a45a-f141d1704b03',
     image_url: 'https://avatars.githubusercontent.com/u/99913246',
     is_private: true,
     job_ids: [],
@@ -2761,7 +2769,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: 'e77da3ec-f363-47ac-b102-b88bfb352f52',
+        id: 'b8687c88-3263-4904-a7ff-8b26649b10e6',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'chirographum'
@@ -2788,7 +2796,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
       ),
     ],
     title: 'Internal Paradigm Consultant',
-    updated_at: DateTime.iso8601('2024-05-06T00:26:47.559Z'),
+    updated_at: DateTime.iso8601('2024-05-06T04:52:40.863Z'),
     web_url: 'https://light-meander.com/'
   ),
   connection_id: '<id>',
@@ -2844,10 +2852,10 @@ req = Models::Operations::UpdateAtsCompanyRequest.new(
         type: Models::Shared::AtsFeeType::CONTINGENCY
       ),
     ],
-    id: 'a3c5fee5-a4f6-4bc4-892e-adceda208a58',
+    id: 'a906675b-7aa1-4c63-bb03-0a359b4d3232',
     name: 'Streich, Mohr and Barton',
     phone: '245-586-5728 x0090',
-    updated_at: DateTime.iso8601('2020-10-09T01:47:15.990Z'),
+    updated_at: DateTime.iso8601('2020-10-09T06:35:52.754Z'),
     website_url: 'https://www.streichmohr.com'
   ),
   connection_id: '<id>',
@@ -2899,10 +2907,10 @@ req = Models::Operations::UpdateAtsDocumentRequest.new(
     created_at: DateTime.iso8601('2021-08-20T08:00:27.437Z'),
     document_url: 'https://thin-video.org/',
     filename: 'reggie_langosh_resume.pdf',
-    id: '0bab3250-a79e-4022-8353-ad0f7ed379bf',
+    id: 'da8f0bfc-a70a-498a-b26f-e2f0f503c533',
     metadata: [],
     type: Models::Shared::AtsDocumentType::COVER_LETTER,
-    updated_at: DateTime.iso8601('2022-12-17T11:51:38.795Z')
+    updated_at: DateTime.iso8601('2022-12-17T18:07:27.734Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2952,13 +2960,13 @@ req = Models::Operations::UpdateAtsInterviewRequest.new(
   ats_interview: Models::Shared::AtsInterview.new(
     created_at: DateTime.iso8601('2021-11-28T03:14:47.774Z'),
     end_at: DateTime.iso8601('2021-12-08T06:33:19.583Z'),
-    id: '079d5f7f-c020-411a-83a3-1f419fead7d9',
+    id: '73c1abb3-3836-4efe-bb0a-d44c821b319c',
     location: '9604 S Pine Street',
     meeting_url: 'https://gummy-battle.name/',
     metadata: [],
     start_at: DateTime.iso8601('2021-12-08T06:03:19.583Z'),
     status: Models::Shared::AtsInterviewStatus::SCHEDULED,
-    updated_at: DateTime.iso8601('2023-10-08T22:10:35.570Z')
+    updated_at: DateTime.iso8601('2023-10-09T07:27:03.287Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3043,7 +3051,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
       ),
     ],
     hiring_managers: [],
-    id: '731330d6-ec9f-45dc-b8d2-0113e7c64b7c',
+    id: '55d7bc41-6b68-436d-a2d2-1e8a3f3f64d1',
     industry: 'Refined Ceramic Keyboard',
     language_locale: 'en',
     metadata: [
@@ -3052,7 +3060,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: 'b9fb76c2-1133-4445-b16a-e6910aa41d86',
+        id: '38a2f628-f62e-4978-894b-106ac6248aed',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'cursus'
@@ -3065,7 +3073,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
     openings: [
       Models::Shared::AtsJobOpening.new(
         close_reason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-        opened_at: DateTime.iso8601('2026-07-14T08:09:35.636Z'),
+        opened_at: DateTime.iso8601('2026-07-15T06:21:11.881Z'),
         status: Models::Shared::AtsJobOpeningStatus::OPEN
       ),
     ],
@@ -3079,14 +3087,14 @@ req = Models::Operations::UpdateAtsJobRequest.new(
           region: 'Utah',
           region_code: 'NE'
         ),
-        created_at: DateTime.iso8601('2026-09-09T07:31:33.370Z'),
+        created_at: DateTime.iso8601('2026-09-10T06:50:40.121Z'),
         description: 'Sublime.',
-        id: 'a6613911-ea19-41aa-804a-5713819c41ba',
+        id: 'bdcf04e8-d087-41d4-b503-aa44f09ebaa4',
         is_active: false,
         location: '5699 Purdy Motorway',
         name: 'Legacy Implementation Orchestrator',
         posting_url: 'https://elementary-privilege.com/',
-        updated_at: DateTime.iso8601('2026-10-06T12:04:17.308Z')
+        updated_at: DateTime.iso8601('2026-10-07T11:55:37.075Z')
       ),
     ],
     public_job_urls: [
@@ -3096,7 +3104,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
     questions: [
       Models::Shared::AtsJobQuestion.new(
         description: 'Capitulus.',
-        id: 'e42cfeb9-2f39-42ac-a228-96ca894277ae',
+        id: '8ff4af15-782c-4f26-bfd5-89a0bfa86a64',
         max_length: 214.0,
         min_length: 1.0,
         options: [
@@ -3109,7 +3117,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
         type: Models::Shared::AtsJobQuestionType::TEXT
       ),
       Models::Shared::AtsJobQuestion.new(
-        id: '89f22863-ec04-4b0b-b9f2-a6f0f22ae587',
+        id: '2c94b039-5335-48fb-867a-272e5b9c1207',
         max_length: 309.0,
         min_length: 1.0,
         options: [
@@ -3122,7 +3130,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
       ),
       Models::Shared::AtsJobQuestion.new(
         description: 'Confero trepide.',
-        id: 'bbacc120-98f4-4ce7-bd43-c1cf79e1e98c',
+        id: '82cfac83-6687-4fc3-8ee4-661a74c045d5',
         max_length: 428.0,
         min_length: 1.0,
         options: [
@@ -3140,7 +3148,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
     ],
     status: Models::Shared::AtsJobStatus::ARCHIVED,
     summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-    updated_at: DateTime.iso8601('2026-04-01T11:38:45.923Z')
+    updated_at: DateTime.iso8601('2026-04-02T07:47:18.670Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3190,7 +3198,7 @@ req = Models::Operations::UpdateAtsScorecardRequest.new(
   ats_scorecard: Models::Shared::AtsScorecard.new(
     comment: 'Aliquam.',
     created_at: DateTime.iso8601('2022-02-20T17:09:45.498Z'),
-    id: '1b3d3397-6a31-4d2b-ab40-f58a1694912a',
+    id: '5d78bd65-b94a-4640-8d2a-943129eeb2a7',
     metadata: [],
     questions: [
       Models::Shared::AtsScorecardQuestion.new(
@@ -3204,7 +3212,7 @@ req = Models::Operations::UpdateAtsScorecardRequest.new(
       ),
     ],
     recommendation: Models::Shared::Recommendation::STRONG_YES,
-    updated_at: DateTime.iso8601('2023-06-16T20:55:55.745Z')
+    updated_at: DateTime.iso8601('2023-06-17T03:48:53.627Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -51,10 +51,10 @@ res = s.document.create_ats_document(ats_document: Models::Shared::AtsDocument.n
   created_at: DateTime.iso8601('2021-08-20T08:00:27.437Z'),
   document_url: 'https://thin-video.org/',
   filename: 'reggie_langosh_resume.pdf',
-  id: '47362193-364c-435f-8baf-dfde1e54a05a',
+  id: '505d143b-1b24-4075-8b12-4772f3e7dc27',
   metadata: [],
   type: Models::Shared::AtsDocumentType::COVER_LETTER,
-  updated_at: DateTime.iso8601('2022-12-17T11:51:38.792Z')
+  updated_at: DateTime.iso8601('2022-12-17T18:07:27.731Z')
 ), connection_id: '<id>')
 
 unless res.ats_document.nil?
@@ -110,13 +110,13 @@ res = s.document.create_healthcare_document(healthcare_document: Models::Shared:
   created_at: DateTime.iso8601('2023-07-16T04:00:25.853Z'),
   document_url: 'https://noxious-abacus.biz/',
   filename: 'quip.eot',
-  id: '0bc23147-822c-418e-b1dc-89205dfef613',
+  id: '330bb151-5c0a-49eb-b0a8-e83839878fad',
   metadata: [],
   mime_type: 'application/pdf',
   name: 'History and physical',
   status: Models::Shared::HealthcareDocumentStatus::SUPERSEDED,
   type: Models::Shared::HealthcareDocumentType::CONSULTATION_NOTE,
-  updated_at: DateTime.iso8601('2025-01-13T23:07:19.053Z')
+  updated_at: DateTime.iso8601('2025-01-14T10:11:58.722Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_document.nil?
@@ -164,10 +164,10 @@ res = s.document.create_hris_document(hris_document: Models::Shared::HrisDocumen
   created_at: DateTime.iso8601('2022-10-27T11:47:26.086Z'),
   document_url: 'https://important-puppet.biz/',
   filename: 'soupy_traditionalism.map',
-  id: 'd8630555-e4ac-4c62-9d1c-3a6ed7e12eb8',
+  id: '1056783b-ee14-4fc5-8253-e32dd0a6bdb5',
   metadata: [],
   type: Models::Shared::HrisDocumentType::POLICY,
-  updated_at: DateTime.iso8601('2025-11-11T00:20:15.634Z')
+  updated_at: DateTime.iso8601('2025-11-11T18:51:56.798Z')
 ), connection_id: '<id>')
 
 unless res.hris_document.nil?
@@ -214,9 +214,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.document.create_plm_document(plm_document: Models::Shared::PlmDocument.new(
   created_at: DateTime.iso8601('2020-10-16T01:44:30.293Z'),
   file_ids: [],
-  id: '0605d6a5-def5-4a35-bd7b-a8a5b9f474e2',
+  id: '7876b9bf-443b-4432-8e31-de181e3a41ba',
   lifecycle_state: 'Under Review',
-  master_identifier: '7e860d14-948b-42a8-a16d-5af00784d350',
+  master_identifier: 'c8f5ea79-03ad-4732-8a77-ebede8e4b71f',
   metadata: [],
   name: 'Procedure going',
   number: 'DOC-086886',
@@ -224,7 +224,7 @@ res = s.document.create_plm_document(plm_document: Models::Shared::PlmDocument.n
   revision: 'C',
   status: Models::Shared::PlmDocumentStatus::IN_REVIEW,
   type: Models::Shared::PlmDocumentType::PROCEDURE,
-  updated_at: DateTime.iso8601('2026-09-24T14:31:33.876Z'),
+  updated_at: DateTime.iso8601('2026-09-25T14:43:29.487Z'),
   url: 'https://young-corporation.name'
 ), connection_id: '<id>')
 
@@ -273,12 +273,12 @@ res = s.document.create_signing_document(signing_document: Models::Shared::Signi
   created_at: DateTime.iso8601('2021-05-02T09:35:23.679Z'),
   description: 'Unus ventosus caries vito spiritus patria ver.',
   expires_at: DateTime.iso8601('2021-06-04T01:21:34.949Z'),
-  id: 'e17a0dd7-e214-4481-872c-e3bdf8fee37c',
+  id: 'f6aade75-03fe-4f3e-9182-7c7485032328',
   metadata: [],
   name: 'Friesen, Casper and Blanda NDA',
-  sent_at: DateTime.iso8601('2022-07-08T04:22:59.575Z'),
+  sent_at: DateTime.iso8601('2022-07-08T09:40:04.259Z'),
   status: Models::Shared::SigningDocumentStatus::DRAFT,
-  updated_at: DateTime.iso8601('2025-10-05T10:30:26.778Z')
+  updated_at: DateTime.iso8601('2025-10-06T06:17:54.695Z')
 ), connection_id: '<id>')
 
 unless res.signing_document.nil?
@@ -763,10 +763,10 @@ req = Models::Operations::PatchAtsDocumentRequest.new(
     created_at: DateTime.iso8601('2021-08-20T08:00:27.437Z'),
     document_url: 'https://thin-video.org/',
     filename: 'reggie_langosh_resume.pdf',
-    id: '0bab3250-a79e-4022-8353-ad0f7ed379bf',
+    id: 'da8f0bfc-a70a-498a-b26f-e2f0f503c533',
     metadata: [],
     type: Models::Shared::AtsDocumentType::COVER_LETTER,
-    updated_at: DateTime.iso8601('2022-12-17T11:51:38.795Z')
+    updated_at: DateTime.iso8601('2022-12-17T18:07:27.734Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -817,10 +817,10 @@ req = Models::Operations::PatchHrisDocumentRequest.new(
     created_at: DateTime.iso8601('2022-10-27T11:47:26.086Z'),
     document_url: 'https://important-puppet.biz/',
     filename: 'soupy_traditionalism.map',
-    id: '08c6b1ad-cd1a-4e08-a727-99fe2fa86e56',
+    id: '848a7d70-0f3e-48be-8390-c74b3f6b5a80',
     metadata: [],
     type: Models::Shared::HrisDocumentType::POLICY,
-    updated_at: DateTime.iso8601('2025-11-11T00:20:15.642Z')
+    updated_at: DateTime.iso8601('2025-11-11T18:51:56.806Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -870,9 +870,9 @@ req = Models::Operations::PatchPlmDocumentRequest.new(
   plm_document: Models::Shared::PlmDocument.new(
     created_at: DateTime.iso8601('2020-10-16T01:44:30.293Z'),
     file_ids: [],
-    id: '2a2c66a9-0743-459a-aa7e-d1900eb4687b',
+    id: '9b04773c-ba7c-4c74-ae20-3fba67648191',
     lifecycle_state: 'Under Review',
-    master_identifier: 'afce0b75-0359-4ec4-91b2-1a46179390b0',
+    master_identifier: '99e0ff7e-e682-49fb-9619-c0d3663e7686',
     metadata: [],
     name: 'Procedure going',
     number: 'DOC-086886',
@@ -880,7 +880,7 @@ req = Models::Operations::PatchPlmDocumentRequest.new(
     revision: 'C',
     status: Models::Shared::PlmDocumentStatus::IN_REVIEW,
     type: Models::Shared::PlmDocumentType::PROCEDURE,
-    updated_at: DateTime.iso8601('2026-09-24T14:31:33.889Z'),
+    updated_at: DateTime.iso8601('2026-09-25T14:43:29.497Z'),
     url: 'https://young-corporation.name'
   ),
   connection_id: '<id>',
@@ -932,12 +932,12 @@ req = Models::Operations::PatchSigningDocumentRequest.new(
     created_at: DateTime.iso8601('2021-05-02T09:35:23.679Z'),
     description: 'Unus ventosus caries vito spiritus patria ver.',
     expires_at: DateTime.iso8601('2021-06-04T01:21:34.949Z'),
-    id: '4225a62c-d130-403e-a0ab-c468167308f5',
+    id: '05c4fe59-fa09-4824-ac52-e45fb9318cbb',
     metadata: [],
     name: 'Friesen, Casper and Blanda NDA',
-    sent_at: DateTime.iso8601('2022-07-08T04:22:59.578Z'),
+    sent_at: DateTime.iso8601('2022-07-08T09:40:04.261Z'),
     status: Models::Shared::SigningDocumentStatus::DRAFT,
-    updated_at: DateTime.iso8601('2025-10-05T10:30:26.790Z')
+    updated_at: DateTime.iso8601('2025-10-06T06:17:54.701Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -992,10 +992,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Document   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Document                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1033,10 +1034,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Document   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Document                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1074,10 +1076,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Document   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Document                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1111,10 +1114,10 @@ req = Models::Operations::UpdateAtsDocumentRequest.new(
     created_at: DateTime.iso8601('2021-08-20T08:00:27.437Z'),
     document_url: 'https://thin-video.org/',
     filename: 'reggie_langosh_resume.pdf',
-    id: '0bab3250-a79e-4022-8353-ad0f7ed379bf',
+    id: 'da8f0bfc-a70a-498a-b26f-e2f0f503c533',
     metadata: [],
     type: Models::Shared::AtsDocumentType::COVER_LETTER,
-    updated_at: DateTime.iso8601('2022-12-17T11:51:38.795Z')
+    updated_at: DateTime.iso8601('2022-12-17T18:07:27.734Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1165,10 +1168,10 @@ req = Models::Operations::UpdateHrisDocumentRequest.new(
     created_at: DateTime.iso8601('2022-10-27T11:47:26.086Z'),
     document_url: 'https://important-puppet.biz/',
     filename: 'soupy_traditionalism.map',
-    id: '08c6b1ad-cd1a-4e08-a727-99fe2fa86e56',
+    id: '848a7d70-0f3e-48be-8390-c74b3f6b5a80',
     metadata: [],
     type: Models::Shared::HrisDocumentType::POLICY,
-    updated_at: DateTime.iso8601('2025-11-11T00:20:15.642Z')
+    updated_at: DateTime.iso8601('2025-11-11T18:51:56.806Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1218,9 +1221,9 @@ req = Models::Operations::UpdatePlmDocumentRequest.new(
   plm_document: Models::Shared::PlmDocument.new(
     created_at: DateTime.iso8601('2020-10-16T01:44:30.293Z'),
     file_ids: [],
-    id: '2a2c66a9-0743-459a-aa7e-d1900eb4687b',
+    id: '9b04773c-ba7c-4c74-ae20-3fba67648191',
     lifecycle_state: 'Under Review',
-    master_identifier: 'afce0b75-0359-4ec4-91b2-1a46179390b0',
+    master_identifier: '99e0ff7e-e682-49fb-9619-c0d3663e7686',
     metadata: [],
     name: 'Procedure going',
     number: 'DOC-086886',
@@ -1228,7 +1231,7 @@ req = Models::Operations::UpdatePlmDocumentRequest.new(
     revision: 'C',
     status: Models::Shared::PlmDocumentStatus::IN_REVIEW,
     type: Models::Shared::PlmDocumentType::PROCEDURE,
-    updated_at: DateTime.iso8601('2026-09-24T14:31:33.889Z'),
+    updated_at: DateTime.iso8601('2026-09-25T14:43:29.497Z'),
     url: 'https://young-corporation.name'
   ),
   connection_id: '<id>',
@@ -1280,12 +1283,12 @@ req = Models::Operations::UpdateSigningDocumentRequest.new(
     created_at: DateTime.iso8601('2021-05-02T09:35:23.679Z'),
     description: 'Unus ventosus caries vito spiritus patria ver.',
     expires_at: DateTime.iso8601('2021-06-04T01:21:34.949Z'),
-    id: '4225a62c-d130-403e-a0ab-c468167308f5',
+    id: '05c4fe59-fa09-4824-ac52-e45fb9318cbb',
     metadata: [],
     name: 'Friesen, Casper and Blanda NDA',
-    sent_at: DateTime.iso8601('2022-07-08T04:22:59.578Z'),
+    sent_at: DateTime.iso8601('2022-07-08T09:40:04.261Z'),
     status: Models::Shared::SigningDocumentStatus::DRAFT,
-    updated_at: DateTime.iso8601('2025-10-05T10:30:26.790Z')
+    updated_at: DateTime.iso8601('2025-10-06T06:17:54.701Z')
   ),
   connection_id: '<id>',
   id: '<id>'

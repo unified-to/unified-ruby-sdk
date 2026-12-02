@@ -35,11 +35,11 @@ res = s.ad.create_ads_ad(ads_ad: Models::Shared::AdsAd.new(
   creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
   description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
   final_url: 'https://tight-horde.biz',
-  id: '24b47eb2-f546-4ca0-816a-78cbfa061b0a',
+  id: '7cac4789-85e5-4293-b289-0c5ed195f19d',
   metadata: [],
   name: 'Rau, Runolfsson and Leannon',
   status: Models::Shared::AdsAdStatus::ARCHIVED,
-  updated_at: DateTime.iso8601('2024-07-05T06:41:43.030Z')
+  updated_at: DateTime.iso8601('2024-07-05T16:52:13.781Z')
 ), connection_id: '<id>')
 
 unless res.ads_ad.nil?
@@ -180,11 +180,11 @@ req = Models::Operations::PatchAdsAdRequest.new(
     creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
     final_url: 'https://tight-horde.biz',
-    id: '058455c8-4e35-418f-8ed0-d6d56b028fb9',
+    id: '1eac5c29-eb02-41a1-96ea-11cde41f00a4',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-05T06:41:43.041Z')
+    updated_at: DateTime.iso8601('2024-07-05T16:52:13.788Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -239,10 +239,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Ad         |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Ad                                                                                                                                                                                                                                  |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -280,11 +281,11 @@ req = Models::Operations::UpdateAdsAdRequest.new(
     creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
     final_url: 'https://tight-horde.biz',
-    id: '058455c8-4e35-418f-8ed0-d6d56b028fb9',
+    id: '1eac5c29-eb02-41a1-96ea-11cde41f00a4',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-05T06:41:43.041Z')
+    updated_at: DateTime.iso8601('2024-07-05T16:52:13.788Z')
   ),
   connection_id: '<id>',
   id: '<id>'

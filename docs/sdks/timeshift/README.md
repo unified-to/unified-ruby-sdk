@@ -28,7 +28,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.timeshift.create_hris_timeshift(hris_timeshift: Models::Shared::HrisTimeshift.new(
-  approved_at: DateTime.iso8601('2022-08-04T03:44:24.120Z'),
+  approved_at: DateTime.iso8601('2022-08-04T14:08:24.116Z'),
   compensation: [
     Models::Shared::HrisCompensation.new(
       amount: 76_761.0,
@@ -40,13 +40,13 @@ res = s.timeshift.create_hris_timeshift(hris_timeshift: Models::Shared::HrisTime
   ],
   created_at: DateTime.iso8601('2019-07-01T23:53:15.738Z'),
   employee_user_id: '<id>',
-  end_at: DateTime.iso8601('2026-11-06T15:59:21.306Z'),
+  end_at: DateTime.iso8601('2026-11-07T16:42:57.937Z'),
   hours: 6.0,
-  id: '2185faf1-e088-4325-9994-7f90790b39fa',
+  id: 'e08cfc27-4a04-4f63-9b57-377d24ecbbb3',
   is_approved: false,
   metadata: [],
-  start_at: DateTime.iso8601('2023-08-04T15:03:56.086Z'),
-  updated_at: DateTime.iso8601('2021-07-13T03:16:58.617Z')
+  start_at: DateTime.iso8601('2023-08-05T04:49:54.169Z'),
+  updated_at: DateTime.iso8601('2021-07-13T10:07:06.077Z')
 ), connection_id: '<id>')
 
 unless res.hris_timeshift.nil?
@@ -180,7 +180,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchHrisTimeshiftRequest.new(
   hris_timeshift: Models::Shared::HrisTimeshift.new(
-    approved_at: DateTime.iso8601('2022-08-04T03:44:24.125Z'),
+    approved_at: DateTime.iso8601('2022-08-04T14:08:24.121Z'),
     compensation: [
       Models::Shared::HrisCompensation.new(
         amount: 76_761.0,
@@ -192,13 +192,13 @@ req = Models::Operations::PatchHrisTimeshiftRequest.new(
     ],
     created_at: DateTime.iso8601('2019-07-01T23:53:15.738Z'),
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2026-11-06T15:59:21.316Z'),
+    end_at: DateTime.iso8601('2026-11-07T16:42:57.949Z'),
     hours: 6.0,
-    id: '9e604ec9-64d6-45bc-8f9d-d8c11301ce2b',
+    id: '9624db62-58d9-4062-beaa-709f4b97d30d',
     is_approved: false,
     metadata: [],
-    start_at: DateTime.iso8601('2023-08-04T15:03:56.092Z'),
-    updated_at: DateTime.iso8601('2021-07-13T03:16:58.620Z')
+    start_at: DateTime.iso8601('2023-08-05T04:49:54.176Z'),
+    updated_at: DateTime.iso8601('2021-07-13T10:07:06.081Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -253,10 +253,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Timeshift  |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Timeshift                                                                                                                                                                                                                           |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -287,7 +288,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateHrisTimeshiftRequest.new(
   hris_timeshift: Models::Shared::HrisTimeshift.new(
-    approved_at: DateTime.iso8601('2022-08-04T03:44:24.125Z'),
+    approved_at: DateTime.iso8601('2022-08-04T14:08:24.121Z'),
     compensation: [
       Models::Shared::HrisCompensation.new(
         amount: 76_761.0,
@@ -299,13 +300,13 @@ req = Models::Operations::UpdateHrisTimeshiftRequest.new(
     ],
     created_at: DateTime.iso8601('2019-07-01T23:53:15.738Z'),
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2026-11-06T15:59:21.316Z'),
+    end_at: DateTime.iso8601('2026-11-07T16:42:57.949Z'),
     hours: 6.0,
-    id: '9e604ec9-64d6-45bc-8f9d-d8c11301ce2b',
+    id: '9624db62-58d9-4062-beaa-709f4b97d30d',
     is_approved: false,
     metadata: [],
-    start_at: DateTime.iso8601('2023-08-04T15:03:56.092Z'),
-    updated_at: DateTime.iso8601('2021-07-13T03:16:58.620Z')
+    start_at: DateTime.iso8601('2023-08-05T04:49:54.176Z'),
+    updated_at: DateTime.iso8601('2021-07-13T10:07:06.081Z')
   ),
   connection_id: '<id>',
   id: '<id>'

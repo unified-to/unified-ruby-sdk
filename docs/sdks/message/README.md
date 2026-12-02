@@ -30,17 +30,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.message.create_messaging_message(messaging_message: Models::Shared::MessagingMessage.new(
   attachments: [
     Models::Shared::MessagingAttachment.new(
-      content_identifier: '63b6cea5-b878-4b83-bc1f-b141b78f7576',
+      content_identifier: 'fb5d08a3-146f-45c2-b9eb-afcf17e64935',
       content_type: 'coaegresco',
       download_url: 'https://rotating-advertisement.org',
       filename: 'super',
-      message_id: 'e7056c2c-3cb1-4c4b-925a-2d3367eaae31',
+      message_id: 'fb4b0032-ccee-456d-ae30-efc608adf180',
       size: 327.0
     ),
   ],
   buttons: [
     Models::Shared::MessagingButton.new(
-      id: '74e9ec61-4848-4e70-9de2-8a5927fff55e',
+      id: 'a8d73e6e-6766-4417-90a3-e4aef32d86f9',
       text: 'comparo'
     ),
   ],
@@ -48,7 +48,7 @@ res = s.message.create_messaging_message(messaging_message: Models::Shared::Mess
   destination_members: [],
   has_children: true,
   hidden_members: [],
-  id: 'e7056c2c-3cb1-4c4b-925a-2d3367eaae31',
+  id: 'fb4b0032-ccee-456d-ae30-efc608adf180',
   is_unread: false,
   mentioned_members: [],
   message: 'Sum utique aliquid.',
@@ -57,7 +57,7 @@ res = s.message.create_messaging_message(messaging_message: Models::Shared::Mess
   metadata: [],
   reactions: [],
   subject: 'Summisse in.',
-  updated_at: DateTime.iso8601('2023-07-31T04:35:40.904Z'),
+  updated_at: DateTime.iso8601('2023-07-31T12:56:00.737Z'),
   web_url: 'https://grumpy-kit.net'
 ), connection_id: '<id>')
 
@@ -194,17 +194,17 @@ req = Models::Operations::PatchMessagingMessageRequest.new(
   messaging_message: Models::Shared::MessagingMessage.new(
     attachments: [
       Models::Shared::MessagingAttachment.new(
-        content_identifier: 'f6700d30-ae61-465b-a80f-ea3ab2266957',
+        content_identifier: '636b9f99-d374-4241-8266-594c37696271',
         content_type: 'coaegresco',
         download_url: 'https://rotating-advertisement.org',
         filename: 'super',
-        message_id: '8f5bfce3-451f-4649-b289-33615c48befc',
+        message_id: '1161470f-833c-4232-9627-318e2a2a0bae',
         size: 327.0
       ),
     ],
     buttons: [
       Models::Shared::MessagingButton.new(
-        id: 'c0c54759-6771-41be-89e1-ef99bb917016',
+        id: '2c9a123e-aed1-4449-b8fb-ba937b77f11f',
         text: 'comparo'
       ),
     ],
@@ -212,7 +212,7 @@ req = Models::Operations::PatchMessagingMessageRequest.new(
     destination_members: [],
     has_children: true,
     hidden_members: [],
-    id: '8f5bfce3-451f-4649-b289-33615c48befc',
+    id: '1161470f-833c-4232-9627-318e2a2a0bae',
     is_unread: false,
     mentioned_members: [],
     message: 'Sum utique aliquid.',
@@ -221,7 +221,7 @@ req = Models::Operations::PatchMessagingMessageRequest.new(
     metadata: [],
     reactions: [],
     subject: 'Summisse in.',
-    updated_at: DateTime.iso8601('2023-07-31T04:35:40.914Z'),
+    updated_at: DateTime.iso8601('2023-07-31T12:56:00.744Z'),
     web_url: 'https://grumpy-kit.net'
   ),
   connection_id: '<id>',
@@ -277,10 +277,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Message    |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Message                                                                                                                                                                                                                             |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -313,17 +314,17 @@ req = Models::Operations::UpdateMessagingMessageRequest.new(
   messaging_message: Models::Shared::MessagingMessage.new(
     attachments: [
       Models::Shared::MessagingAttachment.new(
-        content_identifier: 'f6700d30-ae61-465b-a80f-ea3ab2266957',
+        content_identifier: '636b9f99-d374-4241-8266-594c37696271',
         content_type: 'coaegresco',
         download_url: 'https://rotating-advertisement.org',
         filename: 'super',
-        message_id: '8f5bfce3-451f-4649-b289-33615c48befc',
+        message_id: '1161470f-833c-4232-9627-318e2a2a0bae',
         size: 327.0
       ),
     ],
     buttons: [
       Models::Shared::MessagingButton.new(
-        id: 'c0c54759-6771-41be-89e1-ef99bb917016',
+        id: '2c9a123e-aed1-4449-b8fb-ba937b77f11f',
         text: 'comparo'
       ),
     ],
@@ -331,7 +332,7 @@ req = Models::Operations::UpdateMessagingMessageRequest.new(
     destination_members: [],
     has_children: true,
     hidden_members: [],
-    id: '8f5bfce3-451f-4649-b289-33615c48befc',
+    id: '1161470f-833c-4232-9627-318e2a2a0bae',
     is_unread: false,
     mentioned_members: [],
     message: 'Sum utique aliquid.',
@@ -340,7 +341,7 @@ req = Models::Operations::UpdateMessagingMessageRequest.new(
     metadata: [],
     reactions: [],
     subject: 'Summisse in.',
-    updated_at: DateTime.iso8601('2023-07-31T04:35:40.914Z'),
+    updated_at: DateTime.iso8601('2023-07-31T12:56:00.744Z'),
     web_url: 'https://grumpy-kit.net'
   ),
   connection_id: '<id>',

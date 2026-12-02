@@ -35,7 +35,7 @@ res = s.bankaccount.create_hris_bankaccount(hris_bankaccount: Models::Shared::Hr
   country_code: 'US',
   created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
   currency: 'USD',
-  id: '34263782-c7e1-4113-a5a9-37cd991c4064',
+  id: '605e4da7-6d84-404a-866d-15406e5c9ec9',
   is_primary: true,
   metadata: [],
   name: 'Rafaela Romaguera - Checking',
@@ -43,7 +43,7 @@ res = s.bankaccount.create_hris_bankaccount(hris_bankaccount: Models::Shared::Hr
   routing_number: '021172195',
   split_amount: 98.0,
   split_type: Models::Shared::SplitType::PERCENTAGE,
-  updated_at: DateTime.iso8601('2025-08-03T12:26:44.790Z')
+  updated_at: DateTime.iso8601('2025-08-04T08:41:43.882Z')
 ), connection_id: '<id>')
 
 unless res.hris_bankaccount.nil?
@@ -184,7 +184,7 @@ req = Models::Operations::PatchHrisBankaccountRequest.new(
     country_code: 'US',
     created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
     currency: 'USD',
-    id: '3c703d65-8250-4f3e-8f72-08cde4b63958',
+    id: '9a53d151-4076-4fd9-b89d-5ebc7f241bdf',
     is_primary: true,
     metadata: [],
     name: 'Rafaela Romaguera - Checking',
@@ -192,7 +192,7 @@ req = Models::Operations::PatchHrisBankaccountRequest.new(
     routing_number: '021172195',
     split_amount: 98.0,
     split_type: Models::Shared::SplitType::PERCENTAGE,
-    updated_at: DateTime.iso8601('2025-08-03T12:26:44.802Z')
+    updated_at: DateTime.iso8601('2025-08-04T08:41:43.889Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -247,10 +247,11 @@ end
 
 ### Parameters
 
-| Parameter             | Type                  | Required              | Description           |
-| --------------------- | --------------------- | --------------------- | --------------------- |
-| `connection_id`       | *::String*            | :heavy_check_mark:    | ID of the connection  |
-| `id`                  | *::String*            | :heavy_check_mark:    | ID of the Bankaccount |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Bankaccount                                                                                                                                                                                                                         |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -288,7 +289,7 @@ req = Models::Operations::UpdateHrisBankaccountRequest.new(
     country_code: 'US',
     created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
     currency: 'USD',
-    id: '3c703d65-8250-4f3e-8f72-08cde4b63958',
+    id: '9a53d151-4076-4fd9-b89d-5ebc7f241bdf',
     is_primary: true,
     metadata: [],
     name: 'Rafaela Romaguera - Checking',
@@ -296,7 +297,7 @@ req = Models::Operations::UpdateHrisBankaccountRequest.new(
     routing_number: '021172195',
     split_amount: 98.0,
     split_type: Models::Shared::SplitType::PERCENTAGE,
-    updated_at: DateTime.iso8601('2025-08-03T12:26:44.802Z')
+    updated_at: DateTime.iso8601('2025-08-04T08:41:43.889Z')
   ),
   connection_id: '<id>',
   id: '<id>'

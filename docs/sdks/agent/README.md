@@ -30,11 +30,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.agent.create_genai_agent(genai_agent: Models::Shared::GenaiAgent.new(
   created_at: DateTime.iso8601('2020-12-18T02:23:33.723Z'),
   description: 'Sperno despecto.',
-  id: '2e5ecb71-9f66-47fe-9b88-b529c3b87cd8',
+  id: 'e48b840c-34b3-4a25-933a-bbebee638247',
   instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
   is_active: false,
   name: 'testimonial suddenly',
-  updated_at: DateTime.iso8601('2025-11-18T07:19:24.237Z')
+  updated_at: DateTime.iso8601('2025-11-19T03:56:21.233Z')
 ), connection_id: '<id>')
 
 unless res.genai_agent.nil?
@@ -170,11 +170,11 @@ req = Models::Operations::PatchGenaiAgentRequest.new(
   genai_agent: Models::Shared::GenaiAgent.new(
     created_at: DateTime.iso8601('2020-12-18T02:23:33.723Z'),
     description: 'Sperno despecto.',
-    id: 'd279dd96-5a50-4ea8-af8b-a8de32b4175a',
+    id: 'fef28d64-5f08-40c1-830c-d591a559c590',
     instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
     is_active: false,
     name: 'testimonial suddenly',
-    updated_at: DateTime.iso8601('2025-11-18T07:19:24.244Z')
+    updated_at: DateTime.iso8601('2025-11-19T03:56:21.236Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -229,10 +229,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Agent      |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Agent                                                                                                                                                                                                                               |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -265,11 +266,11 @@ req = Models::Operations::UpdateGenaiAgentRequest.new(
   genai_agent: Models::Shared::GenaiAgent.new(
     created_at: DateTime.iso8601('2020-12-18T02:23:33.723Z'),
     description: 'Sperno despecto.',
-    id: 'd279dd96-5a50-4ea8-af8b-a8de32b4175a',
+    id: 'fef28d64-5f08-40c1-830c-d591a559c590',
     instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
     is_active: false,
     name: 'testimonial suddenly',
-    updated_at: DateTime.iso8601('2025-11-18T07:19:24.244Z')
+    updated_at: DateTime.iso8601('2025-11-19T03:56:21.236Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -38,7 +38,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.activity.create_ats_activity(ats_activity: Models::Shared::AtsActivity.new(
   created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
   description: 'Reprehenderit.',
-  id: '799c473a-e1bd-4843-a51e-43b5a308ed91',
+  id: 'a59003bd-beec-4b38-86f6-d213bd721ff2',
   is_private: false,
   metadata: [
     Models::Shared::AtsMetadata.new(
@@ -46,7 +46,7 @@ res = s.activity.create_ats_activity(ats_activity: Models::Shared::AtsActivity.n
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '0a27b28a-3948-42c6-bae2-f42ef98070be',
+      id: '90fda63c-2144-429f-95b4-812f5d97067f',
       namespace: 'activity',
       slug: 'verto',
       value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -55,7 +55,7 @@ res = s.activity.create_ats_activity(ats_activity: Models::Shared::AtsActivity.n
   sub_type: 'TASK',
   title: 'Amplus sapiente cimentarius.',
   type: Models::Shared::AtsActivityType::TASK,
-  updated_at: DateTime.iso8601('2026-05-09T22:07:49.314Z')
+  updated_at: DateTime.iso8601('2026-05-10T19:50:11.945Z')
 ), connection_id: '<id>')
 
 unless res.ats_activity.nil?
@@ -101,15 +101,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.activity.create_lms_activity(lms_activity: Models::Shared::LmsActivity.new(
   assigned_grade: 'deserunt',
-  completed_at: DateTime.iso8601('2023-12-27T08:37:23.226Z'),
+  completed_at: DateTime.iso8601('2023-12-27T21:38:15.847Z'),
   created_at: DateTime.iso8601('2020-10-17T01:25:21.745Z'),
   duration_minutes: 55.0,
-  id: 'bf9d2943-7038-45de-b226-5b9f3ddf682f',
+  id: 'a743e6c9-37b1-415a-aa67-02273cb5aae0',
   is_completed: true,
   metadata: [],
   progress_percentage: 100.0,
-  started_at: DateTime.iso8601('2021-04-28T17:34:14.942Z'),
-  updated_at: DateTime.iso8601('2022-02-08T18:40:19.823Z')
+  started_at: DateTime.iso8601('2021-04-28T19:43:55.170Z'),
+  updated_at: DateTime.iso8601('2022-02-09T00:01:31.091Z')
 ), connection_id: '<id>')
 
 unless res.lms_activity.nil?
@@ -419,7 +419,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
   ats_activity: Models::Shared::AtsActivity.new(
     created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
     description: 'Reprehenderit.',
-    id: 'b1e4d741-4f91-4553-882a-31e0883fc1b8',
+    id: 'e981caca-f708-45a7-82e8-434a6eff4e3d',
     is_private: false,
     metadata: [
       Models::Shared::AtsMetadata.new(
@@ -427,7 +427,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '39b61a92-4869-445a-865c-a2913675f6ee',
+        id: 'f1159ce9-a5a3-4d31-9474-960e9c7027ab',
         namespace: 'activity',
         slug: 'verto',
         value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -436,7 +436,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
     sub_type: 'TASK',
     title: 'Amplus sapiente cimentarius.',
     type: Models::Shared::AtsActivityType::TASK,
-    updated_at: DateTime.iso8601('2026-05-09T22:07:49.328Z')
+    updated_at: DateTime.iso8601('2026-05-10T19:50:11.959Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -485,15 +485,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchLmsActivityRequest.new(
   lms_activity: Models::Shared::LmsActivity.new(
     assigned_grade: 'deserunt',
-    completed_at: DateTime.iso8601('2023-12-27T08:37:23.231Z'),
+    completed_at: DateTime.iso8601('2023-12-27T21:38:15.850Z'),
     created_at: DateTime.iso8601('2020-10-17T01:25:21.745Z'),
     duration_minutes: 55.0,
-    id: '66be6123-8f02-49d8-8202-5ce404d08d1e',
+    id: '89b5d164-ce40-4bb9-a96f-eeb412d6a5a8',
     is_completed: true,
     metadata: [],
     progress_percentage: 100.0,
-    started_at: DateTime.iso8601('2021-04-28T17:34:14.943Z'),
-    updated_at: DateTime.iso8601('2022-02-08T18:40:19.825Z')
+    started_at: DateTime.iso8601('2021-04-28T19:43:55.170Z'),
+    updated_at: DateTime.iso8601('2022-02-09T00:01:31.092Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -548,10 +548,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Activity   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Activity                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -589,10 +590,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Activity   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Activity                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -625,7 +627,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
   ats_activity: Models::Shared::AtsActivity.new(
     created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
     description: 'Reprehenderit.',
-    id: 'b1e4d741-4f91-4553-882a-31e0883fc1b8',
+    id: 'e981caca-f708-45a7-82e8-434a6eff4e3d',
     is_private: false,
     metadata: [
       Models::Shared::AtsMetadata.new(
@@ -633,7 +635,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '39b61a92-4869-445a-865c-a2913675f6ee',
+        id: 'f1159ce9-a5a3-4d31-9474-960e9c7027ab',
         namespace: 'activity',
         slug: 'verto',
         value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -642,7 +644,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
     sub_type: 'TASK',
     title: 'Amplus sapiente cimentarius.',
     type: Models::Shared::AtsActivityType::TASK,
-    updated_at: DateTime.iso8601('2026-05-09T22:07:49.328Z')
+    updated_at: DateTime.iso8601('2026-05-10T19:50:11.959Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -691,15 +693,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateLmsActivityRequest.new(
   lms_activity: Models::Shared::LmsActivity.new(
     assigned_grade: 'deserunt',
-    completed_at: DateTime.iso8601('2023-12-27T08:37:23.231Z'),
+    completed_at: DateTime.iso8601('2023-12-27T21:38:15.850Z'),
     created_at: DateTime.iso8601('2020-10-17T01:25:21.745Z'),
     duration_minutes: 55.0,
-    id: '66be6123-8f02-49d8-8202-5ce404d08d1e',
+    id: '89b5d164-ce40-4bb9-a96f-eeb412d6a5a8',
     is_completed: true,
     metadata: [],
     progress_percentage: 100.0,
-    started_at: DateTime.iso8601('2021-04-28T17:34:14.943Z'),
-    updated_at: DateTime.iso8601('2022-02-08T18:40:19.825Z')
+    started_at: DateTime.iso8601('2021-04-28T19:43:55.170Z'),
+    updated_at: DateTime.iso8601('2022-02-09T00:01:31.092Z')
   ),
   connection_id: '<id>',
   id: '<id>'

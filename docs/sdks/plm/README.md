@@ -48,11 +48,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.plm.create_plm_bomline(plm_bomline: Models::Shared::PlmBomline.new(
   created_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
   effective_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
-  id: 'cd293a5e-4791-434f-aa6b-96cf40e0c02f',
+  id: 'a7862523-4dd7-47fe-984c-1108e0274ac3',
   quantity: 7.0,
   reference_designators: [],
   unit_of_measure: 'EA',
-  updated_at: DateTime.iso8601('2023-04-23T19:44:30.081Z')
+  updated_at: DateTime.iso8601('2023-04-24T01:24:08.354Z')
 ), connection_id: '<id>')
 
 unless res.plm_bomline.nil?
@@ -100,14 +100,14 @@ res = s.plm.create_plm_change(plm_change: Models::Shared::PlmChange.new(
   affected_items: [],
   created_at: DateTime.iso8601('2021-08-02T05:58:32.287Z'),
   description: 'Adipiscor callide caelestis vigilo.',
-  id: '6d9fe6b7-c427-4f18-ad9d-e90c6d7553bf',
+  id: '1f04f7ee-772a-4258-b40d-38abd5612633',
   metadata: [],
   name: 'Update planula',
   number: 'ECO-6591',
   priority: 'Medium',
   status: Models::Shared::PlmChangeStatus::IN_REVIEW,
   type: Models::Shared::PlmChangeType::ORDER,
-  updated_at: DateTime.iso8601('2026-10-13T23:18:50.602Z'),
+  updated_at: DateTime.iso8601('2026-10-14T23:38:56.613Z'),
   url: 'https://candid-integer.org/'
 ), connection_id: '<id>')
 
@@ -155,9 +155,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.plm.create_plm_document(plm_document: Models::Shared::PlmDocument.new(
   created_at: DateTime.iso8601('2020-10-16T01:44:30.293Z'),
   file_ids: [],
-  id: '0605d6a5-def5-4a35-bd7b-a8a5b9f474e2',
+  id: '7876b9bf-443b-4432-8e31-de181e3a41ba',
   lifecycle_state: 'Under Review',
-  master_identifier: '7e860d14-948b-42a8-a16d-5af00784d350',
+  master_identifier: 'c8f5ea79-03ad-4732-8a77-ebede8e4b71f',
   metadata: [],
   name: 'Procedure going',
   number: 'DOC-086886',
@@ -165,7 +165,7 @@ res = s.plm.create_plm_document(plm_document: Models::Shared::PlmDocument.new(
   revision: 'C',
   status: Models::Shared::PlmDocumentStatus::IN_REVIEW,
   type: Models::Shared::PlmDocumentType::PROCEDURE,
-  updated_at: DateTime.iso8601('2026-09-24T14:31:33.876Z'),
+  updated_at: DateTime.iso8601('2026-09-25T14:43:29.487Z'),
   url: 'https://young-corporation.name'
 ), connection_id: '<id>')
 
@@ -215,10 +215,10 @@ res = s.plm.create_plm_part(plm_part: Models::Shared::PlmPart.new(
   description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
   document_ids: [],
   file_ids: [],
-  id: 'fd8fd14e-af22-4c4c-86ab-706754a600c7',
+  id: '130d9cc3-e644-4949-8d3a-7710e02e8fa4',
   is_assembly: false,
   lifecycle_state: 'Design',
-  master_identifier: 'dfa53c8a-3a42-44f2-92d1-1373bae68bff',
+  master_identifier: '1e4b6db1-e279-4864-bcf6-eeb6d016187c',
   metadata: [],
   name: 'speedy PCB',
   number: 'PRT-009154',
@@ -228,7 +228,7 @@ res = s.plm.create_plm_part(plm_part: Models::Shared::PlmPart.new(
   status: Models::Shared::PlmPartStatus::IN_WORK,
   type: Models::Shared::PlmPartType::SOFTWARE,
   unit_of_measure: 'EA',
-  updated_at: DateTime.iso8601('2021-04-16T21:33:36.930Z'),
+  updated_at: DateTime.iso8601('2021-04-17T04:07:58.433Z'),
   url: 'https://digital-pop.com'
 ), connection_id: '<id>')
 
@@ -713,11 +713,11 @@ req = Models::Operations::PatchPlmBomlineRequest.new(
   plm_bomline: Models::Shared::PlmBomline.new(
     created_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
     effective_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
-    id: 'a9f8ff27-fb64-41ec-bd54-45dd1ffca09a',
+    id: '5f552c18-8811-4f34-b2e3-0cf195fb7775',
     quantity: 7.0,
     reference_designators: [],
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2023-04-23T19:44:30.082Z')
+    updated_at: DateTime.iso8601('2023-04-24T01:24:08.356Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -768,14 +768,14 @@ req = Models::Operations::PatchPlmChangeRequest.new(
     affected_items: [],
     created_at: DateTime.iso8601('2021-08-02T05:58:32.287Z'),
     description: 'Adipiscor callide caelestis vigilo.',
-    id: '80f40380-0ee3-442c-9fda-afa5e3aea939',
+    id: '4224c882-8ff2-4469-9936-33f9a89b6663',
     metadata: [],
     name: 'Update planula',
     number: 'ECO-6591',
     priority: 'Medium',
     status: Models::Shared::PlmChangeStatus::IN_REVIEW,
     type: Models::Shared::PlmChangeType::ORDER,
-    updated_at: DateTime.iso8601('2026-10-13T23:18:50.616Z'),
+    updated_at: DateTime.iso8601('2026-10-14T23:38:56.627Z'),
     url: 'https://candid-integer.org/'
   ),
   connection_id: '<id>',
@@ -826,9 +826,9 @@ req = Models::Operations::PatchPlmDocumentRequest.new(
   plm_document: Models::Shared::PlmDocument.new(
     created_at: DateTime.iso8601('2020-10-16T01:44:30.293Z'),
     file_ids: [],
-    id: '2a2c66a9-0743-459a-aa7e-d1900eb4687b',
+    id: '9b04773c-ba7c-4c74-ae20-3fba67648191',
     lifecycle_state: 'Under Review',
-    master_identifier: 'afce0b75-0359-4ec4-91b2-1a46179390b0',
+    master_identifier: '99e0ff7e-e682-49fb-9619-c0d3663e7686',
     metadata: [],
     name: 'Procedure going',
     number: 'DOC-086886',
@@ -836,7 +836,7 @@ req = Models::Operations::PatchPlmDocumentRequest.new(
     revision: 'C',
     status: Models::Shared::PlmDocumentStatus::IN_REVIEW,
     type: Models::Shared::PlmDocumentType::PROCEDURE,
-    updated_at: DateTime.iso8601('2026-09-24T14:31:33.889Z'),
+    updated_at: DateTime.iso8601('2026-09-25T14:43:29.497Z'),
     url: 'https://young-corporation.name'
   ),
   connection_id: '<id>',
@@ -889,10 +889,10 @@ req = Models::Operations::PatchPlmPartRequest.new(
     description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
     document_ids: [],
     file_ids: [],
-    id: '814a255a-b69f-4ea1-9e50-421b7330e074',
+    id: 'aff9f40a-7544-4202-a03c-34db829a18e7',
     is_assembly: false,
     lifecycle_state: 'Design',
-    master_identifier: '1afd1768-0091-49e3-a999-c19d3c08e7cb',
+    master_identifier: '458f0ba2-a5cd-4ad0-b7c4-3b7254b440ab',
     metadata: [],
     name: 'speedy PCB',
     number: 'PRT-009154',
@@ -902,7 +902,7 @@ req = Models::Operations::PatchPlmPartRequest.new(
     status: Models::Shared::PlmPartStatus::IN_WORK,
     type: Models::Shared::PlmPartType::SOFTWARE,
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2021-04-16T21:33:36.934Z'),
+    updated_at: DateTime.iso8601('2021-04-17T04:07:58.437Z'),
     url: 'https://digital-pop.com'
   ),
   connection_id: '<id>',
@@ -958,10 +958,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Bomline    |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Bomline                                                                                                                                                                                                                             |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -999,10 +1000,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Part       |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Part                                                                                                                                                                                                                                |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1035,11 +1037,11 @@ req = Models::Operations::UpdatePlmBomlineRequest.new(
   plm_bomline: Models::Shared::PlmBomline.new(
     created_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
     effective_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
-    id: 'a9f8ff27-fb64-41ec-bd54-45dd1ffca09a',
+    id: '5f552c18-8811-4f34-b2e3-0cf195fb7775',
     quantity: 7.0,
     reference_designators: [],
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2023-04-23T19:44:30.082Z')
+    updated_at: DateTime.iso8601('2023-04-24T01:24:08.356Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1090,14 +1092,14 @@ req = Models::Operations::UpdatePlmChangeRequest.new(
     affected_items: [],
     created_at: DateTime.iso8601('2021-08-02T05:58:32.287Z'),
     description: 'Adipiscor callide caelestis vigilo.',
-    id: '80f40380-0ee3-442c-9fda-afa5e3aea939',
+    id: '4224c882-8ff2-4469-9936-33f9a89b6663',
     metadata: [],
     name: 'Update planula',
     number: 'ECO-6591',
     priority: 'Medium',
     status: Models::Shared::PlmChangeStatus::IN_REVIEW,
     type: Models::Shared::PlmChangeType::ORDER,
-    updated_at: DateTime.iso8601('2026-10-13T23:18:50.616Z'),
+    updated_at: DateTime.iso8601('2026-10-14T23:38:56.627Z'),
     url: 'https://candid-integer.org/'
   ),
   connection_id: '<id>',
@@ -1148,9 +1150,9 @@ req = Models::Operations::UpdatePlmDocumentRequest.new(
   plm_document: Models::Shared::PlmDocument.new(
     created_at: DateTime.iso8601('2020-10-16T01:44:30.293Z'),
     file_ids: [],
-    id: '2a2c66a9-0743-459a-aa7e-d1900eb4687b',
+    id: '9b04773c-ba7c-4c74-ae20-3fba67648191',
     lifecycle_state: 'Under Review',
-    master_identifier: 'afce0b75-0359-4ec4-91b2-1a46179390b0',
+    master_identifier: '99e0ff7e-e682-49fb-9619-c0d3663e7686',
     metadata: [],
     name: 'Procedure going',
     number: 'DOC-086886',
@@ -1158,7 +1160,7 @@ req = Models::Operations::UpdatePlmDocumentRequest.new(
     revision: 'C',
     status: Models::Shared::PlmDocumentStatus::IN_REVIEW,
     type: Models::Shared::PlmDocumentType::PROCEDURE,
-    updated_at: DateTime.iso8601('2026-09-24T14:31:33.889Z'),
+    updated_at: DateTime.iso8601('2026-09-25T14:43:29.497Z'),
     url: 'https://young-corporation.name'
   ),
   connection_id: '<id>',
@@ -1211,10 +1213,10 @@ req = Models::Operations::UpdatePlmPartRequest.new(
     description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
     document_ids: [],
     file_ids: [],
-    id: '814a255a-b69f-4ea1-9e50-421b7330e074',
+    id: 'aff9f40a-7544-4202-a03c-34db829a18e7',
     is_assembly: false,
     lifecycle_state: 'Design',
-    master_identifier: '1afd1768-0091-49e3-a999-c19d3c08e7cb',
+    master_identifier: '458f0ba2-a5cd-4ad0-b7c4-3b7254b440ab',
     metadata: [],
     name: 'speedy PCB',
     number: 'PRT-009154',
@@ -1224,7 +1226,7 @@ req = Models::Operations::UpdatePlmPartRequest.new(
     status: Models::Shared::PlmPartStatus::IN_WORK,
     type: Models::Shared::PlmPartType::SOFTWARE,
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2021-04-16T21:33:36.934Z'),
+    updated_at: DateTime.iso8601('2021-04-17T04:07:58.437Z'),
     url: 'https://digital-pop.com'
   ),
   connection_id: '<id>',

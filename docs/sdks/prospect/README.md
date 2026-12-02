@@ -38,7 +38,7 @@ res = s.prospect.create_property_prospect(property_prospect: Models::Shared::Pro
     ),
   ],
   first_name: 'Kristian',
-  id: 'f7385b3a-312a-4fac-923d-6a5651cf1e88',
+  id: 'b5b262e5-9c80-4a65-917d-e8f2d026408a',
   last_name: 'Howe',
   max_rent_amount: 1113.0,
   metadata: [],
@@ -51,7 +51,7 @@ res = s.prospect.create_property_prospect(property_prospect: Models::Shared::Pro
       type: Models::Shared::PropertyTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2026-10-27T01:42:42.235Z')
+  updated_at: DateTime.iso8601('2026-10-28T02:16:11.491Z')
 ), connection_id: '<id>')
 
 unless res.property_prospect.nil?
@@ -195,7 +195,7 @@ req = Models::Operations::PatchPropertyProspectRequest.new(
       ),
     ],
     first_name: 'Kristian',
-    id: '428b939a-e551-425b-80d4-23c51cac6b40',
+    id: '4212230d-4d12-4fd7-99d8-af4faec3a182',
     last_name: 'Howe',
     max_rent_amount: 1113.0,
     metadata: [],
@@ -208,7 +208,7 @@ req = Models::Operations::PatchPropertyProspectRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-10-27T01:42:42.254Z')
+    updated_at: DateTime.iso8601('2026-10-28T02:16:11.505Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -263,10 +263,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Prospect   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Prospect                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -307,7 +308,7 @@ req = Models::Operations::UpdatePropertyProspectRequest.new(
       ),
     ],
     first_name: 'Kristian',
-    id: '428b939a-e551-425b-80d4-23c51cac6b40',
+    id: '4212230d-4d12-4fd7-99d8-af4faec3a182',
     last_name: 'Howe',
     max_rent_amount: 1113.0,
     metadata: [],
@@ -320,7 +321,7 @@ req = Models::Operations::UpdatePropertyProspectRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-10-27T01:42:42.254Z')
+    updated_at: DateTime.iso8601('2026-10-28T02:16:11.505Z')
   ),
   connection_id: '<id>',
   id: '<id>'

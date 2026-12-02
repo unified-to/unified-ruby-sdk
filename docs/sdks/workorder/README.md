@@ -29,20 +29,20 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.workorder.create_property_workorder(property_workorder: Models::Shared::PropertyWorkorder.new(
   category: 'General',
-  completed_at: DateTime.iso8601('2021-12-10T12:29:50.481Z'),
+  completed_at: DateTime.iso8601('2021-12-10T19:04:20.911Z'),
   cost_amount: 1363.0,
   created_at: DateTime.iso8601('2020-02-29T13:01:14.602Z'),
   currency: 'USD',
   description: 'Substantia confido accommodo verumtamen valetudo numquam.',
   due_at: DateTime.iso8601('2024-01-05T21:50:39.334Z'),
-  id: 'ff0c2789-9c64-4899-873d-6543aab1e3e2',
+  id: '48aa6a7d-2d30-4085-b0c1-d07cbbfa7f33',
   is_entry_permitted: false,
   metadata: [],
   name: 'Broken dishwasher',
   priority: Models::Shared::Priority::HIGH,
   scheduled_at: DateTime.iso8601('2024-01-02T03:43:37.840Z'),
   status: Models::Shared::PropertyWorkorderStatus::COMPLETED,
-  updated_at: DateTime.iso8601('2020-11-26T21:50:57.213Z')
+  updated_at: DateTime.iso8601('2020-11-27T00:35:39.689Z')
 ), connection_id: '<id>')
 
 unless res.property_workorder.nil?
@@ -177,20 +177,20 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchPropertyWorkorderRequest.new(
   property_workorder: Models::Shared::PropertyWorkorder.new(
     category: 'General',
-    completed_at: DateTime.iso8601('2021-12-10T12:29:50.484Z'),
+    completed_at: DateTime.iso8601('2021-12-10T19:04:20.915Z'),
     cost_amount: 1363.0,
     created_at: DateTime.iso8601('2020-02-29T13:01:14.602Z'),
     currency: 'USD',
     description: 'Substantia confido accommodo verumtamen valetudo numquam.',
     due_at: DateTime.iso8601('2024-01-05T21:50:39.334Z'),
-    id: 'd50555bb-5385-4fc8-ad24-de980421b7a4',
+    id: '5c5c87c3-7b66-4553-98bb-989c230c45fd',
     is_entry_permitted: false,
     metadata: [],
     name: 'Broken dishwasher',
     priority: Models::Shared::Priority::HIGH,
     scheduled_at: DateTime.iso8601('2024-01-02T03:43:37.840Z'),
     status: Models::Shared::PropertyWorkorderStatus::COMPLETED,
-    updated_at: DateTime.iso8601('2020-11-26T21:50:57.215Z')
+    updated_at: DateTime.iso8601('2020-11-27T00:35:39.691Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -245,10 +245,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Workorder  |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Workorder                                                                                                                                                                                                                           |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -280,20 +281,20 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdatePropertyWorkorderRequest.new(
   property_workorder: Models::Shared::PropertyWorkorder.new(
     category: 'General',
-    completed_at: DateTime.iso8601('2021-12-10T12:29:50.484Z'),
+    completed_at: DateTime.iso8601('2021-12-10T19:04:20.915Z'),
     cost_amount: 1363.0,
     created_at: DateTime.iso8601('2020-02-29T13:01:14.602Z'),
     currency: 'USD',
     description: 'Substantia confido accommodo verumtamen valetudo numquam.',
     due_at: DateTime.iso8601('2024-01-05T21:50:39.334Z'),
-    id: 'd50555bb-5385-4fc8-ad24-de980421b7a4',
+    id: '5c5c87c3-7b66-4553-98bb-989c230c45fd',
     is_entry_permitted: false,
     metadata: [],
     name: 'Broken dishwasher',
     priority: Models::Shared::Priority::HIGH,
     scheduled_at: DateTime.iso8601('2024-01-02T03:43:37.840Z'),
     status: Models::Shared::PropertyWorkorderStatus::COMPLETED,
-    updated_at: DateTime.iso8601('2020-11-26T21:50:57.215Z')
+    updated_at: DateTime.iso8601('2020-11-27T00:35:39.691Z')
   ),
   connection_id: '<id>',
   id: '<id>'

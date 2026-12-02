@@ -1025,13 +1025,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePlmPartResponse) }
-    def remove_plm_part(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePlmPartResponse) }
+    def remove_plm_part(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_plm_part - Remove a part
       # Deletes the PlmPart identified by `id`.
       request = Models::Operations::RemovePlmPartRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -1043,6 +1044,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePlmPartRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -1070,6 +1072,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value

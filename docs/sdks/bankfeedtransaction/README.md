@@ -34,15 +34,15 @@ res = s.bankfeedtransaction.create_accounting_bankfeedtransaction(accounting_ban
   created_at: DateTime.iso8601('2022-03-24T23:41:08.374Z'),
   currency: 'CAD',
   description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-  id: '8350da4f-b925-41cc-ae44-01a14be57bb4',
+  id: '9113e2e8-54a5-43c0-936f-a9df36d5c43a',
   is_pending: true,
   merchant_name: 'McKenzie Inc',
   metadata: [],
-  posted_at: DateTime.iso8601('2025-05-12T05:12:55.203Z'),
+  posted_at: DateTime.iso8601('2025-05-12T21:53:29.185Z'),
   reference: '09339705',
-  transaction_at: DateTime.iso8601('2022-08-02T11:06:57.270Z'),
+  transaction_at: DateTime.iso8601('2022-08-02T13:01:02.928Z'),
   type: Models::Shared::AccountingBankfeedtransactionType::CREDIT,
-  updated_at: DateTime.iso8601('2022-05-26T13:41:32.440Z')
+  updated_at: DateTime.iso8601('2022-05-26T14:36:15.995Z')
 ), connection_id: '<id>')
 
 unless res.accounting_bankfeedtransaction.nil?
@@ -182,15 +182,15 @@ req = Models::Operations::PatchAccountingBankfeedtransactionRequest.new(
     created_at: DateTime.iso8601('2022-03-24T23:41:08.374Z'),
     currency: 'CAD',
     description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-    id: '9c774b51-3cf4-44c8-a72e-9ac1ef874c8e',
+    id: 'ba761dbc-cedc-4907-8d45-7897597481d5',
     is_pending: true,
     merchant_name: 'McKenzie Inc',
     metadata: [],
-    posted_at: DateTime.iso8601('2025-05-12T05:12:55.213Z'),
+    posted_at: DateTime.iso8601('2025-05-12T21:53:29.194Z'),
     reference: '09339705',
-    transaction_at: DateTime.iso8601('2022-08-02T11:06:57.271Z'),
+    transaction_at: DateTime.iso8601('2022-08-02T13:01:02.929Z'),
     type: Models::Shared::AccountingBankfeedtransactionType::CREDIT,
-    updated_at: DateTime.iso8601('2022-05-26T13:41:32.440Z')
+    updated_at: DateTime.iso8601('2022-05-26T14:36:15.995Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -245,10 +245,11 @@ end
 
 ### Parameters
 
-| Parameter                     | Type                          | Required                      | Description                   |
-| ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- |
-| `connection_id`               | *::String*                    | :heavy_check_mark:            | ID of the connection          |
-| `id`                          | *::String*                    | :heavy_check_mark:            | ID of the Bankfeedtransaction |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Bankfeedtransaction                                                                                                                                                                                                                 |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -285,15 +286,15 @@ req = Models::Operations::UpdateAccountingBankfeedtransactionRequest.new(
     created_at: DateTime.iso8601('2022-03-24T23:41:08.374Z'),
     currency: 'CAD',
     description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-    id: '9c774b51-3cf4-44c8-a72e-9ac1ef874c8e',
+    id: 'ba761dbc-cedc-4907-8d45-7897597481d5',
     is_pending: true,
     merchant_name: 'McKenzie Inc',
     metadata: [],
-    posted_at: DateTime.iso8601('2025-05-12T05:12:55.213Z'),
+    posted_at: DateTime.iso8601('2025-05-12T21:53:29.194Z'),
     reference: '09339705',
-    transaction_at: DateTime.iso8601('2022-08-02T11:06:57.271Z'),
+    transaction_at: DateTime.iso8601('2022-08-02T13:01:02.929Z'),
     type: Models::Shared::AccountingBankfeedtransactionType::CREDIT,
-    updated_at: DateTime.iso8601('2022-05-26T13:41:32.440Z')
+    updated_at: DateTime.iso8601('2022-05-26T14:36:15.995Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -30,9 +30,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.note.create_ticketing_note(ticketing_note: Models::Shared::TicketingNote.new(
   created_at: DateTime.iso8601('2019-07-23T15:05:03.241Z'),
   description: 'Vitiosus recusandae tristis.',
-  id: '0e7f0175-3385-4790-8e43-cade1828c13f',
+  id: '9d934df6-eeb7-4330-ac26-0ac2f9e02c82',
   metadata: [],
-  updated_at: DateTime.iso8601('2024-10-28T14:45:24.970Z')
+  updated_at: DateTime.iso8601('2024-10-29T08:37:13.094Z')
 ), connection_id: '<id>')
 
 unless res.ticketing_note.nil?
@@ -168,9 +168,9 @@ req = Models::Operations::PatchTicketingNoteRequest.new(
   ticketing_note: Models::Shared::TicketingNote.new(
     created_at: DateTime.iso8601('2019-07-23T15:05:03.241Z'),
     description: 'Vitiosus recusandae tristis.',
-    id: '44234a0f-fdac-40b9-a990-40400271d3c7',
+    id: 'df42be07-183f-4455-9007-1e9cb35288f6',
     metadata: [],
-    updated_at: DateTime.iso8601('2024-10-28T14:45:24.977Z')
+    updated_at: DateTime.iso8601('2024-10-29T08:37:13.099Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -225,10 +225,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Note       |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Note                                                                                                                                                                                                                                |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -261,9 +262,9 @@ req = Models::Operations::UpdateTicketingNoteRequest.new(
   ticketing_note: Models::Shared::TicketingNote.new(
     created_at: DateTime.iso8601('2019-07-23T15:05:03.241Z'),
     description: 'Vitiosus recusandae tristis.',
-    id: '44234a0f-fdac-40b9-a990-40400271d3c7',
+    id: 'df42be07-183f-4455-9007-1e9cb35288f6',
     metadata: [],
-    updated_at: DateTime.iso8601('2024-10-28T14:45:24.977Z')
+    updated_at: DateTime.iso8601('2024-10-29T08:37:13.099Z')
   ),
   connection_id: '<id>',
   id: '<id>'

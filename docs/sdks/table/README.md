@@ -35,7 +35,7 @@ res = s.table.create_datastore_table(datastore_table: Models::Shared::DatastoreT
   fields_: [
     Models::Shared::DatastoreField.new(
       description: 'Basium accendo conservo curto thesis amet supellex.',
-      id: 'f2c22ce5-9503-46f0-8f1a-20ffcce47378',
+      id: 'ceebb37c-fa8d-4049-8dab-c989a9ed8bae',
       is_indexed: true,
       is_unique: true,
       name: 'Cassin - Greenfelder',
@@ -45,7 +45,7 @@ res = s.table.create_datastore_table(datastore_table: Models::Shared::DatastoreT
     ),
     Models::Shared::DatastoreField.new(
       description: 'Alo admiratio vallum decet tamquam utilis callide adhuc verumtamen.',
-      id: '7d262102-bd17-4d97-882c-80beef4fa67a',
+      id: 'fc003ab0-cc49-4fc3-83bd-060d77d5b8b8',
       is_nullable: true,
       is_unique: true,
       name: 'Gerhold, Hermiston and Schmidt',
@@ -55,7 +55,7 @@ res = s.table.create_datastore_table(datastore_table: Models::Shared::DatastoreT
     ),
     Models::Shared::DatastoreField.new(
       description: 'Celer charisma coniuratio usus audax articulus triumphus tametsi cura.',
-      id: '0b629d3b-e66f-4b0b-a8bc-8d28efbaca75',
+      id: 'aaa6178a-858d-493d-b73f-7da0f1444b8f',
       is_indexed: true,
       is_nullable: true,
       is_unique: true,
@@ -67,7 +67,7 @@ res = s.table.create_datastore_table(datastore_table: Models::Shared::DatastoreT
     ),
     Models::Shared::DatastoreField.new(
       description: 'Adficio voluptatibus ciminatio.',
-      id: 'f778e74f-6209-476f-94e6-b1e4a53d7a25',
+      id: 'e9aa47b1-ee4c-49b0-8b17-762769c06f6d',
       name: 'Koch - Krajcik',
       original_type: 'umbra',
       precision: 94.0,
@@ -76,7 +76,7 @@ res = s.table.create_datastore_table(datastore_table: Models::Shared::DatastoreT
     ),
     Models::Shared::DatastoreField.new(
       description: 'Demitto ullam solium bellicus urbs concedo.',
-      id: '36d8ff8e-69a2-4545-949b-10ab16896752',
+      id: 'fab09a79-c95d-4a58-b998-e3f47ec1b569',
       is_indexed: true,
       is_primary_key: true,
       is_required: true,
@@ -86,18 +86,18 @@ res = s.table.create_datastore_table(datastore_table: Models::Shared::DatastoreT
       type: Models::Shared::DatastoreFieldType::EMAIL
     ),
   ],
-  id: '48c524fc-c0a9-4388-8a57-640cbf61d51d',
+  id: '6b9e56f9-2a87-409d-9c90-f1c6aac2e234',
   metadata: [],
   name: 'Bauch LLC',
   relationships: [
     Models::Shared::DatastoreRelationship.new(
       field: 'Nikolaus - Kub',
       name: 'Brakus and Sons',
-      table_id: '48c524fc-c0a9-4388-8a57-640cbf61d51d',
+      table_id: '6b9e56f9-2a87-409d-9c90-f1c6aac2e234',
       type: Models::Shared::DatastoreRelationshipType::MANY
     ),
   ],
-  updated_at: DateTime.iso8601('2022-08-14T22:49:29.756Z'),
+  updated_at: DateTime.iso8601('2022-08-15T00:06:12.798Z'),
   web_url: 'https://torn-bench.biz/'
 ), connection_id: '<id>')
 
@@ -324,7 +324,7 @@ req = Models::Operations::PatchDatastoreTableRequest.new(
     fields_: [
       Models::Shared::DatastoreField.new(
         description: 'Basium accendo conservo curto thesis amet supellex.',
-        id: '536fd2ab-9022-42dc-8e1f-b9abbedaa314',
+        id: '2bf7b56b-7ba1-4db4-9acc-69767b1d31a7',
         is_indexed: true,
         is_unique: true,
         name: 'Cassin - Greenfelder',
@@ -334,7 +334,7 @@ req = Models::Operations::PatchDatastoreTableRequest.new(
       ),
       Models::Shared::DatastoreField.new(
         description: 'Alo admiratio vallum decet tamquam utilis callide adhuc verumtamen.',
-        id: '2db343ab-68df-470d-9917-1a8c11972956',
+        id: '75d90665-5754-4e70-ac7b-3ce3d12bc648',
         is_nullable: true,
         is_unique: true,
         name: 'Gerhold, Hermiston and Schmidt',
@@ -344,7 +344,7 @@ req = Models::Operations::PatchDatastoreTableRequest.new(
       ),
       Models::Shared::DatastoreField.new(
         description: 'Celer charisma coniuratio usus audax articulus triumphus tametsi cura.',
-        id: '289a3aed-d999-4c6d-8952-3c25a305590f',
+        id: '90b6f456-63b6-46b9-9ef9-2dd3943c214e',
         is_indexed: true,
         is_nullable: true,
         is_unique: true,
@@ -356,7 +356,7 @@ req = Models::Operations::PatchDatastoreTableRequest.new(
       ),
       Models::Shared::DatastoreField.new(
         description: 'Adficio voluptatibus ciminatio.',
-        id: '2633f4d2-7dfe-41dd-9ccb-3b592e9bd198',
+        id: '7a3f8acf-639c-4490-ba30-07c30f1564ae',
         name: 'Koch - Krajcik',
         original_type: 'umbra',
         precision: 94.0,
@@ -365,7 +365,7 @@ req = Models::Operations::PatchDatastoreTableRequest.new(
       ),
       Models::Shared::DatastoreField.new(
         description: 'Demitto ullam solium bellicus urbs concedo.',
-        id: '541ccede-f453-46fd-a215-f884fee3b48b',
+        id: 'f3d6b33a-dead-4eaa-bb2b-8f3ea5b3f839',
         is_indexed: true,
         is_primary_key: true,
         is_required: true,
@@ -375,18 +375,18 @@ req = Models::Operations::PatchDatastoreTableRequest.new(
         type: Models::Shared::DatastoreFieldType::EMAIL
       ),
     ],
-    id: '69402224-07f4-43c4-add4-6a6940d3229b',
+    id: 'fb87562b-7a2a-417c-a7a5-dcd1e4f15c0a',
     metadata: [],
     name: 'Bauch LLC',
     relationships: [
       Models::Shared::DatastoreRelationship.new(
         field: 'Nikolaus - Kub',
         name: 'Brakus and Sons',
-        table_id: '69402224-07f4-43c4-add4-6a6940d3229b',
+        table_id: 'fb87562b-7a2a-417c-a7a5-dcd1e4f15c0a',
         type: Models::Shared::DatastoreRelationshipType::MANY
       ),
     ],
-    updated_at: DateTime.iso8601('2022-08-14T22:49:29.757Z'),
+    updated_at: DateTime.iso8601('2022-08-15T00:06:12.799Z'),
     web_url: 'https://torn-bench.biz/'
   ),
   connection_id: '<id>',
@@ -442,10 +442,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Table      |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Table                                                                                                                                                                                                                               |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -481,7 +482,7 @@ req = Models::Operations::UpdateDatastoreTableRequest.new(
     fields_: [
       Models::Shared::DatastoreField.new(
         description: 'Basium accendo conservo curto thesis amet supellex.',
-        id: '536fd2ab-9022-42dc-8e1f-b9abbedaa314',
+        id: '2bf7b56b-7ba1-4db4-9acc-69767b1d31a7',
         is_indexed: true,
         is_unique: true,
         name: 'Cassin - Greenfelder',
@@ -491,7 +492,7 @@ req = Models::Operations::UpdateDatastoreTableRequest.new(
       ),
       Models::Shared::DatastoreField.new(
         description: 'Alo admiratio vallum decet tamquam utilis callide adhuc verumtamen.',
-        id: '2db343ab-68df-470d-9917-1a8c11972956',
+        id: '75d90665-5754-4e70-ac7b-3ce3d12bc648',
         is_nullable: true,
         is_unique: true,
         name: 'Gerhold, Hermiston and Schmidt',
@@ -501,7 +502,7 @@ req = Models::Operations::UpdateDatastoreTableRequest.new(
       ),
       Models::Shared::DatastoreField.new(
         description: 'Celer charisma coniuratio usus audax articulus triumphus tametsi cura.',
-        id: '289a3aed-d999-4c6d-8952-3c25a305590f',
+        id: '90b6f456-63b6-46b9-9ef9-2dd3943c214e',
         is_indexed: true,
         is_nullable: true,
         is_unique: true,
@@ -513,7 +514,7 @@ req = Models::Operations::UpdateDatastoreTableRequest.new(
       ),
       Models::Shared::DatastoreField.new(
         description: 'Adficio voluptatibus ciminatio.',
-        id: '2633f4d2-7dfe-41dd-9ccb-3b592e9bd198',
+        id: '7a3f8acf-639c-4490-ba30-07c30f1564ae',
         name: 'Koch - Krajcik',
         original_type: 'umbra',
         precision: 94.0,
@@ -522,7 +523,7 @@ req = Models::Operations::UpdateDatastoreTableRequest.new(
       ),
       Models::Shared::DatastoreField.new(
         description: 'Demitto ullam solium bellicus urbs concedo.',
-        id: '541ccede-f453-46fd-a215-f884fee3b48b',
+        id: 'f3d6b33a-dead-4eaa-bb2b-8f3ea5b3f839',
         is_indexed: true,
         is_primary_key: true,
         is_required: true,
@@ -532,18 +533,18 @@ req = Models::Operations::UpdateDatastoreTableRequest.new(
         type: Models::Shared::DatastoreFieldType::EMAIL
       ),
     ],
-    id: '69402224-07f4-43c4-add4-6a6940d3229b',
+    id: 'fb87562b-7a2a-417c-a7a5-dcd1e4f15c0a',
     metadata: [],
     name: 'Bauch LLC',
     relationships: [
       Models::Shared::DatastoreRelationship.new(
         field: 'Nikolaus - Kub',
         name: 'Brakus and Sons',
-        table_id: '69402224-07f4-43c4-add4-6a6940d3229b',
+        table_id: 'fb87562b-7a2a-417c-a7a5-dcd1e4f15c0a',
         type: Models::Shared::DatastoreRelationshipType::MANY
       ),
     ],
-    updated_at: DateTime.iso8601('2022-08-14T22:49:29.757Z'),
+    updated_at: DateTime.iso8601('2022-08-15T00:06:12.799Z'),
     web_url: 'https://torn-bench.biz/'
   ),
   connection_id: '<id>',

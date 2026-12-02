@@ -2501,13 +2501,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveRepoBranchResponse) }
-    def remove_repo_branch(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveRepoBranchResponse) }
+    def remove_repo_branch(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_repo_branch - Remove a branch
       # Deletes the RepoBranch identified by `id`.
       request = Models::Operations::RemoveRepoBranchRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -2519,6 +2520,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveRepoBranchRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -2546,6 +2548,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -2619,13 +2622,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveRepoCommitResponse) }
-    def remove_repo_commit(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveRepoCommitResponse) }
+    def remove_repo_commit(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_repo_commit - Remove a commit
       # Deletes the RepoCommit identified by `id`.
       request = Models::Operations::RemoveRepoCommitRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -2637,6 +2641,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveRepoCommitRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -2664,6 +2669,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -2737,13 +2743,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveRepoOrganizationResponse) }
-    def remove_repo_organization(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveRepoOrganizationResponse) }
+    def remove_repo_organization(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_repo_organization - Remove an organization
       # Deletes the RepoOrganization identified by `id`.
       request = Models::Operations::RemoveRepoOrganizationRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -2755,6 +2762,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveRepoOrganizationRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -2782,6 +2790,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -2855,13 +2864,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveRepoPullrequestResponse) }
-    def remove_repo_pullrequest(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveRepoPullrequestResponse) }
+    def remove_repo_pullrequest(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_repo_pullrequest - Remove a pullrequest
       # Deletes the RepoPullrequest identified by `id`.
       request = Models::Operations::RemoveRepoPullrequestRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -2873,6 +2883,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveRepoPullrequestRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -2900,6 +2911,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -2973,13 +2985,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveRepoRepositoryResponse) }
-    def remove_repo_repository(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveRepoRepositoryResponse) }
+    def remove_repo_repository(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_repo_repository - Remove a repository
       # Deletes the RepoRepository identified by `id`.
       request = Models::Operations::RemoveRepoRepositoryRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -2991,6 +3004,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveRepoRepositoryRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -3018,6 +3032,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value

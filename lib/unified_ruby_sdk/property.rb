@@ -7151,13 +7151,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAnalyticsPropertyResponse) }
-    def remove_analytics_property(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAnalyticsPropertyResponse) }
+    def remove_analytics_property(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_analytics_property - Remove a property
       # Deletes the AnalyticsProperty identified by `id`.
       request = Models::Operations::RemoveAnalyticsPropertyRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -7169,6 +7170,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAnalyticsPropertyRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -7196,6 +7198,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -7269,13 +7272,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyBuildingResponse) }
-    def remove_property_building(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyBuildingResponse) }
+    def remove_property_building(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_property_building - Remove a building
       # Deletes the PropertyBuilding identified by `id`.
       request = Models::Operations::RemovePropertyBuildingRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -7287,6 +7291,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePropertyBuildingRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -7314,6 +7319,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -7387,13 +7393,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyChargeResponse) }
-    def remove_property_charge(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyChargeResponse) }
+    def remove_property_charge(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_property_charge - Remove a charge
       # Deletes the PropertyCharge identified by `id`.
       request = Models::Operations::RemovePropertyChargeRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -7405,6 +7412,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePropertyChargeRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -7432,6 +7440,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -7505,13 +7514,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyGuestResponse) }
-    def remove_property_guest(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyGuestResponse) }
+    def remove_property_guest(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_property_guest - Remove a guest
       # Deletes the PropertyGuest identified by `id`.
       request = Models::Operations::RemovePropertyGuestRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -7523,6 +7533,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePropertyGuestRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -7550,6 +7561,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -7623,13 +7635,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyLeaseResponse) }
-    def remove_property_lease(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyLeaseResponse) }
+    def remove_property_lease(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_property_lease - Remove a lease
       # Deletes the PropertyLease identified by `id`.
       request = Models::Operations::RemovePropertyLeaseRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -7641,6 +7654,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePropertyLeaseRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -7668,6 +7682,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -7741,13 +7756,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyListingResponse) }
-    def remove_property_listing(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyListingResponse) }
+    def remove_property_listing(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_property_listing - Remove a listing
       # Deletes the PropertyListing identified by `id`.
       request = Models::Operations::RemovePropertyListingRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -7759,6 +7775,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePropertyListingRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -7786,6 +7803,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -7859,13 +7877,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyPaymentResponse) }
-    def remove_property_payment(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyPaymentResponse) }
+    def remove_property_payment(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_property_payment - Remove a payment
       # Deletes the PropertyPayment identified by `id`.
       request = Models::Operations::RemovePropertyPaymentRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -7877,6 +7896,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePropertyPaymentRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -7904,6 +7924,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -7977,13 +7998,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyProspectResponse) }
-    def remove_property_prospect(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyProspectResponse) }
+    def remove_property_prospect(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_property_prospect - Remove a prospect
       # Deletes the PropertyProspect identified by `id`.
       request = Models::Operations::RemovePropertyProspectRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -7995,6 +8017,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePropertyProspectRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -8022,6 +8045,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -8095,13 +8119,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyReservationResponse) }
-    def remove_property_reservation(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyReservationResponse) }
+    def remove_property_reservation(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_property_reservation - Remove a reservation
       # Deletes the PropertyReservation identified by `id`.
       request = Models::Operations::RemovePropertyReservationRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -8113,6 +8138,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePropertyReservationRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -8140,6 +8166,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -8213,13 +8240,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyResidentResponse) }
-    def remove_property_resident(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyResidentResponse) }
+    def remove_property_resident(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_property_resident - Remove a resident
       # Deletes the PropertyResident identified by `id`.
       request = Models::Operations::RemovePropertyResidentRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -8231,6 +8259,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePropertyResidentRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -8258,6 +8287,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -8331,13 +8361,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyUnitResponse) }
-    def remove_property_unit(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyUnitResponse) }
+    def remove_property_unit(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_property_unit - Remove an unit
       # Deletes the PropertyUnit identified by `id`.
       request = Models::Operations::RemovePropertyUnitRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -8349,6 +8380,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePropertyUnitRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -8376,6 +8408,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -8449,13 +8482,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyWorkorderResponse) }
-    def remove_property_workorder(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyWorkorderResponse) }
+    def remove_property_workorder(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_property_workorder - Remove a workorder
       # Deletes the PropertyWorkorder identified by `id`.
       request = Models::Operations::RemovePropertyWorkorderRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -8467,6 +8501,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePropertyWorkorderRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -8494,6 +8529,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value

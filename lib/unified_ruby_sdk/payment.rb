@@ -2477,13 +2477,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePaymentLinkResponse) }
-    def remove_payment_link(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePaymentLinkResponse) }
+    def remove_payment_link(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_payment_link - Remove a link
       # Deletes the PaymentLink identified by `id`.
       request = Models::Operations::RemovePaymentLinkRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -2495,6 +2496,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePaymentLinkRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -2522,6 +2524,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -2595,13 +2598,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePaymentPaymentResponse) }
-    def remove_payment_payment(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePaymentPaymentResponse) }
+    def remove_payment_payment(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_payment_payment - Remove a payment
       # Deletes the PaymentPayment identified by `id`.
       request = Models::Operations::RemovePaymentPaymentRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -2613,6 +2617,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePaymentPaymentRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -2640,6 +2645,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -2713,13 +2719,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePaymentSubscriptionResponse) }
-    def remove_payment_subscription(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePaymentSubscriptionResponse) }
+    def remove_payment_subscription(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_payment_subscription - Remove a subscription
       # Deletes the PaymentSubscription identified by `id`.
       request = Models::Operations::RemovePaymentSubscriptionRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -2731,6 +2738,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePaymentSubscriptionRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -2758,6 +2766,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -2831,13 +2840,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyPaymentResponse) }
-    def remove_property_payment(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemovePropertyPaymentResponse) }
+    def remove_property_payment(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_property_payment - Remove a payment
       # Deletes the PropertyPayment identified by `id`.
       request = Models::Operations::RemovePropertyPaymentRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -2849,6 +2859,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemovePropertyPaymentRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -2876,6 +2887,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value

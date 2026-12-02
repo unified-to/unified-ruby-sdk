@@ -11995,13 +11995,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingAccountResponse) }
-    def remove_accounting_account(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingAccountResponse) }
+    def remove_accounting_account(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_account - Remove an account
       # Deletes the AccountingAccount identified by `id`.
       request = Models::Operations::RemoveAccountingAccountRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -12013,6 +12014,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingAccountRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -12040,6 +12042,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -12113,13 +12116,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingBankfeedaccountResponse) }
-    def remove_accounting_bankfeedaccount(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingBankfeedaccountResponse) }
+    def remove_accounting_bankfeedaccount(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_bankfeedaccount - Remove a bankfeedaccount
       # Deletes the AccountingBankfeedaccount identified by `id`.
       request = Models::Operations::RemoveAccountingBankfeedaccountRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -12131,6 +12135,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingBankfeedaccountRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -12158,6 +12163,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -12231,13 +12237,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingBankfeedtransactionResponse) }
-    def remove_accounting_bankfeedtransaction(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingBankfeedtransactionResponse) }
+    def remove_accounting_bankfeedtransaction(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_bankfeedtransaction - Remove a bankfeedtransaction
       # Deletes the AccountingBankfeedtransaction identified by `id`.
       request = Models::Operations::RemoveAccountingBankfeedtransactionRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -12249,6 +12256,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingBankfeedtransactionRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -12276,6 +12284,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -12349,13 +12358,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingBillResponse) }
-    def remove_accounting_bill(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingBillResponse) }
+    def remove_accounting_bill(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_bill - Remove a bill
       # Deletes the AccountingBill identified by `id`.
       request = Models::Operations::RemoveAccountingBillRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -12367,6 +12377,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingBillRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -12394,6 +12405,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -12467,13 +12479,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingCategoryResponse) }
-    def remove_accounting_category(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingCategoryResponse) }
+    def remove_accounting_category(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_category - Remove a category
       # Deletes the AccountingCategory identified by `id`.
       request = Models::Operations::RemoveAccountingCategoryRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -12485,6 +12498,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingCategoryRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -12512,6 +12526,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -12585,13 +12600,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingContactResponse) }
-    def remove_accounting_contact(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingContactResponse) }
+    def remove_accounting_contact(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_contact - Remove a contact
       # Deletes the AccountingContact identified by `id`.
       request = Models::Operations::RemoveAccountingContactRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -12603,6 +12619,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingContactRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -12630,6 +12647,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -12703,13 +12721,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingCreditmemoResponse) }
-    def remove_accounting_creditmemo(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingCreditmemoResponse) }
+    def remove_accounting_creditmemo(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_creditmemo - Remove a creditmemo
       # Deletes the AccountingCreditmemo identified by `id`.
       request = Models::Operations::RemoveAccountingCreditmemoRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -12721,6 +12740,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingCreditmemoRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -12748,6 +12768,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -12821,13 +12842,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingExpenseResponse) }
-    def remove_accounting_expense(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingExpenseResponse) }
+    def remove_accounting_expense(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_expense - Remove an expense
       # Deletes the AccountingExpense identified by `id`.
       request = Models::Operations::RemoveAccountingExpenseRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -12839,6 +12861,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingExpenseRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -12866,6 +12889,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -12939,13 +12963,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingExpensereportResponse) }
-    def remove_accounting_expensereport(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingExpensereportResponse) }
+    def remove_accounting_expensereport(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_expensereport - Remove an expensereport
       # Deletes the AccountingExpensereport identified by `id`.
       request = Models::Operations::RemoveAccountingExpensereportRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -12957,6 +12982,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingExpensereportRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -12984,6 +13010,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -13057,13 +13084,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingInvoiceResponse) }
-    def remove_accounting_invoice(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingInvoiceResponse) }
+    def remove_accounting_invoice(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_invoice - Remove an invoice
       # Deletes the AccountingInvoice identified by `id`.
       request = Models::Operations::RemoveAccountingInvoiceRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -13075,6 +13103,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingInvoiceRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -13102,6 +13131,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -13175,13 +13205,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingJournalResponse) }
-    def remove_accounting_journal(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingJournalResponse) }
+    def remove_accounting_journal(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_journal - Remove a journal
       # Deletes the AccountingJournal identified by `id`.
       request = Models::Operations::RemoveAccountingJournalRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -13193,6 +13224,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingJournalRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -13220,6 +13252,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -13293,15 +13326,16 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingOrderResponse) }
-    def remove_accounting_order(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingOrderResponse) }
+    def remove_accounting_order(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_order - Remove an order
       # Deletes the AccountingOrder identified by `id`.
       #
       # @deprecated method: This will be removed in a future release, please migrate away from it as soon as possible.
       request = Models::Operations::RemoveAccountingOrderRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -13313,6 +13347,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingOrderRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -13340,6 +13375,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -13413,13 +13449,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingPaymenttermResponse) }
-    def remove_accounting_paymentterm(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingPaymenttermResponse) }
+    def remove_accounting_paymentterm(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_paymentterm - Remove a paymentterm
       # Deletes the AccountingPaymentterm identified by `id`.
       request = Models::Operations::RemoveAccountingPaymenttermRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -13431,6 +13468,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingPaymenttermRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -13458,6 +13496,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -13531,13 +13570,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingProjectResponse) }
-    def remove_accounting_project(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingProjectResponse) }
+    def remove_accounting_project(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_project - Remove a project
       # Deletes the AccountingProject identified by `id`.
       request = Models::Operations::RemoveAccountingProjectRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -13549,6 +13589,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingProjectRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -13576,6 +13617,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -13649,13 +13691,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingPurchaseorderResponse) }
-    def remove_accounting_purchaseorder(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingPurchaseorderResponse) }
+    def remove_accounting_purchaseorder(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_purchaseorder - Remove a purchaseorder
       # Deletes the AccountingPurchaseorder identified by `id`.
       request = Models::Operations::RemoveAccountingPurchaseorderRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -13667,6 +13710,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingPurchaseorderRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -13694,6 +13738,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -13767,13 +13812,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingQuoteResponse) }
-    def remove_accounting_quote(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingQuoteResponse) }
+    def remove_accounting_quote(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_quote - Remove a quote
       # Deletes the AccountingQuote identified by `id`.
       request = Models::Operations::RemoveAccountingQuoteRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -13785,6 +13831,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingQuoteRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -13812,6 +13859,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -13885,13 +13933,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingSalesorderResponse) }
-    def remove_accounting_salesorder(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingSalesorderResponse) }
+    def remove_accounting_salesorder(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_salesorder - Remove a salesorder
       # Deletes the AccountingSalesorder identified by `id`.
       request = Models::Operations::RemoveAccountingSalesorderRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -13903,6 +13952,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingSalesorderRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -13930,6 +13980,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -14003,13 +14054,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingTaxrateResponse) }
-    def remove_accounting_taxrate(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingTaxrateResponse) }
+    def remove_accounting_taxrate(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_taxrate - Remove a taxrate
       # Deletes the AccountingTaxrate identified by `id`.
       request = Models::Operations::RemoveAccountingTaxrateRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -14021,6 +14073,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingTaxrateRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -14048,6 +14101,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -14121,13 +14175,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingTransactionResponse) }
-    def remove_accounting_transaction(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingTransactionResponse) }
+    def remove_accounting_transaction(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_transaction - Remove a transaction
       # Deletes the AccountingTransaction identified by `id`.
       request = Models::Operations::RemoveAccountingTransactionRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -14139,6 +14194,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingTransactionRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -14166,6 +14222,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value
@@ -14239,13 +14296,14 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, id: ::String, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingVendorcreditResponse) }
-    def remove_accounting_vendorcredit(connection_id:, id:, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::RemoveAccountingVendorcreditResponse) }
+    def remove_accounting_vendorcredit(connection_id:, id:, notify: nil, timeout_ms: nil, http_headers: nil)
       # remove_accounting_vendorcredit - Remove a vendorcredit
       # Deletes the AccountingVendorcredit identified by `id`.
       request = Models::Operations::RemoveAccountingVendorcreditRequest.new(
         connection_id: connection_id,
-        id: id
+        id: id,
+        notify: notify
       )
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
@@ -14257,6 +14315,7 @@ module UnifiedRubySDK
       )
       headers = {}
       headers = T.cast(headers, T::Hash[::String, ::String])
+      query_params = Utils.get_query_params(Models::Operations::RemoveAccountingVendorcreditRequest, request, nil)
       headers['Accept'] = '*/*'
       headers['user-agent'] = @sdk_configuration.user_agent
 
@@ -14284,6 +14343,7 @@ module UnifiedRubySDK
         http_response = T.must(connection).delete(url) do |req|
           req.headers.merge!(headers)
           req.options.timeout = timeout unless timeout.nil?
+          req.params = query_params
           Utils.configure_request_security(req, security)
           http_headers&.each do |key, value|
             req.headers[key.to_s] = value

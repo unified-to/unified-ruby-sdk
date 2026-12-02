@@ -45,7 +45,7 @@ res = s.lead.create_crm_lead(crm_lead: Models::Shared::CrmLead.new(
     ),
   ],
   first_name: 'Robbie',
-  id: '0f3b3d34-79f5-46ee-a849-1c20fd5d59e0',
+  id: 'f566d78f-c99a-47a5-8b95-6c1c8c98a32e',
   is_active: true,
   last_name: 'Wiegand',
   link_urls: [
@@ -57,7 +57,7 @@ res = s.lead.create_crm_lead(crm_lead: Models::Shared::CrmLead.new(
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CrmMetadataFormat::TEXT,
-      id: 'fda0c952-444f-4a24-ae68-5e0a4e688204',
+      id: 'cd4243a8-a86b-4702-ae46-1c3f09c04626',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'tripudio'
@@ -81,7 +81,7 @@ res = s.lead.create_crm_lead(crm_lead: Models::Shared::CrmLead.new(
     ),
   ],
   title: 'Future Response Specialist',
-  updated_at: DateTime.iso8601('2020-05-21T09:18:06.067Z')
+  updated_at: DateTime.iso8601('2020-05-21T11:25:33.349Z')
 ), connection_id: '<id>')
 
 unless res.crm_lead.nil?
@@ -232,7 +232,7 @@ req = Models::Operations::PatchCrmLeadRequest.new(
       ),
     ],
     first_name: 'Robbie',
-    id: '8a56c5f7-4fb4-441c-b6da-198f097b0c46',
+    id: 'aada8060-a798-4269-a587-81d115ffb7bb',
     is_active: true,
     last_name: 'Wiegand',
     link_urls: [
@@ -244,7 +244,7 @@ req = Models::Operations::PatchCrmLeadRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: 'a00a764b-9f8b-49a4-ad8d-ee4ae37159d2',
+        id: '6b6603cd-8489-42af-b50c-81a2cc0bd00f',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'tripudio'
@@ -268,7 +268,7 @@ req = Models::Operations::PatchCrmLeadRequest.new(
       ),
     ],
     title: 'Future Response Specialist',
-    updated_at: DateTime.iso8601('2020-05-21T09:18:06.069Z')
+    updated_at: DateTime.iso8601('2020-05-21T11:25:33.350Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -323,10 +323,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Lead       |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Lead                                                                                                                                                                                                                                |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -374,7 +375,7 @@ req = Models::Operations::UpdateCrmLeadRequest.new(
       ),
     ],
     first_name: 'Robbie',
-    id: '8a56c5f7-4fb4-441c-b6da-198f097b0c46',
+    id: 'aada8060-a798-4269-a587-81d115ffb7bb',
     is_active: true,
     last_name: 'Wiegand',
     link_urls: [
@@ -386,7 +387,7 @@ req = Models::Operations::UpdateCrmLeadRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: 'a00a764b-9f8b-49a4-ad8d-ee4ae37159d2',
+        id: '6b6603cd-8489-42af-b50c-81a2cc0bd00f',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'tripudio'
@@ -410,7 +411,7 @@ req = Models::Operations::UpdateCrmLeadRequest.new(
       ),
     ],
     title: 'Future Response Specialist',
-    updated_at: DateTime.iso8601('2020-05-21T09:18:06.069Z')
+    updated_at: DateTime.iso8601('2020-05-21T11:25:33.350Z')
   ),
   connection_id: '<id>',
   id: '<id>'

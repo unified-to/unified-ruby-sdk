@@ -16,11 +16,14 @@ module UnifiedRubySDK
         field :connection_id, ::String, { 'path_param': { 'field_name': 'connection_id', 'style': 'simple', 'explode': false } }
         # ID of the Candidate
         field :id, ::String, { 'path_param': { 'field_name': 'id', 'style': 'simple', 'explode': false } }
+        # Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies.
+        field :notify, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'query_param': { 'field_name': 'notify', 'style': 'form', 'explode': true } }
 
-        sig { params(connection_id: ::String, id: ::String).void }
-        def initialize(connection_id:, id:)
+        sig { params(connection_id: ::String, id: ::String, notify: T.nilable(T::Boolean)).void }
+        def initialize(connection_id:, id:, notify: nil)
           @connection_id = connection_id
           @id = id
+          @notify = notify
         end
 
         sig { params(other: T.untyped).returns(T::Boolean) }
@@ -28,6 +31,7 @@ module UnifiedRubySDK
           return false unless other.is_a? self.class
           return false unless @connection_id == other.connection_id
           return false unless @id == other.id
+          return false unless @notify == other.notify
           true
         end
       end

@@ -29,12 +29,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.transaction.create_accounting_transaction(accounting_transaction: Models::Shared::AccountingTransaction.new(
   created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-  id: 'ff5da64d-84a4-4577-b7f8-43e4fdbe5600',
+  id: '9d232526-c222-4b70-a0ef-454eb4fea117',
   lineitems: [
     Models::Shared::AccountingTransactionLineItem.new(
       category_ids: [],
       description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-      id: '06a0990a-e033-4137-a5a6-9c163c979c89',
+      id: 'acb33c67-ff55-4f14-a99a-eb7e4028f3dd',
       name: 'Table',
       total_amount: 10_184.0,
       unit_amount: 536.0,
@@ -47,7 +47,7 @@ res = s.transaction.create_accounting_transaction(accounting_transaction: Models
   tax_amount: 0.0,
   total_amount: 10_184.0,
   transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-  updated_at: DateTime.iso8601('2019-10-14T13:17:18.427Z')
+  updated_at: DateTime.iso8601('2019-10-14T13:28:11.242Z')
 ), connection_id: '<id>')
 
 unless res.accounting_transaction.nil?
@@ -182,12 +182,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAccountingTransactionRequest.new(
   accounting_transaction: Models::Shared::AccountingTransaction.new(
     created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    id: '69f27a68-0d38-44d2-b3ff-82952f234808',
+    id: 'c624cb55-bc55-4558-bd36-3ef2799c576f',
     lineitems: [
       Models::Shared::AccountingTransactionLineItem.new(
         category_ids: [],
         description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-        id: '91afaccb-48e1-4f81-b565-ff36c966784f',
+        id: 'a524e380-41d4-4a20-8fd2-2b2f2b6e83c4',
         name: 'Table',
         total_amount: 10_184.0,
         unit_amount: 536.0,
@@ -200,7 +200,7 @@ req = Models::Operations::PatchAccountingTransactionRequest.new(
     tax_amount: 0.0,
     total_amount: 10_184.0,
     transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    updated_at: DateTime.iso8601('2019-10-14T13:17:18.427Z')
+    updated_at: DateTime.iso8601('2019-10-14T13:28:11.242Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -255,10 +255,11 @@ end
 
 ### Parameters
 
-| Parameter             | Type                  | Required              | Description           |
-| --------------------- | --------------------- | --------------------- | --------------------- |
-| `connection_id`       | *::String*            | :heavy_check_mark:    | ID of the connection  |
-| `id`                  | *::String*            | :heavy_check_mark:    | ID of the Transaction |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Transaction                                                                                                                                                                                                                         |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -290,12 +291,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAccountingTransactionRequest.new(
   accounting_transaction: Models::Shared::AccountingTransaction.new(
     created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    id: '69f27a68-0d38-44d2-b3ff-82952f234808',
+    id: 'c624cb55-bc55-4558-bd36-3ef2799c576f',
     lineitems: [
       Models::Shared::AccountingTransactionLineItem.new(
         category_ids: [],
         description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-        id: '91afaccb-48e1-4f81-b565-ff36c966784f',
+        id: 'a524e380-41d4-4a20-8fd2-2b2f2b6e83c4',
         name: 'Table',
         total_amount: 10_184.0,
         unit_amount: 536.0,
@@ -308,7 +309,7 @@ req = Models::Operations::UpdateAccountingTransactionRequest.new(
     tax_amount: 0.0,
     total_amount: 10_184.0,
     transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    updated_at: DateTime.iso8601('2019-10-14T13:17:18.427Z')
+    updated_at: DateTime.iso8601('2019-10-14T13:28:11.242Z')
   ),
   connection_id: '<id>',
   id: '<id>'

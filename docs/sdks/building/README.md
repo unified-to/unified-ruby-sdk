@@ -45,7 +45,7 @@ res = s.building.create_property_building(property_building: Models::Shared::Pro
       type: Models::Shared::PropertyEmailType::WORK
     ),
   ],
-  id: '52f13b79-809f-4d68-a033-32e92e0895bf',
+  id: 'a1244854-6e6e-41c4-b5bd-f98aadbb02fd',
   image_urls: [
     'https://picsum.photos/seed/iKwTH/3933/54',
   ],
@@ -63,7 +63,7 @@ res = s.building.create_property_building(property_building: Models::Shared::Pro
   timezone: 'America/Los_Angeles',
   type: Models::Shared::PropertyBuildingType::STUDENT,
   unit_count: 132.0,
-  updated_at: DateTime.iso8601('2026-09-16T21:59:54.832Z'),
+  updated_at: DateTime.iso8601('2026-09-17T21:30:42.773Z'),
   year_built: 1963.0
 ), connection_id: '<id>')
 
@@ -215,7 +215,7 @@ req = Models::Operations::PatchPropertyBuildingRequest.new(
         type: Models::Shared::PropertyEmailType::WORK
       ),
     ],
-    id: '0bdeec4d-15b5-4f72-b6cc-b82946c0b158',
+    id: '1a773125-de6a-424c-a393-f5eacf6ebb13',
     image_urls: [
       'https://picsum.photos/seed/iKwTH/3933/54',
     ],
@@ -233,7 +233,7 @@ req = Models::Operations::PatchPropertyBuildingRequest.new(
     timezone: 'America/Los_Angeles',
     type: Models::Shared::PropertyBuildingType::STUDENT,
     unit_count: 132.0,
-    updated_at: DateTime.iso8601('2026-09-16T21:59:54.852Z'),
+    updated_at: DateTime.iso8601('2026-09-17T21:30:42.787Z'),
     year_built: 1963.0
   ),
   connection_id: '<id>',
@@ -289,10 +289,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Building   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Building                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -340,7 +341,7 @@ req = Models::Operations::UpdatePropertyBuildingRequest.new(
         type: Models::Shared::PropertyEmailType::WORK
       ),
     ],
-    id: '0bdeec4d-15b5-4f72-b6cc-b82946c0b158',
+    id: '1a773125-de6a-424c-a393-f5eacf6ebb13',
     image_urls: [
       'https://picsum.photos/seed/iKwTH/3933/54',
     ],
@@ -358,7 +359,7 @@ req = Models::Operations::UpdatePropertyBuildingRequest.new(
     timezone: 'America/Los_Angeles',
     type: Models::Shared::PropertyBuildingType::STUDENT,
     unit_count: 132.0,
-    updated_at: DateTime.iso8601('2026-09-16T21:59:54.852Z'),
+    updated_at: DateTime.iso8601('2026-09-17T21:30:42.787Z'),
     year_built: 1963.0
   ),
   connection_id: '<id>',

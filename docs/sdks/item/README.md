@@ -33,7 +33,7 @@ res = s.item.create_commerce_item(commerce_item: Models::Shared::CommerceItem.ne
   description: 'Abeo surculus custodia ventus solio.',
   duration: 104.0,
   global_code: '978-0-85270-680-0',
-  id: '2726a410-9ccf-4862-94c0-62ee16513492',
+  id: '716c9277-86ab-4351-ab10-09e149331535',
   is_active: false,
   is_featured: false,
   is_taxable: true,
@@ -42,10 +42,10 @@ res = s.item.create_commerce_item(commerce_item: Models::Shared::CommerceItem.ne
     Models::Shared::CommerceItemMedia.new(
       alt: 'Eveniet acies.',
       height: 876.0,
-      id: '76d41bdd-4b85-4ed2-ad0d-50e903fad98f',
+      id: 'fc92d1a9-57c5-461a-9101-314f6522a17d',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '5ff53492-e3fd-4c60-8b50-807d2812b999',
+          id: '62a78c7e-2685-44ed-91f2-2d4e959116fa',
           slug: 'candidus',
           value: 'doloremque'
         ),
@@ -58,10 +58,10 @@ res = s.item.create_commerce_item(commerce_item: Models::Shared::CommerceItem.ne
     Models::Shared::CommerceItemMedia.new(
       alt: 'Comedo.',
       height: 651.0,
-      id: '479552f5-a64a-4d7c-9acb-33a6c5162617',
+      id: '5b965a12-b225-4f4d-aa20-86e353a99812',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: 'e2504d7a-f065-48ea-b5ce-7feffdef1918',
+          id: '3e58567f-8b1a-436a-a64f-e3dab3a10c21',
           slug: 'bis',
           value: 'somniculosus'
         ),
@@ -78,7 +78,7 @@ res = s.item.create_commerce_item(commerce_item: Models::Shared::CommerceItem.ne
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CommerceMetadataFormat::TEXT,
-      id: 'c8610bfa-eb44-4229-bbdd-bd870c77c684',
+      id: '1b019718-16db-46a2-89b8-3757de68b363',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'abstergo'
@@ -101,7 +101,7 @@ res = s.item.create_commerce_item(commerce_item: Models::Shared::CommerceItem.ne
   ],
   total_stock: 682.0,
   type: 'SERVICE',
-  updated_at: DateTime.iso8601('2022-05-05T07:11:49.510Z'),
+  updated_at: DateTime.iso8601('2022-05-05T16:49:03.513Z'),
   vendor_name: 'Rohan - Pouros',
   weight: 37.0,
   weight_unit: Models::Shared::WeightUnit::OZ
@@ -243,7 +243,7 @@ req = Models::Operations::PatchCommerceItemRequest.new(
     description: 'Abeo surculus custodia ventus solio.',
     duration: 104.0,
     global_code: '978-0-85270-680-0',
-    id: 'b9fb1f36-e6e3-475d-a330-dc4f87aa57b7',
+    id: '735c9bdf-798d-4744-9760-5f43e4f9614c',
     is_active: false,
     is_featured: false,
     is_taxable: true,
@@ -252,10 +252,10 @@ req = Models::Operations::PatchCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Eveniet acies.',
         height: 876.0,
-        id: 'd8e05102-2347-4488-b306-a2b8c823869a',
+        id: 'f17602c2-0bf1-4381-ae71-e08c2c537bba',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '0d4ff3dc-9a4a-4dad-b84e-424dc75f8d82',
+            id: '27229bd3-8aa6-4af5-84f4-4e5e554a4e9f',
             slug: 'candidus',
             value: 'doloremque'
           ),
@@ -268,10 +268,10 @@ req = Models::Operations::PatchCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Comedo.',
         height: 651.0,
-        id: 'f8d09407-f177-43a6-84a7-1629bdc2434e',
+        id: '2c812e6b-ef2c-46d9-ac84-3efe46646f46',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '7e8d75c4-c2b9-4a9e-9c8d-b081e87309e7',
+            id: '59274bab-a2d5-4498-a84f-ad82615be560',
             slug: 'bis',
             value: 'somniculosus'
           ),
@@ -288,7 +288,7 @@ req = Models::Operations::PatchCommerceItemRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: '3971773c-c645-4882-a710-aef9327b755d',
+        id: '8d1f32a6-cae9-42fb-a048-2d6ac4935607',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'abstergo'
@@ -311,7 +311,7 @@ req = Models::Operations::PatchCommerceItemRequest.new(
     ],
     total_stock: 682.0,
     type: 'SERVICE',
-    updated_at: DateTime.iso8601('2022-05-05T07:11:49.524Z'),
+    updated_at: DateTime.iso8601('2022-05-05T16:49:03.521Z'),
     vendor_name: 'Rohan - Pouros',
     weight: 37.0,
     weight_unit: Models::Shared::WeightUnit::OZ
@@ -369,10 +369,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Item       |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Item                                                                                                                                                                                                                                |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -408,7 +409,7 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
     description: 'Abeo surculus custodia ventus solio.',
     duration: 104.0,
     global_code: '978-0-85270-680-0',
-    id: 'b9fb1f36-e6e3-475d-a330-dc4f87aa57b7',
+    id: '735c9bdf-798d-4744-9760-5f43e4f9614c',
     is_active: false,
     is_featured: false,
     is_taxable: true,
@@ -417,10 +418,10 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Eveniet acies.',
         height: 876.0,
-        id: 'd8e05102-2347-4488-b306-a2b8c823869a',
+        id: 'f17602c2-0bf1-4381-ae71-e08c2c537bba',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '0d4ff3dc-9a4a-4dad-b84e-424dc75f8d82',
+            id: '27229bd3-8aa6-4af5-84f4-4e5e554a4e9f',
             slug: 'candidus',
             value: 'doloremque'
           ),
@@ -433,10 +434,10 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Comedo.',
         height: 651.0,
-        id: 'f8d09407-f177-43a6-84a7-1629bdc2434e',
+        id: '2c812e6b-ef2c-46d9-ac84-3efe46646f46',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '7e8d75c4-c2b9-4a9e-9c8d-b081e87309e7',
+            id: '59274bab-a2d5-4498-a84f-ad82615be560',
             slug: 'bis',
             value: 'somniculosus'
           ),
@@ -453,7 +454,7 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: '3971773c-c645-4882-a710-aef9327b755d',
+        id: '8d1f32a6-cae9-42fb-a048-2d6ac4935607',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'abstergo'
@@ -476,7 +477,7 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
     ],
     total_stock: 682.0,
     type: 'SERVICE',
-    updated_at: DateTime.iso8601('2022-05-05T07:11:49.524Z'),
+    updated_at: DateTime.iso8601('2022-05-05T16:49:03.521Z'),
     vendor_name: 'Rohan - Pouros',
     weight: 37.0,
     weight_unit: Models::Shared::WeightUnit::OZ

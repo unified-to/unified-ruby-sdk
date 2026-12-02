@@ -45,7 +45,7 @@ res = s.guest.create_property_guest(property_guest: Models::Shared::PropertyGues
     ),
   ],
   first_name: 'Ed',
-  id: 'a857a597-22fd-4d81-9045-49dbac52f933',
+  id: '69ba07a8-9473-4269-88b5-fdb4d1435d09',
   image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
   language: 'es',
   last_name: 'Pacocha',
@@ -59,7 +59,7 @@ res = s.guest.create_property_guest(property_guest: Models::Shared::PropertyGues
       type: Models::Shared::PropertyTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2025-07-27T02:43:57.202Z')
+  updated_at: DateTime.iso8601('2025-07-27T21:07:21.994Z')
 ), connection_id: '<id>')
 
 unless res.property_guest.nil?
@@ -210,7 +210,7 @@ req = Models::Operations::PatchPropertyGuestRequest.new(
       ),
     ],
     first_name: 'Ed',
-    id: 'c00e55a6-6ea2-4122-b4cf-6ee5a2bb5aaf',
+    id: '0c917934-7073-4158-90ab-8fc39647945f',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
     language: 'es',
     last_name: 'Pacocha',
@@ -224,7 +224,7 @@ req = Models::Operations::PatchPropertyGuestRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2025-07-27T02:43:57.214Z')
+    updated_at: DateTime.iso8601('2025-07-27T21:07:22.005Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -279,10 +279,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Guest      |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Guest                                                                                                                                                                                                                               |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -330,7 +331,7 @@ req = Models::Operations::UpdatePropertyGuestRequest.new(
       ),
     ],
     first_name: 'Ed',
-    id: 'c00e55a6-6ea2-4122-b4cf-6ee5a2bb5aaf',
+    id: '0c917934-7073-4158-90ab-8fc39647945f',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
     language: 'es',
     last_name: 'Pacocha',
@@ -344,7 +345,7 @@ req = Models::Operations::UpdatePropertyGuestRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2025-07-27T02:43:57.214Z')
+    updated_at: DateTime.iso8601('2025-07-27T21:07:22.005Z')
   ),
   connection_id: '<id>',
   id: '<id>'

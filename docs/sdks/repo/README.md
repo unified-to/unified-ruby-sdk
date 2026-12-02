@@ -53,11 +53,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.repo.create_repo_branch(repo_branch: Models::Shared::RepoBranch.new(
   created_at: DateTime.iso8601('2019-02-24T09:33:48.540Z'),
-  id: '2b660116-a8bb-4701-9a33-3461765140d4',
+  id: '08c678cb-0bc5-4b73-872a-3b4044903c52',
   metadata: [],
   name: 'feed-generate',
   repo_id: '<id>',
-  updated_at: DateTime.iso8601('2020-01-11T23:31:58.574Z')
+  updated_at: DateTime.iso8601('2020-01-12T02:21:41.572Z')
 ), connection_id: '<id>')
 
 unless res.repo_branch.nil?
@@ -103,14 +103,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.repo.create_repo_commit(repo_commit: Models::Shared::RepoCommit.new(
   created_at: DateTime.iso8601('2020-07-12T16:20:42.520Z'),
-  id: '924306a3-d82a-453e-828f-7458c2832499',
+  id: '96ad01e7-a417-4e00-a7b3-b5b602603bb5',
   lines_added: 313.0,
   lines_changed: 659.0,
   lines_deleted: 482.0,
   message: 'input bluetooth circuit',
   metadata: [],
   repo_id: '<id>',
-  updated_at: DateTime.iso8601('2023-06-19T02:36:17.700Z')
+  updated_at: DateTime.iso8601('2023-06-19T14:04:00.462Z')
 ), connection_id: '<id>')
 
 unless res.repo_commit.nil?
@@ -158,10 +158,10 @@ res = s.repo.create_repo_organization(repo_organization: Models::Shared::RepoOrg
   avatar_url: 'https://picsum.photos/seed/lrhLYL/442/3048',
   created_at: DateTime.iso8601('2022-07-07T00:18:40.748Z'),
   description: 'Stella coniuratio.',
-  id: '0e5a9dcf-c56d-413c-97c0-56963197057a',
+  id: '6efdbf26-5be8-49f9-a5c8-ccbb6341654b',
   metadata: [],
   name: 'Reilly, Schamberger and Dickens',
-  updated_at: DateTime.iso8601('2023-09-01T08:49:25.427Z'),
+  updated_at: DateTime.iso8601('2023-09-01T15:21:42.487Z'),
   web_url: 'https://authorized-convection.name/'
 ), connection_id: '<id>')
 
@@ -207,9 +207,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.repo.create_repo_pullrequest(repo_pullrequest: Models::Shared::RepoPullrequest.new(
-  closed_at: DateTime.iso8601('2025-05-26T00:22:25.811Z'),
+  closed_at: DateTime.iso8601('2025-05-26T15:15:16.163Z'),
   created_at: DateTime.iso8601('2023-02-27T09:37:13.663Z'),
-  id: 'bd9da467-e4df-4cad-b835-61cb95035884',
+  id: 'b4382827-c160-4d48-80cf-292005afb182',
   labels: [
     'crudelis',
     'uxor',
@@ -218,7 +218,7 @@ res = s.repo.create_repo_pullrequest(repo_pullrequest: Models::Shared::RepoPullr
   notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
   status: Models::Shared::RepoPullrequestStatus::APPROVED,
   title: 'compress redundant application',
-  updated_at: DateTime.iso8601('2026-02-18T18:07:46.684Z')
+  updated_at: DateTime.iso8601('2026-02-19T13:53:43.436Z')
 ), connection_id: '<id>')
 
 unless res.repo_pullrequest.nil?
@@ -265,11 +265,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.repo.create_repo_repository(repo_repository: Models::Shared::RepoRepository.new(
   created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
   description: 'Armarium suus depono apostolus.',
-  id: 'dc832755-67b5-41ea-bb4c-24533e241ee8',
+  id: '296a34f7-851a-41ba-bba8-26e95234ec68',
   is_private: false,
   metadata: [],
   name: 'intently-book',
-  updated_at: DateTime.iso8601('2024-03-09T20:40:47.677Z'),
+  updated_at: DateTime.iso8601('2024-03-10T02:01:23.504Z'),
   web_url: 'https://evil-pantyhose.name'
 ), connection_id: '<id>')
 
@@ -753,11 +753,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchRepoBranchRequest.new(
   repo_branch: Models::Shared::RepoBranch.new(
     created_at: DateTime.iso8601('2019-02-24T09:33:48.540Z'),
-    id: 'b8785a3c-11d8-439a-a8e3-d0e2b3257096',
+    id: '1d5b1ca3-26fe-4d1b-914b-86ecb2b66b78',
     metadata: [],
     name: 'feed-generate',
     repo_id: '<id>',
-    updated_at: DateTime.iso8601('2020-01-11T23:31:58.575Z')
+    updated_at: DateTime.iso8601('2020-01-12T02:21:41.572Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -806,14 +806,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchRepoCommitRequest.new(
   repo_commit: Models::Shared::RepoCommit.new(
     created_at: DateTime.iso8601('2020-07-12T16:20:42.520Z'),
-    id: '833dc001-ee3c-40a7-88d8-7faca92fe157',
+    id: '6bce4c5b-ca91-41f6-98d1-b8d46c6d67b8',
     lines_added: 313.0,
     lines_changed: 659.0,
     lines_deleted: 482.0,
     message: 'input bluetooth circuit',
     metadata: [],
     repo_id: '<id>',
-    updated_at: DateTime.iso8601('2023-06-19T02:36:17.706Z')
+    updated_at: DateTime.iso8601('2023-06-19T14:04:00.467Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -864,10 +864,10 @@ req = Models::Operations::PatchRepoOrganizationRequest.new(
     avatar_url: 'https://picsum.photos/seed/lrhLYL/442/3048',
     created_at: DateTime.iso8601('2022-07-07T00:18:40.748Z'),
     description: 'Stella coniuratio.',
-    id: '536842c7-6e16-40be-a4d8-482e2a4f40cf',
+    id: 'f6637c9b-6d84-4d16-8489-4ac634e61c98',
     metadata: [],
     name: 'Reilly, Schamberger and Dickens',
-    updated_at: DateTime.iso8601('2023-09-01T08:49:25.430Z'),
+    updated_at: DateTime.iso8601('2023-09-01T15:21:42.489Z'),
     web_url: 'https://authorized-convection.name/'
   ),
   connection_id: '<id>',
@@ -916,9 +916,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchRepoPullrequestRequest.new(
   repo_pullrequest: Models::Shared::RepoPullrequest.new(
-    closed_at: DateTime.iso8601('2025-05-26T00:22:25.819Z'),
+    closed_at: DateTime.iso8601('2025-05-26T15:15:16.167Z'),
     created_at: DateTime.iso8601('2023-02-27T09:37:13.663Z'),
-    id: '6aec8d46-8596-4a95-89ed-0d6c1e5f7f77',
+    id: '49ad02ab-f67a-45d7-9491-3df601eb2887',
     labels: [
       'crudelis',
       'uxor',
@@ -927,7 +927,7 @@ req = Models::Operations::PatchRepoPullrequestRequest.new(
     notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
     status: Models::Shared::RepoPullrequestStatus::APPROVED,
     title: 'compress redundant application',
-    updated_at: DateTime.iso8601('2026-02-18T18:07:46.695Z')
+    updated_at: DateTime.iso8601('2026-02-19T13:53:43.443Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -977,11 +977,11 @@ req = Models::Operations::PatchRepoRepositoryRequest.new(
   repo_repository: Models::Shared::RepoRepository.new(
     created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
     description: 'Armarium suus depono apostolus.',
-    id: 'bb6a8569-76b7-4149-9957-27e582c34bb1',
+    id: '048fa604-9752-4b21-8e67-88289d08991e',
     is_private: false,
     metadata: [],
     name: 'intently-book',
-    updated_at: DateTime.iso8601('2024-03-09T20:40:47.680Z'),
+    updated_at: DateTime.iso8601('2024-03-10T02:01:23.507Z'),
     web_url: 'https://evil-pantyhose.name'
   ),
   connection_id: '<id>',
@@ -1037,10 +1037,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Branch     |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Branch                                                                                                                                                                                                                              |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1078,10 +1079,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Commit     |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Commit                                                                                                                                                                                                                              |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1119,10 +1121,11 @@ end
 
 ### Parameters
 
-| Parameter              | Type                   | Required               | Description            |
-| ---------------------- | ---------------------- | ---------------------- | ---------------------- |
-| `connection_id`        | *::String*             | :heavy_check_mark:     | ID of the connection   |
-| `id`                   | *::String*             | :heavy_check_mark:     | ID of the Organization |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Organization                                                                                                                                                                                                                        |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1160,10 +1163,11 @@ end
 
 ### Parameters
 
-| Parameter             | Type                  | Required              | Description           |
-| --------------------- | --------------------- | --------------------- | --------------------- |
-| `connection_id`       | *::String*            | :heavy_check_mark:    | ID of the connection  |
-| `id`                  | *::String*            | :heavy_check_mark:    | ID of the Pullrequest |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Pullrequest                                                                                                                                                                                                                         |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1201,10 +1205,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Repository |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Repository                                                                                                                                                                                                                          |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1236,11 +1241,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateRepoBranchRequest.new(
   repo_branch: Models::Shared::RepoBranch.new(
     created_at: DateTime.iso8601('2019-02-24T09:33:48.540Z'),
-    id: 'b8785a3c-11d8-439a-a8e3-d0e2b3257096',
+    id: '1d5b1ca3-26fe-4d1b-914b-86ecb2b66b78',
     metadata: [],
     name: 'feed-generate',
     repo_id: '<id>',
-    updated_at: DateTime.iso8601('2020-01-11T23:31:58.575Z')
+    updated_at: DateTime.iso8601('2020-01-12T02:21:41.572Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1289,14 +1294,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateRepoCommitRequest.new(
   repo_commit: Models::Shared::RepoCommit.new(
     created_at: DateTime.iso8601('2020-07-12T16:20:42.520Z'),
-    id: '833dc001-ee3c-40a7-88d8-7faca92fe157',
+    id: '6bce4c5b-ca91-41f6-98d1-b8d46c6d67b8',
     lines_added: 313.0,
     lines_changed: 659.0,
     lines_deleted: 482.0,
     message: 'input bluetooth circuit',
     metadata: [],
     repo_id: '<id>',
-    updated_at: DateTime.iso8601('2023-06-19T02:36:17.706Z')
+    updated_at: DateTime.iso8601('2023-06-19T14:04:00.467Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1347,10 +1352,10 @@ req = Models::Operations::UpdateRepoOrganizationRequest.new(
     avatar_url: 'https://picsum.photos/seed/lrhLYL/442/3048',
     created_at: DateTime.iso8601('2022-07-07T00:18:40.748Z'),
     description: 'Stella coniuratio.',
-    id: '536842c7-6e16-40be-a4d8-482e2a4f40cf',
+    id: 'f6637c9b-6d84-4d16-8489-4ac634e61c98',
     metadata: [],
     name: 'Reilly, Schamberger and Dickens',
-    updated_at: DateTime.iso8601('2023-09-01T08:49:25.430Z'),
+    updated_at: DateTime.iso8601('2023-09-01T15:21:42.489Z'),
     web_url: 'https://authorized-convection.name/'
   ),
   connection_id: '<id>',
@@ -1399,9 +1404,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateRepoPullrequestRequest.new(
   repo_pullrequest: Models::Shared::RepoPullrequest.new(
-    closed_at: DateTime.iso8601('2025-05-26T00:22:25.819Z'),
+    closed_at: DateTime.iso8601('2025-05-26T15:15:16.167Z'),
     created_at: DateTime.iso8601('2023-02-27T09:37:13.663Z'),
-    id: '6aec8d46-8596-4a95-89ed-0d6c1e5f7f77',
+    id: '49ad02ab-f67a-45d7-9491-3df601eb2887',
     labels: [
       'crudelis',
       'uxor',
@@ -1410,7 +1415,7 @@ req = Models::Operations::UpdateRepoPullrequestRequest.new(
     notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
     status: Models::Shared::RepoPullrequestStatus::APPROVED,
     title: 'compress redundant application',
-    updated_at: DateTime.iso8601('2026-02-18T18:07:46.695Z')
+    updated_at: DateTime.iso8601('2026-02-19T13:53:43.443Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1460,11 +1465,11 @@ req = Models::Operations::UpdateRepoRepositoryRequest.new(
   repo_repository: Models::Shared::RepoRepository.new(
     created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
     description: 'Armarium suus depono apostolus.',
-    id: 'bb6a8569-76b7-4149-9957-27e582c34bb1',
+    id: '048fa604-9752-4b21-8e67-88289d08991e',
     is_private: false,
     metadata: [],
     name: 'intently-book',
-    updated_at: DateTime.iso8601('2024-03-09T20:40:47.680Z'),
+    updated_at: DateTime.iso8601('2024-03-10T02:01:23.507Z'),
     web_url: 'https://evil-pantyhose.name'
   ),
   connection_id: '<id>',

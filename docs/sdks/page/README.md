@@ -31,12 +31,12 @@ res = s.page.create_kms_page(kms_page: Models::Shared::KmsPage.new(
   created_at: DateTime.iso8601('2019-05-20T18:06:50.749Z'),
   download_url: 'https://rusty-amnesty.name/',
   has_children: true,
-  id: '909f6c5f-433c-4656-a6a1-786c7db5fc5a',
+  id: '7acfaee8-2479-43cf-9a0a-001a326f4193',
   is_active: true,
   metadata: [],
   title: 'unbearably phooey validity',
   type: Models::Shared::KmsPageType::HTML,
-  updated_at: DateTime.iso8601('2025-11-13T11:01:16.512Z'),
+  updated_at: DateTime.iso8601('2025-11-14T08:30:09.833Z'),
   web_url: 'https://spiffy-bend.org/'
 ), connection_id: '<id>')
 
@@ -174,12 +174,12 @@ req = Models::Operations::PatchKmsPageRequest.new(
     created_at: DateTime.iso8601('2019-05-20T18:06:50.749Z'),
     download_url: 'https://rusty-amnesty.name/',
     has_children: true,
-    id: '045255ce-f489-4314-a45c-7416130136fb',
+    id: '2ae68fa3-c0db-4a8a-a3af-f4b428a6936e',
     is_active: true,
     metadata: [],
     title: 'unbearably phooey validity',
     type: Models::Shared::KmsPageType::HTML,
-    updated_at: DateTime.iso8601('2025-11-13T11:01:16.526Z'),
+    updated_at: DateTime.iso8601('2025-11-14T08:30:09.840Z'),
     web_url: 'https://spiffy-bend.org/'
   ),
   connection_id: '<id>',
@@ -235,10 +235,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Page       |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Page                                                                                                                                                                                                                                |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -272,12 +273,12 @@ req = Models::Operations::UpdateKmsPageRequest.new(
     created_at: DateTime.iso8601('2019-05-20T18:06:50.749Z'),
     download_url: 'https://rusty-amnesty.name/',
     has_children: true,
-    id: '045255ce-f489-4314-a45c-7416130136fb',
+    id: '2ae68fa3-c0db-4a8a-a3af-f4b428a6936e',
     is_active: true,
     metadata: [],
     title: 'unbearably phooey validity',
     type: Models::Shared::KmsPageType::HTML,
-    updated_at: DateTime.iso8601('2025-11-13T11:01:16.526Z'),
+    updated_at: DateTime.iso8601('2025-11-14T08:30:09.840Z'),
     web_url: 'https://spiffy-bend.org/'
   ),
   connection_id: '<id>',

@@ -39,12 +39,12 @@ res = s.signing.create_signing_document(signing_document: Models::Shared::Signin
   created_at: DateTime.iso8601('2021-05-02T09:35:23.679Z'),
   description: 'Unus ventosus caries vito spiritus patria ver.',
   expires_at: DateTime.iso8601('2021-06-04T01:21:34.949Z'),
-  id: 'e17a0dd7-e214-4481-872c-e3bdf8fee37c',
+  id: 'f6aade75-03fe-4f3e-9182-7c7485032328',
   metadata: [],
   name: 'Friesen, Casper and Blanda NDA',
-  sent_at: DateTime.iso8601('2022-07-08T04:22:59.575Z'),
+  sent_at: DateTime.iso8601('2022-07-08T09:40:04.259Z'),
   status: Models::Shared::SigningDocumentStatus::DRAFT,
-  updated_at: DateTime.iso8601('2025-10-05T10:30:26.778Z')
+  updated_at: DateTime.iso8601('2025-10-06T06:17:54.695Z')
 ), connection_id: '<id>')
 
 unless res.signing_document.nil?
@@ -91,12 +91,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.signing.create_signing_signatory(signing_signatory: Models::Shared::SigningSignatory.new(
   created_at: DateTime.iso8601('2022-04-16T19:25:01.966Z'),
   email: 'karli.fisher@icloud.com',
-  id: '8196d487-3509-4043-9131-9ba4bdff3424',
+  id: 'a413210e-ccbe-4cce-b3c1-3bc10e3923b3',
   metadata: [],
   name: 'Karli Fisher',
   role: Models::Shared::SigningSignatoryRole::SIGNER,
   status: Models::Shared::SigningSignatoryStatus::ERROR,
-  updated_at: DateTime.iso8601('2024-06-05T18:36:48.748Z')
+  updated_at: DateTime.iso8601('2024-06-06T06:08:56.591Z')
 ), connection_id: '<id>')
 
 unless res.signing_signatory.nil?
@@ -407,12 +407,12 @@ req = Models::Operations::PatchSigningDocumentRequest.new(
     created_at: DateTime.iso8601('2021-05-02T09:35:23.679Z'),
     description: 'Unus ventosus caries vito spiritus patria ver.',
     expires_at: DateTime.iso8601('2021-06-04T01:21:34.949Z'),
-    id: '4225a62c-d130-403e-a0ab-c468167308f5',
+    id: '05c4fe59-fa09-4824-ac52-e45fb9318cbb',
     metadata: [],
     name: 'Friesen, Casper and Blanda NDA',
-    sent_at: DateTime.iso8601('2022-07-08T04:22:59.578Z'),
+    sent_at: DateTime.iso8601('2022-07-08T09:40:04.261Z'),
     status: Models::Shared::SigningDocumentStatus::DRAFT,
-    updated_at: DateTime.iso8601('2025-10-05T10:30:26.790Z')
+    updated_at: DateTime.iso8601('2025-10-06T06:17:54.701Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -462,12 +462,12 @@ req = Models::Operations::PatchSigningSignatoryRequest.new(
   signing_signatory: Models::Shared::SigningSignatory.new(
     created_at: DateTime.iso8601('2022-04-16T19:25:01.966Z'),
     email: 'karli.fisher@icloud.com',
-    id: '1ba33946-5c32-44e7-8a3b-2e0fb97cc068',
+    id: 'eac41ee5-ec25-4055-a303-0896d68210ba',
     metadata: [],
     name: 'Karli Fisher',
     role: Models::Shared::SigningSignatoryRole::SIGNER,
     status: Models::Shared::SigningSignatoryStatus::ERROR,
-    updated_at: DateTime.iso8601('2024-06-05T18:36:48.754Z')
+    updated_at: DateTime.iso8601('2024-06-06T06:08:56.596Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -522,10 +522,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Document   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Document                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -563,10 +564,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Signatory  |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Signatory                                                                                                                                                                                                                           |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -600,12 +602,12 @@ req = Models::Operations::UpdateSigningDocumentRequest.new(
     created_at: DateTime.iso8601('2021-05-02T09:35:23.679Z'),
     description: 'Unus ventosus caries vito spiritus patria ver.',
     expires_at: DateTime.iso8601('2021-06-04T01:21:34.949Z'),
-    id: '4225a62c-d130-403e-a0ab-c468167308f5',
+    id: '05c4fe59-fa09-4824-ac52-e45fb9318cbb',
     metadata: [],
     name: 'Friesen, Casper and Blanda NDA',
-    sent_at: DateTime.iso8601('2022-07-08T04:22:59.578Z'),
+    sent_at: DateTime.iso8601('2022-07-08T09:40:04.261Z'),
     status: Models::Shared::SigningDocumentStatus::DRAFT,
-    updated_at: DateTime.iso8601('2025-10-05T10:30:26.790Z')
+    updated_at: DateTime.iso8601('2025-10-06T06:17:54.701Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -655,12 +657,12 @@ req = Models::Operations::UpdateSigningSignatoryRequest.new(
   signing_signatory: Models::Shared::SigningSignatory.new(
     created_at: DateTime.iso8601('2022-04-16T19:25:01.966Z'),
     email: 'karli.fisher@icloud.com',
-    id: '1ba33946-5c32-44e7-8a3b-2e0fb97cc068',
+    id: 'eac41ee5-ec25-4055-a303-0896d68210ba',
     metadata: [],
     name: 'Karli Fisher',
     role: Models::Shared::SigningSignatoryRole::SIGNER,
     status: Models::Shared::SigningSignatoryStatus::ERROR,
-    updated_at: DateTime.iso8601('2024-06-05T18:36:48.754Z')
+    updated_at: DateTime.iso8601('2024-06-06T06:08:56.596Z')
   ),
   connection_id: '<id>',
   id: '<id>'

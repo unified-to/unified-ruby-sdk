@@ -53,15 +53,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.uc.create_uc_call(uc_call: Models::Shared::UcCall.new(
-  answer_at: DateTime.iso8601('2025-06-06T18:13:11.407Z'),
+  answer_at: DateTime.iso8601('2025-06-07T08:54:27.201Z'),
   contacts: [],
-  conversation_identifier: '7733cb14-b35c-4421-981b-0cfb1be4e4da',
+  conversation_identifier: '3e6e2db7-7c11-42a5-a48c-487ce5f07d96',
   cost_amount: 2.7016,
   created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
   currency: 'USD',
   duration_seconds: 2132.0,
-  end_at: DateTime.iso8601('2024-06-12T00:04:34.772Z'),
-  id: '7733cb14-b35c-4421-981b-0cfb1be4e4da',
+  end_at: DateTime.iso8601('2024-06-12T07:57:16.036Z'),
+  id: '3e6e2db7-7c11-42a5-a48c-487ce5f07d96',
   is_private: false,
   metadata: [
     Models::Shared::UcMetadata.new(
@@ -69,20 +69,20 @@ res = s.uc.create_uc_call(uc_call: Models::Shared::UcCall.new(
 
       },
       format: Models::Shared::UcMetadataFormat::PRICE,
-      id: '89a929ad-4d3f-4569-8791-9670d66bb510',
+      id: 'cf2b8c37-822a-421d-8180-1b8c2138b5c9',
       namespace: 'custom',
       slug: 'custom_field',
       value: 'voluptatem'
     ),
   ],
-  start_at: DateTime.iso8601('2023-12-25T01:45:00.950Z'),
+  start_at: DateTime.iso8601('2023-12-25T06:24:42.809Z'),
   status: Models::Shared::UcCallStatus::IN_PROGRESS,
   telephone: Models::Shared::PropertyUcCallTelephone.new(
     telephone: '(507) 787-3877',
     type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
   ),
   type: Models::Shared::UcCallType::INBOUND,
-  updated_at: DateTime.iso8601('2023-08-06T15:32:38.103Z'),
+  updated_at: DateTime.iso8601('2023-08-06T17:32:51.090Z'),
   user_phone: '1-894-431-7163 x39343'
 ), connection_id: '<id>')
 
@@ -130,9 +130,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.uc.create_uc_comment(uc_comment: Models::Shared::UcComment.new(
   content: 'Aestivus odit ducimus nulla talis.',
   created_at: '2023-04-02T23:42:31.571Z',
-  id: '15235d2c-1749-48c1-b1a8-ad11a7503dd5',
+  id: 'dc32cdb4-fab5-47be-9468-d9a259b30176',
   metadata: [],
-  updated_at: '2024-02-19T15:38:51.421Z'
+  updated_at: '2024-02-19T21:39:52.928Z'
 ), connection_id: '<id>')
 
 unless res.uc_comment.nil?
@@ -186,7 +186,7 @@ res = s.uc.create_uc_contact(uc_contact: Models::Shared::UcContact.new(
     ),
   ],
   first_name: 'Norval',
-  id: '84e4d14a-15a1-43ea-83f9-cdde813c6c6b',
+  id: 'dd43e864-79c6-4b37-b54b-0250ba92cce6',
   last_name: 'Brekke',
   metadata: [],
   name: 'Norval Brekke',
@@ -205,7 +205,7 @@ res = s.uc.create_uc_contact(uc_contact: Models::Shared::UcContact.new(
     ),
   ],
   title: 'Internal Creative Director',
-  updated_at: DateTime.iso8601('2024-01-01T12:24:22.416Z')
+  updated_at: DateTime.iso8601('2024-01-02T03:06:16.556Z')
 ), connection_id: '<id>')
 
 unless res.uc_contact.nil?
@@ -254,14 +254,14 @@ res = s.uc.create_uc_fax(uc_fax: Models::Shared::UcFax.new(
   created_at: DateTime.iso8601('2022-10-25T13:37:51.431Z'),
   currency: 'USD',
   from_telephone: '+15108540908',
-  id: 'f8fe3f06-5b59-4f5e-81c6-86e4fd0c0282',
+  id: '22cce28a-cd3a-49ec-bf7f-9c674ea511cf',
   media_url: 'https://pitiful-stranger.net/',
   metadata: [],
   pages: 10.0,
   status: Models::Shared::UcFaxStatus::DELIVERED,
   to_telephone: '+13999866972',
   type: Models::Shared::UcFaxType::INBOUND,
-  updated_at: DateTime.iso8601('2023-04-18T13:58:53.982Z')
+  updated_at: DateTime.iso8601('2023-04-18T16:53:52.396Z')
 ), connection_id: '<id>')
 
 unless res.uc_fax.nil?
@@ -307,36 +307,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.uc.create_uc_recording(uc_recording: Models::Shared::UcRecording.new(
   contacts: [],
-  conversation_identifier: '81e6ab4f-cf07-4b20-9341-8c93654bc36c',
+  conversation_identifier: '6e1fc7ed-7c75-4b8e-9072-c960abb82532',
   created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-  end_at: DateTime.iso8601('2024-05-21T07:38:08.186Z'),
-  expires_at: DateTime.iso8601('2026-06-01T21:12:36.184Z'),
-  id: '81e6ab4f-cf07-4b20-9341-8c93654bc36c',
+  end_at: DateTime.iso8601('2024-05-21T17:34:27.487Z'),
+  expires_at: DateTime.iso8601('2026-06-02T19:12:05.196Z'),
+  id: '6e1fc7ed-7c75-4b8e-9072-c960abb82532',
   media: [
     Models::Shared::UcRecordingMedia.new(
-      end_at: DateTime.iso8601('2024-04-17T05:28:00.063Z'),
+      end_at: DateTime.iso8601('2024-04-17T14:51:04.703Z'),
       language: 'en',
       recording_download_url: 'https://parched-wasabi.com/',
-      start_at: DateTime.iso8601('2026-06-21T01:33:43.481Z'),
+      start_at: DateTime.iso8601('2026-06-21T23:51:54.811Z'),
       transcript_download_url: 'https://colossal-cuckoo.name',
       transcripts: [
         Models::Shared::UcRecordingTranscript.new(
-          end_at: DateTime.iso8601('2026-03-30T22:43:00.389Z'),
-          start_at: DateTime.iso8601('2024-06-19T08:22:27.747Z'),
+          end_at: DateTime.iso8601('2026-03-31T19:41:06.885Z'),
+          start_at: DateTime.iso8601('2024-06-19T18:47:05.666Z'),
           text: 'Turpis maiores ducimus tero speculum.'
         ),
         Models::Shared::UcRecordingTranscript.new(
-          end_at: DateTime.iso8601('2024-11-02T06:34:51.352Z'),
-          start_at: DateTime.iso8601('2026-09-10T16:25:26.316Z'),
+          end_at: DateTime.iso8601('2024-11-02T19:12:02.388Z'),
+          start_at: DateTime.iso8601('2026-09-11T16:03:13.267Z'),
           text: 'Magnam consuasor uxor tergiversatio subseco.'
         ),
       ]
     ),
   ],
   metadata: [],
-  start_at: DateTime.iso8601('2023-05-03T20:07:58.614Z'),
+  start_at: DateTime.iso8601('2023-05-03T23:50:20.176Z'),
   type: Models::Shared::UcRecordingType::OUTBOUND,
-  updated_at: DateTime.iso8601('2025-04-10T10:27:51.565Z'),
+  updated_at: DateTime.iso8601('2025-04-11T01:40:15.311Z'),
   user_phone: '(327) 242-9509',
   web_url: 'https://ignorant-tuba.biz'
 ), connection_id: '<id>')
@@ -994,15 +994,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchUcCallRequest.new(
   uc_call: Models::Shared::UcCall.new(
-    answer_at: DateTime.iso8601('2025-06-06T18:13:11.430Z'),
+    answer_at: DateTime.iso8601('2025-06-07T08:54:27.214Z'),
     contacts: [],
-    conversation_identifier: '4fd794c9-6767-4b90-82e9-82214cdf2b47',
+    conversation_identifier: '22ca7f3e-4c0d-40a0-b095-fc7ccf880da0',
     cost_amount: 2.7016,
     created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
     currency: 'USD',
     duration_seconds: 2132.0,
-    end_at: DateTime.iso8601('2024-06-12T00:04:34.784Z'),
-    id: '4fd794c9-6767-4b90-82e9-82214cdf2b47',
+    end_at: DateTime.iso8601('2024-06-12T07:57:16.043Z'),
+    id: '22ca7f3e-4c0d-40a0-b095-fc7ccf880da0',
     is_private: false,
     metadata: [
       Models::Shared::UcMetadata.new(
@@ -1010,20 +1010,20 @@ req = Models::Operations::PatchUcCallRequest.new(
 
         },
         format: Models::Shared::UcMetadataFormat::PRICE,
-        id: '71a4174e-4435-4060-b08e-365684610d82',
+        id: '0e2cc088-c7e1-4f25-bf2a-e36170b38550',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'voluptatem'
       ),
     ],
-    start_at: DateTime.iso8601('2023-12-25T01:45:00.957Z'),
+    start_at: DateTime.iso8601('2023-12-25T06:24:42.813Z'),
     status: Models::Shared::UcCallStatus::IN_PROGRESS,
     telephone: Models::Shared::PropertyUcCallTelephone.new(
       telephone: '(507) 787-3877',
       type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
     ),
     type: Models::Shared::UcCallType::INBOUND,
-    updated_at: DateTime.iso8601('2023-08-06T15:32:38.107Z'),
+    updated_at: DateTime.iso8601('2023-08-06T17:32:51.091Z'),
     user_phone: '1-894-431-7163 x39343'
   ),
   connection_id: '<id>',
@@ -1074,9 +1074,9 @@ req = Models::Operations::PatchUcCommentRequest.new(
   uc_comment: Models::Shared::UcComment.new(
     content: 'Aestivus odit ducimus nulla talis.',
     created_at: '2023-04-02T23:42:31.571Z',
-    id: 'bafc944b-ade4-4d8e-93cf-9f4cb7eaffa3',
+    id: 'cf16cf11-40cc-43f1-b429-96e75aca5d63',
     metadata: [],
-    updated_at: '2024-02-19T15:38:51.424Z'
+    updated_at: '2024-02-19T21:39:52.929Z'
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1133,7 +1133,7 @@ req = Models::Operations::PatchUcContactRequest.new(
       ),
     ],
     first_name: 'Norval',
-    id: '9c1a3d11-2f09-4af2-ad43-2d40ddada97a',
+    id: '7af1c023-05a8-474e-aedc-9eee4dd7ed68',
     last_name: 'Brekke',
     metadata: [],
     name: 'Norval Brekke',
@@ -1152,7 +1152,7 @@ req = Models::Operations::PatchUcContactRequest.new(
       ),
     ],
     title: 'Internal Creative Director',
-    updated_at: DateTime.iso8601('2024-01-01T12:24:22.424Z')
+    updated_at: DateTime.iso8601('2024-01-02T03:06:16.566Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1201,36 +1201,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchUcRecordingRequest.new(
   uc_recording: Models::Shared::UcRecording.new(
     contacts: [],
-    conversation_identifier: 'd450ca08-3fdb-4782-af96-8f099a1ed0d0',
+    conversation_identifier: '4f9265d6-cf35-4949-8b05-3f88d8085d1a',
     created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-    end_at: DateTime.iso8601('2024-05-21T07:38:08.199Z'),
-    expires_at: DateTime.iso8601('2026-06-01T21:12:36.211Z'),
-    id: 'd450ca08-3fdb-4782-af96-8f099a1ed0d0',
+    end_at: DateTime.iso8601('2024-05-21T17:34:27.494Z'),
+    expires_at: DateTime.iso8601('2026-06-02T19:12:05.212Z'),
+    id: '4f9265d6-cf35-4949-8b05-3f88d8085d1a',
     media: [
       Models::Shared::UcRecordingMedia.new(
-        end_at: DateTime.iso8601('2024-04-17T05:28:00.074Z'),
+        end_at: DateTime.iso8601('2024-04-17T14:51:04.710Z'),
         language: 'en',
         recording_download_url: 'https://parched-wasabi.com/',
-        start_at: DateTime.iso8601('2026-06-21T01:33:43.508Z'),
+        start_at: DateTime.iso8601('2026-06-21T23:51:54.827Z'),
         transcript_download_url: 'https://colossal-cuckoo.name',
         transcripts: [
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2026-03-30T22:43:00.415Z'),
-            start_at: DateTime.iso8601('2024-06-19T08:22:27.760Z'),
+            end_at: DateTime.iso8601('2026-03-31T19:41:06.901Z'),
+            start_at: DateTime.iso8601('2024-06-19T18:47:05.674Z'),
             text: 'Turpis maiores ducimus tero speculum.'
           ),
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2024-11-02T06:34:51.367Z'),
-            start_at: DateTime.iso8601('2026-09-10T16:25:26.346Z'),
+            end_at: DateTime.iso8601('2024-11-02T19:12:02.398Z'),
+            start_at: DateTime.iso8601('2026-09-11T16:03:13.285Z'),
             text: 'Magnam consuasor uxor tergiversatio subseco.'
           ),
         ]
       ),
     ],
     metadata: [],
-    start_at: DateTime.iso8601('2023-05-03T20:07:58.619Z'),
+    start_at: DateTime.iso8601('2023-05-03T23:50:20.179Z'),
     type: Models::Shared::UcRecordingType::OUTBOUND,
-    updated_at: DateTime.iso8601('2025-04-10T10:27:51.584Z'),
+    updated_at: DateTime.iso8601('2025-04-11T01:40:15.322Z'),
     user_phone: '(327) 242-9509',
     web_url: 'https://ignorant-tuba.biz'
   ),
@@ -1287,10 +1287,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Comment    |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Comment                                                                                                                                                                                                                             |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1328,10 +1329,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Contact    |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Contact                                                                                                                                                                                                                             |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1369,10 +1371,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Fax        |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Fax                                                                                                                                                                                                                                 |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1410,10 +1413,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Recording  |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Recording                                                                                                                                                                                                                           |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1444,15 +1448,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateUcCallRequest.new(
   uc_call: Models::Shared::UcCall.new(
-    answer_at: DateTime.iso8601('2025-06-06T18:13:11.430Z'),
+    answer_at: DateTime.iso8601('2025-06-07T08:54:27.214Z'),
     contacts: [],
-    conversation_identifier: '4fd794c9-6767-4b90-82e9-82214cdf2b47',
+    conversation_identifier: '22ca7f3e-4c0d-40a0-b095-fc7ccf880da0',
     cost_amount: 2.7016,
     created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
     currency: 'USD',
     duration_seconds: 2132.0,
-    end_at: DateTime.iso8601('2024-06-12T00:04:34.784Z'),
-    id: '4fd794c9-6767-4b90-82e9-82214cdf2b47',
+    end_at: DateTime.iso8601('2024-06-12T07:57:16.043Z'),
+    id: '22ca7f3e-4c0d-40a0-b095-fc7ccf880da0',
     is_private: false,
     metadata: [
       Models::Shared::UcMetadata.new(
@@ -1460,20 +1464,20 @@ req = Models::Operations::UpdateUcCallRequest.new(
 
         },
         format: Models::Shared::UcMetadataFormat::PRICE,
-        id: '71a4174e-4435-4060-b08e-365684610d82',
+        id: '0e2cc088-c7e1-4f25-bf2a-e36170b38550',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'voluptatem'
       ),
     ],
-    start_at: DateTime.iso8601('2023-12-25T01:45:00.957Z'),
+    start_at: DateTime.iso8601('2023-12-25T06:24:42.813Z'),
     status: Models::Shared::UcCallStatus::IN_PROGRESS,
     telephone: Models::Shared::PropertyUcCallTelephone.new(
       telephone: '(507) 787-3877',
       type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
     ),
     type: Models::Shared::UcCallType::INBOUND,
-    updated_at: DateTime.iso8601('2023-08-06T15:32:38.107Z'),
+    updated_at: DateTime.iso8601('2023-08-06T17:32:51.091Z'),
     user_phone: '1-894-431-7163 x39343'
   ),
   connection_id: '<id>',
@@ -1524,9 +1528,9 @@ req = Models::Operations::UpdateUcCommentRequest.new(
   uc_comment: Models::Shared::UcComment.new(
     content: 'Aestivus odit ducimus nulla talis.',
     created_at: '2023-04-02T23:42:31.571Z',
-    id: 'bafc944b-ade4-4d8e-93cf-9f4cb7eaffa3',
+    id: 'cf16cf11-40cc-43f1-b429-96e75aca5d63',
     metadata: [],
-    updated_at: '2024-02-19T15:38:51.424Z'
+    updated_at: '2024-02-19T21:39:52.929Z'
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1583,7 +1587,7 @@ req = Models::Operations::UpdateUcContactRequest.new(
       ),
     ],
     first_name: 'Norval',
-    id: '9c1a3d11-2f09-4af2-ad43-2d40ddada97a',
+    id: '7af1c023-05a8-474e-aedc-9eee4dd7ed68',
     last_name: 'Brekke',
     metadata: [],
     name: 'Norval Brekke',
@@ -1602,7 +1606,7 @@ req = Models::Operations::UpdateUcContactRequest.new(
       ),
     ],
     title: 'Internal Creative Director',
-    updated_at: DateTime.iso8601('2024-01-01T12:24:22.424Z')
+    updated_at: DateTime.iso8601('2024-01-02T03:06:16.566Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1651,36 +1655,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateUcRecordingRequest.new(
   uc_recording: Models::Shared::UcRecording.new(
     contacts: [],
-    conversation_identifier: 'd450ca08-3fdb-4782-af96-8f099a1ed0d0',
+    conversation_identifier: '4f9265d6-cf35-4949-8b05-3f88d8085d1a',
     created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-    end_at: DateTime.iso8601('2024-05-21T07:38:08.199Z'),
-    expires_at: DateTime.iso8601('2026-06-01T21:12:36.211Z'),
-    id: 'd450ca08-3fdb-4782-af96-8f099a1ed0d0',
+    end_at: DateTime.iso8601('2024-05-21T17:34:27.494Z'),
+    expires_at: DateTime.iso8601('2026-06-02T19:12:05.212Z'),
+    id: '4f9265d6-cf35-4949-8b05-3f88d8085d1a',
     media: [
       Models::Shared::UcRecordingMedia.new(
-        end_at: DateTime.iso8601('2024-04-17T05:28:00.074Z'),
+        end_at: DateTime.iso8601('2024-04-17T14:51:04.710Z'),
         language: 'en',
         recording_download_url: 'https://parched-wasabi.com/',
-        start_at: DateTime.iso8601('2026-06-21T01:33:43.508Z'),
+        start_at: DateTime.iso8601('2026-06-21T23:51:54.827Z'),
         transcript_download_url: 'https://colossal-cuckoo.name',
         transcripts: [
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2026-03-30T22:43:00.415Z'),
-            start_at: DateTime.iso8601('2024-06-19T08:22:27.760Z'),
+            end_at: DateTime.iso8601('2026-03-31T19:41:06.901Z'),
+            start_at: DateTime.iso8601('2024-06-19T18:47:05.674Z'),
             text: 'Turpis maiores ducimus tero speculum.'
           ),
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2024-11-02T06:34:51.367Z'),
-            start_at: DateTime.iso8601('2026-09-10T16:25:26.346Z'),
+            end_at: DateTime.iso8601('2024-11-02T19:12:02.398Z'),
+            start_at: DateTime.iso8601('2026-09-11T16:03:13.285Z'),
             text: 'Magnam consuasor uxor tergiversatio subseco.'
           ),
         ]
       ),
     ],
     metadata: [],
-    start_at: DateTime.iso8601('2023-05-03T20:07:58.619Z'),
+    start_at: DateTime.iso8601('2023-05-03T23:50:20.179Z'),
     type: Models::Shared::UcRecordingType::OUTBOUND,
-    updated_at: DateTime.iso8601('2025-04-10T10:27:51.584Z'),
+    updated_at: DateTime.iso8601('2025-04-11T01:40:15.322Z'),
     user_phone: '(327) 242-9509',
     web_url: 'https://ignorant-tuba.biz'
   ),

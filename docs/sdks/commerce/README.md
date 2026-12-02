@@ -77,7 +77,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.commerce.create_commerce_collection(commerce_collection: Models::Shared::CommerceCollection.new(
   created_at: DateTime.iso8601('2023-07-14T00:42:54.742Z'),
   description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-  id: '62b456e1-0ecc-44e0-832c-0c7a09d7eb49',
+  id: '77b3e2f1-8c1c-4b0a-bad8-0ffcff32f30e',
   is_active: true,
   is_featured: false,
   is_visible: false,
@@ -86,10 +86,10 @@ res = s.commerce.create_commerce_collection(commerce_collection: Models::Shared:
     Models::Shared::CommerceItemMedia.new(
       alt: 'Armarium amiculum amet defendo.',
       height: 759.0,
-      id: '967af84c-3f12-4777-b2be-e0b6e3d4dd8e',
+      id: '92456c50-bcca-4267-9e44-81eaa04069e9',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '31e03199-eb9e-4c8e-ab61-9a5b9095257d',
+          id: 'a54b3f35-a21b-424a-b073-9524e3704c7a',
           slug: 'cernuus',
           value: 'torrens'
         ),
@@ -102,7 +102,7 @@ res = s.commerce.create_commerce_collection(commerce_collection: Models::Shared:
   ],
   metadata: [
     Models::Shared::CommerceMetadata.new(
-      id: '17ef0ad2-eac5-432c-a42f-a9206417cef0',
+      id: '5dc62dca-f8ed-43e4-89c2-1ef542167653',
       slug: 'velit',
       value: 'aureus'
     ),
@@ -116,7 +116,7 @@ res = s.commerce.create_commerce_collection(commerce_collection: Models::Shared:
     'comparo',
   ],
   type: Models::Shared::CommerceCollectionType::COLLECTION,
-  updated_at: DateTime.iso8601('2025-04-04T23:18:40.714Z')
+  updated_at: DateTime.iso8601('2025-04-05T12:02:54.531Z')
 ), connection_id: '<id>')
 
 unless res.commerce_collection.nil?
@@ -162,9 +162,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.commerce.create_commerce_inventory(commerce_inventory: Models::Shared::CommerceInventory.new(
   available: 337.0,
-  id: 'a030521c-9877-4c70-94ca-962cf8fbfc45',
+  id: '0a24397c-7bc2-476e-91b8-5623146b03eb',
   metadata: [],
-  updated_at: DateTime.iso8601('2025-12-23T10:08:37.644Z')
+  updated_at: DateTime.iso8601('2025-12-24T06:14:50.336Z')
 ), connection_id: '<id>')
 
 unless res.commerce_inventory.nil?
@@ -214,7 +214,7 @@ res = s.commerce.create_commerce_item(commerce_item: Models::Shared::CommerceIte
   description: 'Abeo surculus custodia ventus solio.',
   duration: 104.0,
   global_code: '978-0-85270-680-0',
-  id: '2726a410-9ccf-4862-94c0-62ee16513492',
+  id: '716c9277-86ab-4351-ab10-09e149331535',
   is_active: false,
   is_featured: false,
   is_taxable: true,
@@ -223,10 +223,10 @@ res = s.commerce.create_commerce_item(commerce_item: Models::Shared::CommerceIte
     Models::Shared::CommerceItemMedia.new(
       alt: 'Eveniet acies.',
       height: 876.0,
-      id: '76d41bdd-4b85-4ed2-ad0d-50e903fad98f',
+      id: 'fc92d1a9-57c5-461a-9101-314f6522a17d',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '5ff53492-e3fd-4c60-8b50-807d2812b999',
+          id: '62a78c7e-2685-44ed-91f2-2d4e959116fa',
           slug: 'candidus',
           value: 'doloremque'
         ),
@@ -239,10 +239,10 @@ res = s.commerce.create_commerce_item(commerce_item: Models::Shared::CommerceIte
     Models::Shared::CommerceItemMedia.new(
       alt: 'Comedo.',
       height: 651.0,
-      id: '479552f5-a64a-4d7c-9acb-33a6c5162617',
+      id: '5b965a12-b225-4f4d-aa20-86e353a99812',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: 'e2504d7a-f065-48ea-b5ce-7feffdef1918',
+          id: '3e58567f-8b1a-436a-a64f-e3dab3a10c21',
           slug: 'bis',
           value: 'somniculosus'
         ),
@@ -259,7 +259,7 @@ res = s.commerce.create_commerce_item(commerce_item: Models::Shared::CommerceIte
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CommerceMetadataFormat::TEXT,
-      id: 'c8610bfa-eb44-4229-bbdd-bd870c77c684',
+      id: '1b019718-16db-46a2-89b8-3757de68b363',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'abstergo'
@@ -282,7 +282,7 @@ res = s.commerce.create_commerce_item(commerce_item: Models::Shared::CommerceIte
   ],
   total_stock: 682.0,
   type: 'SERVICE',
-  updated_at: DateTime.iso8601('2022-05-05T07:11:49.510Z'),
+  updated_at: DateTime.iso8601('2022-05-05T16:49:03.513Z'),
   vendor_name: 'Rohan - Pouros',
   weight: 37.0,
   weight_unit: Models::Shared::WeightUnit::OZ
@@ -334,7 +334,7 @@ res = s.commerce.create_commerce_itemvariant(commerce_itemvariant: Models::Share
   created_at: DateTime.iso8601('2022-01-20T13:49:12.968Z'),
   description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
   height: 54.0,
-  id: '0ee90e76-577a-43d9-923b-35a291e348b6',
+  id: 'a533f0b4-8827-4c5f-a577-92f1568083e7',
   is_active: true,
   is_featured: false,
   is_visible: false,
@@ -343,10 +343,10 @@ res = s.commerce.create_commerce_itemvariant(commerce_itemvariant: Models::Share
     Models::Shared::CommerceItemMedia.new(
       alt: 'Calcar delibero cursim summisse.',
       height: 961.0,
-      id: '4b4ddfac-6bc3-4ac2-be6b-d823ed03b1b6',
+      id: 'b98cca04-62e4-487b-b247-f4283e4c78cc',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '73151e81-ecc1-4e2b-aa94-db907ce54d85',
+          id: '3b235454-e23c-4dcd-98e0-e709324544a0',
           slug: 'illo',
           value: 'quia'
         ),
@@ -363,7 +363,7 @@ res = s.commerce.create_commerce_itemvariant(commerce_itemvariant: Models::Share
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CommerceMetadataFormat::TEXT,
-      id: '16d2c3b7-971d-47e8-a188-706149cbb1e2',
+      id: 'bb2a25ba-f3d6-4e51-af42-22e08d3a2d68',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'colligo'
@@ -372,7 +372,7 @@ res = s.commerce.create_commerce_itemvariant(commerce_itemvariant: Models::Share
   name: 'Table',
   options: [
     Models::Shared::CommerceItemOption.new(
-      id: 'a66726af-74c3-45a2-873d-fffe8ac4edd0',
+      id: '63209404-4379-4411-b28f-5029faeb731e',
       name: 'Color',
       position: 1.0,
       values: [
@@ -380,7 +380,7 @@ res = s.commerce.create_commerce_itemvariant(commerce_itemvariant: Models::Share
       ]
     ),
     Models::Shared::CommerceItemOption.new(
-      id: 'dbf853b5-8a3e-4505-9743-dac3a792e3e0',
+      id: '87f5001b-1da4-4269-8572-c5a06133082d',
       name: 'Size',
       position: 2.0,
       values: [
@@ -403,7 +403,7 @@ res = s.commerce.create_commerce_itemvariant(commerce_itemvariant: Models::Share
     'labore',
   ],
   total_stock: 436.0,
-  updated_at: DateTime.iso8601('2026-04-14T07:57:54.608Z'),
+  updated_at: DateTime.iso8601('2026-04-15T05:40:27.869Z'),
   weight: 46.0,
   weight_unit: Models::Shared::CommerceItemvariantWeightUnit::OZ,
   width: 40.0
@@ -463,7 +463,7 @@ res = s.commerce.create_commerce_location(commerce_location: Models::Shared::Com
   created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
   currency: 'WST',
   description: 'Vulgaris cruciamentum hic numquam tutamen.',
-  id: '0f902629-7d79-445b-8bba-428b02538d55',
+  id: '59202035-e1ee-472a-b00c-f589735d9957',
   image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
   is_active: false,
   language_locale: 'cibus',
@@ -474,10 +474,10 @@ res = s.commerce.create_commerce_location(commerce_location: Models::Shared::Com
     Models::Shared::CommerceItemMedia.new(
       alt: 'Amoveo cinis demulceo tutamen.',
       height: 283.0,
-      id: '58de74c3-3019-40ed-af6c-8168e16f9cfd',
+      id: 'd3edb8f7-aa8b-4a24-9358-13b4a3f619e8',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '7b1bd426-d438-4814-85b7-0e13c1944c18',
+          id: '8160c518-a02b-4cc7-beab-dec2f0aa3974',
           slug: 'taedium',
           value: 'censura'
         ),
@@ -503,7 +503,7 @@ res = s.commerce.create_commerce_location(commerce_location: Models::Shared::Com
       type: Models::Shared::CommerceTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2024-05-04T20:04:26.483Z'),
+  updated_at: DateTime.iso8601('2024-05-05T04:39:11.392Z'),
   web_url: 'https://formal-declaration.info/'
 ), connection_id: '<id>')
 
@@ -554,13 +554,13 @@ res = s.commerce.create_commerce_reservation(commerce_reservation: Models::Share
   guest_email: 'alford.schiller@icloud.com',
   guest_name: 'Alford Schiller',
   guest_phone: '(849) 626-2062',
-  id: '383402ed-3f9a-4242-8979-b656388419bc',
+  id: '2b7f5ba6-d6f2-4597-b9ae-02877bd01389',
   metadata: [],
   notes: 'Despecto stultus calculus.',
   size: 10.0,
   start_at: DateTime.iso8601('2021-12-18T00:40:25.125Z'),
   status: Models::Shared::CommerceReservationStatus::PENDING,
-  updated_at: DateTime.iso8601('2023-01-12T19:11:17.344Z'),
+  updated_at: DateTime.iso8601('2023-01-13T00:36:45.256Z'),
   url: 'https://wee-tuba.biz/'
 ), connection_id: '<id>')
 
@@ -614,7 +614,7 @@ res = s.commerce.create_commerce_review(commerce_review: Models::Shared::Commerc
   content: 'Vix taedium thymum adipiscor amicitia.',
   created_at: DateTime.iso8601('2019-12-12T18:10:22.988Z'),
   helpful_votes: 66.0,
-  id: '3dd0c8d2-0484-4ff6-a2d1-9ad5ea73ea5e',
+  id: '2007d12e-5cc7-4c5a-9d16-274771123b9a',
   is_featured: false,
   is_public: true,
   is_verified: false,
@@ -622,10 +622,10 @@ res = s.commerce.create_commerce_review(commerce_review: Models::Shared::Commerc
     Models::Shared::CommerceItemMedia.new(
       alt: 'Teneo.',
       height: 749.0,
-      id: '936c5799-d336-44a4-af3a-67d0330e94d6',
+      id: '3bf57214-91af-4386-9229-fdfeb759bb8c',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: 'cf3be5ba-afbd-4fc3-8c68-9e56e89f3caa',
+          id: 'a9bec89e-9f9a-4eb7-932f-a17ca7a7dc9c',
           slug: 'numquam',
           value: 'bos'
         ),
@@ -638,10 +638,10 @@ res = s.commerce.create_commerce_review(commerce_review: Models::Shared::Commerc
     Models::Shared::CommerceItemMedia.new(
       alt: 'Ratione vulticulus arbitro ultio pauci.',
       height: 957.0,
-      id: '756561d6-87de-4b0d-be07-b5b166d147c7',
+      id: '4ceac962-7d36-442b-9bf9-3033d8b7c4aa',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: 'ac626d9d-0fb2-4d95-bf15-760200ceed18',
+          id: '8a0de8a5-a090-4db4-b3c1-99b29533c0d4',
           slug: 'timidus',
           value: 'sol'
         ),
@@ -657,7 +657,7 @@ res = s.commerce.create_commerce_review(commerce_review: Models::Shared::Commerc
   status: Models::Shared::CommerceReviewStatus::APPROVED,
   title: 'Auxilium.',
   unhelpful_votes: 88.0,
-  updated_at: DateTime.iso8601('2025-09-24T08:56:14.987Z'),
+  updated_at: DateTime.iso8601('2025-09-25T05:38:50.182Z'),
   url: 'https://whispered-hawk.name',
   verified_purchase: true
 ), connection_id: '<id>')
@@ -707,11 +707,11 @@ res = s.commerce.create_commerce_saleschannel(commerce_saleschannel: Models::Sha
   collections: [],
   created_at: DateTime.iso8601('2021-12-12T06:19:55.421Z'),
   description: 'Solus speciosus caveo aegrus.',
-  id: '4027684c-8cc8-4acb-bcb5-a4de64ec894b',
+  id: 'd8c03fa9-125e-46ef-b663-7bffcc3b4dfe',
   is_active: false,
   metadata: [],
   slug: 'dapifer-utroque-denuncio',
-  updated_at: DateTime.iso8601('2025-02-23T09:34:17.717Z')
+  updated_at: DateTime.iso8601('2025-02-24T01:38:45.972Z')
 ), connection_id: '<id>')
 
 unless res.commerce_saleschannel.nil?
@@ -1674,7 +1674,7 @@ req = Models::Operations::PatchCommerceCollectionRequest.new(
   commerce_collection: Models::Shared::CommerceCollection.new(
     created_at: DateTime.iso8601('2023-07-14T00:42:54.742Z'),
     description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-    id: '2ce3a41b-712c-4f88-9034-e8f2e66fc807',
+    id: 'c0f11c3d-7cad-49f7-9acc-67d4043d9bdd',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -1683,10 +1683,10 @@ req = Models::Operations::PatchCommerceCollectionRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Armarium amiculum amet defendo.',
         height: 759.0,
-        id: '955781c0-3199-4a21-aafe-dfb03764d75c',
+        id: '1255466d-0a4e-4773-8d83-99adf4faf092',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '82f4ae4b-304d-40d1-ac28-b650a16b5cfd',
+            id: 'ac7ea068-8053-4001-ade3-12f765018dc8',
             slug: 'cernuus',
             value: 'torrens'
           ),
@@ -1699,7 +1699,7 @@ req = Models::Operations::PatchCommerceCollectionRequest.new(
     ],
     metadata: [
       Models::Shared::CommerceMetadata.new(
-        id: '525127d2-7004-4532-80e6-d6410d674735',
+        id: 'ccd66e3b-a298-41db-91df-1aa7ae69589e',
         slug: 'velit',
         value: 'aureus'
       ),
@@ -1713,7 +1713,7 @@ req = Models::Operations::PatchCommerceCollectionRequest.new(
       'comparo',
     ],
     type: Models::Shared::CommerceCollectionType::COLLECTION,
-    updated_at: DateTime.iso8601('2025-04-04T23:18:40.729Z')
+    updated_at: DateTime.iso8601('2025-04-05T12:02:54.541Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1762,9 +1762,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchCommerceInventoryRequest.new(
   commerce_inventory: Models::Shared::CommerceInventory.new(
     available: 337.0,
-    id: '57a41c76-6623-4888-a1bd-e6cdda4c2798',
+    id: '76124528-3b11-4418-b36a-2b09f2fb70c7',
     metadata: [],
-    updated_at: DateTime.iso8601('2025-12-23T10:08:37.656Z')
+    updated_at: DateTime.iso8601('2025-12-24T06:14:50.341Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1817,7 +1817,7 @@ req = Models::Operations::PatchCommerceItemRequest.new(
     description: 'Abeo surculus custodia ventus solio.',
     duration: 104.0,
     global_code: '978-0-85270-680-0',
-    id: 'b9fb1f36-e6e3-475d-a330-dc4f87aa57b7',
+    id: '735c9bdf-798d-4744-9760-5f43e4f9614c',
     is_active: false,
     is_featured: false,
     is_taxable: true,
@@ -1826,10 +1826,10 @@ req = Models::Operations::PatchCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Eveniet acies.',
         height: 876.0,
-        id: 'd8e05102-2347-4488-b306-a2b8c823869a',
+        id: 'f17602c2-0bf1-4381-ae71-e08c2c537bba',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '0d4ff3dc-9a4a-4dad-b84e-424dc75f8d82',
+            id: '27229bd3-8aa6-4af5-84f4-4e5e554a4e9f',
             slug: 'candidus',
             value: 'doloremque'
           ),
@@ -1842,10 +1842,10 @@ req = Models::Operations::PatchCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Comedo.',
         height: 651.0,
-        id: 'f8d09407-f177-43a6-84a7-1629bdc2434e',
+        id: '2c812e6b-ef2c-46d9-ac84-3efe46646f46',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '7e8d75c4-c2b9-4a9e-9c8d-b081e87309e7',
+            id: '59274bab-a2d5-4498-a84f-ad82615be560',
             slug: 'bis',
             value: 'somniculosus'
           ),
@@ -1862,7 +1862,7 @@ req = Models::Operations::PatchCommerceItemRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: '3971773c-c645-4882-a710-aef9327b755d',
+        id: '8d1f32a6-cae9-42fb-a048-2d6ac4935607',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'abstergo'
@@ -1885,7 +1885,7 @@ req = Models::Operations::PatchCommerceItemRequest.new(
     ],
     total_stock: 682.0,
     type: 'SERVICE',
-    updated_at: DateTime.iso8601('2022-05-05T07:11:49.524Z'),
+    updated_at: DateTime.iso8601('2022-05-05T16:49:03.521Z'),
     vendor_name: 'Rohan - Pouros',
     weight: 37.0,
     weight_unit: Models::Shared::WeightUnit::OZ
@@ -1940,7 +1940,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
     created_at: DateTime.iso8601('2022-01-20T13:49:12.968Z'),
     description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
     height: 54.0,
-    id: '2703024c-5743-4ce9-b1c4-97a4674af746',
+    id: '301c8a75-69fc-4585-82ca-a6bf8442830c',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -1949,10 +1949,10 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Calcar delibero cursim summisse.',
         height: 961.0,
-        id: '5724f49c-2a5d-40ed-8723-350cae8016b7',
+        id: 'b0fd33b5-c7b2-4fe2-931b-275de8655605',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '936f7302-b3f7-40cc-958a-3887d7892dc7',
+            id: '42d9c342-e5c1-4597-9a22-57f196141729',
             slug: 'illo',
             value: 'quia'
           ),
@@ -1969,7 +1969,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: '16161012-7887-46e2-91b9-4b2da67e0639',
+        id: '40e021fd-b35a-49a1-96e0-a99c8691d13c',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'colligo'
@@ -1978,7 +1978,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
     name: 'Table',
     options: [
       Models::Shared::CommerceItemOption.new(
-        id: 'b13bac52-7443-4a8f-8286-436daacee6a0',
+        id: '8ddb420a-2b8a-426a-a787-18580b7cc7c0',
         name: 'Color',
         position: 1.0,
         values: [
@@ -1986,7 +1986,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
         ]
       ),
       Models::Shared::CommerceItemOption.new(
-        id: 'a86ae453-5678-42e8-8a56-94fa1878dba9',
+        id: '313dbae9-9364-4fa5-9039-e178648bc0aa',
         name: 'Size',
         position: 2.0,
         values: [
@@ -2009,7 +2009,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
       'labore',
     ],
     total_stock: 436.0,
-    updated_at: DateTime.iso8601('2026-04-14T07:57:54.635Z'),
+    updated_at: DateTime.iso8601('2026-04-15T05:40:27.888Z'),
     weight: 46.0,
     weight_unit: Models::Shared::CommerceItemvariantWeightUnit::OZ,
     width: 40.0
@@ -2072,7 +2072,7 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
     created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
     currency: 'WST',
     description: 'Vulgaris cruciamentum hic numquam tutamen.',
-    id: '7811b8a0-9283-42f6-b2e9-3c71ba77dbee',
+    id: 'bec2c5ab-3d2e-4dbf-9b0a-a9f6b701a757',
     image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
     is_active: false,
     language_locale: 'cibus',
@@ -2083,10 +2083,10 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Amoveo cinis demulceo tutamen.',
         height: 283.0,
-        id: '6d5b4e00-ce52-427d-a45f-121a43c00c74',
+        id: '6a3d3f4b-05d1-447a-81c8-522f7c8e3eea',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '09d313cd-8cc3-45ee-af11-3ba5e9f8f972',
+            id: '906cad20-e5ac-4005-b509-98fe13672a69',
             slug: 'taedium',
             value: 'censura'
           ),
@@ -2112,7 +2112,7 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
         type: Models::Shared::CommerceTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2024-05-04T20:04:26.492Z'),
+    updated_at: DateTime.iso8601('2024-05-05T04:39:11.400Z'),
     web_url: 'https://formal-declaration.info/'
   ),
   connection_id: '<id>',
@@ -2166,13 +2166,13 @@ req = Models::Operations::PatchCommerceReservationRequest.new(
     guest_email: 'alford.schiller@icloud.com',
     guest_name: 'Alford Schiller',
     guest_phone: '(849) 626-2062',
-    id: '8598e2d8-65ee-492d-821f-08abfc0a500a',
+    id: 'a55de7b6-1429-430d-8afc-dc5bc041bd62',
     metadata: [],
     notes: 'Despecto stultus calculus.',
     size: 10.0,
     start_at: DateTime.iso8601('2021-12-18T00:40:25.125Z'),
     status: Models::Shared::CommerceReservationStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-01-12T19:11:17.348Z'),
+    updated_at: DateTime.iso8601('2023-01-13T00:36:45.259Z'),
     url: 'https://wee-tuba.biz/'
   ),
   connection_id: '<id>',
@@ -2229,7 +2229,7 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
     content: 'Vix taedium thymum adipiscor amicitia.',
     created_at: DateTime.iso8601('2019-12-12T18:10:22.988Z'),
     helpful_votes: 66.0,
-    id: '9fc06683-2053-4497-93cd-bf79a2551d1a',
+    id: '0047c5c1-e3aa-4362-b9aa-1aa53e0f46d6',
     is_featured: false,
     is_public: true,
     is_verified: false,
@@ -2237,10 +2237,10 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Teneo.',
         height: 749.0,
-        id: 'e44d3b95-135d-4ff6-94fa-77b8e164d1c7',
+        id: '7475a189-a9f2-4c9f-9e3c-42c0fe96f5fa',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '8e810eed-5712-429a-9448-ba82130fef78',
+            id: 'a2e0c716-666b-4847-a6c3-fb53d8d6aa7b',
             slug: 'numquam',
             value: 'bos'
           ),
@@ -2253,10 +2253,10 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Ratione vulticulus arbitro ultio pauci.',
         height: 957.0,
-        id: 'eb40e8e2-19d8-4ed2-894a-289d7879f16c',
+        id: '2b54455f-df58-4f61-8d0c-72935dbf57bb',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '48b28de1-2280-4ee8-bc36-c6b188d4332c',
+            id: 'd5553b6f-e904-4d7c-a524-b2855d3fd6d9',
             slug: 'timidus',
             value: 'sol'
           ),
@@ -2272,7 +2272,7 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
     status: Models::Shared::CommerceReviewStatus::APPROVED,
     title: 'Auxilium.',
     unhelpful_votes: 88.0,
-    updated_at: DateTime.iso8601('2025-09-24T08:56:15.022Z'),
+    updated_at: DateTime.iso8601('2025-09-25T05:38:50.203Z'),
     url: 'https://whispered-hawk.name',
     verified_purchase: true
   ),
@@ -2325,11 +2325,11 @@ req = Models::Operations::PatchCommerceSaleschannelRequest.new(
     collections: [],
     created_at: DateTime.iso8601('2021-12-12T06:19:55.421Z'),
     description: 'Solus speciosus caveo aegrus.',
-    id: 'a4d23a41-aee7-483e-949d-487c11294439',
+    id: 'f6cae070-9c40-4f1e-abff-69b372363753',
     is_active: false,
     metadata: [],
     slug: 'dapifer-utroque-denuncio',
-    updated_at: DateTime.iso8601('2025-02-23T09:34:17.729Z')
+    updated_at: DateTime.iso8601('2025-02-24T01:38:45.978Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2384,10 +2384,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Collection |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Collection                                                                                                                                                                                                                          |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2425,10 +2426,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Inventory  |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Inventory                                                                                                                                                                                                                           |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2466,10 +2468,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Item       |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Item                                                                                                                                                                                                                                |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2507,10 +2510,11 @@ end
 
 ### Parameters
 
-| Parameter             | Type                  | Required              | Description           |
-| --------------------- | --------------------- | --------------------- | --------------------- |
-| `connection_id`       | *::String*            | :heavy_check_mark:    | ID of the connection  |
-| `id`                  | *::String*            | :heavy_check_mark:    | ID of the Itemvariant |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Itemvariant                                                                                                                                                                                                                         |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2548,10 +2552,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Location   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Location                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2589,10 +2594,11 @@ end
 
 ### Parameters
 
-| Parameter             | Type                  | Required              | Description           |
-| --------------------- | --------------------- | --------------------- | --------------------- |
-| `connection_id`       | *::String*            | :heavy_check_mark:    | ID of the connection  |
-| `id`                  | *::String*            | :heavy_check_mark:    | ID of the Reservation |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Reservation                                                                                                                                                                                                                         |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2630,10 +2636,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Review     |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Review                                                                                                                                                                                                                              |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2671,10 +2678,11 @@ end
 
 ### Parameters
 
-| Parameter              | Type                   | Required               | Description            |
-| ---------------------- | ---------------------- | ---------------------- | ---------------------- |
-| `connection_id`        | *::String*             | :heavy_check_mark:     | ID of the connection   |
-| `id`                   | *::String*             | :heavy_check_mark:     | ID of the Saleschannel |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Saleschannel                                                                                                                                                                                                                        |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -2707,7 +2715,7 @@ req = Models::Operations::UpdateCommerceCollectionRequest.new(
   commerce_collection: Models::Shared::CommerceCollection.new(
     created_at: DateTime.iso8601('2023-07-14T00:42:54.742Z'),
     description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-    id: '2ce3a41b-712c-4f88-9034-e8f2e66fc807',
+    id: 'c0f11c3d-7cad-49f7-9acc-67d4043d9bdd',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -2716,10 +2724,10 @@ req = Models::Operations::UpdateCommerceCollectionRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Armarium amiculum amet defendo.',
         height: 759.0,
-        id: '955781c0-3199-4a21-aafe-dfb03764d75c',
+        id: '1255466d-0a4e-4773-8d83-99adf4faf092',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '82f4ae4b-304d-40d1-ac28-b650a16b5cfd',
+            id: 'ac7ea068-8053-4001-ade3-12f765018dc8',
             slug: 'cernuus',
             value: 'torrens'
           ),
@@ -2732,7 +2740,7 @@ req = Models::Operations::UpdateCommerceCollectionRequest.new(
     ],
     metadata: [
       Models::Shared::CommerceMetadata.new(
-        id: '525127d2-7004-4532-80e6-d6410d674735',
+        id: 'ccd66e3b-a298-41db-91df-1aa7ae69589e',
         slug: 'velit',
         value: 'aureus'
       ),
@@ -2746,7 +2754,7 @@ req = Models::Operations::UpdateCommerceCollectionRequest.new(
       'comparo',
     ],
     type: Models::Shared::CommerceCollectionType::COLLECTION,
-    updated_at: DateTime.iso8601('2025-04-04T23:18:40.729Z')
+    updated_at: DateTime.iso8601('2025-04-05T12:02:54.541Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2795,9 +2803,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateCommerceInventoryRequest.new(
   commerce_inventory: Models::Shared::CommerceInventory.new(
     available: 337.0,
-    id: '57a41c76-6623-4888-a1bd-e6cdda4c2798',
+    id: '76124528-3b11-4418-b36a-2b09f2fb70c7',
     metadata: [],
-    updated_at: DateTime.iso8601('2025-12-23T10:08:37.656Z')
+    updated_at: DateTime.iso8601('2025-12-24T06:14:50.341Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2850,7 +2858,7 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
     description: 'Abeo surculus custodia ventus solio.',
     duration: 104.0,
     global_code: '978-0-85270-680-0',
-    id: 'b9fb1f36-e6e3-475d-a330-dc4f87aa57b7',
+    id: '735c9bdf-798d-4744-9760-5f43e4f9614c',
     is_active: false,
     is_featured: false,
     is_taxable: true,
@@ -2859,10 +2867,10 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Eveniet acies.',
         height: 876.0,
-        id: 'd8e05102-2347-4488-b306-a2b8c823869a',
+        id: 'f17602c2-0bf1-4381-ae71-e08c2c537bba',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '0d4ff3dc-9a4a-4dad-b84e-424dc75f8d82',
+            id: '27229bd3-8aa6-4af5-84f4-4e5e554a4e9f',
             slug: 'candidus',
             value: 'doloremque'
           ),
@@ -2875,10 +2883,10 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Comedo.',
         height: 651.0,
-        id: 'f8d09407-f177-43a6-84a7-1629bdc2434e',
+        id: '2c812e6b-ef2c-46d9-ac84-3efe46646f46',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '7e8d75c4-c2b9-4a9e-9c8d-b081e87309e7',
+            id: '59274bab-a2d5-4498-a84f-ad82615be560',
             slug: 'bis',
             value: 'somniculosus'
           ),
@@ -2895,7 +2903,7 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: '3971773c-c645-4882-a710-aef9327b755d',
+        id: '8d1f32a6-cae9-42fb-a048-2d6ac4935607',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'abstergo'
@@ -2918,7 +2926,7 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
     ],
     total_stock: 682.0,
     type: 'SERVICE',
-    updated_at: DateTime.iso8601('2022-05-05T07:11:49.524Z'),
+    updated_at: DateTime.iso8601('2022-05-05T16:49:03.521Z'),
     vendor_name: 'Rohan - Pouros',
     weight: 37.0,
     weight_unit: Models::Shared::WeightUnit::OZ
@@ -2973,7 +2981,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
     created_at: DateTime.iso8601('2022-01-20T13:49:12.968Z'),
     description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
     height: 54.0,
-    id: '2703024c-5743-4ce9-b1c4-97a4674af746',
+    id: '301c8a75-69fc-4585-82ca-a6bf8442830c',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -2982,10 +2990,10 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Calcar delibero cursim summisse.',
         height: 961.0,
-        id: '5724f49c-2a5d-40ed-8723-350cae8016b7',
+        id: 'b0fd33b5-c7b2-4fe2-931b-275de8655605',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '936f7302-b3f7-40cc-958a-3887d7892dc7',
+            id: '42d9c342-e5c1-4597-9a22-57f196141729',
             slug: 'illo',
             value: 'quia'
           ),
@@ -3002,7 +3010,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: '16161012-7887-46e2-91b9-4b2da67e0639',
+        id: '40e021fd-b35a-49a1-96e0-a99c8691d13c',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'colligo'
@@ -3011,7 +3019,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
     name: 'Table',
     options: [
       Models::Shared::CommerceItemOption.new(
-        id: 'b13bac52-7443-4a8f-8286-436daacee6a0',
+        id: '8ddb420a-2b8a-426a-a787-18580b7cc7c0',
         name: 'Color',
         position: 1.0,
         values: [
@@ -3019,7 +3027,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
         ]
       ),
       Models::Shared::CommerceItemOption.new(
-        id: 'a86ae453-5678-42e8-8a56-94fa1878dba9',
+        id: '313dbae9-9364-4fa5-9039-e178648bc0aa',
         name: 'Size',
         position: 2.0,
         values: [
@@ -3042,7 +3050,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
       'labore',
     ],
     total_stock: 436.0,
-    updated_at: DateTime.iso8601('2026-04-14T07:57:54.635Z'),
+    updated_at: DateTime.iso8601('2026-04-15T05:40:27.888Z'),
     weight: 46.0,
     weight_unit: Models::Shared::CommerceItemvariantWeightUnit::OZ,
     width: 40.0
@@ -3105,7 +3113,7 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
     created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
     currency: 'WST',
     description: 'Vulgaris cruciamentum hic numquam tutamen.',
-    id: '7811b8a0-9283-42f6-b2e9-3c71ba77dbee',
+    id: 'bec2c5ab-3d2e-4dbf-9b0a-a9f6b701a757',
     image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
     is_active: false,
     language_locale: 'cibus',
@@ -3116,10 +3124,10 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Amoveo cinis demulceo tutamen.',
         height: 283.0,
-        id: '6d5b4e00-ce52-427d-a45f-121a43c00c74',
+        id: '6a3d3f4b-05d1-447a-81c8-522f7c8e3eea',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '09d313cd-8cc3-45ee-af11-3ba5e9f8f972',
+            id: '906cad20-e5ac-4005-b509-98fe13672a69',
             slug: 'taedium',
             value: 'censura'
           ),
@@ -3145,7 +3153,7 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
         type: Models::Shared::CommerceTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2024-05-04T20:04:26.492Z'),
+    updated_at: DateTime.iso8601('2024-05-05T04:39:11.400Z'),
     web_url: 'https://formal-declaration.info/'
   ),
   connection_id: '<id>',
@@ -3199,13 +3207,13 @@ req = Models::Operations::UpdateCommerceReservationRequest.new(
     guest_email: 'alford.schiller@icloud.com',
     guest_name: 'Alford Schiller',
     guest_phone: '(849) 626-2062',
-    id: '8598e2d8-65ee-492d-821f-08abfc0a500a',
+    id: 'a55de7b6-1429-430d-8afc-dc5bc041bd62',
     metadata: [],
     notes: 'Despecto stultus calculus.',
     size: 10.0,
     start_at: DateTime.iso8601('2021-12-18T00:40:25.125Z'),
     status: Models::Shared::CommerceReservationStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-01-12T19:11:17.348Z'),
+    updated_at: DateTime.iso8601('2023-01-13T00:36:45.259Z'),
     url: 'https://wee-tuba.biz/'
   ),
   connection_id: '<id>',
@@ -3262,7 +3270,7 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
     content: 'Vix taedium thymum adipiscor amicitia.',
     created_at: DateTime.iso8601('2019-12-12T18:10:22.988Z'),
     helpful_votes: 66.0,
-    id: '9fc06683-2053-4497-93cd-bf79a2551d1a',
+    id: '0047c5c1-e3aa-4362-b9aa-1aa53e0f46d6',
     is_featured: false,
     is_public: true,
     is_verified: false,
@@ -3270,10 +3278,10 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Teneo.',
         height: 749.0,
-        id: 'e44d3b95-135d-4ff6-94fa-77b8e164d1c7',
+        id: '7475a189-a9f2-4c9f-9e3c-42c0fe96f5fa',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '8e810eed-5712-429a-9448-ba82130fef78',
+            id: 'a2e0c716-666b-4847-a6c3-fb53d8d6aa7b',
             slug: 'numquam',
             value: 'bos'
           ),
@@ -3286,10 +3294,10 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Ratione vulticulus arbitro ultio pauci.',
         height: 957.0,
-        id: 'eb40e8e2-19d8-4ed2-894a-289d7879f16c',
+        id: '2b54455f-df58-4f61-8d0c-72935dbf57bb',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '48b28de1-2280-4ee8-bc36-c6b188d4332c',
+            id: 'd5553b6f-e904-4d7c-a524-b2855d3fd6d9',
             slug: 'timidus',
             value: 'sol'
           ),
@@ -3305,7 +3313,7 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
     status: Models::Shared::CommerceReviewStatus::APPROVED,
     title: 'Auxilium.',
     unhelpful_votes: 88.0,
-    updated_at: DateTime.iso8601('2025-09-24T08:56:15.022Z'),
+    updated_at: DateTime.iso8601('2025-09-25T05:38:50.203Z'),
     url: 'https://whispered-hawk.name',
     verified_purchase: true
   ),
@@ -3358,11 +3366,11 @@ req = Models::Operations::UpdateCommerceSaleschannelRequest.new(
     collections: [],
     created_at: DateTime.iso8601('2021-12-12T06:19:55.421Z'),
     description: 'Solus speciosus caveo aegrus.',
-    id: 'a4d23a41-aee7-483e-949d-487c11294439',
+    id: 'f6cae070-9c40-4f1e-abff-69b372363753',
     is_active: false,
     metadata: [],
     slug: 'dapifer-utroque-denuncio',
-    updated_at: DateTime.iso8601('2025-02-23T09:34:17.729Z')
+    updated_at: DateTime.iso8601('2025-02-24T01:38:45.978Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -104,12 +104,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.calendar.create_calendar_calendar(calendar_calendar: Models::Shared::CalendarCalendar.new(
   created_at: DateTime.iso8601('2020-01-09T23:11:34.147Z'),
   description: 'Suasoria thesaurus omnis condico cognomen.',
-  id: 'fc0a79db-15f3-4b65-ad93-f3646a915ca7',
+  id: 'aa5e53ed-10c8-4b6c-a4d3-3fccb21ca335',
   is_primary: false,
   metadata: [],
   name: 'Interviews',
   timezone: 'Africa/Bangui',
-  updated_at: DateTime.iso8601('2023-04-16T13:22:42.147Z')
+  updated_at: DateTime.iso8601('2023-04-17T01:12:00.798Z')
 ), connection_id: '<id>')
 
 unless res.calendar_calendar.nil?
@@ -157,9 +157,9 @@ res = s.calendar.create_calendar_event(calendar_event: Models::Shared::CalendarE
   attachments: [],
   conference: [],
   created_at: '2019-08-04T14:33:51.814Z',
-  end_at: '2020-05-28T20:38:46.339Z',
+  end_at: '2020-05-28T23:25:39.764Z',
   has_conference: false,
-  id: '5338172d-f212-48cc-8285-acb3de5773a8',
+  id: '1a9d1dac-4134-4c8f-ae93-489843313f22',
   is_all_day: false,
   is_free: false,
   is_private: false,
@@ -169,15 +169,15 @@ res = s.calendar.create_calendar_event(calendar_event: Models::Shared::CalendarE
   recurrence: [
     Models::Shared::CalendarEventRecurrence.new(
       count: 4.0,
-      end_at: DateTime.iso8601('2025-04-25T16:17:08.629Z'),
+      end_at: DateTime.iso8601('2025-04-26T11:47:13.326Z'),
       excluded_dates: [
-        '2024-02-28T08:07:28.850Z',
+        '2024-02-28T23:41:14.094Z',
       ],
       frequency: Models::Shared::CalendarEventRecurrenceFrequency::YEARLY,
       included_dates: [
-        '2023-07-29T08:10:33.659Z',
-        '2025-02-23T23:58:16.220Z',
-        '2024-04-28T11:09:05.180Z',
+        '2023-07-29T21:44:34.234Z',
+        '2025-02-24T18:54:23.681Z',
+        '2024-04-29T03:16:29.070Z',
       ],
       interval: 7.0,
       on_days: [
@@ -514,11 +514,11 @@ res = s.calendar.create_calendar_event(calendar_event: Models::Shared::CalendarE
       week_start: Models::Shared::WeekStart::TU
     ),
   ],
-  start_at: '2020-05-28T11:16:32.473Z',
+  start_at: '2020-05-28T14:03:12.790Z',
   status: Models::Shared::CalendarEventStatus::CONFIRMED,
   subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
   timezone: 'Europe/Moscow',
-  updated_at: '2020-07-05T08:48:32.856Z',
+  updated_at: '2020-07-05T11:56:25.517Z',
   web_url: 'https://good-natured-numeracy.net'
 ), connection_id: '<id>')
 
@@ -567,13 +567,13 @@ res = s.calendar.create_calendar_link(calendar_link: Models::Shared::CalendarLin
   created_at: '2023-03-07T13:34:11.959Z',
   description: 'Vito confero utilis.',
   duration: 74.0,
-  id: 'f3ec4966-ffc9-40f6-aecb-c2408548d095',
+  id: 'a08ca087-e3d7-41a7-b0ab-58cd5ee59ea3',
   is_active: true,
   metadata: [],
   name: 'Animus anser.',
   price_amount: 44.0,
   price_currency: 'USD',
-  updated_at: '2024-03-27T02:54:53.559Z',
+  updated_at: '2024-03-27T09:57:55.556Z',
   url: 'https://whirlwind-entry.name'
 ), connection_id: '<id>')
 
@@ -621,10 +621,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.calendar.create_calendar_webinar(calendar_webinar: Models::Shared::CalendarWebinar.new(
   conference: [],
   created_at: DateTime.iso8601('2022-07-06T11:45:14.631Z'),
-  end_at: DateTime.iso8601('2025-11-29T08:35:48.948Z'),
+  end_at: DateTime.iso8601('2025-11-30T03:51:38.023Z'),
   has_polls: false,
   has_recording: false,
-  id: 'b49df354-6073-43c0-a931-2c9745d823f8',
+  id: 'fc165c0c-c460-4f0a-ae6c-16775f83fc55',
   is_auto_approve: false,
   is_enabled: true,
   is_webcast: false,
@@ -634,13 +634,13 @@ res = s.calendar.create_calendar_webinar(calendar_webinar: Models::Shared::Calen
   recurrence: [
     Models::Shared::CalendarEventRecurrence.new(
       count: 10.0,
-      end_at: DateTime.iso8601('2023-09-11T15:00:00.468Z'),
+      end_at: DateTime.iso8601('2023-09-11T21:42:11.993Z'),
       excluded_dates: [
-        '2025-03-09T22:10:08.038Z',
+        '2025-03-10T13:19:50.422Z',
       ],
       frequency: Models::Shared::CalendarEventRecurrenceFrequency::MONTHLY,
       included_dates: [
-        '2024-05-15T13:57:45.611Z',
+        '2024-05-16T00:29:47.827Z',
       ],
       interval: 8.0,
       on_days: [
@@ -1031,16 +1031,16 @@ res = s.calendar.create_calendar_webinar(calendar_webinar: Models::Shared::Calen
     ),
     Models::Shared::CalendarEventRecurrence.new(
       count: 3.0,
-      end_at: DateTime.iso8601('2022-10-02T22:17:46.594Z'),
+      end_at: DateTime.iso8601('2022-10-02T23:40:05.266Z'),
       excluded_dates: [
-        '2024-09-22T08:37:10.863Z',
-        '2024-09-06T09:54:11.727Z',
+        '2024-09-22T21:10:00.175Z',
+        '2024-09-06T22:12:10.546Z',
       ],
       frequency: Models::Shared::CalendarEventRecurrenceFrequency::DAILY,
       included_dates: [
-        '2024-04-10T13:58:48.796Z',
-        '2026-02-16T01:01:20.459Z',
-        '2023-08-24T19:40:44.529Z',
+        '2024-04-10T23:58:16.564Z',
+        '2026-02-16T21:30:23.469Z',
+        '2023-08-25T02:06:21.776Z',
       ],
       interval: 1.0,
       on_days: [
@@ -1184,16 +1184,16 @@ res = s.calendar.create_calendar_webinar(calendar_webinar: Models::Shared::Calen
     ),
     Models::Shared::CalendarEventRecurrence.new(
       count: 8.0,
-      end_at: DateTime.iso8601('2026-09-03T05:57:00.899Z'),
+      end_at: DateTime.iso8601('2026-09-04T05:31:28.039Z'),
       excluded_dates: [
-        '2023-06-27T16:15:07.324Z',
-        '2023-06-16T10:12:52.627Z',
+        '2023-06-27T21:46:37.730Z',
+        '2023-06-16T15:33:54.718Z',
       ],
       frequency: Models::Shared::CalendarEventRecurrenceFrequency::WEEKLY,
       included_dates: [
-        '2024-04-18T19:53:37.296Z',
-        '2023-08-30T18:45:02.568Z',
-        '2024-10-18T05:12:38.017Z',
+        '2024-04-19T06:00:45.564Z',
+        '2023-08-31T01:16:12.710Z',
+        '2024-10-18T18:09:31.303Z',
       ],
       interval: 8.0,
       on_days: [
@@ -1346,11 +1346,11 @@ res = s.calendar.create_calendar_webinar(calendar_webinar: Models::Shared::Calen
   registrant_password: '0W7J6Dhk',
   require_address: false,
   require_job_title: false,
-  start_at: DateTime.iso8601('2025-05-27T11:24:24.543Z'),
+  start_at: DateTime.iso8601('2025-05-28T03:47:13.446Z'),
   status: Models::Shared::CalendarWebinarStatus::TENTATIVE,
   subject: 'Ex cubo ancilla cresco textor.',
   timezone: 'Pacific/Pohnpei',
-  updated_at: DateTime.iso8601('2026-11-09T22:36:20.281Z'),
+  updated_at: DateTime.iso8601('2026-11-10T23:13:47.623Z'),
   web_url: 'https://nervous-perp.name/'
 ), connection_id: '<id>')
 
@@ -2186,12 +2186,12 @@ req = Models::Operations::PatchCalendarCalendarRequest.new(
   calendar_calendar: Models::Shared::CalendarCalendar.new(
     created_at: DateTime.iso8601('2020-01-09T23:11:34.147Z'),
     description: 'Suasoria thesaurus omnis condico cognomen.',
-    id: '9d6a1e64-2b1c-489f-abc7-105e9d5abf20',
+    id: 'e89c9d17-c2eb-49f0-91ba-93152f206894',
     is_primary: false,
     metadata: [],
     name: 'Interviews',
     timezone: 'Africa/Bangui',
-    updated_at: DateTime.iso8601('2023-04-16T13:22:42.152Z')
+    updated_at: DateTime.iso8601('2023-04-17T01:12:00.802Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2242,9 +2242,9 @@ req = Models::Operations::PatchCalendarEventRequest.new(
     attachments: [],
     conference: [],
     created_at: '2019-08-04T14:33:51.814Z',
-    end_at: '2020-05-28T20:38:46.345Z',
+    end_at: '2020-05-28T23:25:39.767Z',
     has_conference: false,
-    id: '66e56731-b119-4f48-8800-e23ffca98736',
+    id: 'c191b734-291b-4a14-8646-d586ac80c436',
     is_all_day: false,
     is_free: false,
     is_private: false,
@@ -2254,15 +2254,15 @@ req = Models::Operations::PatchCalendarEventRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 4.0,
-        end_at: DateTime.iso8601('2025-04-25T16:17:08.664Z'),
+        end_at: DateTime.iso8601('2025-04-26T11:47:13.345Z'),
         excluded_dates: [
-          '2024-02-28T08:07:28.878Z',
+          '2024-02-28T23:41:14.108Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::YEARLY,
         included_dates: [
-          '2023-07-29T08:10:33.683Z',
-          '2025-02-23T23:58:16.254Z',
-          '2024-04-28T11:09:05.209Z',
+          '2023-07-29T21:44:34.248Z',
+          '2025-02-24T18:54:23.699Z',
+          '2024-04-29T03:16:29.085Z',
         ],
         interval: 7.0,
         on_days: [
@@ -2599,11 +2599,11 @@ req = Models::Operations::PatchCalendarEventRequest.new(
         week_start: Models::Shared::WeekStart::TU
       ),
     ],
-    start_at: '2020-05-28T11:16:32.479Z',
+    start_at: '2020-05-28T14:03:12.793Z',
     status: Models::Shared::CalendarEventStatus::CONFIRMED,
     subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
     timezone: 'Europe/Moscow',
-    updated_at: '2020-07-05T08:48:32.862Z',
+    updated_at: '2020-07-05T11:56:25.521Z',
     web_url: 'https://good-natured-numeracy.net'
   ),
   connection_id: '<id>',
@@ -2655,13 +2655,13 @@ req = Models::Operations::PatchCalendarLinkRequest.new(
     created_at: '2023-03-07T13:34:11.959Z',
     description: 'Vito confero utilis.',
     duration: 74.0,
-    id: '53e9ef18-f9ad-4e69-b7a6-fa15caba8433',
+    id: 'fddea6b8-4f5b-4343-98f7-d9188aa53f3b',
     is_active: true,
     metadata: [],
     name: 'Animus anser.',
     price_amount: 44.0,
     price_currency: 'USD',
-    updated_at: '2024-03-27T02:54:53.564Z',
+    updated_at: '2024-03-27T09:57:55.558Z',
     url: 'https://whirlwind-entry.name'
   ),
   connection_id: '<id>',
@@ -2712,10 +2712,10 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
   calendar_webinar: Models::Shared::CalendarWebinar.new(
     conference: [],
     created_at: DateTime.iso8601('2022-07-06T11:45:14.631Z'),
-    end_at: DateTime.iso8601('2025-11-29T08:35:48.984Z'),
+    end_at: DateTime.iso8601('2025-11-30T03:51:38.045Z'),
     has_polls: false,
     has_recording: false,
-    id: '50db3512-e626-44c1-9ef8-3d9b1df4d1c7',
+    id: '84f3911d-7b78-4e8e-b999-f71a54ecbff9',
     is_auto_approve: false,
     is_enabled: true,
     is_webcast: false,
@@ -2725,13 +2725,13 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 10.0,
-        end_at: DateTime.iso8601('2023-09-11T15:00:00.480Z'),
+        end_at: DateTime.iso8601('2023-09-11T21:42:12.000Z'),
         excluded_dates: [
-          '2025-03-09T22:10:08.066Z',
+          '2025-03-10T13:19:50.439Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::MONTHLY,
         included_dates: [
-          '2024-05-15T13:57:45.631Z',
+          '2024-05-16T00:29:47.839Z',
         ],
         interval: 8.0,
         on_days: [
@@ -3122,16 +3122,16 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
       ),
       Models::Shared::CalendarEventRecurrence.new(
         count: 3.0,
-        end_at: DateTime.iso8601('2022-10-02T22:17:46.597Z'),
+        end_at: DateTime.iso8601('2022-10-02T23:40:05.268Z'),
         excluded_dates: [
-          '2024-09-22T08:37:10.886Z',
-          '2024-09-06T09:54:11.750Z',
+          '2024-09-22T21:10:00.190Z',
+          '2024-09-06T22:12:10.560Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::DAILY,
         included_dates: [
-          '2024-04-10T13:58:48.814Z',
-          '2026-02-16T01:01:20.497Z',
-          '2023-08-24T19:40:44.541Z',
+          '2024-04-10T23:58:16.575Z',
+          '2026-02-16T21:30:23.492Z',
+          '2023-08-25T02:06:21.783Z',
         ],
         interval: 1.0,
         on_days: [
@@ -3275,16 +3275,16 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
       ),
       Models::Shared::CalendarEventRecurrence.new(
         count: 8.0,
-        end_at: DateTime.iso8601('2026-09-03T05:57:00.943Z'),
+        end_at: DateTime.iso8601('2026-09-04T05:31:28.065Z'),
         excluded_dates: [
-          '2023-06-27T16:15:07.334Z',
-          '2023-06-16T10:12:52.637Z',
+          '2023-06-27T21:46:37.736Z',
+          '2023-06-16T15:33:54.724Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::WEEKLY,
         included_dates: [
-          '2024-04-18T19:53:37.315Z',
-          '2023-08-30T18:45:02.580Z',
-          '2024-10-18T05:12:38.040Z',
+          '2024-04-19T06:00:45.576Z',
+          '2023-08-31T01:16:12.717Z',
+          '2024-10-18T18:09:31.317Z',
         ],
         interval: 8.0,
         on_days: [
@@ -3437,11 +3437,11 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
     registrant_password: '0W7J6Dhk',
     require_address: false,
     require_job_title: false,
-    start_at: DateTime.iso8601('2025-05-27T11:24:24.574Z'),
+    start_at: DateTime.iso8601('2025-05-28T03:47:13.464Z'),
     status: Models::Shared::CalendarWebinarStatus::TENTATIVE,
     subject: 'Ex cubo ancilla cresco textor.',
     timezone: 'Pacific/Pohnpei',
-    updated_at: DateTime.iso8601('2026-11-09T22:36:20.327Z'),
+    updated_at: DateTime.iso8601('2026-11-10T23:13:47.650Z'),
     web_url: 'https://nervous-perp.name/'
   ),
   connection_id: '<id>',
@@ -3497,10 +3497,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Bot        |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Bot                                                                                                                                                                                                                                 |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -3538,10 +3539,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Calendar   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Calendar                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -3579,10 +3581,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Event      |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Event                                                                                                                                                                                                                               |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -3620,10 +3623,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Link       |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Link                                                                                                                                                                                                                                |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -3661,10 +3665,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Webinar    |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Webinar                                                                                                                                                                                                                             |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -3743,12 +3748,12 @@ req = Models::Operations::UpdateCalendarCalendarRequest.new(
   calendar_calendar: Models::Shared::CalendarCalendar.new(
     created_at: DateTime.iso8601('2020-01-09T23:11:34.147Z'),
     description: 'Suasoria thesaurus omnis condico cognomen.',
-    id: '9d6a1e64-2b1c-489f-abc7-105e9d5abf20',
+    id: 'e89c9d17-c2eb-49f0-91ba-93152f206894',
     is_primary: false,
     metadata: [],
     name: 'Interviews',
     timezone: 'Africa/Bangui',
-    updated_at: DateTime.iso8601('2023-04-16T13:22:42.152Z')
+    updated_at: DateTime.iso8601('2023-04-17T01:12:00.802Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3799,9 +3804,9 @@ req = Models::Operations::UpdateCalendarEventRequest.new(
     attachments: [],
     conference: [],
     created_at: '2019-08-04T14:33:51.814Z',
-    end_at: '2020-05-28T20:38:46.345Z',
+    end_at: '2020-05-28T23:25:39.767Z',
     has_conference: false,
-    id: '66e56731-b119-4f48-8800-e23ffca98736',
+    id: 'c191b734-291b-4a14-8646-d586ac80c436',
     is_all_day: false,
     is_free: false,
     is_private: false,
@@ -3811,15 +3816,15 @@ req = Models::Operations::UpdateCalendarEventRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 4.0,
-        end_at: DateTime.iso8601('2025-04-25T16:17:08.664Z'),
+        end_at: DateTime.iso8601('2025-04-26T11:47:13.345Z'),
         excluded_dates: [
-          '2024-02-28T08:07:28.878Z',
+          '2024-02-28T23:41:14.108Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::YEARLY,
         included_dates: [
-          '2023-07-29T08:10:33.683Z',
-          '2025-02-23T23:58:16.254Z',
-          '2024-04-28T11:09:05.209Z',
+          '2023-07-29T21:44:34.248Z',
+          '2025-02-24T18:54:23.699Z',
+          '2024-04-29T03:16:29.085Z',
         ],
         interval: 7.0,
         on_days: [
@@ -4156,11 +4161,11 @@ req = Models::Operations::UpdateCalendarEventRequest.new(
         week_start: Models::Shared::WeekStart::TU
       ),
     ],
-    start_at: '2020-05-28T11:16:32.479Z',
+    start_at: '2020-05-28T14:03:12.793Z',
     status: Models::Shared::CalendarEventStatus::CONFIRMED,
     subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
     timezone: 'Europe/Moscow',
-    updated_at: '2020-07-05T08:48:32.862Z',
+    updated_at: '2020-07-05T11:56:25.521Z',
     web_url: 'https://good-natured-numeracy.net'
   ),
   connection_id: '<id>',
@@ -4212,13 +4217,13 @@ req = Models::Operations::UpdateCalendarLinkRequest.new(
     created_at: '2023-03-07T13:34:11.959Z',
     description: 'Vito confero utilis.',
     duration: 74.0,
-    id: '53e9ef18-f9ad-4e69-b7a6-fa15caba8433',
+    id: 'fddea6b8-4f5b-4343-98f7-d9188aa53f3b',
     is_active: true,
     metadata: [],
     name: 'Animus anser.',
     price_amount: 44.0,
     price_currency: 'USD',
-    updated_at: '2024-03-27T02:54:53.564Z',
+    updated_at: '2024-03-27T09:57:55.558Z',
     url: 'https://whirlwind-entry.name'
   ),
   connection_id: '<id>',
@@ -4269,10 +4274,10 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
   calendar_webinar: Models::Shared::CalendarWebinar.new(
     conference: [],
     created_at: DateTime.iso8601('2022-07-06T11:45:14.631Z'),
-    end_at: DateTime.iso8601('2025-11-29T08:35:48.984Z'),
+    end_at: DateTime.iso8601('2025-11-30T03:51:38.045Z'),
     has_polls: false,
     has_recording: false,
-    id: '50db3512-e626-44c1-9ef8-3d9b1df4d1c7',
+    id: '84f3911d-7b78-4e8e-b999-f71a54ecbff9',
     is_auto_approve: false,
     is_enabled: true,
     is_webcast: false,
@@ -4282,13 +4287,13 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 10.0,
-        end_at: DateTime.iso8601('2023-09-11T15:00:00.480Z'),
+        end_at: DateTime.iso8601('2023-09-11T21:42:12.000Z'),
         excluded_dates: [
-          '2025-03-09T22:10:08.066Z',
+          '2025-03-10T13:19:50.439Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::MONTHLY,
         included_dates: [
-          '2024-05-15T13:57:45.631Z',
+          '2024-05-16T00:29:47.839Z',
         ],
         interval: 8.0,
         on_days: [
@@ -4679,16 +4684,16 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
       ),
       Models::Shared::CalendarEventRecurrence.new(
         count: 3.0,
-        end_at: DateTime.iso8601('2022-10-02T22:17:46.597Z'),
+        end_at: DateTime.iso8601('2022-10-02T23:40:05.268Z'),
         excluded_dates: [
-          '2024-09-22T08:37:10.886Z',
-          '2024-09-06T09:54:11.750Z',
+          '2024-09-22T21:10:00.190Z',
+          '2024-09-06T22:12:10.560Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::DAILY,
         included_dates: [
-          '2024-04-10T13:58:48.814Z',
-          '2026-02-16T01:01:20.497Z',
-          '2023-08-24T19:40:44.541Z',
+          '2024-04-10T23:58:16.575Z',
+          '2026-02-16T21:30:23.492Z',
+          '2023-08-25T02:06:21.783Z',
         ],
         interval: 1.0,
         on_days: [
@@ -4832,16 +4837,16 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
       ),
       Models::Shared::CalendarEventRecurrence.new(
         count: 8.0,
-        end_at: DateTime.iso8601('2026-09-03T05:57:00.943Z'),
+        end_at: DateTime.iso8601('2026-09-04T05:31:28.065Z'),
         excluded_dates: [
-          '2023-06-27T16:15:07.334Z',
-          '2023-06-16T10:12:52.637Z',
+          '2023-06-27T21:46:37.736Z',
+          '2023-06-16T15:33:54.724Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::WEEKLY,
         included_dates: [
-          '2024-04-18T19:53:37.315Z',
-          '2023-08-30T18:45:02.580Z',
-          '2024-10-18T05:12:38.040Z',
+          '2024-04-19T06:00:45.576Z',
+          '2023-08-31T01:16:12.717Z',
+          '2024-10-18T18:09:31.317Z',
         ],
         interval: 8.0,
         on_days: [
@@ -4994,11 +4999,11 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
     registrant_password: '0W7J6Dhk',
     require_address: false,
     require_job_title: false,
-    start_at: DateTime.iso8601('2025-05-27T11:24:24.574Z'),
+    start_at: DateTime.iso8601('2025-05-28T03:47:13.464Z'),
     status: Models::Shared::CalendarWebinarStatus::TENTATIVE,
     subject: 'Ex cubo ancilla cresco textor.',
     timezone: 'Pacific/Pohnpei',
-    updated_at: DateTime.iso8601('2026-11-09T22:36:20.327Z'),
+    updated_at: DateTime.iso8601('2026-11-10T23:13:47.650Z'),
     web_url: 'https://nervous-perp.name/'
   ),
   connection_id: '<id>',

@@ -36,32 +36,32 @@ res = s.attendance.create_hris_attendance(hris_attendance: Models::Shared::HrisA
     region: 'Vermont',
     region_code: 'MI'
   ),
-  approved_at: DateTime.iso8601('2021-09-20T10:43:14.008Z'),
+  approved_at: DateTime.iso8601('2021-09-20T11:14:36.753Z'),
   breaks: [
     Models::Shared::HrisAttendanceBreak.new(
       duration_minutes: 51.0,
-      end_at: DateTime.iso8601('2024-03-05T08:57:22.433Z'),
-      id: '607d64c9-842d-4884-b73b-63249ae8473e',
+      end_at: DateTime.iso8601('2024-03-05T21:01:32.839Z'),
+      id: '3770b172-b6fe-46a6-b5ed-1eeec84b2293',
       is_paid: false,
       name: 'Lunch',
-      start_at: DateTime.iso8601('2023-11-16T10:58:15.448Z')
+      start_at: DateTime.iso8601('2023-11-16T21:37:31.843Z')
     ),
   ],
   created_at: DateTime.iso8601('2021-08-10T19:43:18.452Z'),
   currency: 'EUR',
   declared_tips_amount: 54.0,
   employee_user_id: '<id>',
-  end_at: DateTime.iso8601('2024-05-14T15:08:22.635Z'),
+  end_at: DateTime.iso8601('2024-05-15T04:06:49.100Z'),
   hourly_rate: 16.0,
   hours: 10.0,
-  id: '0e394570-8e4f-45f7-9242-7530add7b06e',
+  id: '78b5adf9-8b01-49ed-9d64-185d6e8a87d4',
   job_name: 'Human Accountability Administrator',
   metadata: [],
   non_cash_tips_amount: 167.0,
-  start_at: DateTime.iso8601('2021-11-13T00:43:58.646Z'),
+  start_at: DateTime.iso8601('2021-11-13T01:56:44.711Z'),
   status: Models::Shared::HrisAttendanceStatus::OPEN,
   timezone: 'Africa/Ouagadougou',
-  updated_at: DateTime.iso8601('2022-01-23T09:04:31.378Z')
+  updated_at: DateTime.iso8601('2022-01-23T11:12:24.016Z')
 ), connection_id: '<id>')
 
 unless res.hris_attendance.nil?
@@ -203,32 +203,32 @@ req = Models::Operations::PatchHrisAttendanceRequest.new(
       region: 'Vermont',
       region_code: 'MI'
     ),
-    approved_at: DateTime.iso8601('2021-09-20T10:43:14.008Z'),
+    approved_at: DateTime.iso8601('2021-09-20T11:14:36.753Z'),
     breaks: [
       Models::Shared::HrisAttendanceBreak.new(
         duration_minutes: 51.0,
-        end_at: DateTime.iso8601('2024-03-05T08:57:22.444Z'),
-        id: 'd01f5f59-1025-4b12-b97e-a1c4e9f00579',
+        end_at: DateTime.iso8601('2024-03-05T21:01:32.847Z'),
+        id: '9e914773-04f9-4bf4-b8ea-7c4bfbcbdfca',
         is_paid: false,
         name: 'Lunch',
-        start_at: DateTime.iso8601('2023-11-16T10:58:15.458Z')
+        start_at: DateTime.iso8601('2023-11-16T21:37:31.851Z')
       ),
     ],
     created_at: DateTime.iso8601('2021-08-10T19:43:18.452Z'),
     currency: 'EUR',
     declared_tips_amount: 54.0,
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2024-05-14T15:08:22.647Z'),
+    end_at: DateTime.iso8601('2024-05-15T04:06:49.109Z'),
     hourly_rate: 16.0,
     hours: 10.0,
-    id: 'd10e5aaa-915b-418f-aa0e-7d6245c0ecbd',
+    id: '1b1c8d3a-6084-451d-a69f-b648ad7fd9a5',
     job_name: 'Human Accountability Administrator',
     metadata: [],
     non_cash_tips_amount: 167.0,
-    start_at: DateTime.iso8601('2021-11-13T00:43:58.647Z'),
+    start_at: DateTime.iso8601('2021-11-13T01:56:44.712Z'),
     status: Models::Shared::HrisAttendanceStatus::OPEN,
     timezone: 'Africa/Ouagadougou',
-    updated_at: DateTime.iso8601('2022-01-23T09:04:31.380Z')
+    updated_at: DateTime.iso8601('2022-01-23T11:12:24.018Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -283,10 +283,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Attendance |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Attendance                                                                                                                                                                                                                          |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -325,32 +326,32 @@ req = Models::Operations::UpdateHrisAttendanceRequest.new(
       region: 'Vermont',
       region_code: 'MI'
     ),
-    approved_at: DateTime.iso8601('2021-09-20T10:43:14.008Z'),
+    approved_at: DateTime.iso8601('2021-09-20T11:14:36.753Z'),
     breaks: [
       Models::Shared::HrisAttendanceBreak.new(
         duration_minutes: 51.0,
-        end_at: DateTime.iso8601('2024-03-05T08:57:22.444Z'),
-        id: 'd01f5f59-1025-4b12-b97e-a1c4e9f00579',
+        end_at: DateTime.iso8601('2024-03-05T21:01:32.847Z'),
+        id: '9e914773-04f9-4bf4-b8ea-7c4bfbcbdfca',
         is_paid: false,
         name: 'Lunch',
-        start_at: DateTime.iso8601('2023-11-16T10:58:15.458Z')
+        start_at: DateTime.iso8601('2023-11-16T21:37:31.851Z')
       ),
     ],
     created_at: DateTime.iso8601('2021-08-10T19:43:18.452Z'),
     currency: 'EUR',
     declared_tips_amount: 54.0,
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2024-05-14T15:08:22.647Z'),
+    end_at: DateTime.iso8601('2024-05-15T04:06:49.109Z'),
     hourly_rate: 16.0,
     hours: 10.0,
-    id: 'd10e5aaa-915b-418f-aa0e-7d6245c0ecbd',
+    id: '1b1c8d3a-6084-451d-a69f-b648ad7fd9a5',
     job_name: 'Human Accountability Administrator',
     metadata: [],
     non_cash_tips_amount: 167.0,
-    start_at: DateTime.iso8601('2021-11-13T00:43:58.647Z'),
+    start_at: DateTime.iso8601('2021-11-13T01:56:44.712Z'),
     status: Models::Shared::HrisAttendanceStatus::OPEN,
     timezone: 'Africa/Ouagadougou',
-    updated_at: DateTime.iso8601('2022-01-23T09:04:31.380Z')
+    updated_at: DateTime.iso8601('2022-01-23T11:12:24.018Z')
   ),
   connection_id: '<id>',
   id: '<id>'

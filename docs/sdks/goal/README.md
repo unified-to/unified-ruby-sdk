@@ -32,14 +32,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.goal.create_performance_goal(performance_goal: Models::Shared::PerformanceGoal.new(
   created_at: DateTime.iso8601('2020-01-09T20:43:07.380Z'),
   description: 'Vel facere valeo vallum degero vado thymum patruus.',
-  due_at: DateTime.iso8601('2026-09-07T08:43:29.461Z'),
-  id: 'fba155a9-74d6-4c81-8998-bb81331cea62',
+  due_at: DateTime.iso8601('2026-09-08T08:50:11.109Z'),
+  id: 'b16d0d90-db43-4363-8bce-2860e3264690',
   metadata: [],
   milestones: [
     Models::Shared::PerformanceGoalMilestone.new(
       current_value: 10.0,
-      due_at: DateTime.iso8601('2026-07-12T13:13:37.745Z'),
-      id: '1824f591-18f1-4eea-8ad8-94bd3d0ce450',
+      due_at: DateTime.iso8601('2026-07-13T12:46:32.091Z'),
+      id: 'ea614d77-10b6-4ace-a408-0770ed1b2a7f',
       is_completed: true,
       name: 'Balanced system-worthy collaboration',
       target_value: 32.0,
@@ -48,8 +48,8 @@ res = s.goal.create_performance_goal(performance_goal: Models::Shared::Performan
     ),
     Models::Shared::PerformanceGoalMilestone.new(
       current_value: 0.0,
-      due_at: DateTime.iso8601('2026-09-17T05:25:28.541Z'),
-      id: 'ddfabd93-93c5-42c1-a169-7c39bcda5d9c',
+      due_at: DateTime.iso8601('2026-09-18T05:38:02.123Z'),
+      id: '092be937-a9dc-42f8-a599-32e00bb9fe66',
       is_completed: true,
       name: 'Persevering zero tolerance forecast',
       target_value: 32.0,
@@ -58,8 +58,8 @@ res = s.goal.create_performance_goal(performance_goal: Models::Shared::Performan
     Models::Shared::PerformanceGoalMilestone.new(
       current_value: 31.0,
       description: 'Adiuvo ullus magnam eos cohors.',
-      due_at: DateTime.iso8601('2026-11-20T05:15:29.993Z'),
-      id: '9c550efa-3a2b-48aa-b22a-b4e2b1ed8d2d',
+      due_at: DateTime.iso8601('2026-11-21T06:06:07.113Z'),
+      id: '65b710b4-d825-4a07-a5d0-92c5dd647f66',
       is_completed: true,
       name: 'Networked logistical toolset',
       target_value: 32.0,
@@ -68,10 +68,10 @@ res = s.goal.create_performance_goal(performance_goal: Models::Shared::Performan
   ],
   name: 'User-centric radical parallelism',
   progress: 3.0,
-  start_at: DateTime.iso8601('2025-08-25T20:01:10.572Z'),
+  start_at: DateTime.iso8601('2025-08-26T16:23:20.413Z'),
   status: Models::Shared::PerformanceGoalStatus::CLOSED,
   type: Models::Shared::PerformanceGoalSchemasType::COMPANY,
-  updated_at: DateTime.iso8601('2022-09-29T05:34:01.343Z'),
+  updated_at: DateTime.iso8601('2022-09-29T15:24:48.837Z'),
   weight: 5.0
 ), connection_id: '<id>')
 
@@ -295,14 +295,14 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
   performance_goal: Models::Shared::PerformanceGoal.new(
     created_at: DateTime.iso8601('2020-01-09T20:43:07.380Z'),
     description: 'Vel facere valeo vallum degero vado thymum patruus.',
-    due_at: DateTime.iso8601('2026-09-07T08:43:29.474Z'),
-    id: 'ab2d3254-7f55-4784-b22a-d5901e70ad19',
+    due_at: DateTime.iso8601('2026-09-08T08:50:11.131Z'),
+    id: 'ae7ad76f-682d-4706-8232-ed39ef1b7666',
     metadata: [],
     milestones: [
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 10.0,
-        due_at: DateTime.iso8601('2026-07-12T13:13:37.757Z'),
-        id: 'a9b8378a-5fac-4dd4-8f21-2def60e6afae',
+        due_at: DateTime.iso8601('2026-07-13T12:46:32.112Z'),
+        id: 'c330dbdc-f15f-451e-8e0a-0c745227aca7',
         is_completed: true,
         name: 'Balanced system-worthy collaboration',
         target_value: 32.0,
@@ -311,8 +311,8 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
       ),
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 0.0,
-        due_at: DateTime.iso8601('2026-09-17T05:25:28.554Z'),
-        id: 'ae0f749c-9d86-4e85-b15d-49a4c3797a94',
+        due_at: DateTime.iso8601('2026-09-18T05:38:02.145Z'),
+        id: '6cf4cc55-fcaf-4fb1-96ae-386d733400f7',
         is_completed: true,
         name: 'Persevering zero tolerance forecast',
         target_value: 32.0,
@@ -321,8 +321,8 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 31.0,
         description: 'Adiuvo ullus magnam eos cohors.',
-        due_at: DateTime.iso8601('2026-11-20T05:15:30.006Z'),
-        id: '5fb59304-cf30-418f-a1e7-0e2ec824c5f6',
+        due_at: DateTime.iso8601('2026-11-21T06:06:07.136Z'),
+        id: '1358fc5e-de9e-4113-ad25-d13e19399c47',
         is_completed: true,
         name: 'Networked logistical toolset',
         target_value: 32.0,
@@ -331,10 +331,10 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
     ],
     name: 'User-centric radical parallelism',
     progress: 3.0,
-    start_at: DateTime.iso8601('2025-08-25T20:01:10.582Z'),
+    start_at: DateTime.iso8601('2025-08-26T16:23:20.431Z'),
     status: Models::Shared::PerformanceGoalStatus::CLOSED,
     type: Models::Shared::PerformanceGoalSchemasType::COMPANY,
-    updated_at: DateTime.iso8601('2022-09-29T05:34:01.348Z'),
+    updated_at: DateTime.iso8601('2022-09-29T15:24:48.846Z'),
     weight: 5.0
   ),
   connection_id: '<id>',
@@ -390,10 +390,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Goal       |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Goal                                                                                                                                                                                                                                |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -426,14 +427,14 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
   performance_goal: Models::Shared::PerformanceGoal.new(
     created_at: DateTime.iso8601('2020-01-09T20:43:07.380Z'),
     description: 'Vel facere valeo vallum degero vado thymum patruus.',
-    due_at: DateTime.iso8601('2026-09-07T08:43:29.474Z'),
-    id: 'ab2d3254-7f55-4784-b22a-d5901e70ad19',
+    due_at: DateTime.iso8601('2026-09-08T08:50:11.131Z'),
+    id: 'ae7ad76f-682d-4706-8232-ed39ef1b7666',
     metadata: [],
     milestones: [
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 10.0,
-        due_at: DateTime.iso8601('2026-07-12T13:13:37.757Z'),
-        id: 'a9b8378a-5fac-4dd4-8f21-2def60e6afae',
+        due_at: DateTime.iso8601('2026-07-13T12:46:32.112Z'),
+        id: 'c330dbdc-f15f-451e-8e0a-0c745227aca7',
         is_completed: true,
         name: 'Balanced system-worthy collaboration',
         target_value: 32.0,
@@ -442,8 +443,8 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
       ),
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 0.0,
-        due_at: DateTime.iso8601('2026-09-17T05:25:28.554Z'),
-        id: 'ae0f749c-9d86-4e85-b15d-49a4c3797a94',
+        due_at: DateTime.iso8601('2026-09-18T05:38:02.145Z'),
+        id: '6cf4cc55-fcaf-4fb1-96ae-386d733400f7',
         is_completed: true,
         name: 'Persevering zero tolerance forecast',
         target_value: 32.0,
@@ -452,8 +453,8 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 31.0,
         description: 'Adiuvo ullus magnam eos cohors.',
-        due_at: DateTime.iso8601('2026-11-20T05:15:30.006Z'),
-        id: '5fb59304-cf30-418f-a1e7-0e2ec824c5f6',
+        due_at: DateTime.iso8601('2026-11-21T06:06:07.136Z'),
+        id: '1358fc5e-de9e-4113-ad25-d13e19399c47',
         is_completed: true,
         name: 'Networked logistical toolset',
         target_value: 32.0,
@@ -462,10 +463,10 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
     ],
     name: 'User-centric radical parallelism',
     progress: 3.0,
-    start_at: DateTime.iso8601('2025-08-25T20:01:10.582Z'),
+    start_at: DateTime.iso8601('2025-08-26T16:23:20.431Z'),
     status: Models::Shared::PerformanceGoalStatus::CLOSED,
     type: Models::Shared::PerformanceGoalSchemasType::COMPANY,
-    updated_at: DateTime.iso8601('2022-09-29T05:34:01.348Z'),
+    updated_at: DateTime.iso8601('2022-09-29T15:24:48.846Z'),
     weight: 5.0
   ),
   connection_id: '<id>',

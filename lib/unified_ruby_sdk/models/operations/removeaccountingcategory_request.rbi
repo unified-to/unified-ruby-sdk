@@ -12,4 +12,6 @@ class UnifiedRubySDK::Models::Operations::RemoveAccountingCategoryRequest
   def connection_id=(str_); end
   def id(); end
   def id=(str_); end
+  def notify(); end
+  def notify=(str_); end
 end

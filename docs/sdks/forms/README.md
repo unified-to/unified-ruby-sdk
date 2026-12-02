@@ -36,24 +36,24 @@ res = s.forms.create_forms_form(forms_form: Models::Shared::FormsForm.new(
   fields_: [
     Models::Shared::FormField.new(
       created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
-      id: 'db454e48-e117-4c2c-9d22-387427e071b6',
+      id: '6c411b28-f497-494d-bcf3-9805e082c86c',
       is_active: true,
       is_required: true,
       max_length: 146.0,
       name: 'voluntarius argumentum decumbo',
       order: 0.0,
       type: Models::Shared::FormFieldType::TEXTAREA,
-      updated_at: DateTime.iso8601('2025-05-19T17:20:27.665Z')
+      updated_at: DateTime.iso8601('2025-05-20T06:09:29.276Z')
     ),
     Models::Shared::FormField.new(
       created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
-      id: '773964f3-7a0b-4e95-b2a7-1403ef98a778',
+      id: '59e76c67-1861-4c8f-8af0-0903a5a5060b',
       is_active: true,
       is_required: false,
       name: 'desidero clibanus calcar',
       order: 1.0,
       type: Models::Shared::FormFieldType::TEXTAREA,
-      updated_at: DateTime.iso8601('2024-09-14T10:06:27.402Z')
+      updated_at: DateTime.iso8601('2024-09-14T17:34:08.125Z')
     ),
     Models::Shared::FormField.new(
       choices: [
@@ -65,36 +65,36 @@ res = s.forms.create_forms_form(forms_form: Models::Shared::FormsForm.new(
       ],
       created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
       default_value: 'fugiat',
-      id: '7fc9cdf8-7e24-4d84-b4e8-f9d9905f0fad',
+      id: 'ccab0ff1-8983-47cf-82dd-e71c9260e6ff',
       is_active: true,
       is_required: false,
       name: 'consequatur error cena',
       order: 2.0,
       type: Models::Shared::FormFieldType::MULTIPLE_SELECT,
-      updated_at: DateTime.iso8601('2024-03-02T15:28:17.802Z')
+      updated_at: DateTime.iso8601('2024-03-02T18:41:34.782Z')
     ),
     Models::Shared::FormField.new(
       created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
       description: 'Aurum voluptatum placeat audax tripudio amo.',
-      id: 'bc8f3c58-1dca-4d32-b789-7a19c9b7c586',
+      id: 'b0acbd1a-80fb-46b0-aa98-c892a5a9dd89',
       is_active: true,
       is_required: false,
       name: 'audentia subseco antepono',
       order: 3.0,
       type: Models::Shared::FormFieldType::TEXTAREA,
-      updated_at: DateTime.iso8601('2024-12-12T20:29:06.471Z')
+      updated_at: DateTime.iso8601('2024-12-13T05:52:59.803Z')
     ),
   ],
   has_multiple_submissions: false,
   has_progress_bar: false,
   has_shuffle_questions: true,
-  id: '67179607-48f8-48d8-9391-66c0ae603e2a',
+  id: '368bc46d-3264-485e-9496-8d33487edf66',
   is_active: false,
   metadata: [],
   name: 'tandem tracto vivo Form',
   published_url: 'https://massive-blowgun.info',
   response_count: 423.0,
-  updated_at: DateTime.iso8601('2024-09-05T17:57:56.905Z')
+  updated_at: DateTime.iso8601('2024-09-06T01:14:21.469Z')
 ), connection_id: '<id>')
 
 unless res.forms_form.nil?
@@ -321,24 +321,24 @@ req = Models::Operations::PatchFormsFormRequest.new(
     fields_: [
       Models::Shared::FormField.new(
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
-        id: '092583fe-12a6-46d1-a323-3460d1231e93',
+        id: '13e83fe2-85c0-441a-83aa-60040fb76c66',
         is_active: true,
         is_required: true,
         max_length: 146.0,
         name: 'voluntarius argumentum decumbo',
         order: 0.0,
         type: Models::Shared::FormFieldType::TEXTAREA,
-        updated_at: DateTime.iso8601('2025-05-19T17:20:27.673Z')
+        updated_at: DateTime.iso8601('2025-05-20T06:09:29.284Z')
       ),
       Models::Shared::FormField.new(
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
-        id: 'd68ac0ce-3360-42e1-9470-3612b18a4c2d',
+        id: '3fb3e26e-0a08-464e-8992-8983b05aa65f',
         is_active: true,
         is_required: false,
         name: 'desidero clibanus calcar',
         order: 1.0,
         type: Models::Shared::FormFieldType::TEXTAREA,
-        updated_at: DateTime.iso8601('2024-09-14T10:06:27.407Z')
+        updated_at: DateTime.iso8601('2024-09-14T17:34:08.130Z')
       ),
       Models::Shared::FormField.new(
         choices: [
@@ -350,36 +350,36 @@ req = Models::Operations::PatchFormsFormRequest.new(
         ],
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
         default_value: 'fugiat',
-        id: 'fe2f4e72-07d0-4f05-8ce2-df9a8e67ad7b',
+        id: '254cd897-f1bd-4a78-92ac-f6985d8a764c',
         is_active: true,
         is_required: false,
         name: 'consequatur error cena',
         order: 2.0,
         type: Models::Shared::FormFieldType::MULTIPLE_SELECT,
-        updated_at: DateTime.iso8601('2024-03-02T15:28:17.804Z')
+        updated_at: DateTime.iso8601('2024-03-02T18:41:34.784Z')
       ),
       Models::Shared::FormField.new(
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
         description: 'Aurum voluptatum placeat audax tripudio amo.',
-        id: '77f8b1cd-d1b7-4153-9a1a-f0abdadbdf41',
+        id: 'e456ebc8-e2bd-446e-946d-3e92110f4048',
         is_active: true,
         is_required: false,
         name: 'audentia subseco antepono',
         order: 3.0,
         type: Models::Shared::FormFieldType::TEXTAREA,
-        updated_at: DateTime.iso8601('2024-12-12T20:29:06.476Z')
+        updated_at: DateTime.iso8601('2024-12-13T05:52:59.809Z')
       ),
     ],
     has_multiple_submissions: false,
     has_progress_bar: false,
     has_shuffle_questions: true,
-    id: '7167d66c-7cb8-4fd4-908d-1ddcc7d73f61',
+    id: 'ba2864cd-5e75-4e76-877a-c0ef940f00a1',
     is_active: false,
     metadata: [],
     name: 'tandem tracto vivo Form',
     published_url: 'https://massive-blowgun.info',
     response_count: 423.0,
-    updated_at: DateTime.iso8601('2024-09-05T17:57:56.909Z')
+    updated_at: DateTime.iso8601('2024-09-06T01:14:21.473Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -434,10 +434,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Form       |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Form                                                                                                                                                                                                                                |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -474,24 +475,24 @@ req = Models::Operations::UpdateFormsFormRequest.new(
     fields_: [
       Models::Shared::FormField.new(
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
-        id: '092583fe-12a6-46d1-a323-3460d1231e93',
+        id: '13e83fe2-85c0-441a-83aa-60040fb76c66',
         is_active: true,
         is_required: true,
         max_length: 146.0,
         name: 'voluntarius argumentum decumbo',
         order: 0.0,
         type: Models::Shared::FormFieldType::TEXTAREA,
-        updated_at: DateTime.iso8601('2025-05-19T17:20:27.673Z')
+        updated_at: DateTime.iso8601('2025-05-20T06:09:29.284Z')
       ),
       Models::Shared::FormField.new(
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
-        id: 'd68ac0ce-3360-42e1-9470-3612b18a4c2d',
+        id: '3fb3e26e-0a08-464e-8992-8983b05aa65f',
         is_active: true,
         is_required: false,
         name: 'desidero clibanus calcar',
         order: 1.0,
         type: Models::Shared::FormFieldType::TEXTAREA,
-        updated_at: DateTime.iso8601('2024-09-14T10:06:27.407Z')
+        updated_at: DateTime.iso8601('2024-09-14T17:34:08.130Z')
       ),
       Models::Shared::FormField.new(
         choices: [
@@ -503,36 +504,36 @@ req = Models::Operations::UpdateFormsFormRequest.new(
         ],
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
         default_value: 'fugiat',
-        id: 'fe2f4e72-07d0-4f05-8ce2-df9a8e67ad7b',
+        id: '254cd897-f1bd-4a78-92ac-f6985d8a764c',
         is_active: true,
         is_required: false,
         name: 'consequatur error cena',
         order: 2.0,
         type: Models::Shared::FormFieldType::MULTIPLE_SELECT,
-        updated_at: DateTime.iso8601('2024-03-02T15:28:17.804Z')
+        updated_at: DateTime.iso8601('2024-03-02T18:41:34.784Z')
       ),
       Models::Shared::FormField.new(
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
         description: 'Aurum voluptatum placeat audax tripudio amo.',
-        id: '77f8b1cd-d1b7-4153-9a1a-f0abdadbdf41',
+        id: 'e456ebc8-e2bd-446e-946d-3e92110f4048',
         is_active: true,
         is_required: false,
         name: 'audentia subseco antepono',
         order: 3.0,
         type: Models::Shared::FormFieldType::TEXTAREA,
-        updated_at: DateTime.iso8601('2024-12-12T20:29:06.476Z')
+        updated_at: DateTime.iso8601('2024-12-13T05:52:59.809Z')
       ),
     ],
     has_multiple_submissions: false,
     has_progress_bar: false,
     has_shuffle_questions: true,
-    id: '7167d66c-7cb8-4fd4-908d-1ddcc7d73f61',
+    id: 'ba2864cd-5e75-4e76-877a-c0ef940f00a1',
     is_active: false,
     metadata: [],
     name: 'tandem tracto vivo Form',
     published_url: 'https://massive-blowgun.info',
     response_count: 423.0,
-    updated_at: DateTime.iso8601('2024-09-05T17:57:56.909Z')
+    updated_at: DateTime.iso8601('2024-09-06T01:14:21.473Z')
   ),
   connection_id: '<id>',
   id: '<id>'

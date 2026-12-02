@@ -33,13 +33,13 @@ res = s.deployment.create_compute_deployment(compute_deployment: Models::Shared:
   commit_message: 'transmit auxiliary microchip',
   created_at: DateTime.iso8601('2022-06-07T03:52:04.613Z'),
   environment: Models::Shared::Environment::PREVIEW,
-  finished_at: DateTime.iso8601('2025-09-28T21:26:26.690Z'),
-  id: '1f76d18d-e7cc-4648-8122-e86e02d86a82',
+  finished_at: DateTime.iso8601('2025-09-29T15:52:10.999Z'),
+  id: '0c3aa0cd-9f8c-4ddb-8a47-0fbd8ae4e0b4',
   metadata: [],
-  started_at: DateTime.iso8601('2025-05-06T22:49:14.552Z'),
+  started_at: DateTime.iso8601('2025-05-07T15:02:29.903Z'),
   status: Models::Shared::ComputeDeploymentStatus::LIVE,
   trigger: Models::Shared::Trigger::API,
-  updated_at: DateTime.iso8601('2026-04-04T17:10:05.508Z'),
+  updated_at: DateTime.iso8601('2026-04-05T14:27:30.376Z'),
   url: 'https://dismal-creature.info'
 ), connection_id: '<id>')
 
@@ -179,13 +179,13 @@ req = Models::Operations::PatchComputeDeploymentRequest.new(
     commit_message: 'transmit auxiliary microchip',
     created_at: DateTime.iso8601('2022-06-07T03:52:04.613Z'),
     environment: Models::Shared::Environment::PREVIEW,
-    finished_at: DateTime.iso8601('2025-09-28T21:26:26.698Z'),
-    id: '43500b76-b457-41e6-9e8e-0a08786504b1',
+    finished_at: DateTime.iso8601('2025-09-29T15:52:11.005Z'),
+    id: 'd8df303d-5e2f-4714-a0d6-44eb6990ef83',
     metadata: [],
-    started_at: DateTime.iso8601('2025-05-06T22:49:14.559Z'),
+    started_at: DateTime.iso8601('2025-05-07T15:02:29.909Z'),
     status: Models::Shared::ComputeDeploymentStatus::LIVE,
     trigger: Models::Shared::Trigger::API,
-    updated_at: DateTime.iso8601('2026-04-04T17:10:05.516Z'),
+    updated_at: DateTime.iso8601('2026-04-05T14:27:30.384Z'),
     url: 'https://dismal-creature.info'
   ),
   connection_id: '<id>',
@@ -241,10 +241,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Deployment |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Deployment                                                                                                                                                                                                                          |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -280,13 +281,13 @@ req = Models::Operations::UpdateComputeDeploymentRequest.new(
     commit_message: 'transmit auxiliary microchip',
     created_at: DateTime.iso8601('2022-06-07T03:52:04.613Z'),
     environment: Models::Shared::Environment::PREVIEW,
-    finished_at: DateTime.iso8601('2025-09-28T21:26:26.698Z'),
-    id: '43500b76-b457-41e6-9e8e-0a08786504b1',
+    finished_at: DateTime.iso8601('2025-09-29T15:52:11.005Z'),
+    id: 'd8df303d-5e2f-4714-a0d6-44eb6990ef83',
     metadata: [],
-    started_at: DateTime.iso8601('2025-05-06T22:49:14.559Z'),
+    started_at: DateTime.iso8601('2025-05-07T15:02:29.909Z'),
     status: Models::Shared::ComputeDeploymentStatus::LIVE,
     trigger: Models::Shared::Trigger::API,
-    updated_at: DateTime.iso8601('2026-04-04T17:10:05.516Z'),
+    updated_at: DateTime.iso8601('2026-04-05T14:27:30.384Z'),
     url: 'https://dismal-creature.info'
   ),
   connection_id: '<id>',

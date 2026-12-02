@@ -45,13 +45,13 @@ res = s.organization.create_ads_organization(ads_organization: Models::Shared::A
   account_number: 'TgWQyrQXzW',
   created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
   currency: 'USD',
-  id: '4522ce36-de29-41d1-bcac-9e84eb2e0120',
+  id: '19587646-01d7-436b-b1d9-3c82dc3659b8',
   managers: [],
   metadata: [],
   name: 'Ullrich, Collier and Metz',
   status: Models::Shared::AdsOrganizationStatus::PROCESSING,
   timezone: 'Pacific/Kanton',
-  updated_at: DateTime.iso8601('2026-05-05T09:39:28.015Z')
+  updated_at: DateTime.iso8601('2026-05-06T08:21:19.471Z')
 ), connection_id: '<id>')
 
 unless res.ads_organization.nil?
@@ -98,10 +98,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.organization.create_genai_organization(genai_organization: Models::Shared::GenaiOrganization.new(
   created_at: DateTime.iso8601('2020-10-27T16:03:47.122Z'),
   description: 'Subito teneo arbor.',
-  id: '94642e18-070a-4182-8517-838ac1ef7afb',
+  id: '71e64c53-84d5-4fb0-944a-696ed924a3a4',
   is_active: false,
   name: 'yum yuck',
-  updated_at: DateTime.iso8601('2023-02-10T20:08:55.220Z')
+  updated_at: DateTime.iso8601('2023-02-11T05:31:26.241Z')
 ), connection_id: '<id>')
 
 unless res.genai_organization.nil?
@@ -149,10 +149,10 @@ res = s.organization.create_repo_organization(repo_organization: Models::Shared:
   avatar_url: 'https://picsum.photos/seed/lrhLYL/442/3048',
   created_at: DateTime.iso8601('2022-07-07T00:18:40.748Z'),
   description: 'Stella coniuratio.',
-  id: '0e5a9dcf-c56d-413c-97c0-56963197057a',
+  id: '6efdbf26-5be8-49f9-a5c8-ccbb6341654b',
   metadata: [],
   name: 'Reilly, Schamberger and Dickens',
-  updated_at: DateTime.iso8601('2023-09-01T08:49:25.427Z'),
+  updated_at: DateTime.iso8601('2023-09-01T15:21:42.487Z'),
   web_url: 'https://authorized-convection.name/'
 ), connection_id: '<id>')
 
@@ -551,13 +551,13 @@ req = Models::Operations::PatchAdsOrganizationRequest.new(
     account_number: 'TgWQyrQXzW',
     created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
     currency: 'USD',
-    id: '0df60252-25b2-4d12-bf96-42f5b9744f66',
+    id: '3aaa86b9-3d4c-45a5-99e9-7af39e5c716e',
     managers: [],
     metadata: [],
     name: 'Ullrich, Collier and Metz',
     status: Models::Shared::AdsOrganizationStatus::PROCESSING,
     timezone: 'Pacific/Kanton',
-    updated_at: DateTime.iso8601('2026-05-05T09:39:28.026Z')
+    updated_at: DateTime.iso8601('2026-05-06T08:21:19.479Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -607,10 +607,10 @@ req = Models::Operations::PatchGenaiOrganizationRequest.new(
   genai_organization: Models::Shared::GenaiOrganization.new(
     created_at: DateTime.iso8601('2020-10-27T16:03:47.122Z'),
     description: 'Subito teneo arbor.',
-    id: 'b81d86f7-02dc-428a-a28c-c9ec11e13d53',
+    id: 'f7f375ff-d8cf-4e6c-9267-7e67571cf747',
     is_active: false,
     name: 'yum yuck',
-    updated_at: DateTime.iso8601('2023-02-10T20:08:55.223Z')
+    updated_at: DateTime.iso8601('2023-02-11T05:31:26.242Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -661,10 +661,10 @@ req = Models::Operations::PatchRepoOrganizationRequest.new(
     avatar_url: 'https://picsum.photos/seed/lrhLYL/442/3048',
     created_at: DateTime.iso8601('2022-07-07T00:18:40.748Z'),
     description: 'Stella coniuratio.',
-    id: '536842c7-6e16-40be-a4d8-482e2a4f40cf',
+    id: 'f6637c9b-6d84-4d16-8489-4ac634e61c98',
     metadata: [],
     name: 'Reilly, Schamberger and Dickens',
-    updated_at: DateTime.iso8601('2023-09-01T08:49:25.430Z'),
+    updated_at: DateTime.iso8601('2023-09-01T15:21:42.489Z'),
     web_url: 'https://authorized-convection.name/'
   ),
   connection_id: '<id>',
@@ -720,10 +720,11 @@ end
 
 ### Parameters
 
-| Parameter              | Type                   | Required               | Description            |
-| ---------------------- | ---------------------- | ---------------------- | ---------------------- |
-| `connection_id`        | *::String*             | :heavy_check_mark:     | ID of the connection   |
-| `id`                   | *::String*             | :heavy_check_mark:     | ID of the Organization |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Organization                                                                                                                                                                                                                        |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -761,10 +762,11 @@ end
 
 ### Parameters
 
-| Parameter              | Type                   | Required               | Description            |
-| ---------------------- | ---------------------- | ---------------------- | ---------------------- |
-| `connection_id`        | *::String*             | :heavy_check_mark:     | ID of the connection   |
-| `id`                   | *::String*             | :heavy_check_mark:     | ID of the Organization |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Organization                                                                                                                                                                                                                        |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -802,10 +804,11 @@ end
 
 ### Parameters
 
-| Parameter              | Type                   | Required               | Description            |
-| ---------------------- | ---------------------- | ---------------------- | ---------------------- |
-| `connection_id`        | *::String*             | :heavy_check_mark:     | ID of the connection   |
-| `id`                   | *::String*             | :heavy_check_mark:     | ID of the Organization |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Organization                                                                                                                                                                                                                        |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -839,13 +842,13 @@ req = Models::Operations::UpdateAdsOrganizationRequest.new(
     account_number: 'TgWQyrQXzW',
     created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
     currency: 'USD',
-    id: '0df60252-25b2-4d12-bf96-42f5b9744f66',
+    id: '3aaa86b9-3d4c-45a5-99e9-7af39e5c716e',
     managers: [],
     metadata: [],
     name: 'Ullrich, Collier and Metz',
     status: Models::Shared::AdsOrganizationStatus::PROCESSING,
     timezone: 'Pacific/Kanton',
-    updated_at: DateTime.iso8601('2026-05-05T09:39:28.026Z')
+    updated_at: DateTime.iso8601('2026-05-06T08:21:19.479Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -895,10 +898,10 @@ req = Models::Operations::UpdateGenaiOrganizationRequest.new(
   genai_organization: Models::Shared::GenaiOrganization.new(
     created_at: DateTime.iso8601('2020-10-27T16:03:47.122Z'),
     description: 'Subito teneo arbor.',
-    id: 'b81d86f7-02dc-428a-a28c-c9ec11e13d53',
+    id: 'f7f375ff-d8cf-4e6c-9267-7e67571cf747',
     is_active: false,
     name: 'yum yuck',
-    updated_at: DateTime.iso8601('2023-02-10T20:08:55.223Z')
+    updated_at: DateTime.iso8601('2023-02-11T05:31:26.242Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -949,10 +952,10 @@ req = Models::Operations::UpdateRepoOrganizationRequest.new(
     avatar_url: 'https://picsum.photos/seed/lrhLYL/442/3048',
     created_at: DateTime.iso8601('2022-07-07T00:18:40.748Z'),
     description: 'Stella coniuratio.',
-    id: '536842c7-6e16-40be-a4d8-482e2a4f40cf',
+    id: 'f6637c9b-6d84-4d16-8489-4ac634e61c98',
     metadata: [],
     name: 'Reilly, Schamberger and Dickens',
-    updated_at: DateTime.iso8601('2023-09-01T08:49:25.430Z'),
+    updated_at: DateTime.iso8601('2023-09-01T15:21:42.489Z'),
     web_url: 'https://authorized-convection.name/'
   ),
   connection_id: '<id>',

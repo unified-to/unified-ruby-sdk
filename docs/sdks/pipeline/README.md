@@ -31,7 +31,7 @@ res = s.pipeline.create_crm_pipeline(crm_pipeline: Models::Shared::CrmPipeline.n
   created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
   deal_probability: 99.0,
   display_order: 8.0,
-  id: 'cc28e504-4aaa-46e0-8dc9-7eba1e1c0f7d',
+  id: '6848d1ba-6e3f-4c16-a54d-fc8b6a99668d',
   is_active: true,
   metadata: [],
   name: 'Bespoke Steel Chicken',
@@ -41,13 +41,13 @@ res = s.pipeline.create_crm_pipeline(crm_pipeline: Models::Shared::CrmPipeline.n
       created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
       deal_probability: 84.0,
       display_order: 72.0,
-      id: '788008e4-519c-40c5-bd84-f5ea598db892',
+      id: '328f4625-d4e0-4d78-ada0-c9aee37808a6',
       is_closed: true,
       name: 'Barba.',
-      updated_at: DateTime.iso8601('2025-11-09T10:40:19.608Z')
+      updated_at: DateTime.iso8601('2025-11-10T04:53:41.344Z')
     ),
   ],
-  updated_at: DateTime.iso8601('2025-12-01T19:27:17.478Z')
+  updated_at: DateTime.iso8601('2025-12-02T14:04:00.766Z')
 ), connection_id: '<id>')
 
 unless res.crm_pipeline.nil?
@@ -184,7 +184,7 @@ req = Models::Operations::PatchCrmPipelineRequest.new(
     created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
     deal_probability: 99.0,
     display_order: 8.0,
-    id: 'e37cb84d-0094-42f3-ac63-5f9e051a7463',
+    id: '5b26bcd6-18f0-4182-9082-1481be0e9bdb',
     is_active: true,
     metadata: [],
     name: 'Bespoke Steel Chicken',
@@ -194,13 +194,13 @@ req = Models::Operations::PatchCrmPipelineRequest.new(
         created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
         deal_probability: 84.0,
         display_order: 72.0,
-        id: '56c73fdf-63c9-4eb9-bed9-92c41c63c18a',
+        id: '94cdd641-611d-4731-aef9-73d8110df54f',
         is_closed: true,
         name: 'Barba.',
-        updated_at: DateTime.iso8601('2025-11-09T10:40:19.618Z')
+        updated_at: DateTime.iso8601('2025-11-10T04:53:41.352Z')
       ),
     ],
-    updated_at: DateTime.iso8601('2025-12-01T19:27:17.488Z')
+    updated_at: DateTime.iso8601('2025-12-02T14:04:00.774Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -255,10 +255,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Pipeline   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Pipeline                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -292,7 +293,7 @@ req = Models::Operations::UpdateCrmPipelineRequest.new(
     created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
     deal_probability: 99.0,
     display_order: 8.0,
-    id: 'e37cb84d-0094-42f3-ac63-5f9e051a7463',
+    id: '5b26bcd6-18f0-4182-9082-1481be0e9bdb',
     is_active: true,
     metadata: [],
     name: 'Bespoke Steel Chicken',
@@ -302,13 +303,13 @@ req = Models::Operations::UpdateCrmPipelineRequest.new(
         created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
         deal_probability: 84.0,
         display_order: 72.0,
-        id: '56c73fdf-63c9-4eb9-bed9-92c41c63c18a',
+        id: '94cdd641-611d-4731-aef9-73d8110df54f',
         is_closed: true,
         name: 'Barba.',
-        updated_at: DateTime.iso8601('2025-11-09T10:40:19.618Z')
+        updated_at: DateTime.iso8601('2025-11-10T04:53:41.352Z')
       ),
     ],
-    updated_at: DateTime.iso8601('2025-12-01T19:27:17.488Z')
+    updated_at: DateTime.iso8601('2025-12-02T14:04:00.774Z')
   ),
   connection_id: '<id>',
   id: '<id>'

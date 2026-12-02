@@ -71,7 +71,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
     ),
   ],
   hiring_managers: [],
-  id: '9a3d3472-f698-4dff-9f19-5df2dcc294df',
+  id: '28392e41-ebfd-4cb7-a459-e774405d5d62',
   industry: 'Refined Ceramic Keyboard',
   language_locale: 'en',
   metadata: [
@@ -80,7 +80,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: 'fc217e67-757a-4937-a518-5822994d33c9',
+      id: '0ead96dc-8bdd-4fee-b6b5-aca220f725a4',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'cursus'
@@ -93,7 +93,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
   openings: [
     Models::Shared::AtsJobOpening.new(
       close_reason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-      opened_at: DateTime.iso8601('2026-07-14T08:09:35.604Z'),
+      opened_at: DateTime.iso8601('2026-07-15T06:21:11.842Z'),
       status: Models::Shared::AtsJobOpeningStatus::OPEN
     ),
   ],
@@ -107,14 +107,14 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
         region: 'Utah',
         region_code: 'NE'
       ),
-      created_at: DateTime.iso8601('2026-09-09T07:31:33.336Z'),
+      created_at: DateTime.iso8601('2026-09-10T06:50:40.080Z'),
       description: 'Sublime.',
-      id: '92995377-2cf4-4169-9998-c42fb9174a9c',
+      id: 'eb6cc38a-e4fd-434c-81ce-f93ad2c61cb2',
       is_active: false,
       location: '5699 Purdy Motorway',
       name: 'Legacy Implementation Orchestrator',
       posting_url: 'https://elementary-privilege.com/',
-      updated_at: DateTime.iso8601('2026-10-06T12:04:17.273Z')
+      updated_at: DateTime.iso8601('2026-10-07T11:55:37.033Z')
     ),
   ],
   public_job_urls: [
@@ -124,7 +124,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
   questions: [
     Models::Shared::AtsJobQuestion.new(
       description: 'Capitulus.',
-      id: '90b5188a-7f2b-42bf-95b6-9a202e08ea97',
+      id: '673274e3-d6e1-45d0-932d-49d509fe907e',
       max_length: 214.0,
       min_length: 1.0,
       options: [
@@ -137,7 +137,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
       type: Models::Shared::AtsJobQuestionType::TEXT
     ),
     Models::Shared::AtsJobQuestion.new(
-      id: '4aac0718-8024-4723-8593-1200888b3257',
+      id: '1f1e307f-8434-4733-b4b0-c3cd311d3439',
       max_length: 309.0,
       min_length: 1.0,
       options: [
@@ -150,7 +150,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
     ),
     Models::Shared::AtsJobQuestion.new(
       description: 'Confero trepide.',
-      id: 'd7af9555-c664-4c33-a17f-8777f22025bb',
+      id: 'b5f717d0-1efd-4518-804a-d6ad3907c771',
       max_length: 428.0,
       min_length: 1.0,
       options: [
@@ -168,7 +168,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
   ],
   status: Models::Shared::AtsJobStatus::ARCHIVED,
   summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-  updated_at: DateTime.iso8601('2026-04-01T11:38:45.894Z')
+  updated_at: DateTime.iso8601('2026-04-02T07:47:18.636Z')
 ), connection_id: '<id>')
 
 unless res.ats_job.nil?
@@ -217,11 +217,11 @@ res = s.job.create_hris_job(hris_job: Models::Shared::HrisJob.new(
   created_at: DateTime.iso8601('2020-10-28T01:13:19.491Z'),
   description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
   employment_type: Models::Shared::HrisJobEmploymentType::FREELANCE,
-  id: '068b75c0-a711-46c8-9356-6bd13a54486d',
+  id: 'd04a87ac-6572-4e93-87d3-e484667a03f2',
   is_active: false,
   metadata: [],
   name: 'Customer Security Assistant',
-  updated_at: DateTime.iso8601('2023-02-14T16:24:38.709Z')
+  updated_at: DateTime.iso8601('2023-02-15T01:49:35.704Z')
 ), connection_id: '<id>')
 
 unless res.hris_job.nil?
@@ -479,7 +479,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
       ),
     ],
     hiring_managers: [],
-    id: '731330d6-ec9f-45dc-b8d2-0113e7c64b7c',
+    id: '55d7bc41-6b68-436d-a2d2-1e8a3f3f64d1',
     industry: 'Refined Ceramic Keyboard',
     language_locale: 'en',
     metadata: [
@@ -488,7 +488,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: 'b9fb76c2-1133-4445-b16a-e6910aa41d86',
+        id: '38a2f628-f62e-4978-894b-106ac6248aed',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'cursus'
@@ -501,7 +501,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
     openings: [
       Models::Shared::AtsJobOpening.new(
         close_reason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-        opened_at: DateTime.iso8601('2026-07-14T08:09:35.636Z'),
+        opened_at: DateTime.iso8601('2026-07-15T06:21:11.881Z'),
         status: Models::Shared::AtsJobOpeningStatus::OPEN
       ),
     ],
@@ -515,14 +515,14 @@ req = Models::Operations::PatchAtsJobRequest.new(
           region: 'Utah',
           region_code: 'NE'
         ),
-        created_at: DateTime.iso8601('2026-09-09T07:31:33.370Z'),
+        created_at: DateTime.iso8601('2026-09-10T06:50:40.121Z'),
         description: 'Sublime.',
-        id: 'a6613911-ea19-41aa-804a-5713819c41ba',
+        id: 'bdcf04e8-d087-41d4-b503-aa44f09ebaa4',
         is_active: false,
         location: '5699 Purdy Motorway',
         name: 'Legacy Implementation Orchestrator',
         posting_url: 'https://elementary-privilege.com/',
-        updated_at: DateTime.iso8601('2026-10-06T12:04:17.308Z')
+        updated_at: DateTime.iso8601('2026-10-07T11:55:37.075Z')
       ),
     ],
     public_job_urls: [
@@ -532,7 +532,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
     questions: [
       Models::Shared::AtsJobQuestion.new(
         description: 'Capitulus.',
-        id: 'e42cfeb9-2f39-42ac-a228-96ca894277ae',
+        id: '8ff4af15-782c-4f26-bfd5-89a0bfa86a64',
         max_length: 214.0,
         min_length: 1.0,
         options: [
@@ -545,7 +545,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
         type: Models::Shared::AtsJobQuestionType::TEXT
       ),
       Models::Shared::AtsJobQuestion.new(
-        id: '89f22863-ec04-4b0b-b9f2-a6f0f22ae587',
+        id: '2c94b039-5335-48fb-867a-272e5b9c1207',
         max_length: 309.0,
         min_length: 1.0,
         options: [
@@ -558,7 +558,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
       ),
       Models::Shared::AtsJobQuestion.new(
         description: 'Confero trepide.',
-        id: 'bbacc120-98f4-4ce7-bd43-c1cf79e1e98c',
+        id: '82cfac83-6687-4fc3-8ee4-661a74c045d5',
         max_length: 428.0,
         min_length: 1.0,
         options: [
@@ -576,7 +576,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
     ],
     status: Models::Shared::AtsJobStatus::ARCHIVED,
     summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-    updated_at: DateTime.iso8601('2026-04-01T11:38:45.923Z')
+    updated_at: DateTime.iso8601('2026-04-02T07:47:18.670Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -628,11 +628,11 @@ req = Models::Operations::PatchHrisJobRequest.new(
     created_at: DateTime.iso8601('2020-10-28T01:13:19.491Z'),
     description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
     employment_type: Models::Shared::HrisJobEmploymentType::FREELANCE,
-    id: 'badd903e-2214-4529-aeba-a3f0c0956d13',
+    id: '3150aad6-ea8a-4127-9520-50d5997d6d2e',
     is_active: false,
     metadata: [],
     name: 'Customer Security Assistant',
-    updated_at: DateTime.iso8601('2023-02-14T16:24:38.762Z')
+    updated_at: DateTime.iso8601('2023-02-15T01:49:35.735Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -687,10 +687,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Job        |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Job                                                                                                                                                                                                                                 |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -728,10 +729,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Job        |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Job                                                                                                                                                                                                                                 |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -799,7 +801,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
       ),
     ],
     hiring_managers: [],
-    id: '731330d6-ec9f-45dc-b8d2-0113e7c64b7c',
+    id: '55d7bc41-6b68-436d-a2d2-1e8a3f3f64d1',
     industry: 'Refined Ceramic Keyboard',
     language_locale: 'en',
     metadata: [
@@ -808,7 +810,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: 'b9fb76c2-1133-4445-b16a-e6910aa41d86',
+        id: '38a2f628-f62e-4978-894b-106ac6248aed',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'cursus'
@@ -821,7 +823,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
     openings: [
       Models::Shared::AtsJobOpening.new(
         close_reason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-        opened_at: DateTime.iso8601('2026-07-14T08:09:35.636Z'),
+        opened_at: DateTime.iso8601('2026-07-15T06:21:11.881Z'),
         status: Models::Shared::AtsJobOpeningStatus::OPEN
       ),
     ],
@@ -835,14 +837,14 @@ req = Models::Operations::UpdateAtsJobRequest.new(
           region: 'Utah',
           region_code: 'NE'
         ),
-        created_at: DateTime.iso8601('2026-09-09T07:31:33.370Z'),
+        created_at: DateTime.iso8601('2026-09-10T06:50:40.121Z'),
         description: 'Sublime.',
-        id: 'a6613911-ea19-41aa-804a-5713819c41ba',
+        id: 'bdcf04e8-d087-41d4-b503-aa44f09ebaa4',
         is_active: false,
         location: '5699 Purdy Motorway',
         name: 'Legacy Implementation Orchestrator',
         posting_url: 'https://elementary-privilege.com/',
-        updated_at: DateTime.iso8601('2026-10-06T12:04:17.308Z')
+        updated_at: DateTime.iso8601('2026-10-07T11:55:37.075Z')
       ),
     ],
     public_job_urls: [
@@ -852,7 +854,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
     questions: [
       Models::Shared::AtsJobQuestion.new(
         description: 'Capitulus.',
-        id: 'e42cfeb9-2f39-42ac-a228-96ca894277ae',
+        id: '8ff4af15-782c-4f26-bfd5-89a0bfa86a64',
         max_length: 214.0,
         min_length: 1.0,
         options: [
@@ -865,7 +867,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
         type: Models::Shared::AtsJobQuestionType::TEXT
       ),
       Models::Shared::AtsJobQuestion.new(
-        id: '89f22863-ec04-4b0b-b9f2-a6f0f22ae587',
+        id: '2c94b039-5335-48fb-867a-272e5b9c1207',
         max_length: 309.0,
         min_length: 1.0,
         options: [
@@ -878,7 +880,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
       ),
       Models::Shared::AtsJobQuestion.new(
         description: 'Confero trepide.',
-        id: 'bbacc120-98f4-4ce7-bd43-c1cf79e1e98c',
+        id: '82cfac83-6687-4fc3-8ee4-661a74c045d5',
         max_length: 428.0,
         min_length: 1.0,
         options: [
@@ -896,7 +898,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
     ],
     status: Models::Shared::AtsJobStatus::ARCHIVED,
     summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-    updated_at: DateTime.iso8601('2026-04-01T11:38:45.923Z')
+    updated_at: DateTime.iso8601('2026-04-02T07:47:18.670Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -948,11 +950,11 @@ req = Models::Operations::UpdateHrisJobRequest.new(
     created_at: DateTime.iso8601('2020-10-28T01:13:19.491Z'),
     description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
     employment_type: Models::Shared::HrisJobEmploymentType::FREELANCE,
-    id: 'badd903e-2214-4529-aeba-a3f0c0956d13',
+    id: '3150aad6-ea8a-4127-9520-50d5997d6d2e',
     is_active: false,
     metadata: [],
     name: 'Customer Security Assistant',
-    updated_at: DateTime.iso8601('2023-02-14T16:24:38.762Z')
+    updated_at: DateTime.iso8601('2023-02-15T01:49:35.735Z')
   ),
   connection_id: '<id>',
   id: '<id>'

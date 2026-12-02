@@ -30,11 +30,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.repository.create_repo_repository(repo_repository: Models::Shared::RepoRepository.new(
   created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
   description: 'Armarium suus depono apostolus.',
-  id: 'dc832755-67b5-41ea-bb4c-24533e241ee8',
+  id: '296a34f7-851a-41ba-bba8-26e95234ec68',
   is_private: false,
   metadata: [],
   name: 'intently-book',
-  updated_at: DateTime.iso8601('2024-03-09T20:40:47.677Z'),
+  updated_at: DateTime.iso8601('2024-03-10T02:01:23.504Z'),
   web_url: 'https://evil-pantyhose.name'
 ), connection_id: '<id>')
 
@@ -171,11 +171,11 @@ req = Models::Operations::PatchRepoRepositoryRequest.new(
   repo_repository: Models::Shared::RepoRepository.new(
     created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
     description: 'Armarium suus depono apostolus.',
-    id: 'bb6a8569-76b7-4149-9957-27e582c34bb1',
+    id: '048fa604-9752-4b21-8e67-88289d08991e',
     is_private: false,
     metadata: [],
     name: 'intently-book',
-    updated_at: DateTime.iso8601('2024-03-09T20:40:47.680Z'),
+    updated_at: DateTime.iso8601('2024-03-10T02:01:23.507Z'),
     web_url: 'https://evil-pantyhose.name'
   ),
   connection_id: '<id>',
@@ -231,10 +231,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Repository |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Repository                                                                                                                                                                                                                          |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -267,11 +268,11 @@ req = Models::Operations::UpdateRepoRepositoryRequest.new(
   repo_repository: Models::Shared::RepoRepository.new(
     created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
     description: 'Armarium suus depono apostolus.',
-    id: 'bb6a8569-76b7-4149-9957-27e582c34bb1',
+    id: '048fa604-9752-4b21-8e67-88289d08991e',
     is_private: false,
     metadata: [],
     name: 'intently-book',
-    updated_at: DateTime.iso8601('2024-03-09T20:40:47.680Z'),
+    updated_at: DateTime.iso8601('2024-03-10T02:01:23.507Z'),
     web_url: 'https://evil-pantyhose.name'
   ),
   connection_id: '<id>',

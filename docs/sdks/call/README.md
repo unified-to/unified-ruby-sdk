@@ -27,15 +27,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.call.create_uc_call(uc_call: Models::Shared::UcCall.new(
-  answer_at: DateTime.iso8601('2025-06-06T18:13:11.407Z'),
+  answer_at: DateTime.iso8601('2025-06-07T08:54:27.201Z'),
   contacts: [],
-  conversation_identifier: '7733cb14-b35c-4421-981b-0cfb1be4e4da',
+  conversation_identifier: '3e6e2db7-7c11-42a5-a48c-487ce5f07d96',
   cost_amount: 2.7016,
   created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
   currency: 'USD',
   duration_seconds: 2132.0,
-  end_at: DateTime.iso8601('2024-06-12T00:04:34.772Z'),
-  id: '7733cb14-b35c-4421-981b-0cfb1be4e4da',
+  end_at: DateTime.iso8601('2024-06-12T07:57:16.036Z'),
+  id: '3e6e2db7-7c11-42a5-a48c-487ce5f07d96',
   is_private: false,
   metadata: [
     Models::Shared::UcMetadata.new(
@@ -43,20 +43,20 @@ res = s.call.create_uc_call(uc_call: Models::Shared::UcCall.new(
 
       },
       format: Models::Shared::UcMetadataFormat::PRICE,
-      id: '89a929ad-4d3f-4569-8791-9670d66bb510',
+      id: 'cf2b8c37-822a-421d-8180-1b8c2138b5c9',
       namespace: 'custom',
       slug: 'custom_field',
       value: 'voluptatem'
     ),
   ],
-  start_at: DateTime.iso8601('2023-12-25T01:45:00.950Z'),
+  start_at: DateTime.iso8601('2023-12-25T06:24:42.809Z'),
   status: Models::Shared::UcCallStatus::IN_PROGRESS,
   telephone: Models::Shared::PropertyUcCallTelephone.new(
     telephone: '(507) 787-3877',
     type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
   ),
   type: Models::Shared::UcCallType::INBOUND,
-  updated_at: DateTime.iso8601('2023-08-06T15:32:38.103Z'),
+  updated_at: DateTime.iso8601('2023-08-06T17:32:51.090Z'),
   user_phone: '1-894-431-7163 x39343'
 ), connection_id: '<id>')
 
@@ -191,15 +191,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchUcCallRequest.new(
   uc_call: Models::Shared::UcCall.new(
-    answer_at: DateTime.iso8601('2025-06-06T18:13:11.430Z'),
+    answer_at: DateTime.iso8601('2025-06-07T08:54:27.214Z'),
     contacts: [],
-    conversation_identifier: '4fd794c9-6767-4b90-82e9-82214cdf2b47',
+    conversation_identifier: '22ca7f3e-4c0d-40a0-b095-fc7ccf880da0',
     cost_amount: 2.7016,
     created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
     currency: 'USD',
     duration_seconds: 2132.0,
-    end_at: DateTime.iso8601('2024-06-12T00:04:34.784Z'),
-    id: '4fd794c9-6767-4b90-82e9-82214cdf2b47',
+    end_at: DateTime.iso8601('2024-06-12T07:57:16.043Z'),
+    id: '22ca7f3e-4c0d-40a0-b095-fc7ccf880da0',
     is_private: false,
     metadata: [
       Models::Shared::UcMetadata.new(
@@ -207,20 +207,20 @@ req = Models::Operations::PatchUcCallRequest.new(
 
         },
         format: Models::Shared::UcMetadataFormat::PRICE,
-        id: '71a4174e-4435-4060-b08e-365684610d82',
+        id: '0e2cc088-c7e1-4f25-bf2a-e36170b38550',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'voluptatem'
       ),
     ],
-    start_at: DateTime.iso8601('2023-12-25T01:45:00.957Z'),
+    start_at: DateTime.iso8601('2023-12-25T06:24:42.813Z'),
     status: Models::Shared::UcCallStatus::IN_PROGRESS,
     telephone: Models::Shared::PropertyUcCallTelephone.new(
       telephone: '(507) 787-3877',
       type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
     ),
     type: Models::Shared::UcCallType::INBOUND,
-    updated_at: DateTime.iso8601('2023-08-06T15:32:38.107Z'),
+    updated_at: DateTime.iso8601('2023-08-06T17:32:51.091Z'),
     user_phone: '1-894-431-7163 x39343'
   ),
   connection_id: '<id>',
@@ -269,15 +269,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateUcCallRequest.new(
   uc_call: Models::Shared::UcCall.new(
-    answer_at: DateTime.iso8601('2025-06-06T18:13:11.430Z'),
+    answer_at: DateTime.iso8601('2025-06-07T08:54:27.214Z'),
     contacts: [],
-    conversation_identifier: '4fd794c9-6767-4b90-82e9-82214cdf2b47',
+    conversation_identifier: '22ca7f3e-4c0d-40a0-b095-fc7ccf880da0',
     cost_amount: 2.7016,
     created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
     currency: 'USD',
     duration_seconds: 2132.0,
-    end_at: DateTime.iso8601('2024-06-12T00:04:34.784Z'),
-    id: '4fd794c9-6767-4b90-82e9-82214cdf2b47',
+    end_at: DateTime.iso8601('2024-06-12T07:57:16.043Z'),
+    id: '22ca7f3e-4c0d-40a0-b095-fc7ccf880da0',
     is_private: false,
     metadata: [
       Models::Shared::UcMetadata.new(
@@ -285,20 +285,20 @@ req = Models::Operations::UpdateUcCallRequest.new(
 
         },
         format: Models::Shared::UcMetadataFormat::PRICE,
-        id: '71a4174e-4435-4060-b08e-365684610d82',
+        id: '0e2cc088-c7e1-4f25-bf2a-e36170b38550',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'voluptatem'
       ),
     ],
-    start_at: DateTime.iso8601('2023-12-25T01:45:00.957Z'),
+    start_at: DateTime.iso8601('2023-12-25T06:24:42.813Z'),
     status: Models::Shared::UcCallStatus::IN_PROGRESS,
     telephone: Models::Shared::PropertyUcCallTelephone.new(
       telephone: '(507) 787-3877',
       type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
     ),
     type: Models::Shared::UcCallType::INBOUND,
-    updated_at: DateTime.iso8601('2023-08-06T15:32:38.107Z'),
+    updated_at: DateTime.iso8601('2023-08-06T17:32:51.091Z'),
     user_phone: '1-894-431-7163 x39343'
   ),
   connection_id: '<id>',

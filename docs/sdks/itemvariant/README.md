@@ -32,7 +32,7 @@ res = s.itemvariant.create_commerce_itemvariant(commerce_itemvariant: Models::Sh
   created_at: DateTime.iso8601('2022-01-20T13:49:12.968Z'),
   description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
   height: 54.0,
-  id: '0ee90e76-577a-43d9-923b-35a291e348b6',
+  id: 'a533f0b4-8827-4c5f-a577-92f1568083e7',
   is_active: true,
   is_featured: false,
   is_visible: false,
@@ -41,10 +41,10 @@ res = s.itemvariant.create_commerce_itemvariant(commerce_itemvariant: Models::Sh
     Models::Shared::CommerceItemMedia.new(
       alt: 'Calcar delibero cursim summisse.',
       height: 961.0,
-      id: '4b4ddfac-6bc3-4ac2-be6b-d823ed03b1b6',
+      id: 'b98cca04-62e4-487b-b247-f4283e4c78cc',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '73151e81-ecc1-4e2b-aa94-db907ce54d85',
+          id: '3b235454-e23c-4dcd-98e0-e709324544a0',
           slug: 'illo',
           value: 'quia'
         ),
@@ -61,7 +61,7 @@ res = s.itemvariant.create_commerce_itemvariant(commerce_itemvariant: Models::Sh
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CommerceMetadataFormat::TEXT,
-      id: '16d2c3b7-971d-47e8-a188-706149cbb1e2',
+      id: 'bb2a25ba-f3d6-4e51-af42-22e08d3a2d68',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'colligo'
@@ -70,7 +70,7 @@ res = s.itemvariant.create_commerce_itemvariant(commerce_itemvariant: Models::Sh
   name: 'Table',
   options: [
     Models::Shared::CommerceItemOption.new(
-      id: 'a66726af-74c3-45a2-873d-fffe8ac4edd0',
+      id: '63209404-4379-4411-b28f-5029faeb731e',
       name: 'Color',
       position: 1.0,
       values: [
@@ -78,7 +78,7 @@ res = s.itemvariant.create_commerce_itemvariant(commerce_itemvariant: Models::Sh
       ]
     ),
     Models::Shared::CommerceItemOption.new(
-      id: 'dbf853b5-8a3e-4505-9743-dac3a792e3e0',
+      id: '87f5001b-1da4-4269-8572-c5a06133082d',
       name: 'Size',
       position: 2.0,
       values: [
@@ -101,7 +101,7 @@ res = s.itemvariant.create_commerce_itemvariant(commerce_itemvariant: Models::Sh
     'labore',
   ],
   total_stock: 436.0,
-  updated_at: DateTime.iso8601('2026-04-14T07:57:54.608Z'),
+  updated_at: DateTime.iso8601('2026-04-15T05:40:27.869Z'),
   weight: 46.0,
   weight_unit: Models::Shared::CommerceItemvariantWeightUnit::OZ,
   width: 40.0
@@ -242,7 +242,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
     created_at: DateTime.iso8601('2022-01-20T13:49:12.968Z'),
     description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
     height: 54.0,
-    id: '2703024c-5743-4ce9-b1c4-97a4674af746',
+    id: '301c8a75-69fc-4585-82ca-a6bf8442830c',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -251,10 +251,10 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Calcar delibero cursim summisse.',
         height: 961.0,
-        id: '5724f49c-2a5d-40ed-8723-350cae8016b7',
+        id: 'b0fd33b5-c7b2-4fe2-931b-275de8655605',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '936f7302-b3f7-40cc-958a-3887d7892dc7',
+            id: '42d9c342-e5c1-4597-9a22-57f196141729',
             slug: 'illo',
             value: 'quia'
           ),
@@ -271,7 +271,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: '16161012-7887-46e2-91b9-4b2da67e0639',
+        id: '40e021fd-b35a-49a1-96e0-a99c8691d13c',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'colligo'
@@ -280,7 +280,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
     name: 'Table',
     options: [
       Models::Shared::CommerceItemOption.new(
-        id: 'b13bac52-7443-4a8f-8286-436daacee6a0',
+        id: '8ddb420a-2b8a-426a-a787-18580b7cc7c0',
         name: 'Color',
         position: 1.0,
         values: [
@@ -288,7 +288,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
         ]
       ),
       Models::Shared::CommerceItemOption.new(
-        id: 'a86ae453-5678-42e8-8a56-94fa1878dba9',
+        id: '313dbae9-9364-4fa5-9039-e178648bc0aa',
         name: 'Size',
         position: 2.0,
         values: [
@@ -311,7 +311,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
       'labore',
     ],
     total_stock: 436.0,
-    updated_at: DateTime.iso8601('2026-04-14T07:57:54.635Z'),
+    updated_at: DateTime.iso8601('2026-04-15T05:40:27.888Z'),
     weight: 46.0,
     weight_unit: Models::Shared::CommerceItemvariantWeightUnit::OZ,
     width: 40.0
@@ -369,10 +369,11 @@ end
 
 ### Parameters
 
-| Parameter             | Type                  | Required              | Description           |
-| --------------------- | --------------------- | --------------------- | --------------------- |
-| `connection_id`       | *::String*            | :heavy_check_mark:    | ID of the connection  |
-| `id`                  | *::String*            | :heavy_check_mark:    | ID of the Itemvariant |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Itemvariant                                                                                                                                                                                                                         |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -407,7 +408,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
     created_at: DateTime.iso8601('2022-01-20T13:49:12.968Z'),
     description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
     height: 54.0,
-    id: '2703024c-5743-4ce9-b1c4-97a4674af746',
+    id: '301c8a75-69fc-4585-82ca-a6bf8442830c',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -416,10 +417,10 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Calcar delibero cursim summisse.',
         height: 961.0,
-        id: '5724f49c-2a5d-40ed-8723-350cae8016b7',
+        id: 'b0fd33b5-c7b2-4fe2-931b-275de8655605',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '936f7302-b3f7-40cc-958a-3887d7892dc7',
+            id: '42d9c342-e5c1-4597-9a22-57f196141729',
             slug: 'illo',
             value: 'quia'
           ),
@@ -436,7 +437,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: '16161012-7887-46e2-91b9-4b2da67e0639',
+        id: '40e021fd-b35a-49a1-96e0-a99c8691d13c',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'colligo'
@@ -445,7 +446,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
     name: 'Table',
     options: [
       Models::Shared::CommerceItemOption.new(
-        id: 'b13bac52-7443-4a8f-8286-436daacee6a0',
+        id: '8ddb420a-2b8a-426a-a787-18580b7cc7c0',
         name: 'Color',
         position: 1.0,
         values: [
@@ -453,7 +454,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
         ]
       ),
       Models::Shared::CommerceItemOption.new(
-        id: 'a86ae453-5678-42e8-8a56-94fa1878dba9',
+        id: '313dbae9-9364-4fa5-9039-e178648bc0aa',
         name: 'Size',
         position: 2.0,
         values: [
@@ -476,7 +477,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
       'labore',
     ],
     total_stock: 436.0,
-    updated_at: DateTime.iso8601('2026-04-14T07:57:54.635Z'),
+    updated_at: DateTime.iso8601('2026-04-15T05:40:27.888Z'),
     weight: 46.0,
     weight_unit: Models::Shared::CommerceItemvariantWeightUnit::OZ,
     width: 40.0

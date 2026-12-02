@@ -41,8 +41,8 @@ res = s.part.create_dms_part(dms_part: Models::Shared::DmsPart.new(
   created_at: DateTime.iso8601('2020-07-02T08:18:03.858Z'),
   currency: 'USD',
   description: 'Cabin filter',
-  id: '90a552d1-8077-45f6-8096-49d5aeb8401a',
-  last_sold_at: DateTime.iso8601('2020-11-23T10:23:39.900Z'),
+  id: '9228ed2e-af08-4be6-bea9-893cbf2eb6d0',
+  last_sold_at: DateTime.iso8601('2020-11-23T11:55:44.469Z'),
   list_price_amount: 39.61,
   manufacturer_code: 'TOY',
   max_stock_quantity: 21.0,
@@ -55,7 +55,7 @@ res = s.part.create_dms_part(dms_part: Models::Shared::DmsPart.new(
   quantity_on_order: 14.0,
   source_code: '30',
   trade_price_amount: 29.05,
-  updated_at: DateTime.iso8601('2023-11-25T09:24:20.427Z')
+  updated_at: DateTime.iso8601('2023-11-25T22:37:24.417Z')
 ), connection_id: '<id>')
 
 unless res.dms_part.nil?
@@ -104,10 +104,10 @@ res = s.part.create_plm_part(plm_part: Models::Shared::PlmPart.new(
   description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
   document_ids: [],
   file_ids: [],
-  id: 'fd8fd14e-af22-4c4c-86ab-706754a600c7',
+  id: '130d9cc3-e644-4949-8d3a-7710e02e8fa4',
   is_assembly: false,
   lifecycle_state: 'Design',
-  master_identifier: 'dfa53c8a-3a42-44f2-92d1-1373bae68bff',
+  master_identifier: '1e4b6db1-e279-4864-bcf6-eeb6d016187c',
   metadata: [],
   name: 'speedy PCB',
   number: 'PRT-009154',
@@ -117,7 +117,7 @@ res = s.part.create_plm_part(plm_part: Models::Shared::PlmPart.new(
   status: Models::Shared::PlmPartStatus::IN_WORK,
   type: Models::Shared::PlmPartType::SOFTWARE,
   unit_of_measure: 'EA',
-  updated_at: DateTime.iso8601('2021-04-16T21:33:36.930Z'),
+  updated_at: DateTime.iso8601('2021-04-17T04:07:58.433Z'),
   url: 'https://digital-pop.com'
 ), connection_id: '<id>')
 
@@ -347,8 +347,8 @@ req = Models::Operations::PatchDmsPartRequest.new(
     created_at: DateTime.iso8601('2020-07-02T08:18:03.858Z'),
     currency: 'USD',
     description: 'Cabin filter',
-    id: 'ea9107e8-1822-40f9-b7bd-84b7d7e65d57',
-    last_sold_at: DateTime.iso8601('2020-11-23T10:23:39.901Z'),
+    id: 'eed07cf1-cb5a-424e-a154-7e5df906daf5',
+    last_sold_at: DateTime.iso8601('2020-11-23T11:55:44.470Z'),
     list_price_amount: 39.61,
     manufacturer_code: 'TOY',
     max_stock_quantity: 21.0,
@@ -361,7 +361,7 @@ req = Models::Operations::PatchDmsPartRequest.new(
     quantity_on_order: 14.0,
     source_code: '30',
     trade_price_amount: 29.05,
-    updated_at: DateTime.iso8601('2023-11-25T09:24:20.439Z')
+    updated_at: DateTime.iso8601('2023-11-25T22:37:24.424Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -413,10 +413,10 @@ req = Models::Operations::PatchPlmPartRequest.new(
     description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
     document_ids: [],
     file_ids: [],
-    id: '814a255a-b69f-4ea1-9e50-421b7330e074',
+    id: 'aff9f40a-7544-4202-a03c-34db829a18e7',
     is_assembly: false,
     lifecycle_state: 'Design',
-    master_identifier: '1afd1768-0091-49e3-a999-c19d3c08e7cb',
+    master_identifier: '458f0ba2-a5cd-4ad0-b7c4-3b7254b440ab',
     metadata: [],
     name: 'speedy PCB',
     number: 'PRT-009154',
@@ -426,7 +426,7 @@ req = Models::Operations::PatchPlmPartRequest.new(
     status: Models::Shared::PlmPartStatus::IN_WORK,
     type: Models::Shared::PlmPartType::SOFTWARE,
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2021-04-16T21:33:36.934Z'),
+    updated_at: DateTime.iso8601('2021-04-17T04:07:58.437Z'),
     url: 'https://digital-pop.com'
   ),
   connection_id: '<id>',
@@ -482,10 +482,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Part       |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Part                                                                                                                                                                                                                                |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -524,8 +525,8 @@ req = Models::Operations::UpdateDmsPartRequest.new(
     created_at: DateTime.iso8601('2020-07-02T08:18:03.858Z'),
     currency: 'USD',
     description: 'Cabin filter',
-    id: 'ea9107e8-1822-40f9-b7bd-84b7d7e65d57',
-    last_sold_at: DateTime.iso8601('2020-11-23T10:23:39.901Z'),
+    id: 'eed07cf1-cb5a-424e-a154-7e5df906daf5',
+    last_sold_at: DateTime.iso8601('2020-11-23T11:55:44.470Z'),
     list_price_amount: 39.61,
     manufacturer_code: 'TOY',
     max_stock_quantity: 21.0,
@@ -538,7 +539,7 @@ req = Models::Operations::UpdateDmsPartRequest.new(
     quantity_on_order: 14.0,
     source_code: '30',
     trade_price_amount: 29.05,
-    updated_at: DateTime.iso8601('2023-11-25T09:24:20.439Z')
+    updated_at: DateTime.iso8601('2023-11-25T22:37:24.424Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -590,10 +591,10 @@ req = Models::Operations::UpdatePlmPartRequest.new(
     description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
     document_ids: [],
     file_ids: [],
-    id: '814a255a-b69f-4ea1-9e50-421b7330e074',
+    id: 'aff9f40a-7544-4202-a03c-34db829a18e7',
     is_assembly: false,
     lifecycle_state: 'Design',
-    master_identifier: '1afd1768-0091-49e3-a999-c19d3c08e7cb',
+    master_identifier: '458f0ba2-a5cd-4ad0-b7c4-3b7254b440ab',
     metadata: [],
     name: 'speedy PCB',
     number: 'PRT-009154',
@@ -603,7 +604,7 @@ req = Models::Operations::UpdatePlmPartRequest.new(
     status: Models::Shared::PlmPartStatus::IN_WORK,
     type: Models::Shared::PlmPartType::SOFTWARE,
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2021-04-16T21:33:36.934Z'),
+    updated_at: DateTime.iso8601('2021-04-17T04:07:58.437Z'),
     url: 'https://digital-pop.com'
   ),
   connection_id: '<id>',

@@ -30,10 +30,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.webinar.create_calendar_webinar(calendar_webinar: Models::Shared::CalendarWebinar.new(
   conference: [],
   created_at: DateTime.iso8601('2022-07-06T11:45:14.631Z'),
-  end_at: DateTime.iso8601('2025-11-29T08:35:48.948Z'),
+  end_at: DateTime.iso8601('2025-11-30T03:51:38.023Z'),
   has_polls: false,
   has_recording: false,
-  id: 'b49df354-6073-43c0-a931-2c9745d823f8',
+  id: 'fc165c0c-c460-4f0a-ae6c-16775f83fc55',
   is_auto_approve: false,
   is_enabled: true,
   is_webcast: false,
@@ -43,13 +43,13 @@ res = s.webinar.create_calendar_webinar(calendar_webinar: Models::Shared::Calend
   recurrence: [
     Models::Shared::CalendarEventRecurrence.new(
       count: 10.0,
-      end_at: DateTime.iso8601('2023-09-11T15:00:00.468Z'),
+      end_at: DateTime.iso8601('2023-09-11T21:42:11.993Z'),
       excluded_dates: [
-        '2025-03-09T22:10:08.038Z',
+        '2025-03-10T13:19:50.422Z',
       ],
       frequency: Models::Shared::CalendarEventRecurrenceFrequency::MONTHLY,
       included_dates: [
-        '2024-05-15T13:57:45.611Z',
+        '2024-05-16T00:29:47.827Z',
       ],
       interval: 8.0,
       on_days: [
@@ -440,16 +440,16 @@ res = s.webinar.create_calendar_webinar(calendar_webinar: Models::Shared::Calend
     ),
     Models::Shared::CalendarEventRecurrence.new(
       count: 3.0,
-      end_at: DateTime.iso8601('2022-10-02T22:17:46.594Z'),
+      end_at: DateTime.iso8601('2022-10-02T23:40:05.266Z'),
       excluded_dates: [
-        '2024-09-22T08:37:10.863Z',
-        '2024-09-06T09:54:11.727Z',
+        '2024-09-22T21:10:00.175Z',
+        '2024-09-06T22:12:10.546Z',
       ],
       frequency: Models::Shared::CalendarEventRecurrenceFrequency::DAILY,
       included_dates: [
-        '2024-04-10T13:58:48.796Z',
-        '2026-02-16T01:01:20.459Z',
-        '2023-08-24T19:40:44.529Z',
+        '2024-04-10T23:58:16.564Z',
+        '2026-02-16T21:30:23.469Z',
+        '2023-08-25T02:06:21.776Z',
       ],
       interval: 1.0,
       on_days: [
@@ -593,16 +593,16 @@ res = s.webinar.create_calendar_webinar(calendar_webinar: Models::Shared::Calend
     ),
     Models::Shared::CalendarEventRecurrence.new(
       count: 8.0,
-      end_at: DateTime.iso8601('2026-09-03T05:57:00.899Z'),
+      end_at: DateTime.iso8601('2026-09-04T05:31:28.039Z'),
       excluded_dates: [
-        '2023-06-27T16:15:07.324Z',
-        '2023-06-16T10:12:52.627Z',
+        '2023-06-27T21:46:37.730Z',
+        '2023-06-16T15:33:54.718Z',
       ],
       frequency: Models::Shared::CalendarEventRecurrenceFrequency::WEEKLY,
       included_dates: [
-        '2024-04-18T19:53:37.296Z',
-        '2023-08-30T18:45:02.568Z',
-        '2024-10-18T05:12:38.017Z',
+        '2024-04-19T06:00:45.564Z',
+        '2023-08-31T01:16:12.710Z',
+        '2024-10-18T18:09:31.303Z',
       ],
       interval: 8.0,
       on_days: [
@@ -755,11 +755,11 @@ res = s.webinar.create_calendar_webinar(calendar_webinar: Models::Shared::Calend
   registrant_password: '0W7J6Dhk',
   require_address: false,
   require_job_title: false,
-  start_at: DateTime.iso8601('2025-05-27T11:24:24.543Z'),
+  start_at: DateTime.iso8601('2025-05-28T03:47:13.446Z'),
   status: Models::Shared::CalendarWebinarStatus::TENTATIVE,
   subject: 'Ex cubo ancilla cresco textor.',
   timezone: 'Pacific/Pohnpei',
-  updated_at: DateTime.iso8601('2026-11-09T22:36:20.281Z'),
+  updated_at: DateTime.iso8601('2026-11-10T23:13:47.623Z'),
   web_url: 'https://nervous-perp.name/'
 ), connection_id: '<id>')
 
@@ -896,10 +896,10 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
   calendar_webinar: Models::Shared::CalendarWebinar.new(
     conference: [],
     created_at: DateTime.iso8601('2022-07-06T11:45:14.631Z'),
-    end_at: DateTime.iso8601('2025-11-29T08:35:48.984Z'),
+    end_at: DateTime.iso8601('2025-11-30T03:51:38.045Z'),
     has_polls: false,
     has_recording: false,
-    id: '50db3512-e626-44c1-9ef8-3d9b1df4d1c7',
+    id: '84f3911d-7b78-4e8e-b999-f71a54ecbff9',
     is_auto_approve: false,
     is_enabled: true,
     is_webcast: false,
@@ -909,13 +909,13 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 10.0,
-        end_at: DateTime.iso8601('2023-09-11T15:00:00.480Z'),
+        end_at: DateTime.iso8601('2023-09-11T21:42:12.000Z'),
         excluded_dates: [
-          '2025-03-09T22:10:08.066Z',
+          '2025-03-10T13:19:50.439Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::MONTHLY,
         included_dates: [
-          '2024-05-15T13:57:45.631Z',
+          '2024-05-16T00:29:47.839Z',
         ],
         interval: 8.0,
         on_days: [
@@ -1306,16 +1306,16 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
       ),
       Models::Shared::CalendarEventRecurrence.new(
         count: 3.0,
-        end_at: DateTime.iso8601('2022-10-02T22:17:46.597Z'),
+        end_at: DateTime.iso8601('2022-10-02T23:40:05.268Z'),
         excluded_dates: [
-          '2024-09-22T08:37:10.886Z',
-          '2024-09-06T09:54:11.750Z',
+          '2024-09-22T21:10:00.190Z',
+          '2024-09-06T22:12:10.560Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::DAILY,
         included_dates: [
-          '2024-04-10T13:58:48.814Z',
-          '2026-02-16T01:01:20.497Z',
-          '2023-08-24T19:40:44.541Z',
+          '2024-04-10T23:58:16.575Z',
+          '2026-02-16T21:30:23.492Z',
+          '2023-08-25T02:06:21.783Z',
         ],
         interval: 1.0,
         on_days: [
@@ -1459,16 +1459,16 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
       ),
       Models::Shared::CalendarEventRecurrence.new(
         count: 8.0,
-        end_at: DateTime.iso8601('2026-09-03T05:57:00.943Z'),
+        end_at: DateTime.iso8601('2026-09-04T05:31:28.065Z'),
         excluded_dates: [
-          '2023-06-27T16:15:07.334Z',
-          '2023-06-16T10:12:52.637Z',
+          '2023-06-27T21:46:37.736Z',
+          '2023-06-16T15:33:54.724Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::WEEKLY,
         included_dates: [
-          '2024-04-18T19:53:37.315Z',
-          '2023-08-30T18:45:02.580Z',
-          '2024-10-18T05:12:38.040Z',
+          '2024-04-19T06:00:45.576Z',
+          '2023-08-31T01:16:12.717Z',
+          '2024-10-18T18:09:31.317Z',
         ],
         interval: 8.0,
         on_days: [
@@ -1621,11 +1621,11 @@ req = Models::Operations::PatchCalendarWebinarRequest.new(
     registrant_password: '0W7J6Dhk',
     require_address: false,
     require_job_title: false,
-    start_at: DateTime.iso8601('2025-05-27T11:24:24.574Z'),
+    start_at: DateTime.iso8601('2025-05-28T03:47:13.464Z'),
     status: Models::Shared::CalendarWebinarStatus::TENTATIVE,
     subject: 'Ex cubo ancilla cresco textor.',
     timezone: 'Pacific/Pohnpei',
-    updated_at: DateTime.iso8601('2026-11-09T22:36:20.327Z'),
+    updated_at: DateTime.iso8601('2026-11-10T23:13:47.650Z'),
     web_url: 'https://nervous-perp.name/'
   ),
   connection_id: '<id>',
@@ -1681,10 +1681,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Webinar    |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Webinar                                                                                                                                                                                                                             |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -1717,10 +1718,10 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
   calendar_webinar: Models::Shared::CalendarWebinar.new(
     conference: [],
     created_at: DateTime.iso8601('2022-07-06T11:45:14.631Z'),
-    end_at: DateTime.iso8601('2025-11-29T08:35:48.984Z'),
+    end_at: DateTime.iso8601('2025-11-30T03:51:38.045Z'),
     has_polls: false,
     has_recording: false,
-    id: '50db3512-e626-44c1-9ef8-3d9b1df4d1c7',
+    id: '84f3911d-7b78-4e8e-b999-f71a54ecbff9',
     is_auto_approve: false,
     is_enabled: true,
     is_webcast: false,
@@ -1730,13 +1731,13 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 10.0,
-        end_at: DateTime.iso8601('2023-09-11T15:00:00.480Z'),
+        end_at: DateTime.iso8601('2023-09-11T21:42:12.000Z'),
         excluded_dates: [
-          '2025-03-09T22:10:08.066Z',
+          '2025-03-10T13:19:50.439Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::MONTHLY,
         included_dates: [
-          '2024-05-15T13:57:45.631Z',
+          '2024-05-16T00:29:47.839Z',
         ],
         interval: 8.0,
         on_days: [
@@ -2127,16 +2128,16 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
       ),
       Models::Shared::CalendarEventRecurrence.new(
         count: 3.0,
-        end_at: DateTime.iso8601('2022-10-02T22:17:46.597Z'),
+        end_at: DateTime.iso8601('2022-10-02T23:40:05.268Z'),
         excluded_dates: [
-          '2024-09-22T08:37:10.886Z',
-          '2024-09-06T09:54:11.750Z',
+          '2024-09-22T21:10:00.190Z',
+          '2024-09-06T22:12:10.560Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::DAILY,
         included_dates: [
-          '2024-04-10T13:58:48.814Z',
-          '2026-02-16T01:01:20.497Z',
-          '2023-08-24T19:40:44.541Z',
+          '2024-04-10T23:58:16.575Z',
+          '2026-02-16T21:30:23.492Z',
+          '2023-08-25T02:06:21.783Z',
         ],
         interval: 1.0,
         on_days: [
@@ -2280,16 +2281,16 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
       ),
       Models::Shared::CalendarEventRecurrence.new(
         count: 8.0,
-        end_at: DateTime.iso8601('2026-09-03T05:57:00.943Z'),
+        end_at: DateTime.iso8601('2026-09-04T05:31:28.065Z'),
         excluded_dates: [
-          '2023-06-27T16:15:07.334Z',
-          '2023-06-16T10:12:52.637Z',
+          '2023-06-27T21:46:37.736Z',
+          '2023-06-16T15:33:54.724Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::WEEKLY,
         included_dates: [
-          '2024-04-18T19:53:37.315Z',
-          '2023-08-30T18:45:02.580Z',
-          '2024-10-18T05:12:38.040Z',
+          '2024-04-19T06:00:45.576Z',
+          '2023-08-31T01:16:12.717Z',
+          '2024-10-18T18:09:31.317Z',
         ],
         interval: 8.0,
         on_days: [
@@ -2442,11 +2443,11 @@ req = Models::Operations::UpdateCalendarWebinarRequest.new(
     registrant_password: '0W7J6Dhk',
     require_address: false,
     require_job_title: false,
-    start_at: DateTime.iso8601('2025-05-27T11:24:24.574Z'),
+    start_at: DateTime.iso8601('2025-05-28T03:47:13.464Z'),
     status: Models::Shared::CalendarWebinarStatus::TENTATIVE,
     subject: 'Ex cubo ancilla cresco textor.',
     timezone: 'Pacific/Pohnpei',
-    updated_at: DateTime.iso8601('2026-11-09T22:36:20.327Z'),
+    updated_at: DateTime.iso8601('2026-11-10T23:13:47.650Z'),
     web_url: 'https://nervous-perp.name/'
   ),
   connection_id: '<id>',

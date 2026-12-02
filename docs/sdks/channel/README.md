@@ -31,13 +31,13 @@ res = s.channel.create_messaging_channel(messaging_channel: Models::Shared::Mess
   created_at: DateTime.iso8601('2023-10-05T02:09:22.795Z'),
   description: 'Triduana tenuis.',
   has_subchannels: true,
-  id: 'b2eb87be-c944-442f-9260-de091792e03e',
+  id: '5cd7c655-35b7-42ae-87a2-d466e73edfcd',
   is_active: false,
   is_private: true,
   members: [],
   metadata: [],
   name: 'tutis',
-  updated_at: DateTime.iso8601('2026-06-25T22:27:56.643Z'),
+  updated_at: DateTime.iso8601('2026-06-26T19:59:47.297Z'),
   web_url: 'https://blue-intent.biz'
 ), connection_id: '<id>')
 
@@ -175,13 +175,13 @@ req = Models::Operations::PatchMessagingChannelRequest.new(
     created_at: DateTime.iso8601('2023-10-05T02:09:22.795Z'),
     description: 'Triduana tenuis.',
     has_subchannels: true,
-    id: 'd9563f8c-bb56-4d1f-8e08-2b7eb14fd5c2',
+    id: '2f3be87b-217b-4fe8-bf40-98ed96ed04af',
     is_active: false,
     is_private: true,
     members: [],
     metadata: [],
     name: 'tutis',
-    updated_at: DateTime.iso8601('2026-06-25T22:27:56.651Z'),
+    updated_at: DateTime.iso8601('2026-06-26T19:59:47.304Z'),
     web_url: 'https://blue-intent.biz'
   ),
   connection_id: '<id>',
@@ -237,10 +237,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Channel    |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Channel                                                                                                                                                                                                                             |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -274,13 +275,13 @@ req = Models::Operations::UpdateMessagingChannelRequest.new(
     created_at: DateTime.iso8601('2023-10-05T02:09:22.795Z'),
     description: 'Triduana tenuis.',
     has_subchannels: true,
-    id: 'd9563f8c-bb56-4d1f-8e08-2b7eb14fd5c2',
+    id: '2f3be87b-217b-4fe8-bf40-98ed96ed04af',
     is_active: false,
     is_private: true,
     members: [],
     metadata: [],
     name: 'tutis',
-    updated_at: DateTime.iso8601('2026-06-25T22:27:56.651Z'),
+    updated_at: DateTime.iso8601('2026-06-26T19:59:47.304Z'),
     web_url: 'https://blue-intent.biz'
   ),
   connection_id: '<id>',

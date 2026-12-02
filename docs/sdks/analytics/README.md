@@ -42,13 +42,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.analytics.create_analytics_event(analytics_event: Models::Shared::AnalyticsEvent.new(
   created_at: DateTime.iso8601('2023-06-21T03:13:22.954Z'),
   event_type: Models::Shared::EventType::SCREEN_VIEW,
-  id: 'd257c2d9-6e3b-48ac-b1f8-b4ffcac8c3d7',
+  id: 'bbd875cc-32ba-49bf-b729-98aec9ac1786',
   metadata: {
     'key' => Models::Shared::PropertyAnalyticsEventMetadata.new,
   },
   name: 'page_view',
   page_url: 'https://colossal-intellect.info/',
-  updated_at: DateTime.iso8601('2023-09-27T21:32:07.579Z')
+  updated_at: DateTime.iso8601('2023-09-27T23:29:34.573Z')
 ), connection_id: '<id>')
 
 unless res.analytics_event.nil?
@@ -95,10 +95,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.analytics.create_analytics_property(analytics_property: Models::Shared::AnalyticsProperty.new(
   created_at: DateTime.iso8601('2021-09-05T19:04:58.430Z'),
   currency: 'USD',
-  id: '65c44cfe-2a55-4a55-bc02-c7184c856523',
+  id: 'e9f773bb-9b85-42ab-8c51-3c4d3a2bedc3',
   name: 'Graham - Glover',
   timezone: 'UTC',
-  updated_at: DateTime.iso8601('2021-09-15T01:11:52.231Z')
+  updated_at: DateTime.iso8601('2021-09-15T01:19:06.957Z')
 ), connection_id: '<id>')
 
 unless res.analytics_property.nil?
@@ -146,13 +146,13 @@ res = s.analytics.create_analytics_visitor(analytics_visitor: Models::Shared::An
   created_at: DateTime.iso8601('2020-04-16T20:29:48.281Z'),
   email: 'madisen.jenkins@icloud.com',
   first_seen_at: DateTime.iso8601('2020-04-16T20:29:48.281Z'),
-  id: '2493d8e0-17b5-4ded-9609-66897e198434',
-  last_seen_at: DateTime.iso8601('2025-02-10T03:04:45.601Z'),
+  id: 'a8ea4ba6-9289-4b7a-8f4d-11c1232a94ea',
+  last_seen_at: DateTime.iso8601('2025-02-10T21:14:03.866Z'),
   metadata: {
     'segment' => Models::Shared::PropertyAnalyticsVisitorMetadata.new,
   },
   total_events: 2916.0,
-  updated_at: DateTime.iso8601('2025-08-01T10:50:40.865Z')
+  updated_at: DateTime.iso8601('2025-08-02T06:46:37.432Z')
 ), connection_id: '<id>')
 
 unless res.analytics_visitor.nil?
@@ -593,10 +593,10 @@ req = Models::Operations::PatchAnalyticsPropertyRequest.new(
   analytics_property: Models::Shared::AnalyticsProperty.new(
     created_at: DateTime.iso8601('2021-09-05T19:04:58.430Z'),
     currency: 'USD',
-    id: '8a59d58d-d3f8-4d41-9935-ca7464e57b62',
+    id: '750de88a-ecdd-4203-a992-5e2c1c843029',
     name: 'Graham - Glover',
     timezone: 'UTC',
-    updated_at: DateTime.iso8601('2021-09-15T01:11:52.231Z')
+    updated_at: DateTime.iso8601('2021-09-15T01:19:06.957Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -647,13 +647,13 @@ req = Models::Operations::PatchAnalyticsVisitorRequest.new(
     created_at: DateTime.iso8601('2020-04-16T20:29:48.281Z'),
     email: 'madisen.jenkins@icloud.com',
     first_seen_at: DateTime.iso8601('2020-04-16T20:29:48.281Z'),
-    id: '20da0eae-320b-454b-8b85-737c1e94d582',
-    last_seen_at: DateTime.iso8601('2025-02-10T03:04:45.611Z'),
+    id: '0e0da2a1-11b7-4e5f-a257-512c53c5dc48',
+    last_seen_at: DateTime.iso8601('2025-02-10T21:14:03.872Z'),
     metadata: {
       'segment' => Models::Shared::PropertyAnalyticsVisitorMetadata.new,
     },
     total_events: 2916.0,
-    updated_at: DateTime.iso8601('2025-08-01T10:50:40.876Z')
+    updated_at: DateTime.iso8601('2025-08-02T06:46:37.439Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -708,10 +708,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Property   |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Property                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -749,10 +750,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Visitor    |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Visitor                                                                                                                                                                                                                             |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -785,10 +787,10 @@ req = Models::Operations::UpdateAnalyticsPropertyRequest.new(
   analytics_property: Models::Shared::AnalyticsProperty.new(
     created_at: DateTime.iso8601('2021-09-05T19:04:58.430Z'),
     currency: 'USD',
-    id: '8a59d58d-d3f8-4d41-9935-ca7464e57b62',
+    id: '750de88a-ecdd-4203-a992-5e2c1c843029',
     name: 'Graham - Glover',
     timezone: 'UTC',
-    updated_at: DateTime.iso8601('2021-09-15T01:11:52.231Z')
+    updated_at: DateTime.iso8601('2021-09-15T01:19:06.957Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -839,13 +841,13 @@ req = Models::Operations::UpdateAnalyticsVisitorRequest.new(
     created_at: DateTime.iso8601('2020-04-16T20:29:48.281Z'),
     email: 'madisen.jenkins@icloud.com',
     first_seen_at: DateTime.iso8601('2020-04-16T20:29:48.281Z'),
-    id: '20da0eae-320b-454b-8b85-737c1e94d582',
-    last_seen_at: DateTime.iso8601('2025-02-10T03:04:45.611Z'),
+    id: '0e0da2a1-11b7-4e5f-a257-512c53c5dc48',
+    last_seen_at: DateTime.iso8601('2025-02-10T21:14:03.872Z'),
     metadata: {
       'segment' => Models::Shared::PropertyAnalyticsVisitorMetadata.new,
     },
     total_events: 2916.0,
-    updated_at: DateTime.iso8601('2025-08-01T10:50:40.876Z')
+    updated_at: DateTime.iso8601('2025-08-02T06:46:37.439Z')
   ),
   connection_id: '<id>',
   id: '<id>'

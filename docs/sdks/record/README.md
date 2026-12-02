@@ -32,10 +32,10 @@ res = s.record.create_datastore_record(datastore_record: Models::Shared::Datasto
   fields_: {
 
   },
-  id: 'db35dddf-ee6e-4050-b6fb-79abe5933384',
+  id: 'ddb4b077-fd70-444e-b271-e5c501e6a4df',
   metadata: [],
   row_number: 33.0,
-  updated_at: DateTime.iso8601('2025-03-30T12:28:19.375Z')
+  updated_at: DateTime.iso8601('2025-03-31T03:55:52.868Z')
 ), connection_id: '<id>')
 
 unless res.datastore_record.nil?
@@ -173,10 +173,10 @@ req = Models::Operations::PatchDatastoreRecordRequest.new(
     fields_: {
 
     },
-    id: 'dde0a987-8dba-471b-9d75-3c355dc09a53',
+    id: '1d5e6f79-3382-4650-a8cc-9bf9b19b3cd9',
     metadata: [],
     row_number: 33.0,
-    updated_at: DateTime.iso8601('2025-03-30T12:28:19.380Z')
+    updated_at: DateTime.iso8601('2025-03-31T03:55:52.873Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -231,10 +231,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Record     |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Record                                                                                                                                                                                                                              |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -269,10 +270,10 @@ req = Models::Operations::UpdateDatastoreRecordRequest.new(
     fields_: {
 
     },
-    id: 'dde0a987-8dba-471b-9d75-3c355dc09a53',
+    id: '1d5e6f79-3382-4650-a8cc-9bf9b19b3cd9',
     metadata: [],
     row_number: 33.0,
-    updated_at: DateTime.iso8601('2025-03-30T12:28:19.380Z')
+    updated_at: DateTime.iso8601('2025-03-31T03:55:52.873Z')
   ),
   connection_id: '<id>',
   id: '<id>'

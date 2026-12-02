@@ -28,16 +28,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.expensereport.create_accounting_expensereport(accounting_expensereport: Models::Shared::AccountingExpensereport.new(
-  approved_at: DateTime.iso8601('2021-04-25T04:28:11.320Z'),
+  approved_at: DateTime.iso8601('2021-04-25T07:56:43.508Z'),
   attachments: [],
   category_ids: [],
   created_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
   currency: 'GBP',
   external_number: 'ER-31240',
-  id: '6e1b9001-20c1-45f7-90ac-e925e3bbd1c2',
+  id: 'bb622c95-bdf4-4205-b437-d22d74b85351',
   lineitems: [
     Models::Shared::AccountingLineitem.new(
-      id: '318f61a6-4015-461d-b591-bd9e966412e3',
+      id: '21c9faa2-1b02-454d-895d-c447691d742c',
       item_name: 'Conference ticket',
       tax_amount: 0.0,
       total_amount: 39.9,
@@ -45,7 +45,7 @@ res = s.expensereport.create_accounting_expensereport(accounting_expensereport: 
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: '95a9b25a-681d-4170-9bd1-d24972b68b31',
+      id: 'afd1d71c-f147-4594-8c3c-fd1c9f332988',
       item_name: 'Flight',
       notes: 'Aliquam soluta omnis dolor.',
       tax_amount: 0.0,
@@ -54,7 +54,7 @@ res = s.expensereport.create_accounting_expensereport(accounting_expensereport: 
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: '7220e56e-ef42-45c3-97f2-7105b3f269b0',
+      id: '2f0cd403-c385-4fec-9772-fc321ccf7a7c',
       item_name: 'Client dinner',
       notes: 'Altus caveo capio.',
       tax_amount: 0.0,
@@ -63,7 +63,7 @@ res = s.expensereport.create_accounting_expensereport(accounting_expensereport: 
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: 'a48daea6-aa17-4b0b-8cde-b5fff776ef0f',
+      id: '0aae1ce5-dc85-460c-ada7-e7c932abc46c',
       item_name: 'Flight',
       tax_amount: 0.0,
       total_amount: 445.27,
@@ -75,11 +75,11 @@ res = s.expensereport.create_accounting_expensereport(accounting_expensereport: 
   name: 'Jamil Christiansen - October expenses',
   posted_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
   reimbursed_amount: 908.46,
-  reimbursed_at: DateTime.iso8601('2021-04-25T04:28:11.320Z'),
+  reimbursed_at: DateTime.iso8601('2021-04-25T07:56:43.508Z'),
   status: Models::Shared::AccountingExpensereportStatus::PAID,
   tax_amount: 0.0,
   total_amount: 908.46,
-  updated_at: DateTime.iso8601('2021-04-25T04:28:11.320Z')
+  updated_at: DateTime.iso8601('2021-04-25T07:56:43.508Z')
 ), connection_id: '<id>')
 
 unless res.accounting_expensereport.nil?
@@ -213,16 +213,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchAccountingExpensereportRequest.new(
   accounting_expensereport: Models::Shared::AccountingExpensereport.new(
-    approved_at: DateTime.iso8601('2021-04-25T04:28:11.325Z'),
+    approved_at: DateTime.iso8601('2021-04-25T07:56:43.512Z'),
     attachments: [],
     category_ids: [],
     created_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     currency: 'GBP',
     external_number: 'ER-31240',
-    id: 'e797d323-b123-47dc-a234-367ecbb44972',
+    id: '5c44be7e-6e02-4203-9208-f02449fc20e9',
     lineitems: [
       Models::Shared::AccountingLineitem.new(
-        id: '583f1bcc-0d6c-4418-acfa-059b982bb526',
+        id: '4d932bdc-fde8-4172-8477-541bf178bb44',
         item_name: 'Conference ticket',
         tax_amount: 0.0,
         total_amount: 39.9,
@@ -230,7 +230,7 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '979560b9-ef89-4468-80d8-c90f0f7a8020',
+        id: '4dc33b81-1db2-4619-8104-4c443ebe27d8',
         item_name: 'Flight',
         notes: 'Aliquam soluta omnis dolor.',
         tax_amount: 0.0,
@@ -239,7 +239,7 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'a4446d9b-a206-4034-90b1-a39fcb0c0eb3',
+        id: '61b931f4-3115-441e-ac6b-aece01a5ee8e',
         item_name: 'Client dinner',
         notes: 'Altus caveo capio.',
         tax_amount: 0.0,
@@ -248,7 +248,7 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '85aba236-000b-47d0-b5ed-089f3aa25c52',
+        id: '0faef962-4c73-481d-90dd-75193c6a610e',
         item_name: 'Flight',
         tax_amount: 0.0,
         total_amount: 445.27,
@@ -260,11 +260,11 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
     name: 'Jamil Christiansen - October expenses',
     posted_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     reimbursed_amount: 908.46,
-    reimbursed_at: DateTime.iso8601('2021-04-25T04:28:11.325Z'),
+    reimbursed_at: DateTime.iso8601('2021-04-25T07:56:43.512Z'),
     status: Models::Shared::AccountingExpensereportStatus::PAID,
     tax_amount: 0.0,
     total_amount: 908.46,
-    updated_at: DateTime.iso8601('2021-04-25T04:28:11.325Z')
+    updated_at: DateTime.iso8601('2021-04-25T07:56:43.512Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -319,10 +319,11 @@ end
 
 ### Parameters
 
-| Parameter               | Type                    | Required                | Description             |
-| ----------------------- | ----------------------- | ----------------------- | ----------------------- |
-| `connection_id`         | *::String*              | :heavy_check_mark:      | ID of the connection    |
-| `id`                    | *::String*              | :heavy_check_mark:      | ID of the Expensereport |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Expensereport                                                                                                                                                                                                                       |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -353,16 +354,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateAccountingExpensereportRequest.new(
   accounting_expensereport: Models::Shared::AccountingExpensereport.new(
-    approved_at: DateTime.iso8601('2021-04-25T04:28:11.325Z'),
+    approved_at: DateTime.iso8601('2021-04-25T07:56:43.512Z'),
     attachments: [],
     category_ids: [],
     created_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     currency: 'GBP',
     external_number: 'ER-31240',
-    id: 'e797d323-b123-47dc-a234-367ecbb44972',
+    id: '5c44be7e-6e02-4203-9208-f02449fc20e9',
     lineitems: [
       Models::Shared::AccountingLineitem.new(
-        id: '583f1bcc-0d6c-4418-acfa-059b982bb526',
+        id: '4d932bdc-fde8-4172-8477-541bf178bb44',
         item_name: 'Conference ticket',
         tax_amount: 0.0,
         total_amount: 39.9,
@@ -370,7 +371,7 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '979560b9-ef89-4468-80d8-c90f0f7a8020',
+        id: '4dc33b81-1db2-4619-8104-4c443ebe27d8',
         item_name: 'Flight',
         notes: 'Aliquam soluta omnis dolor.',
         tax_amount: 0.0,
@@ -379,7 +380,7 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'a4446d9b-a206-4034-90b1-a39fcb0c0eb3',
+        id: '61b931f4-3115-441e-ac6b-aece01a5ee8e',
         item_name: 'Client dinner',
         notes: 'Altus caveo capio.',
         tax_amount: 0.0,
@@ -388,7 +389,7 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '85aba236-000b-47d0-b5ed-089f3aa25c52',
+        id: '0faef962-4c73-481d-90dd-75193c6a610e',
         item_name: 'Flight',
         tax_amount: 0.0,
         total_amount: 445.27,
@@ -400,11 +401,11 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
     name: 'Jamil Christiansen - October expenses',
     posted_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     reimbursed_amount: 908.46,
-    reimbursed_at: DateTime.iso8601('2021-04-25T04:28:11.325Z'),
+    reimbursed_at: DateTime.iso8601('2021-04-25T07:56:43.512Z'),
     status: Models::Shared::AccountingExpensereportStatus::PAID,
     tax_amount: 0.0,
     total_amount: 908.46,
-    updated_at: DateTime.iso8601('2021-04-25T04:28:11.325Z')
+    updated_at: DateTime.iso8601('2021-04-25T07:56:43.512Z')
   ),
   connection_id: '<id>',
   id: '<id>'

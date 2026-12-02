@@ -31,9 +31,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.inventory.create_commerce_inventory(commerce_inventory: Models::Shared::CommerceInventory.new(
   available: 337.0,
-  id: 'a030521c-9877-4c70-94ca-962cf8fbfc45',
+  id: '0a24397c-7bc2-476e-91b8-5623146b03eb',
   metadata: [],
-  updated_at: DateTime.iso8601('2025-12-23T10:08:37.644Z')
+  updated_at: DateTime.iso8601('2025-12-24T06:14:50.336Z')
 ), connection_id: '<id>')
 
 unless res.commerce_inventory.nil?
@@ -255,9 +255,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchCommerceInventoryRequest.new(
   commerce_inventory: Models::Shared::CommerceInventory.new(
     available: 337.0,
-    id: '57a41c76-6623-4888-a1bd-e6cdda4c2798',
+    id: '76124528-3b11-4418-b36a-2b09f2fb70c7',
     metadata: [],
-    updated_at: DateTime.iso8601('2025-12-23T10:08:37.656Z')
+    updated_at: DateTime.iso8601('2025-12-24T06:14:50.341Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -312,10 +312,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Inventory  |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Inventory                                                                                                                                                                                                                           |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -347,9 +348,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateCommerceInventoryRequest.new(
   commerce_inventory: Models::Shared::CommerceInventory.new(
     available: 337.0,
-    id: '57a41c76-6623-4888-a1bd-e6cdda4c2798',
+    id: '76124528-3b11-4418-b36a-2b09f2fb70c7',
     metadata: [],
-    updated_at: DateTime.iso8601('2025-12-23T10:08:37.656Z')
+    updated_at: DateTime.iso8601('2025-12-24T06:14:50.341Z')
   ),
   connection_id: '<id>',
   id: '<id>'

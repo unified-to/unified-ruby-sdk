@@ -31,36 +31,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.recording.create_uc_recording(uc_recording: Models::Shared::UcRecording.new(
   contacts: [],
-  conversation_identifier: '81e6ab4f-cf07-4b20-9341-8c93654bc36c',
+  conversation_identifier: '6e1fc7ed-7c75-4b8e-9072-c960abb82532',
   created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-  end_at: DateTime.iso8601('2024-05-21T07:38:08.186Z'),
-  expires_at: DateTime.iso8601('2026-06-01T21:12:36.184Z'),
-  id: '81e6ab4f-cf07-4b20-9341-8c93654bc36c',
+  end_at: DateTime.iso8601('2024-05-21T17:34:27.487Z'),
+  expires_at: DateTime.iso8601('2026-06-02T19:12:05.196Z'),
+  id: '6e1fc7ed-7c75-4b8e-9072-c960abb82532',
   media: [
     Models::Shared::UcRecordingMedia.new(
-      end_at: DateTime.iso8601('2024-04-17T05:28:00.063Z'),
+      end_at: DateTime.iso8601('2024-04-17T14:51:04.703Z'),
       language: 'en',
       recording_download_url: 'https://parched-wasabi.com/',
-      start_at: DateTime.iso8601('2026-06-21T01:33:43.481Z'),
+      start_at: DateTime.iso8601('2026-06-21T23:51:54.811Z'),
       transcript_download_url: 'https://colossal-cuckoo.name',
       transcripts: [
         Models::Shared::UcRecordingTranscript.new(
-          end_at: DateTime.iso8601('2026-03-30T22:43:00.389Z'),
-          start_at: DateTime.iso8601('2024-06-19T08:22:27.747Z'),
+          end_at: DateTime.iso8601('2026-03-31T19:41:06.885Z'),
+          start_at: DateTime.iso8601('2024-06-19T18:47:05.666Z'),
           text: 'Turpis maiores ducimus tero speculum.'
         ),
         Models::Shared::UcRecordingTranscript.new(
-          end_at: DateTime.iso8601('2024-11-02T06:34:51.352Z'),
-          start_at: DateTime.iso8601('2026-09-10T16:25:26.316Z'),
+          end_at: DateTime.iso8601('2024-11-02T19:12:02.388Z'),
+          start_at: DateTime.iso8601('2026-09-11T16:03:13.267Z'),
           text: 'Magnam consuasor uxor tergiversatio subseco.'
         ),
       ]
     ),
   ],
   metadata: [],
-  start_at: DateTime.iso8601('2023-05-03T20:07:58.614Z'),
+  start_at: DateTime.iso8601('2023-05-03T23:50:20.176Z'),
   type: Models::Shared::UcRecordingType::OUTBOUND,
-  updated_at: DateTime.iso8601('2025-04-10T10:27:51.565Z'),
+  updated_at: DateTime.iso8601('2025-04-11T01:40:15.311Z'),
   user_phone: '(327) 242-9509',
   web_url: 'https://ignorant-tuba.biz'
 ), connection_id: '<id>')
@@ -284,36 +284,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchUcRecordingRequest.new(
   uc_recording: Models::Shared::UcRecording.new(
     contacts: [],
-    conversation_identifier: 'd450ca08-3fdb-4782-af96-8f099a1ed0d0',
+    conversation_identifier: '4f9265d6-cf35-4949-8b05-3f88d8085d1a',
     created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-    end_at: DateTime.iso8601('2024-05-21T07:38:08.199Z'),
-    expires_at: DateTime.iso8601('2026-06-01T21:12:36.211Z'),
-    id: 'd450ca08-3fdb-4782-af96-8f099a1ed0d0',
+    end_at: DateTime.iso8601('2024-05-21T17:34:27.494Z'),
+    expires_at: DateTime.iso8601('2026-06-02T19:12:05.212Z'),
+    id: '4f9265d6-cf35-4949-8b05-3f88d8085d1a',
     media: [
       Models::Shared::UcRecordingMedia.new(
-        end_at: DateTime.iso8601('2024-04-17T05:28:00.074Z'),
+        end_at: DateTime.iso8601('2024-04-17T14:51:04.710Z'),
         language: 'en',
         recording_download_url: 'https://parched-wasabi.com/',
-        start_at: DateTime.iso8601('2026-06-21T01:33:43.508Z'),
+        start_at: DateTime.iso8601('2026-06-21T23:51:54.827Z'),
         transcript_download_url: 'https://colossal-cuckoo.name',
         transcripts: [
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2026-03-30T22:43:00.415Z'),
-            start_at: DateTime.iso8601('2024-06-19T08:22:27.760Z'),
+            end_at: DateTime.iso8601('2026-03-31T19:41:06.901Z'),
+            start_at: DateTime.iso8601('2024-06-19T18:47:05.674Z'),
             text: 'Turpis maiores ducimus tero speculum.'
           ),
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2024-11-02T06:34:51.367Z'),
-            start_at: DateTime.iso8601('2026-09-10T16:25:26.346Z'),
+            end_at: DateTime.iso8601('2024-11-02T19:12:02.398Z'),
+            start_at: DateTime.iso8601('2026-09-11T16:03:13.285Z'),
             text: 'Magnam consuasor uxor tergiversatio subseco.'
           ),
         ]
       ),
     ],
     metadata: [],
-    start_at: DateTime.iso8601('2023-05-03T20:07:58.619Z'),
+    start_at: DateTime.iso8601('2023-05-03T23:50:20.179Z'),
     type: Models::Shared::UcRecordingType::OUTBOUND,
-    updated_at: DateTime.iso8601('2025-04-10T10:27:51.584Z'),
+    updated_at: DateTime.iso8601('2025-04-11T01:40:15.322Z'),
     user_phone: '(327) 242-9509',
     web_url: 'https://ignorant-tuba.biz'
   ),
@@ -370,10 +370,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Recording  |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Recording                                                                                                                                                                                                                           |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -405,36 +406,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateUcRecordingRequest.new(
   uc_recording: Models::Shared::UcRecording.new(
     contacts: [],
-    conversation_identifier: 'd450ca08-3fdb-4782-af96-8f099a1ed0d0',
+    conversation_identifier: '4f9265d6-cf35-4949-8b05-3f88d8085d1a',
     created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-    end_at: DateTime.iso8601('2024-05-21T07:38:08.199Z'),
-    expires_at: DateTime.iso8601('2026-06-01T21:12:36.211Z'),
-    id: 'd450ca08-3fdb-4782-af96-8f099a1ed0d0',
+    end_at: DateTime.iso8601('2024-05-21T17:34:27.494Z'),
+    expires_at: DateTime.iso8601('2026-06-02T19:12:05.212Z'),
+    id: '4f9265d6-cf35-4949-8b05-3f88d8085d1a',
     media: [
       Models::Shared::UcRecordingMedia.new(
-        end_at: DateTime.iso8601('2024-04-17T05:28:00.074Z'),
+        end_at: DateTime.iso8601('2024-04-17T14:51:04.710Z'),
         language: 'en',
         recording_download_url: 'https://parched-wasabi.com/',
-        start_at: DateTime.iso8601('2026-06-21T01:33:43.508Z'),
+        start_at: DateTime.iso8601('2026-06-21T23:51:54.827Z'),
         transcript_download_url: 'https://colossal-cuckoo.name',
         transcripts: [
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2026-03-30T22:43:00.415Z'),
-            start_at: DateTime.iso8601('2024-06-19T08:22:27.760Z'),
+            end_at: DateTime.iso8601('2026-03-31T19:41:06.901Z'),
+            start_at: DateTime.iso8601('2024-06-19T18:47:05.674Z'),
             text: 'Turpis maiores ducimus tero speculum.'
           ),
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2024-11-02T06:34:51.367Z'),
-            start_at: DateTime.iso8601('2026-09-10T16:25:26.346Z'),
+            end_at: DateTime.iso8601('2024-11-02T19:12:02.398Z'),
+            start_at: DateTime.iso8601('2026-09-11T16:03:13.285Z'),
             text: 'Magnam consuasor uxor tergiversatio subseco.'
           ),
         ]
       ),
     ],
     metadata: [],
-    start_at: DateTime.iso8601('2023-05-03T20:07:58.619Z'),
+    start_at: DateTime.iso8601('2023-05-03T23:50:20.179Z'),
     type: Models::Shared::UcRecordingType::OUTBOUND,
-    updated_at: DateTime.iso8601('2025-04-10T10:27:51.584Z'),
+    updated_at: DateTime.iso8601('2025-04-11T01:40:15.322Z'),
     user_phone: '(327) 242-9509',
     web_url: 'https://ignorant-tuba.biz'
   ),

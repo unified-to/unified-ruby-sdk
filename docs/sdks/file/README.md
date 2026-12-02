@@ -34,7 +34,7 @@ res = s.file.create_printing_file(printing_file: Models::Shared::PrintingFile.ne
   created_at: DateTime.iso8601('2020-10-22T04:25:39.825Z'),
   dpi: 300.0,
   height: 5400.0,
-  id: '7136479c-f7a8-49e3-96c5-be8178500d8d',
+  id: '13e45033-4f6c-47db-a50b-77c6c3adfad2',
   metadata: [],
   mime_type: 'image/jpeg',
   name: 'blond-ecliptic.jpg',
@@ -92,7 +92,7 @@ res = s.file.create_storage_file(storage_file: Models::Shared::StorageFile.new(
   description: 'Debilito cimentarius virgo acidus thymbra.',
   download_url: 'https://messy-clamp.net/',
   hash: '9d88dda7bc0acaa8472fdef2307f94a1fc355cef',
-  id: 'f43489de-7f61-4a28-a1ac-7ac9d52c8855',
+  id: 'b481078d-1f65-4f96-a9a1-703c17befc8d',
   metadata: [],
   mime_type: 'application/pdf',
   name: 'joshingly.pdf',
@@ -101,7 +101,7 @@ res = s.file.create_storage_file(storage_file: Models::Shared::StorageFile.new(
     'derelinquo',
   ],
   type: Models::Shared::StorageFileType::FOLDER,
-  updated_at: DateTime.iso8601('2023-02-16T18:27:38.107Z'),
+  updated_at: DateTime.iso8601('2023-02-17T01:17:50.522Z'),
   version: '1',
   web_url: 'https://likable-widow.org/'
 ), connection_id: '<id>')
@@ -328,7 +328,7 @@ req = Models::Operations::PatchStorageFileRequest.new(
     description: 'Debilito cimentarius virgo acidus thymbra.',
     download_url: 'https://messy-clamp.net/',
     hash: '9d88dda7bc0acaa8472fdef2307f94a1fc355cef',
-    id: '9c026b23-764c-427b-88c4-c50e2d8853ed',
+    id: 'd0443924-0218-4025-9d94-b4166a83f70a',
     metadata: [],
     mime_type: 'application/pdf',
     name: 'joshingly.pdf',
@@ -337,7 +337,7 @@ req = Models::Operations::PatchStorageFileRequest.new(
       'derelinquo',
     ],
     type: Models::Shared::StorageFileType::FOLDER,
-    updated_at: DateTime.iso8601('2023-02-16T18:27:38.114Z'),
+    updated_at: DateTime.iso8601('2023-02-17T01:17:50.525Z'),
     version: '1',
     web_url: 'https://likable-widow.org/'
   ),
@@ -394,10 +394,11 @@ end
 
 ### Parameters
 
-| Parameter            | Type                 | Required             | Description          |
-| -------------------- | -------------------- | -------------------- | -------------------- |
-| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
-| `id`                 | *::String*           | :heavy_check_mark:   | ID of the File       |
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the File                                                                                                                                                                                                                                |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
 
 ### Response
 
@@ -432,7 +433,7 @@ req = Models::Operations::UpdateStorageFileRequest.new(
     description: 'Debilito cimentarius virgo acidus thymbra.',
     download_url: 'https://messy-clamp.net/',
     hash: '9d88dda7bc0acaa8472fdef2307f94a1fc355cef',
-    id: '9c026b23-764c-427b-88c4-c50e2d8853ed',
+    id: 'd0443924-0218-4025-9d94-b4166a83f70a',
     metadata: [],
     mime_type: 'application/pdf',
     name: 'joshingly.pdf',
@@ -441,7 +442,7 @@ req = Models::Operations::UpdateStorageFileRequest.new(
       'derelinquo',
     ],
     type: Models::Shared::StorageFileType::FOLDER,
-    updated_at: DateTime.iso8601('2023-02-16T18:27:38.114Z'),
+    updated_at: DateTime.iso8601('2023-02-17T01:17:50.525Z'),
     version: '1',
     web_url: 'https://likable-widow.org/'
   ),
