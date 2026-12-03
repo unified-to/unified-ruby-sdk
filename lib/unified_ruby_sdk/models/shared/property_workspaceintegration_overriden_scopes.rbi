@@ -824,6 +824,8 @@ class UnifiedRubySDK::Models::Shared::PropertyWorkspaceIntegrationOverridenScope
   def property_quote_read=(str_); end
   def property_quote_write(); end
   def property_quote_write=(str_); end
+  def property_rateplan_read(); end
+  def property_rateplan_read=(str_); end
   def property_reservation_read(); end
   def property_reservation_read=(str_); end
   def property_reservation_write(); end

@@ -24,6 +24,7 @@ module UnifiedRubySDK
           TOTAL_AMOUNT = new('total_amount')
           DEPOSIT_AMOUNT = new('deposit_amount')
           LINE_ITEMS = new('line_items')
+          RATEPLAN_ID = new('rateplan_id')
           RAW = new('raw')
         end
       end

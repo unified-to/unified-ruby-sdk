@@ -34,7 +34,7 @@ res = s.subscription.create_payment_subscription(payment_subscription: Models::S
   current_period_start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
   day_of_month: 8.0,
   description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-  id: '360eacfc-5d87-4a04-b717-2a9c97d7d602',
+  id: '5a3ff6a1-aa1b-4f30-b8b4-e36863f3f7ac',
   interval: 1.0,
   interval_unit: Models::Shared::IntervalUnit::YEAR,
   lineitems: [],
@@ -43,7 +43,7 @@ res = s.subscription.create_payment_subscription(payment_subscription: Models::S
   start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
   status: Models::Shared::PaymentSubscriptionStatus::ACTIVE,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2023-10-09T12:03:37.937Z')
+  updated_at: DateTime.iso8601('2023-10-09T14:42:05.945Z')
 ), connection_id: '<id>')
 
 unless res.payment_subscription.nil?
@@ -183,7 +183,7 @@ req = Models::Operations::PatchPaymentSubscriptionRequest.new(
     current_period_start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
     day_of_month: 8.0,
     description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-    id: '14a9779f-4149-4875-98aa-b839fbe3ead8',
+    id: 'd048f576-aaf4-43b5-a15e-43e8c54efa26',
     interval: 1.0,
     interval_unit: Models::Shared::IntervalUnit::YEAR,
     lineitems: [],
@@ -192,7 +192,7 @@ req = Models::Operations::PatchPaymentSubscriptionRequest.new(
     start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
     status: Models::Shared::PaymentSubscriptionStatus::ACTIVE,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-09T12:03:37.938Z')
+    updated_at: DateTime.iso8601('2023-10-09T14:42:05.946Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -288,7 +288,7 @@ req = Models::Operations::UpdatePaymentSubscriptionRequest.new(
     current_period_start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
     day_of_month: 8.0,
     description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-    id: '14a9779f-4149-4875-98aa-b839fbe3ead8',
+    id: 'd048f576-aaf4-43b5-a15e-43e8c54efa26',
     interval: 1.0,
     interval_unit: Models::Shared::IntervalUnit::YEAR,
     lineitems: [],
@@ -297,7 +297,7 @@ req = Models::Operations::UpdatePaymentSubscriptionRequest.new(
     start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
     status: Models::Shared::PaymentSubscriptionStatus::ACTIVE,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-09T12:03:37.938Z')
+    updated_at: DateTime.iso8601('2023-10-09T14:42:05.946Z')
   ),
   connection_id: '<id>',
   id: '<id>'

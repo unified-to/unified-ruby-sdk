@@ -38,7 +38,7 @@ res = s.list.create_martech_list(marketing_list: Models::Shared::MarketingList.n
   ),
   created_at: DateTime.iso8601('2019-09-18T02:01:36.950Z'),
   description: 'Adamo currus at tutamen cubo.',
-  id: 'c93948ae-79f9-4622-a706-8f7d7448b590',
+  id: 'fc611a98-058e-45d6-90c6-615f7b7157a3',
   is_active: true,
   language: 'pl',
   metadata: [],
@@ -48,7 +48,7 @@ res = s.list.create_martech_list(marketing_list: Models::Shared::MarketingList.n
   sender_name: 'Kaci Weissnat',
   sender_phone: '595.823.3882 x724',
   subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-  updated_at: DateTime.iso8601('2022-10-01T03:01:47.928Z')
+  updated_at: DateTime.iso8601('2022-10-01T12:26:45.303Z')
 ), connection_id: '<id>')
 
 unless res.marketing_list.nil?
@@ -192,7 +192,7 @@ req = Models::Operations::PatchMartechListRequest.new(
     ),
     created_at: DateTime.iso8601('2019-09-18T02:01:36.950Z'),
     description: 'Adamo currus at tutamen cubo.',
-    id: '9c780270-6228-4a19-b7e6-812a721f9ade',
+    id: '1baa85b2-ac1b-43b9-b93e-f47721a68b32',
     is_active: true,
     language: 'pl',
     metadata: [],
@@ -202,7 +202,7 @@ req = Models::Operations::PatchMartechListRequest.new(
     sender_name: 'Kaci Weissnat',
     sender_phone: '595.823.3882 x724',
     subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-    updated_at: DateTime.iso8601('2022-10-01T03:01:47.934Z')
+    updated_at: DateTime.iso8601('2022-10-01T12:26:45.306Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -302,7 +302,7 @@ req = Models::Operations::UpdateMartechListRequest.new(
     ),
     created_at: DateTime.iso8601('2019-09-18T02:01:36.950Z'),
     description: 'Adamo currus at tutamen cubo.',
-    id: '9c780270-6228-4a19-b7e6-812a721f9ade',
+    id: '1baa85b2-ac1b-43b9-b93e-f47721a68b32',
     is_active: true,
     language: 'pl',
     metadata: [],
@@ -312,7 +312,7 @@ req = Models::Operations::UpdateMartechListRequest.new(
     sender_name: 'Kaci Weissnat',
     sender_phone: '595.823.3882 x724',
     subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-    updated_at: DateTime.iso8601('2022-10-01T03:01:47.934Z')
+    updated_at: DateTime.iso8601('2022-10-01T12:26:45.306Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -205,6 +205,7 @@ module UnifiedRubySDK
   autoload :Lease, 'unified_ruby_sdk/lease'
   autoload :Listing, 'unified_ruby_sdk/listing'
   autoload :Prospect, 'unified_ruby_sdk/prospect'
+  autoload :Rateplan, 'unified_ruby_sdk/rateplan'
   autoload :Resident, 'unified_ruby_sdk/resident'
   autoload :Unit, 'unified_ruby_sdk/unit'
   autoload :Unittype, 'unified_ruby_sdk/unittype'

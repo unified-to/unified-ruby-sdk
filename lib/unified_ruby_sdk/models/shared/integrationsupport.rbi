@@ -176,6 +176,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def list_property_id=(str_); end
   def list_query(); end
   def list_query=(str_); end
+  def list_rateplan_id(); end
+  def list_rateplan_id=(str_); end
   def list_raw_fields(); end
   def list_raw_fields=(str_); end
   def list_reference(); end

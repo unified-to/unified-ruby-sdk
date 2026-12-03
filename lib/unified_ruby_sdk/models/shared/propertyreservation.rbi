@@ -56,6 +56,8 @@ class UnifiedRubySDK::Models::Shared::PropertyReservation
   def paid_amount=(str_); end
   def pets(); end
   def pets=(str_); end
+  def rateplan_ids(); end
+  def rateplan_ids=(str_); end
   def raw(); end
   def raw=(str_); end
   def source(); end

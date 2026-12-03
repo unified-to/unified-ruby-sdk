@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :order, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'order', 'style': 'form', 'explode': true } }
         # Query string to search. eg. email address or name
         field :query, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'query', 'style': 'form', 'explode': true } }
+        # The property rate plan ID to filter by
+        field :rateplan_id, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'rateplan_id', 'style': 'form', 'explode': true } }
         # Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar
         field :raw, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'raw', 'style': 'form', 'explode': true } }
 
@@ -39,8 +41,8 @@ module UnifiedRubySDK
         # Return only results whose updated date is equal or greater to this value (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_gte, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'updated_gte', 'style': 'form', 'explode': true } }
 
-        sig { params(connection_id: ::String, end_lt: T.nilable(::String), fields_: T.nilable(T::Array[Models::Operations::ListPropertyAvailabilitiesQueryParamFields]), limit: T.nilable(::Float), listing_id: T.nilable(::String), offset: T.nilable(::Float), order: T.nilable(::String), query: T.nilable(::String), raw: T.nilable(::String), sort: T.nilable(::String), start_gte: T.nilable(::String), unittype_id: T.nilable(::String), updated_gte: T.nilable(::String)).void }
-        def initialize(connection_id:, end_lt: nil, fields_: nil, limit: nil, listing_id: nil, offset: nil, order: nil, query: nil, raw: nil, sort: nil, start_gte: nil, unittype_id: nil, updated_gte: nil)
+        sig { params(connection_id: ::String, end_lt: T.nilable(::String), fields_: T.nilable(T::Array[Models::Operations::ListPropertyAvailabilitiesQueryParamFields]), limit: T.nilable(::Float), listing_id: T.nilable(::String), offset: T.nilable(::Float), order: T.nilable(::String), query: T.nilable(::String), rateplan_id: T.nilable(::String), raw: T.nilable(::String), sort: T.nilable(::String), start_gte: T.nilable(::String), unittype_id: T.nilable(::String), updated_gte: T.nilable(::String)).void }
+        def initialize(connection_id:, end_lt: nil, fields_: nil, limit: nil, listing_id: nil, offset: nil, order: nil, query: nil, rateplan_id: nil, raw: nil, sort: nil, start_gte: nil, unittype_id: nil, updated_gte: nil)
           @connection_id = connection_id
           @end_lt = end_lt
           @fields_ = fields_
@@ -49,6 +51,7 @@ module UnifiedRubySDK
           @offset = offset
           @order = order
           @query = query
+          @rateplan_id = rateplan_id
           @raw = raw
           @sort = sort
           @start_gte = start_gte
@@ -67,6 +70,7 @@ module UnifiedRubySDK
           return false unless @offset == other.offset
           return false unless @order == other.order
           return false unless @query == other.query
+          return false unless @rateplan_id == other.rateplan_id
           return false unless @raw == other.raw
           return false unless @sort == other.sort
           return false unless @start_gte == other.start_gte

@@ -263,6 +263,7 @@ custom = WebhookObjectType.deserialize("custom_value")
 | `PROPERTY_PAYMENT`               | property_payment                 |
 | `PROPERTY_WORKORDER`             | property_workorder               |
 | `PROPERTY_PROSPECT`              | property_prospect                |
+| `PROPERTY_RATEPLAN`              | property_rateplan                |
 | `PLM_PART`                       | plm_part                         |
 | `PLM_BOMLINE`                    | plm_bomline                      |
 | `PLM_DOCUMENT`                   | plm_document                     |

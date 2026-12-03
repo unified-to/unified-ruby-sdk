@@ -256,6 +256,7 @@ module UnifiedRubySDK
           PROPERTY_PAYMENT = new('property_payment')
           PROPERTY_WORKORDER = new('property_workorder')
           PROPERTY_PROSPECT = new('property_prospect')
+          PROPERTY_RATEPLAN = new('property_rateplan')
           PLM_PART = new('plm_part')
           PLM_BOMLINE = new('plm_bomline')
           PLM_DOCUMENT = new('plm_document')

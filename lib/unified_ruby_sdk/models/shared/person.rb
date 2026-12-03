@@ -12,34 +12,50 @@ module UnifiedRubySDK
         extend T::Sig
         include Crystalline::MetadataFields
 
-        # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
-        field :created_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('created_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+
+        field :hashes, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('hashes') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
-
+        # internal: version of the key this person was last written with; each hash also carries its own `v<version>:` prefix, for an emergency key rotation
+        field :key_version, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('key_version') } }
+        # internal: last time a record with these emails was seen in the workspace's data; drives the retention TTL (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+        field :last_seen_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_seen_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # internal: a merged-away person's hashes, parked here until the surviving person holds them (crash-safe merge)
+        field :merging_hashes, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('merging_hashes') } }
+        # set when this person was merged into another; clients should follow new_id to the surviving record
         field :new_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('new_id') } }
-
+        # ids of persons that were merged into this one; a stored id matching any of these refers to this person
         field :previous_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('previous_ids') } }
-        # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
-        field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # internal: each hash with the connection whose record carried it, so deleting the connection deletes its data
+        field :sources, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PersonSource)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('sources') } }
+        # internal: the person's scope. The workspace whose records built it (unified_person), or the reserved GLOBAL_PERSON_SCOPE for the shared cross-workspace graph (unified_person_global). never returned by the API (reference to KmsSpace)
+        field :workspace_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('workspace_id') } }
 
-        sig { params(created_at: T.nilable(::DateTime), id: T.nilable(::String), new_id: T.nilable(::String), previous_ids: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime)).void }
-        def initialize(created_at: nil, id: nil, new_id: nil, previous_ids: nil, updated_at: nil)
-          @created_at = created_at
+        sig { params(hashes: T.nilable(T::Array[::String]), id: T.nilable(::String), key_version: T.nilable(::Float), last_seen_at: T.nilable(::DateTime), merging_hashes: T.nilable(T::Array[::String]), new_id: T.nilable(::String), previous_ids: T.nilable(T::Array[::String]), sources: T.nilable(T::Array[Models::Shared::PersonSource]), workspace_id: T.nilable(::String)).void }
+        def initialize(hashes: nil, id: nil, key_version: nil, last_seen_at: nil, merging_hashes: nil, new_id: nil, previous_ids: nil, sources: nil, workspace_id: nil)
+          @hashes = hashes
           @id = id
+          @key_version = key_version
+          @last_seen_at = last_seen_at
+          @merging_hashes = merging_hashes
           @new_id = new_id
           @previous_ids = previous_ids
-          @updated_at = updated_at
+          @sources = sources
+          @workspace_id = workspace_id
         end
 
         sig { params(other: T.untyped).returns(T::Boolean) }
         def ==(other)
           return false unless other.is_a? self.class
-          return false unless @created_at == other.created_at
+          return false unless @hashes == other.hashes
           return false unless @id == other.id
+          return false unless @key_version == other.key_version
+          return false unless @last_seen_at == other.last_seen_at
+          return false unless @merging_hashes == other.merging_hashes
           return false unless @new_id == other.new_id
           return false unless @previous_ids == other.previous_ids
-          return false unless @updated_at == other.updated_at
+          return false unless @sources == other.sources
+          return false unless @workspace_id == other.workspace_id
           true
         end
       end

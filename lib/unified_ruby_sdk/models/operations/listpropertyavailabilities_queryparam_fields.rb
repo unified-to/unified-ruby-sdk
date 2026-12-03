@@ -21,6 +21,7 @@ module UnifiedRubySDK
           MIN_NIGHTS = new('min_nights')
           MAX_NIGHTS = new('max_nights')
           RESERVATION_IDS = new('reservation_ids')
+          RATEPLAN_ID = new('rateplan_id')
           RAW = new('raw')
         end
       end

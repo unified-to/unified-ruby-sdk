@@ -32,10 +32,10 @@ res = s.partsale.create_dms_partsale(dms_partsale: Models::Shared::DmsPartsale.n
   currency: 'USD',
   discount_amount: 0.0,
   freight_amount: 0.0,
-  id: '23497923-09a1-4834-b46f-0947586ce9c9',
+  id: '4986e084-4092-49ea-af2d-4d5a6a4c5385',
   lines: [
     Models::Shared::DmsPartline.new(
-      id: '0ca174d1-fee6-4228-a918-8edefb266a8f',
+      id: '35b5ce29-4910-436f-b30e-8c4e883274da',
       pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
       quantity: 5.0,
       quantity_ordered: 5.0,
@@ -43,7 +43,7 @@ res = s.partsale.create_dms_partsale(dms_partsale: Models::Shared::DmsPartsale.n
       unit_price_amount: 98.29
     ),
     Models::Shared::DmsPartline.new(
-      id: '5acda1eb-8509-4865-ac67-2a5b53364d2a',
+      id: '138c4199-45e4-4e0a-aa40-daf7fd8c1cc8',
       pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
       quantity: 2.0,
       quantity_ordered: 2.0,
@@ -51,7 +51,7 @@ res = s.partsale.create_dms_partsale(dms_partsale: Models::Shared::DmsPartsale.n
       unit_price_amount: 120.45
     ),
     Models::Shared::DmsPartline.new(
-      id: '25c0175e-25bd-42c1-bc5a-8ac38109055a',
+      id: 'a134fdd3-9067-4f4e-97fe-686101f4e803',
       pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
       quantity: 3.0,
       quantity_ordered: 3.0,
@@ -67,7 +67,7 @@ res = s.partsale.create_dms_partsale(dms_partsale: Models::Shared::DmsPartsale.n
   tax_amount: 68.73,
   total_amount: 1050.62,
   type: Models::Shared::DmsPartsaleType::SALE,
-  updated_at: DateTime.iso8601('2026-04-22T16:25:29.005Z')
+  updated_at: DateTime.iso8601('2026-04-23T10:54:03.052Z')
 ), connection_id: '<id>')
 
 unless res.dms_partsale.nil?
@@ -206,10 +206,10 @@ req = Models::Operations::PatchDmsPartsaleRequest.new(
     currency: 'USD',
     discount_amount: 0.0,
     freight_amount: 0.0,
-    id: 'af780f44-65bf-479a-bf0c-c8b8657384ce',
+    id: '175a1266-faf8-48c6-865d-a07d0cab0b09',
     lines: [
       Models::Shared::DmsPartline.new(
-        id: 'c844ad56-9a1b-451d-8416-8fee034ac371',
+        id: '29e3a462-ac0f-470c-a103-0e5712a5879e',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 5.0,
         quantity_ordered: 5.0,
@@ -217,7 +217,7 @@ req = Models::Operations::PatchDmsPartsaleRequest.new(
         unit_price_amount: 98.29
       ),
       Models::Shared::DmsPartline.new(
-        id: '16b74da8-666e-4140-9760-1132b67a594c',
+        id: 'd27e8ea5-8874-467a-a288-8b821ef7a02b',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 2.0,
         quantity_ordered: 2.0,
@@ -225,7 +225,7 @@ req = Models::Operations::PatchDmsPartsaleRequest.new(
         unit_price_amount: 120.45
       ),
       Models::Shared::DmsPartline.new(
-        id: '8e26a142-77ad-44ae-bc57-edc4b01dd08b',
+        id: 'acee7234-706b-4a86-8b0d-161a87b6e2bd',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 3.0,
         quantity_ordered: 3.0,
@@ -241,7 +241,7 @@ req = Models::Operations::PatchDmsPartsaleRequest.new(
     tax_amount: 68.73,
     total_amount: 1050.62,
     type: Models::Shared::DmsPartsaleType::SALE,
-    updated_at: DateTime.iso8601('2026-04-22T16:25:29.025Z')
+    updated_at: DateTime.iso8601('2026-04-23T10:54:03.065Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -294,10 +294,10 @@ req = Models::Operations::UpdateDmsPartsaleRequest.new(
     currency: 'USD',
     discount_amount: 0.0,
     freight_amount: 0.0,
-    id: 'af780f44-65bf-479a-bf0c-c8b8657384ce',
+    id: '175a1266-faf8-48c6-865d-a07d0cab0b09',
     lines: [
       Models::Shared::DmsPartline.new(
-        id: 'c844ad56-9a1b-451d-8416-8fee034ac371',
+        id: '29e3a462-ac0f-470c-a103-0e5712a5879e',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 5.0,
         quantity_ordered: 5.0,
@@ -305,7 +305,7 @@ req = Models::Operations::UpdateDmsPartsaleRequest.new(
         unit_price_amount: 98.29
       ),
       Models::Shared::DmsPartline.new(
-        id: '16b74da8-666e-4140-9760-1132b67a594c',
+        id: 'd27e8ea5-8874-467a-a288-8b821ef7a02b',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 2.0,
         quantity_ordered: 2.0,
@@ -313,7 +313,7 @@ req = Models::Operations::UpdateDmsPartsaleRequest.new(
         unit_price_amount: 120.45
       ),
       Models::Shared::DmsPartline.new(
-        id: '8e26a142-77ad-44ae-bc57-edc4b01dd08b',
+        id: 'acee7234-706b-4a86-8b0d-161a87b6e2bd',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 3.0,
         quantity_ordered: 3.0,
@@ -329,7 +329,7 @@ req = Models::Operations::UpdateDmsPartsaleRequest.new(
     tax_amount: 68.73,
     total_amount: 1050.62,
     type: Models::Shared::DmsPartsaleType::SALE,
-    updated_at: DateTime.iso8601('2026-04-22T16:25:29.025Z')
+    updated_at: DateTime.iso8601('2026-04-23T10:54:03.065Z')
   ),
   connection_id: '<id>',
   id: '<id>'

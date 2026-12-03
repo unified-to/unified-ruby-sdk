@@ -60,6 +60,8 @@ module UnifiedRubySDK
         field :paid_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('paid_amount') } }
         # number of pets
         field :pets, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('pets') } }
+        # Property Rateplans the booked rooms are priced with
+        field :rateplan_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('rateplan_ids') } }
         # raw data from the integration
         field :raw, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::Object)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('raw') } }
         # the booking channel, eg. Airbnb, Booking.com or direct
@@ -77,8 +79,8 @@ module UnifiedRubySDK
         # the reservation URL
         field :web_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('web_url') } }
 
-        sig { params(adults: T.nilable(::Float), balance_amount: T.nilable(::Float), cancelled_at: T.nilable(::DateTime), children: T.nilable(::Float), confirmation_code: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), end_at: T.nilable(::DateTime), estimated_arrival_time: T.nilable(::String), estimated_departure_time: T.nilable(::String), guest_email: T.nilable(::String), guest_id: T.nilable(::String), guest_name: T.nilable(::String), guest_phone: T.nilable(::String), guests: T.nilable(::Float), id: T.nilable(::String), infants: T.nilable(::Float), line_items: T.nilable(T::Array[Models::Shared::PropertyLineitem]), listing_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), nights: T.nilable(::Float), notes: T.nilable(::String), paid_amount: T.nilable(::Float), pets: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), source: T.nilable(::String), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::PropertyReservationStatus), total_amount: T.nilable(::Float), unittype_ids: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String)).void }
-        def initialize(adults: nil, balance_amount: nil, cancelled_at: nil, children: nil, confirmation_code: nil, created_at: nil, currency: nil, end_at: nil, estimated_arrival_time: nil, estimated_departure_time: nil, guest_email: nil, guest_id: nil, guest_name: nil, guest_phone: nil, guests: nil, id: nil, infants: nil, line_items: nil, listing_id: nil, metadata: nil, nights: nil, notes: nil, paid_amount: nil, pets: nil, raw: nil, source: nil, start_at: nil, status: nil, total_amount: nil, unittype_ids: nil, updated_at: nil, web_url: nil)
+        sig { params(adults: T.nilable(::Float), balance_amount: T.nilable(::Float), cancelled_at: T.nilable(::DateTime), children: T.nilable(::Float), confirmation_code: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), end_at: T.nilable(::DateTime), estimated_arrival_time: T.nilable(::String), estimated_departure_time: T.nilable(::String), guest_email: T.nilable(::String), guest_id: T.nilable(::String), guest_name: T.nilable(::String), guest_phone: T.nilable(::String), guests: T.nilable(::Float), id: T.nilable(::String), infants: T.nilable(::Float), line_items: T.nilable(T::Array[Models::Shared::PropertyLineitem]), listing_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), nights: T.nilable(::Float), notes: T.nilable(::String), paid_amount: T.nilable(::Float), pets: T.nilable(::Float), rateplan_ids: T.nilable(T::Array[::String]), raw: T.nilable(T::Hash[::Symbol, ::Object]), source: T.nilable(::String), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::PropertyReservationStatus), total_amount: T.nilable(::Float), unittype_ids: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String)).void }
+        def initialize(adults: nil, balance_amount: nil, cancelled_at: nil, children: nil, confirmation_code: nil, created_at: nil, currency: nil, end_at: nil, estimated_arrival_time: nil, estimated_departure_time: nil, guest_email: nil, guest_id: nil, guest_name: nil, guest_phone: nil, guests: nil, id: nil, infants: nil, line_items: nil, listing_id: nil, metadata: nil, nights: nil, notes: nil, paid_amount: nil, pets: nil, rateplan_ids: nil, raw: nil, source: nil, start_at: nil, status: nil, total_amount: nil, unittype_ids: nil, updated_at: nil, web_url: nil)
           @adults = adults
           @balance_amount = balance_amount
           @cancelled_at = cancelled_at
@@ -103,6 +105,7 @@ module UnifiedRubySDK
           @notes = notes
           @paid_amount = paid_amount
           @pets = pets
+          @rateplan_ids = rateplan_ids
           @raw = raw
           @source = source
           @start_at = start_at
@@ -140,6 +143,7 @@ module UnifiedRubySDK
           return false unless @notes == other.notes
           return false unless @paid_amount == other.paid_amount
           return false unless @pets == other.pets
+          return false unless @rateplan_ids == other.rateplan_ids
           return false unless @raw == other.raw
           return false unless @source == other.source
           return false unless @start_at == other.start_at

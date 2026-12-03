@@ -413,6 +413,7 @@
 | `property_prospect_write`              | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `property_quote_read`                  | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `property_quote_write`                 | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `property_rateplan_read`               | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `property_reservation_read`            | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `property_reservation_write`           | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `property_resident_read`               | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |

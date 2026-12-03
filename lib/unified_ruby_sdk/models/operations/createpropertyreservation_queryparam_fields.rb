@@ -40,6 +40,7 @@ module UnifiedRubySDK
           NOTES = new('notes')
           CANCELLED_AT = new('cancelled_at')
           WEB_URL = new('web_url')
+          RATEPLAN_IDS = new('rateplan_ids')
           METADATA = new('metadata')
           RAW = new('raw')
         end

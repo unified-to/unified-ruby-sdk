@@ -41,7 +41,7 @@ res = s.student.create_lms_student(lms_student: Models::Shared::LmsStudent.new(
     Models::Shared::LmsEmail.new,
   ],
   first_name: 'Lazaro',
-  id: '3dab5343-e9f3-40e1-b04b-1e71b368df02',
+  id: '45afc5b7-2332-4511-889b-bbc853dc36c0',
   image_url: 'https://avatars.githubusercontent.com/u/3245424',
   last_name: 'Zulauf-Schowalter',
   metadata: [],
@@ -60,7 +60,7 @@ res = s.student.create_lms_student(lms_student: Models::Shared::LmsStudent.new(
       type: Models::Shared::LmsTelephoneType::FAX
     ),
   ],
-  updated_at: DateTime.iso8601('2022-07-15T11:37:52.784Z')
+  updated_at: DateTime.iso8601('2022-07-15T19:20:50.544Z')
 ), connection_id: '<id>')
 
 unless res.lms_student.nil?
@@ -207,7 +207,7 @@ req = Models::Operations::PatchLmsStudentRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Lazaro',
-    id: '79a7fa90-d50e-4923-b4e9-63f2a11be4c3',
+    id: '71c3db77-bd55-43f2-83a8-7272c8d86d15',
     image_url: 'https://avatars.githubusercontent.com/u/3245424',
     last_name: 'Zulauf-Schowalter',
     metadata: [],
@@ -226,7 +226,7 @@ req = Models::Operations::PatchLmsStudentRequest.new(
         type: Models::Shared::LmsTelephoneType::FAX
       ),
     ],
-    updated_at: DateTime.iso8601('2022-07-15T11:37:52.789Z')
+    updated_at: DateTime.iso8601('2022-07-15T19:20:50.547Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -329,7 +329,7 @@ req = Models::Operations::UpdateLmsStudentRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Lazaro',
-    id: '79a7fa90-d50e-4923-b4e9-63f2a11be4c3',
+    id: '71c3db77-bd55-43f2-83a8-7272c8d86d15',
     image_url: 'https://avatars.githubusercontent.com/u/3245424',
     last_name: 'Zulauf-Schowalter',
     metadata: [],
@@ -348,7 +348,7 @@ req = Models::Operations::UpdateLmsStudentRequest.new(
         type: Models::Shared::LmsTelephoneType::FAX
       ),
     ],
-    updated_at: DateTime.iso8601('2022-07-15T11:37:52.789Z')
+    updated_at: DateTime.iso8601('2022-07-15T19:20:50.547Z')
   ),
   connection_id: '<id>',
   id: '<id>'

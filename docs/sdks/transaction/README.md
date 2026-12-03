@@ -29,12 +29,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.transaction.create_accounting_transaction(accounting_transaction: Models::Shared::AccountingTransaction.new(
   created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-  id: '9d232526-c222-4b70-a0ef-454eb4fea117',
+  id: '5ed95831-86a2-403a-aaf6-2e0a889646de',
   lineitems: [
     Models::Shared::AccountingTransactionLineItem.new(
       category_ids: [],
       description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-      id: 'acb33c67-ff55-4f14-a99a-eb7e4028f3dd',
+      id: 'd90aa717-49a1-446f-8bd3-5ec4c7fc7836',
       name: 'Table',
       total_amount: 10_184.0,
       unit_amount: 536.0,
@@ -47,7 +47,7 @@ res = s.transaction.create_accounting_transaction(accounting_transaction: Models
   tax_amount: 0.0,
   total_amount: 10_184.0,
   transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-  updated_at: DateTime.iso8601('2019-10-14T13:28:11.242Z')
+  updated_at: DateTime.iso8601('2019-10-14T13:37:55.891Z')
 ), connection_id: '<id>')
 
 unless res.accounting_transaction.nil?
@@ -182,12 +182,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAccountingTransactionRequest.new(
   accounting_transaction: Models::Shared::AccountingTransaction.new(
     created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    id: 'c624cb55-bc55-4558-bd36-3ef2799c576f',
+    id: '9ea14f7d-2ca1-435b-9bdd-1600157e7b26',
     lineitems: [
       Models::Shared::AccountingTransactionLineItem.new(
         category_ids: [],
         description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-        id: 'a524e380-41d4-4a20-8fd2-2b2f2b6e83c4',
+        id: '7d0f0940-7677-48e7-9b15-cd6a6eeaf35d',
         name: 'Table',
         total_amount: 10_184.0,
         unit_amount: 536.0,
@@ -200,7 +200,7 @@ req = Models::Operations::PatchAccountingTransactionRequest.new(
     tax_amount: 0.0,
     total_amount: 10_184.0,
     transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    updated_at: DateTime.iso8601('2019-10-14T13:28:11.242Z')
+    updated_at: DateTime.iso8601('2019-10-14T13:37:55.891Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -291,12 +291,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAccountingTransactionRequest.new(
   accounting_transaction: Models::Shared::AccountingTransaction.new(
     created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    id: 'c624cb55-bc55-4558-bd36-3ef2799c576f',
+    id: '9ea14f7d-2ca1-435b-9bdd-1600157e7b26',
     lineitems: [
       Models::Shared::AccountingTransactionLineItem.new(
         category_ids: [],
         description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-        id: 'a524e380-41d4-4a20-8fd2-2b2f2b6e83c4',
+        id: '7d0f0940-7677-48e7-9b15-cd6a6eeaf35d',
         name: 'Table',
         total_amount: 10_184.0,
         unit_amount: 536.0,
@@ -309,7 +309,7 @@ req = Models::Operations::UpdateAccountingTransactionRequest.new(
     tax_amount: 0.0,
     total_amount: 10_184.0,
     transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    updated_at: DateTime.iso8601('2019-10-14T13:28:11.242Z')
+    updated_at: DateTime.iso8601('2019-10-14T13:37:55.891Z')
   ),
   connection_id: '<id>',
   id: '<id>'

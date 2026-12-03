@@ -24,7 +24,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.rate.create_shipping_rate(shipping_rate: Models::Shared::ShippingRate.new(
   currency: 'USD',
-  id: 'da7352d2-e56c-4fd8-a574-03d7bf428eaa',
+  id: 'e3c72e8b-98de-4d24-a11d-e70173471641',
   metadata: [],
   rates: [
     Models::Shared::ShippingRateRate.new(

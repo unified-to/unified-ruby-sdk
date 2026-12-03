@@ -466,6 +466,7 @@ module UnifiedRubySDK
           PROPERTY_WORKORDER_WRITE = new('property_workorder_write')
           PROPERTY_PROSPECT_READ = new('property_prospect_read')
           PROPERTY_PROSPECT_WRITE = new('property_prospect_write')
+          PROPERTY_RATEPLAN_READ = new('property_rateplan_read')
           PLM_PART_READ = new('plm_part_read')
           PLM_PART_WRITE = new('plm_part_write')
           PLM_BOMLINE_READ = new('plm_bomline_read')

@@ -29,11 +29,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.insertionorder.create_ads_insertionorder(ads_insertionorder: Models::Shared::AdsInsertionorder.new(
   created_at: DateTime.iso8601('2021-04-10T06:57:36.611Z'),
-  id: 'e2d75a44-0cb4-4772-80c5-2065ce0ee03c',
+  id: '6d52d37f-540d-4e17-9b7d-cd01baf42452',
   metadata: [],
   name: 'Barton, Gorczany and Marks',
   status: Models::Shared::AdsInsertionorderStatus::UNSPECIFIED,
-  updated_at: DateTime.iso8601('2021-04-29T05:02:41.219Z')
+  updated_at: DateTime.iso8601('2021-04-29T05:14:59.431Z')
 ), connection_id: '<id>')
 
 unless res.ads_insertionorder.nil?
@@ -168,11 +168,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAdsInsertionorderRequest.new(
   ads_insertionorder: Models::Shared::AdsInsertionorder.new(
     created_at: DateTime.iso8601('2021-04-10T06:57:36.611Z'),
-    id: '0c169b82-68d5-474b-acd6-301805565d6b',
+    id: '0b5a81e7-9fee-442e-b4bc-9a3ec600a4c7',
     metadata: [],
     name: 'Barton, Gorczany and Marks',
     status: Models::Shared::AdsInsertionorderStatus::UNSPECIFIED,
-    updated_at: DateTime.iso8601('2021-04-29T05:02:41.219Z')
+    updated_at: DateTime.iso8601('2021-04-29T05:14:59.431Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -263,11 +263,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAdsInsertionorderRequest.new(
   ads_insertionorder: Models::Shared::AdsInsertionorder.new(
     created_at: DateTime.iso8601('2021-04-10T06:57:36.611Z'),
-    id: '0c169b82-68d5-474b-acd6-301805565d6b',
+    id: '0b5a81e7-9fee-442e-b4bc-9a3ec600a4c7',
     metadata: [],
     name: 'Barton, Gorczany and Marks',
     status: Models::Shared::AdsInsertionorderStatus::UNSPECIFIED,
-    updated_at: DateTime.iso8601('2021-04-29T05:02:41.219Z')
+    updated_at: DateTime.iso8601('2021-04-29T05:14:59.431Z')
   ),
   connection_id: '<id>',
   id: '<id>'

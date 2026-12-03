@@ -30,6 +30,8 @@ class UnifiedRubySDK::Models::Shared::PropertyQuote
   def listing_id=(str_); end
   def promotion_code(); end
   def promotion_code=(str_); end
+  def rateplan_id(); end
+  def rateplan_id=(str_); end
   def raw(); end
   def raw=(str_); end
   def start_at(); end

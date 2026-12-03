@@ -55,7 +55,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: 'dda891ac-6967-4cc9-9cbe-08649789d940',
+  id: 'd260f6c8-66cb-4b12-9c4e-4adc667c0621',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -68,7 +68,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-17T13:59:42.292Z')
+  updated_at: DateTime.iso8601('2023-08-17T19:40:30.900Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -105,7 +105,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: 'dda891ac-6967-4cc9-9cbe-08649789d940',
+  id: 'd260f6c8-66cb-4b12-9c4e-4adc667c0621',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -118,7 +118,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-17T13:59:42.292Z')
+  updated_at: DateTime.iso8601('2023-08-17T19:40:30.900Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -2525,6 +2525,7 @@ end
 * [get_property_listing](docs/sdks/property/README.md#get_property_listing) - Retrieve a listing
 * [get_property_payment](docs/sdks/property/README.md#get_property_payment) - Retrieve a payment
 * [get_property_prospect](docs/sdks/property/README.md#get_property_prospect) - Retrieve a prospect
+* [get_property_rateplan](docs/sdks/property/README.md#get_property_rateplan) - Retrieve a rateplan
 * [get_property_reservation](docs/sdks/property/README.md#get_property_reservation) - Retrieve a reservation
 * [get_property_resident](docs/sdks/property/README.md#get_property_resident) - Retrieve a resident
 * [get_property_review](docs/sdks/property/README.md#get_property_review) - Retrieve a review
@@ -2541,6 +2542,7 @@ end
 * [list_property_listings](docs/sdks/property/README.md#list_property_listings) - List all listings
 * [list_property_payments](docs/sdks/property/README.md#list_property_payments) - List all payments
 * [list_property_prospects](docs/sdks/property/README.md#list_property_prospects) - List all prospects
+* [list_property_rateplans](docs/sdks/property/README.md#list_property_rateplans) - List all rateplans
 * [list_property_reservations](docs/sdks/property/README.md#list_property_reservations) - List all reservations
 * [list_property_residents](docs/sdks/property/README.md#list_property_residents) - List all residents
 * [list_property_reviews](docs/sdks/property/README.md#list_property_reviews) - List all reviews
@@ -2659,6 +2661,11 @@ end
 ### [Rate](docs/sdks/rate/README.md)
 
 * [create_shipping_rate](docs/sdks/rate/README.md#create_shipping_rate) - Create a rate
+
+### [Rateplan](docs/sdks/rateplan/README.md)
+
+* [get_property_rateplan](docs/sdks/rateplan/README.md#get_property_rateplan) - Retrieve a rateplan
+* [list_property_rateplans](docs/sdks/rateplan/README.md#list_property_rateplans) - List all rateplans
 
 ### [Record](docs/sdks/record/README.md)
 
@@ -3463,7 +3470,7 @@ begin
       currency: 'CAD',
       customer_defined_code: '6170',
       description: 'Comedo vilitas harum cupiditate animus quo iste.',
-      id: 'dda891ac-6967-4cc9-9cbe-08649789d940',
+      id: 'd260f6c8-66cb-4b12-9c4e-4adc667c0621',
       is_payable: false,
       metadata: [],
       name: 'Savings Account',
@@ -3476,7 +3483,7 @@ begin
         ),
       ],
       type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-      updated_at: DateTime.iso8601('2023-08-17T13:59:42.292Z')
+      updated_at: DateTime.iso8601('2023-08-17T19:40:30.900Z')
     ), connection_id: '<id>')
 
     unless res.accounting_account.nil?
@@ -3521,7 +3528,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: 'dda891ac-6967-4cc9-9cbe-08649789d940',
+  id: 'd260f6c8-66cb-4b12-9c4e-4adc667c0621',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -3534,7 +3541,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-17T13:59:42.292Z')
+  updated_at: DateTime.iso8601('2023-08-17T19:40:30.900Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -3562,7 +3569,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: 'dda891ac-6967-4cc9-9cbe-08649789d940',
+  id: 'd260f6c8-66cb-4b12-9c4e-4adc667c0621',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -3575,7 +3582,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-17T13:59:42.292Z')
+  updated_at: DateTime.iso8601('2023-08-17T19:40:30.900Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?

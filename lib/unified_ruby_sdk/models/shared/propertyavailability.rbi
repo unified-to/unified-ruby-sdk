@@ -20,6 +20,8 @@ class UnifiedRubySDK::Models::Shared::PropertyAvailability
   def min_nights=(str_); end
   def price_amount(); end
   def price_amount=(str_); end
+  def rateplan_id(); end
+  def rateplan_id=(str_); end
   def raw(); end
   def raw=(str_); end
   def reservation_ids(); end

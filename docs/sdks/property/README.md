@@ -27,6 +27,7 @@
 * [get_property_listing](#get_property_listing) - Retrieve a listing
 * [get_property_payment](#get_property_payment) - Retrieve a payment
 * [get_property_prospect](#get_property_prospect) - Retrieve a prospect
+* [get_property_rateplan](#get_property_rateplan) - Retrieve a rateplan
 * [get_property_reservation](#get_property_reservation) - Retrieve a reservation
 * [get_property_resident](#get_property_resident) - Retrieve a resident
 * [get_property_review](#get_property_review) - Retrieve a review
@@ -43,6 +44,7 @@
 * [list_property_listings](#list_property_listings) - List all listings
 * [list_property_payments](#list_property_payments) - List all payments
 * [list_property_prospects](#list_property_prospects) - List all prospects
+* [list_property_rateplans](#list_property_rateplans) - List all rateplans
 * [list_property_reservations](#list_property_reservations) - List all reservations
 * [list_property_residents](#list_property_residents) - List all residents
 * [list_property_reviews](#list_property_reviews) - List all reviews
@@ -107,10 +109,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.property.create_analytics_property(analytics_property: Models::Shared::AnalyticsProperty.new(
   created_at: DateTime.iso8601('2021-09-05T19:04:58.430Z'),
   currency: 'USD',
-  id: 'e9f773bb-9b85-42ab-8c51-3c4d3a2bedc3',
+  id: '3a679441-4459-48f4-b9a8-516d143d03bc',
   name: 'Graham - Glover',
   timezone: 'UTC',
-  updated_at: DateTime.iso8601('2021-09-15T01:19:06.957Z')
+  updated_at: DateTime.iso8601('2021-09-15T01:25:36.291Z')
 ), connection_id: '<id>')
 
 unless res.analytics_property.nil?
@@ -172,7 +174,7 @@ res = s.property.create_property_building(property_building: Models::Shared::Pro
       type: Models::Shared::PropertyEmailType::WORK
     ),
   ],
-  id: 'a1244854-6e6e-41c4-b5bd-f98aadbb02fd',
+  id: 'd60382e5-bc71-4c7e-8786-61734d9da73b',
   image_urls: [
     'https://picsum.photos/seed/iKwTH/3933/54',
   ],
@@ -190,7 +192,7 @@ res = s.property.create_property_building(property_building: Models::Shared::Pro
   timezone: 'America/Los_Angeles',
   type: Models::Shared::PropertyBuildingType::STUDENT,
   unit_count: 132.0,
-  updated_at: DateTime.iso8601('2026-09-17T21:30:42.773Z'),
+  updated_at: DateTime.iso8601('2026-09-18T18:34:11.833Z'),
   year_built: 1963.0
 ), connection_id: '<id>')
 
@@ -240,14 +242,14 @@ res = s.property.create_property_charge(property_charge: Models::Shared::Propert
   created_at: DateTime.iso8601('2020-02-13T15:06:35.052Z'),
   currency: 'USD',
   due_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
-  id: 'f43cd569-ce45-4efc-aa43-36850ced40cc',
+  id: '80f9edd3-252d-447e-be0a-a0f0cb6804f2',
   is_recurring: true,
   metadata: [],
   name: 'Rent',
   posted_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
   total_amount: 2174.0,
   type: Models::Shared::PropertyChargeType::RENT,
-  updated_at: DateTime.iso8601('2021-08-04T09:32:27.891Z')
+  updated_at: DateTime.iso8601('2021-08-04T14:22:47.251Z')
 ), connection_id: '<id>')
 
 unless res.property_charge.nil?
@@ -294,13 +296,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.property.create_property_conversation(property_conversation: Models::Shared::PropertyConversation.new(
   created_at: DateTime.iso8601('2022-06-20T00:02:46.530Z'),
   guest_name: 'Maida Funk',
-  id: '56ddf1e6-88fd-453f-96d5-f801dcf74c8b',
+  id: '1acac496-1ee9-4def-84b8-571f9395c5e0',
   is_unread: false,
   messages: [
     Models::Shared::PropertyMessage.new(
       attachments: [],
-      created_at: DateTime.iso8601('2025-05-13T21:26:41.938Z'),
-      id: '34809367-a162-4026-8028-4b842c28da36',
+      created_at: DateTime.iso8601('2025-05-14T11:59:47.378Z'),
+      id: 'baebdf07-39a1-4647-a940-fe2222178508',
       is_automatic: false,
       message: 'Sophismata admitto colo.',
       sender_name: 'Maida Funk',
@@ -308,8 +310,8 @@ res = s.property.create_property_conversation(property_conversation: Models::Sha
     ),
     Models::Shared::PropertyMessage.new(
       attachments: [],
-      created_at: DateTime.iso8601('2026-06-03T23:54:54.359Z'),
-      id: 'bf136cb4-5a6b-4287-b106-d579ec60367d',
+      created_at: DateTime.iso8601('2026-06-04T19:46:21.066Z'),
+      id: 'dc1bcf17-a67f-4b4f-914c-31869c6612bf',
       message: 'Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.',
       sender_name: 'Alysson Sanford',
       sender_type: Models::Shared::SenderType::HOST
@@ -317,7 +319,7 @@ res = s.property.create_property_conversation(property_conversation: Models::Sha
   ],
   metadata: [],
   source: 'Airbnb',
-  updated_at: DateTime.iso8601('2026-06-03T23:54:54.359Z')
+  updated_at: DateTime.iso8601('2026-06-04T19:46:21.066Z')
 ), connection_id: '<id>')
 
 unless res.property_conversation.nil?
@@ -379,7 +381,7 @@ res = s.property.create_property_guest(property_guest: Models::Shared::PropertyG
     ),
   ],
   first_name: 'Ed',
-  id: '69ba07a8-9473-4269-88b5-fdb4d1435d09',
+  id: 'e5e5abe6-b3a4-487d-a8a4-1dcc00a97683',
   image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
   language: 'es',
   last_name: 'Pacocha',
@@ -393,7 +395,7 @@ res = s.property.create_property_guest(property_guest: Models::Shared::PropertyG
       type: Models::Shared::PropertyTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2025-07-27T21:07:21.994Z')
+  updated_at: DateTime.iso8601('2025-07-28T13:35:33.721Z')
 ), connection_id: '<id>')
 
 unless res.property_guest.nil?
@@ -442,7 +444,7 @@ res = s.property.create_property_lease(property_lease: Models::Shared::PropertyL
   created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
   currency: 'USD',
   end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
-  id: 'ea2989b3-fec0-4222-b9c0-35aa8f61f786',
+  id: '2a6b2393-80d6-425b-a1f0-ae7bc53f4639',
   is_month_to_month: true,
   metadata: [],
   move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
@@ -450,7 +452,7 @@ res = s.property.create_property_lease(property_lease: Models::Shared::PropertyL
   rent_amount: 974.0,
   start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
   status: Models::Shared::PropertyLeaseStatus::ACTIVE,
-  updated_at: DateTime.iso8601('2024-01-23T16:58:31.559Z')
+  updated_at: DateTime.iso8601('2024-01-23T20:51:06.592Z')
 ), connection_id: '<id>')
 
 unless res.property_lease.nil?
@@ -526,7 +528,7 @@ res = s.property.create_property_listing(property_listing: Models::Shared::Prope
   currency: 'USD',
   description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
   house_rules: 'No smoking. No parties or events.',
-  id: '9227b4fe-bd77-432b-8d03-141b7034ffb3',
+  id: 'ef9077e7-879d-4e51-b66a-8831bdda49cb',
   image_urls: [
     'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
     'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -543,7 +545,7 @@ res = s.property.create_property_listing(property_listing: Models::Shared::Prope
   start_price_amount: 470.0,
   timezone: 'America/Los_Angeles',
   type: Models::Shared::PropertyListingType::ROOM,
-  updated_at: DateTime.iso8601('2026-10-09T01:13:04.328Z'),
+  updated_at: DateTime.iso8601('2026-10-09T23:00:10.557Z'),
   web_url: 'https://oval-junior.info'
 ), connection_id: '<id>')
 
@@ -591,14 +593,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.property.create_property_payment(property_payment: Models::Shared::PropertyPayment.new(
   created_at: DateTime.iso8601('2021-04-12T17:20:54.352Z'),
   currency: 'USD',
-  id: 'f99c5dac-7dc5-41ba-9aa4-ced4e0fd8196',
+  id: '8391b78d-5473-4567-89bd-1256d1db1479',
   metadata: [],
   method: Models::Shared::Method::DEBIT_CARD,
   notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
   paid_at: DateTime.iso8601('2023-12-18T07:11:07.579Z'),
   status: Models::Shared::PropertyPaymentStatus::OTHER,
   total_amount: 4484.0,
-  updated_at: DateTime.iso8601('2021-12-21T12:28:51.102Z')
+  updated_at: DateTime.iso8601('2021-12-21T15:13:26.081Z')
 ), connection_id: '<id>')
 
 unless res.property_payment.nil?
@@ -653,7 +655,7 @@ res = s.property.create_property_prospect(property_prospect: Models::Shared::Pro
     ),
   ],
   first_name: 'Kristian',
-  id: 'b5b262e5-9c80-4a65-917d-e8f2d026408a',
+  id: '64c4893e-8dbc-4bf7-a1f1-8878fe4e9d9d',
   last_name: 'Howe',
   max_rent_amount: 1113.0,
   metadata: [],
@@ -666,7 +668,7 @@ res = s.property.create_property_prospect(property_prospect: Models::Shared::Pro
       type: Models::Shared::PropertyTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2026-10-28T02:16:11.491Z')
+  updated_at: DateTime.iso8601('2026-10-29T00:15:49.099Z')
 ), connection_id: '<id>')
 
 unless res.property_prospect.nil?
@@ -716,9 +718,9 @@ res = s.property.create_property_quote(property_quote: Models::Shared::PropertyQ
   created_at: DateTime.iso8601('2020-12-18T19:14:11.415Z'),
   currency: 'USD',
   deposit_amount: 594.54,
-  end_at: DateTime.iso8601('2026-12-16'),
+  end_at: DateTime.iso8601('2026-12-17'),
   guests: 2.0,
-  id: '34c70ee7-1571-4ef3-8196-da4f1c0e3ca6',
+  id: '4528d140-23ef-4800-8922-4f83260d2575',
   line_items: [
     Models::Shared::PropertyLineitem.new(
       amount: 1665.0,
@@ -740,7 +742,7 @@ res = s.property.create_property_quote(property_quote: Models::Shared::PropertyQ
       type: Models::Shared::PropertyLineitemType::TAX
     ),
   ],
-  start_at: DateTime.iso8601('2026-12-07'),
+  start_at: DateTime.iso8601('2026-12-08'),
   total_amount: 1981.8
 ), connection_id: '<id>')
 
@@ -797,7 +799,7 @@ res = s.property.create_property_reservation(property_reservation: Models::Share
   guest_email: 'mariam.metz@hotmail.com',
   guest_name: 'Mariam Metz',
   guests: 6.0,
-  id: '9c8ee67c-e2c7-4ca0-8851-a84c942d20b0',
+  id: 'f296e950-98ad-432d-a1a1-063b1a44ad45',
   line_items: [
     Models::Shared::PropertyLineitem.new(
       amount: 1980.0,
@@ -834,7 +836,7 @@ res = s.property.create_property_reservation(property_reservation: Models::Share
   start_at: DateTime.iso8601('2022-09-25T17:17:08.838Z'),
   status: Models::Shared::PropertyReservationStatus::PENDING,
   total_amount: 2181.6,
-  updated_at: DateTime.iso8601('2022-11-19T20:36:37.232Z'),
+  updated_at: DateTime.iso8601('2022-11-19T22:55:10.471Z'),
   web_url: 'https://winged-lox.name/'
 ), connection_id: '<id>')
 
@@ -890,7 +892,7 @@ res = s.property.create_property_resident(property_resident: Models::Shared::Pro
     ),
   ],
   first_name: 'Sallie',
-  id: 'e99bc6e6-3985-4d87-be1f-a492d9913c70',
+  id: 'a4d1eeea-6dcb-4639-b9c7-a91eaa425f1f',
   last_name: 'Daniel',
   metadata: [],
   move_in_at: DateTime.iso8601('2022-12-15T17:17:10.101Z'),
@@ -904,7 +906,7 @@ res = s.property.create_property_resident(property_resident: Models::Shared::Pro
     ),
   ],
   type: Models::Shared::PropertyResidentType::CO_RESIDENT,
-  updated_at: DateTime.iso8601('2021-12-27T20:34:32.291Z')
+  updated_at: DateTime.iso8601('2021-12-28T01:42:27.094Z')
 ), connection_id: '<id>')
 
 unless res.property_resident.nil?
@@ -960,7 +962,7 @@ res = s.property.create_property_unit(property_unit: Models::Shared::PropertyUni
   currency: 'USD',
   description: 'Conqueror optio vix fuga voveo.',
   floor: '2',
-  id: 'af39cc04-34e9-4fc1-bde4-fd5370bbce13',
+  id: 'ccff92c4-b81a-44fe-9d79-64695e882d2d',
   image_urls: [],
   is_available: false,
   market_rent_amount: 3829.0,
@@ -968,7 +970,7 @@ res = s.property.create_property_unit(property_unit: Models::Shared::PropertyUni
   name: '1946',
   square_feet: 598.0,
   status: Models::Shared::PropertyUnitStatus::UNAVAILABLE,
-  updated_at: DateTime.iso8601('2026-04-09T01:18:08.792Z')
+  updated_at: DateTime.iso8601('2026-04-09T20:25:50.644Z')
 ), connection_id: '<id>')
 
 unless res.property_unit.nil?
@@ -1014,20 +1016,20 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.property.create_property_workorder(property_workorder: Models::Shared::PropertyWorkorder.new(
   category: 'General',
-  completed_at: DateTime.iso8601('2021-12-10T19:04:20.911Z'),
+  completed_at: DateTime.iso8601('2021-12-11T00:57:39.689Z'),
   cost_amount: 1363.0,
   created_at: DateTime.iso8601('2020-02-29T13:01:14.602Z'),
   currency: 'USD',
   description: 'Substantia confido accommodo verumtamen valetudo numquam.',
   due_at: DateTime.iso8601('2024-01-05T21:50:39.334Z'),
-  id: '48aa6a7d-2d30-4085-b0c1-d07cbbfa7f33',
+  id: '396e7819-a052-4823-bfe6-577117300074',
   is_entry_permitted: false,
   metadata: [],
   name: 'Broken dishwasher',
   priority: Models::Shared::Priority::HIGH,
   scheduled_at: DateTime.iso8601('2024-01-02T03:43:37.840Z'),
   status: Models::Shared::PropertyWorkorderStatus::COMPLETED,
-  updated_at: DateTime.iso8601('2020-11-27T00:35:39.689Z')
+  updated_at: DateTime.iso8601('2020-11-27T03:03:10.243Z')
 ), connection_id: '<id>')
 
 unless res.property_workorder.nil?
@@ -1435,6 +1437,49 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::GetPropertyProspectResponse)](../../models/operations/getpropertyprospectresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_property_rateplan
+
+Retrieves a single PropertyRateplan by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getPropertyRateplan" method="get" path="/property/{connection_id}/rateplan/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.property.get_property_rateplan(connection_id: '<id>', id: '<id>')
+
+unless res.property_rateplan.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Rateplan                                                                                                                               |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetPropertyRateplanQueryParamFields](../../models/operations/getpropertyrateplanqueryparamfields.md)>              | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetPropertyRateplanResponse)](../../models/operations/getpropertyrateplanresponse.md)**
 
 ### Errors
 
@@ -2140,6 +2185,50 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## list_property_rateplans
+
+Returns a list of PropertyRateplans. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listPropertyRateplans" method="get" path="/property/{connection_id}/rateplan" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListPropertyRateplansRequest.new(
+  connection_id: '<id>'
+)
+res = s.property.list_property_rateplans(request: req)
+
+unless res.property_rateplans.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                   | [Models::Operations::ListPropertyRateplansRequest](../../models/operations/listpropertyrateplansrequest.md) | :heavy_check_mark:                                                                                          | The request object to use for the request.                                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::ListPropertyRateplansResponse)](../../models/operations/listpropertyrateplansresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## list_property_reservations
 
 Returns a list of PropertyReservations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -2425,10 +2514,10 @@ req = Models::Operations::PatchAnalyticsPropertyRequest.new(
   analytics_property: Models::Shared::AnalyticsProperty.new(
     created_at: DateTime.iso8601('2021-09-05T19:04:58.430Z'),
     currency: 'USD',
-    id: '750de88a-ecdd-4203-a992-5e2c1c843029',
+    id: 'd27851ab-5967-4969-8e18-c83983e615b2',
     name: 'Graham - Glover',
     timezone: 'UTC',
-    updated_at: DateTime.iso8601('2021-09-15T01:19:06.957Z')
+    updated_at: DateTime.iso8601('2021-09-15T01:25:36.291Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2493,7 +2582,7 @@ req = Models::Operations::PatchPropertyBuildingRequest.new(
         type: Models::Shared::PropertyEmailType::WORK
       ),
     ],
-    id: '1a773125-de6a-424c-a393-f5eacf6ebb13',
+    id: '4a63be2f-1b20-4b00-892c-dde9d06ab818',
     image_urls: [
       'https://picsum.photos/seed/iKwTH/3933/54',
     ],
@@ -2511,7 +2600,7 @@ req = Models::Operations::PatchPropertyBuildingRequest.new(
     timezone: 'America/Los_Angeles',
     type: Models::Shared::PropertyBuildingType::STUDENT,
     unit_count: 132.0,
-    updated_at: DateTime.iso8601('2026-09-17T21:30:42.787Z'),
+    updated_at: DateTime.iso8601('2026-09-18T18:34:11.843Z'),
     year_built: 1963.0
   ),
   connection_id: '<id>',
@@ -2564,14 +2653,14 @@ req = Models::Operations::PatchPropertyChargeRequest.new(
     created_at: DateTime.iso8601('2020-02-13T15:06:35.052Z'),
     currency: 'USD',
     due_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
-    id: '51559f98-60f9-4621-9a67-0f4a7be8fb36',
+    id: '17fc9167-774f-414c-aafa-c45e112f01aa',
     is_recurring: true,
     metadata: [],
     name: 'Rent',
     posted_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
     total_amount: 2174.0,
     type: Models::Shared::PropertyChargeType::RENT,
-    updated_at: DateTime.iso8601('2021-08-04T09:32:27.892Z')
+    updated_at: DateTime.iso8601('2021-08-04T14:22:47.253Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2636,7 +2725,7 @@ req = Models::Operations::PatchPropertyGuestRequest.new(
       ),
     ],
     first_name: 'Ed',
-    id: '0c917934-7073-4158-90ab-8fc39647945f',
+    id: '839eb277-6172-44b5-8c9a-af1de0a5f672',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
     language: 'es',
     last_name: 'Pacocha',
@@ -2650,7 +2739,7 @@ req = Models::Operations::PatchPropertyGuestRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2025-07-27T21:07:22.005Z')
+    updated_at: DateTime.iso8601('2025-07-28T13:35:33.730Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2702,7 +2791,7 @@ req = Models::Operations::PatchPropertyLeaseRequest.new(
     created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
     currency: 'USD',
     end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
-    id: '1c80f475-2fee-4c90-9821-b9f92ce1bc03',
+    id: 'c708adba-82e0-4030-8827-13d3bbceeabc',
     is_month_to_month: true,
     metadata: [],
     move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
@@ -2710,7 +2799,7 @@ req = Models::Operations::PatchPropertyLeaseRequest.new(
     rent_amount: 974.0,
     start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
     status: Models::Shared::PropertyLeaseStatus::ACTIVE,
-    updated_at: DateTime.iso8601('2024-01-23T16:58:31.561Z')
+    updated_at: DateTime.iso8601('2024-01-23T20:51:06.593Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2789,7 +2878,7 @@ req = Models::Operations::PatchPropertyListingRequest.new(
     currency: 'USD',
     description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
     house_rules: 'No smoking. No parties or events.',
-    id: '9e1891c6-ddab-440d-9a36-7d326a5b2245',
+    id: '46a7ac1e-58ae-4e9b-8402-ef212548c34c',
     image_urls: [
       'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
       'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -2806,7 +2895,7 @@ req = Models::Operations::PatchPropertyListingRequest.new(
     start_price_amount: 470.0,
     timezone: 'America/Los_Angeles',
     type: Models::Shared::PropertyListingType::ROOM,
-    updated_at: DateTime.iso8601('2026-10-09T01:13:04.345Z'),
+    updated_at: DateTime.iso8601('2026-10-09T23:00:10.569Z'),
     web_url: 'https://oval-junior.info'
   ),
   connection_id: '<id>',
@@ -2857,14 +2946,14 @@ req = Models::Operations::PatchPropertyPaymentRequest.new(
   property_payment: Models::Shared::PropertyPayment.new(
     created_at: DateTime.iso8601('2021-04-12T17:20:54.352Z'),
     currency: 'USD',
-    id: '49fa43bc-a5a8-4d10-9478-80f9bc4c5991',
+    id: 'e822899e-cc9d-47fb-aa9b-da85e4a355b4',
     metadata: [],
     method: Models::Shared::Method::DEBIT_CARD,
     notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
     paid_at: DateTime.iso8601('2023-12-18T07:11:07.579Z'),
     status: Models::Shared::PropertyPaymentStatus::OTHER,
     total_amount: 4484.0,
-    updated_at: DateTime.iso8601('2021-12-21T12:28:51.103Z')
+    updated_at: DateTime.iso8601('2021-12-21T15:13:26.082Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2922,7 +3011,7 @@ req = Models::Operations::PatchPropertyProspectRequest.new(
       ),
     ],
     first_name: 'Kristian',
-    id: '4212230d-4d12-4fd7-99d8-af4faec3a182',
+    id: 'dd76e904-9938-4328-893a-2048e0fb6341',
     last_name: 'Howe',
     max_rent_amount: 1113.0,
     metadata: [],
@@ -2935,7 +3024,7 @@ req = Models::Operations::PatchPropertyProspectRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-10-28T02:16:11.505Z')
+    updated_at: DateTime.iso8601('2026-10-29T00:15:49.106Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2994,7 +3083,7 @@ req = Models::Operations::PatchPropertyReservationRequest.new(
     guest_email: 'mariam.metz@hotmail.com',
     guest_name: 'Mariam Metz',
     guests: 6.0,
-    id: '8083d0f7-0fd6-417d-b4c4-f2f901795303',
+    id: 'd8d4c214-4e2b-4e8f-b0dc-198fdb486cba',
     line_items: [
       Models::Shared::PropertyLineitem.new(
         amount: 1980.0,
@@ -3031,7 +3120,7 @@ req = Models::Operations::PatchPropertyReservationRequest.new(
     start_at: DateTime.iso8601('2022-09-25T17:17:08.838Z'),
     status: Models::Shared::PropertyReservationStatus::PENDING,
     total_amount: 2181.6,
-    updated_at: DateTime.iso8601('2022-11-19T20:36:37.234Z'),
+    updated_at: DateTime.iso8601('2022-11-19T22:55:10.472Z'),
     web_url: 'https://winged-lox.name/'
   ),
   connection_id: '<id>',
@@ -3090,7 +3179,7 @@ req = Models::Operations::PatchPropertyResidentRequest.new(
       ),
     ],
     first_name: 'Sallie',
-    id: '76563c86-4065-4121-a000-3184c241c91e',
+    id: '23c0f57a-0368-4f67-af54-90d886db8a58',
     last_name: 'Daniel',
     metadata: [],
     move_in_at: DateTime.iso8601('2022-12-15T17:17:10.101Z'),
@@ -3104,7 +3193,7 @@ req = Models::Operations::PatchPropertyResidentRequest.new(
       ),
     ],
     type: Models::Shared::PropertyResidentType::CO_RESIDENT,
-    updated_at: DateTime.iso8601('2021-12-27T20:34:32.294Z')
+    updated_at: DateTime.iso8601('2021-12-28T01:42:27.097Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3184,13 +3273,13 @@ req = Models::Operations::PatchPropertyReviewRequest.new(
     ],
     content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
     created_at: DateTime.iso8601('2022-10-17T11:17:07.682Z'),
-    id: '5fac20b5-8846-43c0-88f4-82ff4b656a80',
+    id: '09175424-5ff8-41a4-ab58-290e28cb4339',
     is_public: true,
     metadata: [],
     private_feedback: 'Patria stella magni.',
     rating: 3.0,
     source: 'Airbnb',
-    updated_at: DateTime.iso8601('2026-03-17T17:00:51.140Z')
+    updated_at: DateTime.iso8601('2026-03-18T11:30:47.580Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3249,7 +3338,7 @@ req = Models::Operations::PatchPropertyUnitRequest.new(
     currency: 'USD',
     description: 'Conqueror optio vix fuga voveo.',
     floor: '2',
-    id: '4ca7fd1b-8ea0-4c5b-94b5-275d826ccc56',
+    id: '05daa756-3b7f-4a55-837e-a2c9ad71c720',
     image_urls: [],
     is_available: false,
     market_rent_amount: 3829.0,
@@ -3257,7 +3346,7 @@ req = Models::Operations::PatchPropertyUnitRequest.new(
     name: '1946',
     square_feet: 598.0,
     status: Models::Shared::PropertyUnitStatus::UNAVAILABLE,
-    updated_at: DateTime.iso8601('2026-04-09T01:18:08.803Z')
+    updated_at: DateTime.iso8601('2026-04-09T20:25:50.652Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3306,20 +3395,20 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchPropertyWorkorderRequest.new(
   property_workorder: Models::Shared::PropertyWorkorder.new(
     category: 'General',
-    completed_at: DateTime.iso8601('2021-12-10T19:04:20.915Z'),
+    completed_at: DateTime.iso8601('2021-12-11T00:57:39.691Z'),
     cost_amount: 1363.0,
     created_at: DateTime.iso8601('2020-02-29T13:01:14.602Z'),
     currency: 'USD',
     description: 'Substantia confido accommodo verumtamen valetudo numquam.',
     due_at: DateTime.iso8601('2024-01-05T21:50:39.334Z'),
-    id: '5c5c87c3-7b66-4553-98bb-989c230c45fd',
+    id: '88473fb4-d874-4b26-82e8-b57222723bb3',
     is_entry_permitted: false,
     metadata: [],
     name: 'Broken dishwasher',
     priority: Models::Shared::Priority::HIGH,
     scheduled_at: DateTime.iso8601('2024-01-02T03:43:37.840Z'),
     status: Models::Shared::PropertyWorkorderStatus::COMPLETED,
-    updated_at: DateTime.iso8601('2020-11-27T00:35:39.691Z')
+    updated_at: DateTime.iso8601('2020-11-27T03:03:10.244Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3873,10 +3962,10 @@ req = Models::Operations::UpdateAnalyticsPropertyRequest.new(
   analytics_property: Models::Shared::AnalyticsProperty.new(
     created_at: DateTime.iso8601('2021-09-05T19:04:58.430Z'),
     currency: 'USD',
-    id: '750de88a-ecdd-4203-a992-5e2c1c843029',
+    id: 'd27851ab-5967-4969-8e18-c83983e615b2',
     name: 'Graham - Glover',
     timezone: 'UTC',
-    updated_at: DateTime.iso8601('2021-09-15T01:19:06.957Z')
+    updated_at: DateTime.iso8601('2021-09-15T01:25:36.291Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3941,7 +4030,7 @@ req = Models::Operations::UpdatePropertyBuildingRequest.new(
         type: Models::Shared::PropertyEmailType::WORK
       ),
     ],
-    id: '1a773125-de6a-424c-a393-f5eacf6ebb13',
+    id: '4a63be2f-1b20-4b00-892c-dde9d06ab818',
     image_urls: [
       'https://picsum.photos/seed/iKwTH/3933/54',
     ],
@@ -3959,7 +4048,7 @@ req = Models::Operations::UpdatePropertyBuildingRequest.new(
     timezone: 'America/Los_Angeles',
     type: Models::Shared::PropertyBuildingType::STUDENT,
     unit_count: 132.0,
-    updated_at: DateTime.iso8601('2026-09-17T21:30:42.787Z'),
+    updated_at: DateTime.iso8601('2026-09-18T18:34:11.843Z'),
     year_built: 1963.0
   ),
   connection_id: '<id>',
@@ -4012,14 +4101,14 @@ req = Models::Operations::UpdatePropertyChargeRequest.new(
     created_at: DateTime.iso8601('2020-02-13T15:06:35.052Z'),
     currency: 'USD',
     due_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
-    id: '51559f98-60f9-4621-9a67-0f4a7be8fb36',
+    id: '17fc9167-774f-414c-aafa-c45e112f01aa',
     is_recurring: true,
     metadata: [],
     name: 'Rent',
     posted_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
     total_amount: 2174.0,
     type: Models::Shared::PropertyChargeType::RENT,
-    updated_at: DateTime.iso8601('2021-08-04T09:32:27.892Z')
+    updated_at: DateTime.iso8601('2021-08-04T14:22:47.253Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4084,7 +4173,7 @@ req = Models::Operations::UpdatePropertyGuestRequest.new(
       ),
     ],
     first_name: 'Ed',
-    id: '0c917934-7073-4158-90ab-8fc39647945f',
+    id: '839eb277-6172-44b5-8c9a-af1de0a5f672',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
     language: 'es',
     last_name: 'Pacocha',
@@ -4098,7 +4187,7 @@ req = Models::Operations::UpdatePropertyGuestRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2025-07-27T21:07:22.005Z')
+    updated_at: DateTime.iso8601('2025-07-28T13:35:33.730Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4150,7 +4239,7 @@ req = Models::Operations::UpdatePropertyLeaseRequest.new(
     created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
     currency: 'USD',
     end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
-    id: '1c80f475-2fee-4c90-9821-b9f92ce1bc03',
+    id: 'c708adba-82e0-4030-8827-13d3bbceeabc',
     is_month_to_month: true,
     metadata: [],
     move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
@@ -4158,7 +4247,7 @@ req = Models::Operations::UpdatePropertyLeaseRequest.new(
     rent_amount: 974.0,
     start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
     status: Models::Shared::PropertyLeaseStatus::ACTIVE,
-    updated_at: DateTime.iso8601('2024-01-23T16:58:31.561Z')
+    updated_at: DateTime.iso8601('2024-01-23T20:51:06.593Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4237,7 +4326,7 @@ req = Models::Operations::UpdatePropertyListingRequest.new(
     currency: 'USD',
     description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
     house_rules: 'No smoking. No parties or events.',
-    id: '9e1891c6-ddab-440d-9a36-7d326a5b2245',
+    id: '46a7ac1e-58ae-4e9b-8402-ef212548c34c',
     image_urls: [
       'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
       'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -4254,7 +4343,7 @@ req = Models::Operations::UpdatePropertyListingRequest.new(
     start_price_amount: 470.0,
     timezone: 'America/Los_Angeles',
     type: Models::Shared::PropertyListingType::ROOM,
-    updated_at: DateTime.iso8601('2026-10-09T01:13:04.345Z'),
+    updated_at: DateTime.iso8601('2026-10-09T23:00:10.569Z'),
     web_url: 'https://oval-junior.info'
   ),
   connection_id: '<id>',
@@ -4305,14 +4394,14 @@ req = Models::Operations::UpdatePropertyPaymentRequest.new(
   property_payment: Models::Shared::PropertyPayment.new(
     created_at: DateTime.iso8601('2021-04-12T17:20:54.352Z'),
     currency: 'USD',
-    id: '49fa43bc-a5a8-4d10-9478-80f9bc4c5991',
+    id: 'e822899e-cc9d-47fb-aa9b-da85e4a355b4',
     metadata: [],
     method: Models::Shared::Method::DEBIT_CARD,
     notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
     paid_at: DateTime.iso8601('2023-12-18T07:11:07.579Z'),
     status: Models::Shared::PropertyPaymentStatus::OTHER,
     total_amount: 4484.0,
-    updated_at: DateTime.iso8601('2021-12-21T12:28:51.103Z')
+    updated_at: DateTime.iso8601('2021-12-21T15:13:26.082Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4370,7 +4459,7 @@ req = Models::Operations::UpdatePropertyProspectRequest.new(
       ),
     ],
     first_name: 'Kristian',
-    id: '4212230d-4d12-4fd7-99d8-af4faec3a182',
+    id: 'dd76e904-9938-4328-893a-2048e0fb6341',
     last_name: 'Howe',
     max_rent_amount: 1113.0,
     metadata: [],
@@ -4383,7 +4472,7 @@ req = Models::Operations::UpdatePropertyProspectRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-10-28T02:16:11.505Z')
+    updated_at: DateTime.iso8601('2026-10-29T00:15:49.106Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4442,7 +4531,7 @@ req = Models::Operations::UpdatePropertyReservationRequest.new(
     guest_email: 'mariam.metz@hotmail.com',
     guest_name: 'Mariam Metz',
     guests: 6.0,
-    id: '8083d0f7-0fd6-417d-b4c4-f2f901795303',
+    id: 'd8d4c214-4e2b-4e8f-b0dc-198fdb486cba',
     line_items: [
       Models::Shared::PropertyLineitem.new(
         amount: 1980.0,
@@ -4479,7 +4568,7 @@ req = Models::Operations::UpdatePropertyReservationRequest.new(
     start_at: DateTime.iso8601('2022-09-25T17:17:08.838Z'),
     status: Models::Shared::PropertyReservationStatus::PENDING,
     total_amount: 2181.6,
-    updated_at: DateTime.iso8601('2022-11-19T20:36:37.234Z'),
+    updated_at: DateTime.iso8601('2022-11-19T22:55:10.472Z'),
     web_url: 'https://winged-lox.name/'
   ),
   connection_id: '<id>',
@@ -4538,7 +4627,7 @@ req = Models::Operations::UpdatePropertyResidentRequest.new(
       ),
     ],
     first_name: 'Sallie',
-    id: '76563c86-4065-4121-a000-3184c241c91e',
+    id: '23c0f57a-0368-4f67-af54-90d886db8a58',
     last_name: 'Daniel',
     metadata: [],
     move_in_at: DateTime.iso8601('2022-12-15T17:17:10.101Z'),
@@ -4552,7 +4641,7 @@ req = Models::Operations::UpdatePropertyResidentRequest.new(
       ),
     ],
     type: Models::Shared::PropertyResidentType::CO_RESIDENT,
-    updated_at: DateTime.iso8601('2021-12-27T20:34:32.294Z')
+    updated_at: DateTime.iso8601('2021-12-28T01:42:27.097Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4632,13 +4721,13 @@ req = Models::Operations::UpdatePropertyReviewRequest.new(
     ],
     content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
     created_at: DateTime.iso8601('2022-10-17T11:17:07.682Z'),
-    id: '5fac20b5-8846-43c0-88f4-82ff4b656a80',
+    id: '09175424-5ff8-41a4-ab58-290e28cb4339',
     is_public: true,
     metadata: [],
     private_feedback: 'Patria stella magni.',
     rating: 3.0,
     source: 'Airbnb',
-    updated_at: DateTime.iso8601('2026-03-17T17:00:51.140Z')
+    updated_at: DateTime.iso8601('2026-03-18T11:30:47.580Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4697,7 +4786,7 @@ req = Models::Operations::UpdatePropertyUnitRequest.new(
     currency: 'USD',
     description: 'Conqueror optio vix fuga voveo.',
     floor: '2',
-    id: '4ca7fd1b-8ea0-4c5b-94b5-275d826ccc56',
+    id: '05daa756-3b7f-4a55-837e-a2c9ad71c720',
     image_urls: [],
     is_available: false,
     market_rent_amount: 3829.0,
@@ -4705,7 +4794,7 @@ req = Models::Operations::UpdatePropertyUnitRequest.new(
     name: '1946',
     square_feet: 598.0,
     status: Models::Shared::PropertyUnitStatus::UNAVAILABLE,
-    updated_at: DateTime.iso8601('2026-04-09T01:18:08.803Z')
+    updated_at: DateTime.iso8601('2026-04-09T20:25:50.652Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4754,20 +4843,20 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdatePropertyWorkorderRequest.new(
   property_workorder: Models::Shared::PropertyWorkorder.new(
     category: 'General',
-    completed_at: DateTime.iso8601('2021-12-10T19:04:20.915Z'),
+    completed_at: DateTime.iso8601('2021-12-11T00:57:39.691Z'),
     cost_amount: 1363.0,
     created_at: DateTime.iso8601('2020-02-29T13:01:14.602Z'),
     currency: 'USD',
     description: 'Substantia confido accommodo verumtamen valetudo numquam.',
     due_at: DateTime.iso8601('2024-01-05T21:50:39.334Z'),
-    id: '5c5c87c3-7b66-4553-98bb-989c230c45fd',
+    id: '88473fb4-d874-4b26-82e8-b57222723bb3',
     is_entry_permitted: false,
     metadata: [],
     name: 'Broken dishwasher',
     priority: Models::Shared::Priority::HIGH,
     scheduled_at: DateTime.iso8601('2024-01-02T03:43:37.840Z'),
     status: Models::Shared::PropertyWorkorderStatus::COMPLETED,
-    updated_at: DateTime.iso8601('2020-11-27T00:35:39.691Z')
+    updated_at: DateTime.iso8601('2020-11-27T03:03:10.244Z')
   ),
   connection_id: '<id>',
   id: '<id>'

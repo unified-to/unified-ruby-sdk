@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Operations::ListPropertyAvailabilitiesRequest
   def order=(str_); end
   def query(); end
   def query=(str_); end
+  def rateplan_id(); end
+  def rateplan_id=(str_); end
   def raw(); end
   def raw=(str_); end
   def sort(); end
