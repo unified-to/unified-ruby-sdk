@@ -38,6 +38,8 @@ class UnifiedRubySDK::Models::Shared::WorkspaceIntegration
   def prompt_region=(str_); end
   def refresh_url(); end
   def refresh_url=(str_); end
+  def reviewed_permissions(); end
+  def reviewed_permissions=(str_); end
   def secretsmanager_id(); end
   def secretsmanager_id=(str_); end
   def secretsmanager_key(); end

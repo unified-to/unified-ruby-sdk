@@ -29,20 +29,20 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.workorder.create_property_workorder(property_workorder: Models::Shared::PropertyWorkorder.new(
   category: 'General',
-  completed_at: DateTime.iso8601('2021-12-11T00:57:39.689Z'),
+  completed_at: DateTime.iso8601('2021-12-11T07:13:38.156Z'),
   cost_amount: 1363.0,
   created_at: DateTime.iso8601('2020-02-29T13:01:14.602Z'),
   currency: 'USD',
   description: 'Substantia confido accommodo verumtamen valetudo numquam.',
   due_at: DateTime.iso8601('2024-01-05T21:50:39.334Z'),
-  id: '396e7819-a052-4823-bfe6-577117300074',
+  id: '9c3e10f4-c4e3-4c47-aa5e-1dc076436ed2',
   is_entry_permitted: false,
   metadata: [],
   name: 'Broken dishwasher',
   priority: Models::Shared::Priority::HIGH,
   scheduled_at: DateTime.iso8601('2024-01-02T03:43:37.840Z'),
   status: Models::Shared::PropertyWorkorderStatus::COMPLETED,
-  updated_at: DateTime.iso8601('2020-11-27T03:03:10.243Z')
+  updated_at: DateTime.iso8601('2020-11-27T05:40:08.471Z')
 ), connection_id: '<id>')
 
 unless res.property_workorder.nil?
@@ -177,20 +177,20 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchPropertyWorkorderRequest.new(
   property_workorder: Models::Shared::PropertyWorkorder.new(
     category: 'General',
-    completed_at: DateTime.iso8601('2021-12-11T00:57:39.691Z'),
+    completed_at: DateTime.iso8601('2021-12-11T07:13:38.158Z'),
     cost_amount: 1363.0,
     created_at: DateTime.iso8601('2020-02-29T13:01:14.602Z'),
     currency: 'USD',
     description: 'Substantia confido accommodo verumtamen valetudo numquam.',
     due_at: DateTime.iso8601('2024-01-05T21:50:39.334Z'),
-    id: '88473fb4-d874-4b26-82e8-b57222723bb3',
+    id: '3546fb71-b722-4d45-bf92-690798f4ca9e',
     is_entry_permitted: false,
     metadata: [],
     name: 'Broken dishwasher',
     priority: Models::Shared::Priority::HIGH,
     scheduled_at: DateTime.iso8601('2024-01-02T03:43:37.840Z'),
     status: Models::Shared::PropertyWorkorderStatus::COMPLETED,
-    updated_at: DateTime.iso8601('2020-11-27T03:03:10.244Z')
+    updated_at: DateTime.iso8601('2020-11-27T05:40:08.472Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -281,20 +281,20 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdatePropertyWorkorderRequest.new(
   property_workorder: Models::Shared::PropertyWorkorder.new(
     category: 'General',
-    completed_at: DateTime.iso8601('2021-12-11T00:57:39.691Z'),
+    completed_at: DateTime.iso8601('2021-12-11T07:13:38.158Z'),
     cost_amount: 1363.0,
     created_at: DateTime.iso8601('2020-02-29T13:01:14.602Z'),
     currency: 'USD',
     description: 'Substantia confido accommodo verumtamen valetudo numquam.',
     due_at: DateTime.iso8601('2024-01-05T21:50:39.334Z'),
-    id: '88473fb4-d874-4b26-82e8-b57222723bb3',
+    id: '3546fb71-b722-4d45-bf92-690798f4ca9e',
     is_entry_permitted: false,
     metadata: [],
     name: 'Broken dishwasher',
     priority: Models::Shared::Priority::HIGH,
     scheduled_at: DateTime.iso8601('2024-01-02T03:43:37.840Z'),
     status: Models::Shared::PropertyWorkorderStatus::COMPLETED,
-    updated_at: DateTime.iso8601('2020-11-27T03:03:10.244Z')
+    updated_at: DateTime.iso8601('2020-11-27T05:40:08.472Z')
   ),
   connection_id: '<id>',
   id: '<id>'

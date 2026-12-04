@@ -44,6 +44,8 @@ module UnifiedRubySDK
         field :prompt_region, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('prompt_region') } }
 
         field :refresh_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('refresh_url') } }
+        # every permission the integration offered when `permissions` was last saved; permissions added since are new to this workspace
+        field :reviewed_permissions, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PropertyWorkspaceIntegrationPatchReviewedPermissions)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('reviewed_permissions') } }
         # the ID of the SecretsManager object
         field :secretsmanager_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('secretsmanager_id') } }
         # the key/path/name of the secret within the vault
@@ -59,8 +61,8 @@ module UnifiedRubySDK
         # (reference to KmsSpace)
         field :workspace_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('workspace_id') } }
 
-        sig { params(api_url: T.nilable(::String), auth: T.nilable(Models::Shared::PropertyWorkspaceIntegrationPatchAuth), auth_type: T.nilable(Models::Shared::WorkspaceIntegrationPatchAuthType), authorize_url: T.nilable(::String), base_url: T.nilable(::String), categories: T.nilable(T::Array[Models::Shared::PropertyWorkspaceIntegrationPatchCategories]), created_at: T.nilable(::DateTime), environment: T.nilable(::String), failure_redirect: T.nilable(::String), id: T.nilable(::String), integration_type: T.nilable(::String), is_active: T.nilable(T::Boolean), overriden_scopes: T.nilable(Models::Shared::PropertyWorkspaceIntegrationPatchOverridenScopes), permissions: T.nilable(T::Array[Models::Shared::PropertyWorkspaceIntegrationPatchPermissions]), prompt_region: T.nilable(T::Boolean), refresh_url: T.nilable(::String), secretsmanager_id: T.nilable(::String), secretsmanager_key: T.nilable(::String), success_redirect: T.nilable(::String), token_url: T.nilable(::String), updated_at: T.nilable(::DateTime), use_unified_redirect: T.nilable(T::Boolean), workspace_id: T.nilable(::String)).void }
-        def initialize(api_url: nil, auth: nil, auth_type: nil, authorize_url: nil, base_url: nil, categories: nil, created_at: nil, environment: nil, failure_redirect: nil, id: nil, integration_type: nil, is_active: nil, overriden_scopes: nil, permissions: nil, prompt_region: nil, refresh_url: nil, secretsmanager_id: nil, secretsmanager_key: nil, success_redirect: nil, token_url: nil, updated_at: nil, use_unified_redirect: nil, workspace_id: nil)
+        sig { params(api_url: T.nilable(::String), auth: T.nilable(Models::Shared::PropertyWorkspaceIntegrationPatchAuth), auth_type: T.nilable(Models::Shared::WorkspaceIntegrationPatchAuthType), authorize_url: T.nilable(::String), base_url: T.nilable(::String), categories: T.nilable(T::Array[Models::Shared::PropertyWorkspaceIntegrationPatchCategories]), created_at: T.nilable(::DateTime), environment: T.nilable(::String), failure_redirect: T.nilable(::String), id: T.nilable(::String), integration_type: T.nilable(::String), is_active: T.nilable(T::Boolean), overriden_scopes: T.nilable(Models::Shared::PropertyWorkspaceIntegrationPatchOverridenScopes), permissions: T.nilable(T::Array[Models::Shared::PropertyWorkspaceIntegrationPatchPermissions]), prompt_region: T.nilable(T::Boolean), refresh_url: T.nilable(::String), reviewed_permissions: T.nilable(T::Array[Models::Shared::PropertyWorkspaceIntegrationPatchReviewedPermissions]), secretsmanager_id: T.nilable(::String), secretsmanager_key: T.nilable(::String), success_redirect: T.nilable(::String), token_url: T.nilable(::String), updated_at: T.nilable(::DateTime), use_unified_redirect: T.nilable(T::Boolean), workspace_id: T.nilable(::String)).void }
+        def initialize(api_url: nil, auth: nil, auth_type: nil, authorize_url: nil, base_url: nil, categories: nil, created_at: nil, environment: nil, failure_redirect: nil, id: nil, integration_type: nil, is_active: nil, overriden_scopes: nil, permissions: nil, prompt_region: nil, refresh_url: nil, reviewed_permissions: nil, secretsmanager_id: nil, secretsmanager_key: nil, success_redirect: nil, token_url: nil, updated_at: nil, use_unified_redirect: nil, workspace_id: nil)
           @api_url = api_url
           @auth = auth
           @auth_type = auth_type
@@ -77,6 +79,7 @@ module UnifiedRubySDK
           @permissions = permissions
           @prompt_region = prompt_region
           @refresh_url = refresh_url
+          @reviewed_permissions = reviewed_permissions
           @secretsmanager_id = secretsmanager_id
           @secretsmanager_key = secretsmanager_key
           @success_redirect = success_redirect
@@ -105,6 +108,7 @@ module UnifiedRubySDK
           return false unless @permissions == other.permissions
           return false unless @prompt_region == other.prompt_region
           return false unless @refresh_url == other.refresh_url
+          return false unless @reviewed_permissions == other.reviewed_permissions
           return false unless @secretsmanager_id == other.secretsmanager_id
           return false unless @secretsmanager_key == other.secretsmanager_key
           return false unless @success_redirect == other.success_redirect

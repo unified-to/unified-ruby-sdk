@@ -27,13 +27,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.conversation.create_property_conversation(property_conversation: Models::Shared::PropertyConversation.new(
   created_at: DateTime.iso8601('2022-06-20T00:02:46.530Z'),
   guest_name: 'Maida Funk',
-  id: '1acac496-1ee9-4def-84b8-571f9395c5e0',
+  id: '892e55b7-d0b5-457d-9828-9db3ce274f2a',
   is_unread: false,
   messages: [
     Models::Shared::PropertyMessage.new(
       attachments: [],
-      created_at: DateTime.iso8601('2025-05-14T11:59:47.378Z'),
-      id: 'baebdf07-39a1-4647-a940-fe2222178508',
+      created_at: DateTime.iso8601('2025-05-15T03:28:52.776Z'),
+      id: '08ffb06c-a141-41cb-99ae-93094951d7b8',
       is_automatic: false,
       message: 'Sophismata admitto colo.',
       sender_name: 'Maida Funk',
@@ -41,8 +41,8 @@ res = s.conversation.create_property_conversation(property_conversation: Models:
     ),
     Models::Shared::PropertyMessage.new(
       attachments: [],
-      created_at: DateTime.iso8601('2026-06-04T19:46:21.066Z'),
-      id: 'dc1bcf17-a67f-4b4f-914c-31869c6612bf',
+      created_at: DateTime.iso8601('2026-06-05T16:54:12.871Z'),
+      id: 'c68675fb-165b-4372-ab50-e95dcef37aae',
       message: 'Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.',
       sender_name: 'Alysson Sanford',
       sender_type: Models::Shared::SenderType::HOST
@@ -50,7 +50,7 @@ res = s.conversation.create_property_conversation(property_conversation: Models:
   ],
   metadata: [],
   source: 'Airbnb',
-  updated_at: DateTime.iso8601('2026-06-04T19:46:21.066Z')
+  updated_at: DateTime.iso8601('2026-06-05T16:54:12.871Z')
 ), connection_id: '<id>')
 
 unless res.property_conversation.nil?

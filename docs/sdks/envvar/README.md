@@ -32,11 +32,11 @@ res = s.envvar.create_compute_envvar(compute_envvar: Models::Shared::ComputeEnvv
   environments: [
     Models::Shared::PropertyComputeEnvvarEnvironments::PREVIEW,
   ],
-  id: 'f779b91d-e6e4-4684-844b-3eb0f8cf913e',
+  id: '58318ed3-b447-42b6-89dd-45d35759ca16',
   is_secret: true,
   metadata: [],
   name: 'CLAMO_TOLLO',
-  updated_at: DateTime.iso8601('2025-08-04T18:33:29.147Z')
+  updated_at: DateTime.iso8601('2025-08-05T12:22:23.013Z')
 ), connection_id: '<id>')
 
 unless res.compute_envvar.nil?
@@ -174,11 +174,11 @@ req = Models::Operations::PatchComputeEnvvarRequest.new(
     environments: [
       Models::Shared::PropertyComputeEnvvarEnvironments::PREVIEW,
     ],
-    id: '37ed24aa-0533-4b00-ba21-fc42996f699f',
+    id: '2367827a-fcb8-4658-ba08-ae9225819b34',
     is_secret: true,
     metadata: [],
     name: 'CLAMO_TOLLO',
-    updated_at: DateTime.iso8601('2025-08-04T18:33:29.150Z')
+    updated_at: DateTime.iso8601('2025-08-05T12:22:23.017Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -272,11 +272,11 @@ req = Models::Operations::UpdateComputeEnvvarRequest.new(
     environments: [
       Models::Shared::PropertyComputeEnvvarEnvironments::PREVIEW,
     ],
-    id: '37ed24aa-0533-4b00-ba21-fc42996f699f',
+    id: '2367827a-fcb8-4658-ba08-ae9225819b34',
     is_secret: true,
     metadata: [],
     name: 'CLAMO_TOLLO',
-    updated_at: DateTime.iso8601('2025-08-04T18:33:29.150Z')
+    updated_at: DateTime.iso8601('2025-08-05T12:22:23.017Z')
   ),
   connection_id: '<id>',
   id: '<id>'

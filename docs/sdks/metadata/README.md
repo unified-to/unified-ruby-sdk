@@ -31,7 +31,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.metadata.create_metadata_metadata(metadata_metadata: Models::Shared::MetadataMetadata.new(
   created_at: DateTime.iso8601('2021-03-25T03:02:17.656Z'),
   format: Models::Shared::MetadataMetadataFormat::PRICE,
-  id: '752b2bd3-5786-42ef-8e05-a37477f9e747',
+  id: '9e59b0c2-bc1e-4d4f-b346-d18d1022fbf3',
   is_required: false,
   name: 'tollo',
   object_type: 'property_guest',
@@ -41,7 +41,7 @@ res = s.metadata.create_metadata_metadata(metadata_metadata: Models::Shared::Met
   options: [],
   original_format: 'deputo',
   slug: 'acidus',
-  updated_at: DateTime.iso8601('2025-04-21T17:13:36.991Z')
+  updated_at: DateTime.iso8601('2025-04-22T10:15:14.053Z')
 ), connection_id: '<id>')
 
 unless res.metadata_metadata.nil?
@@ -217,7 +217,7 @@ req = Models::Operations::PatchMetadataMetadataRequest.new(
   metadata_metadata: Models::Shared::MetadataMetadata.new(
     created_at: DateTime.iso8601('2021-03-25T03:02:17.656Z'),
     format: Models::Shared::MetadataMetadataFormat::PRICE,
-    id: '0b4f2f70-249b-4d51-a7fe-35e0be716862',
+    id: '55a87c77-6ed4-4bcf-b6d7-6c389cd468ac',
     is_required: false,
     name: 'tollo',
     object_type: 'property_guest',
@@ -227,7 +227,7 @@ req = Models::Operations::PatchMetadataMetadataRequest.new(
     options: [],
     original_format: 'deputo',
     slug: 'acidus',
-    updated_at: DateTime.iso8601('2025-04-21T17:13:36.993Z')
+    updated_at: DateTime.iso8601('2025-04-22T10:15:14.056Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -319,7 +319,7 @@ req = Models::Operations::UpdateMetadataMetadataRequest.new(
   metadata_metadata: Models::Shared::MetadataMetadata.new(
     created_at: DateTime.iso8601('2021-03-25T03:02:17.656Z'),
     format: Models::Shared::MetadataMetadataFormat::PRICE,
-    id: '0b4f2f70-249b-4d51-a7fe-35e0be716862',
+    id: '55a87c77-6ed4-4bcf-b6d7-6c389cd468ac',
     is_required: false,
     name: 'tollo',
     object_type: 'property_guest',
@@ -329,7 +329,7 @@ req = Models::Operations::UpdateMetadataMetadataRequest.new(
     options: [],
     original_format: 'deputo',
     slug: 'acidus',
-    updated_at: DateTime.iso8601('2025-04-21T17:13:36.993Z')
+    updated_at: DateTime.iso8601('2025-04-22T10:15:14.056Z')
   ),
   connection_id: '<id>',
   id: '<id>'
