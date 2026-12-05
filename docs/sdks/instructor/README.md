@@ -33,7 +33,7 @@ res = s.instructor.create_lms_instructor(lms_instructor: Models::Shared::LmsInst
     Models::Shared::LmsEmail.new,
   ],
   first_name: 'Miranda',
-  id: '3bf49e8d-eaa7-4c92-8851-d1f7fddae01b',
+  id: '85e2d15a-f4fa-46e8-8118-3062f4b96b6d',
   image_url: 'https://avatars.githubusercontent.com/u/96902788',
   last_name: 'Turcotte',
   metadata: [],
@@ -49,7 +49,7 @@ res = s.instructor.create_lms_instructor(lms_instructor: Models::Shared::LmsInst
     ),
   ],
   title: 'Customer Brand Planner',
-  updated_at: DateTime.iso8601('2025-08-26T12:02:25.810Z')
+  updated_at: DateTime.iso8601('2025-08-27T06:37:40.357Z')
 ), connection_id: '<id>')
 
 unless res.lms_instructor.nil?
@@ -188,7 +188,7 @@ req = Models::Operations::PatchLmsInstructorRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Miranda',
-    id: '79e57a21-7c8c-4fbc-be03-60336ff8f673',
+    id: 'e4a05bc8-a7ab-4063-81de-1a7703ef1f09',
     image_url: 'https://avatars.githubusercontent.com/u/96902788',
     last_name: 'Turcotte',
     metadata: [],
@@ -204,7 +204,7 @@ req = Models::Operations::PatchLmsInstructorRequest.new(
       ),
     ],
     title: 'Customer Brand Planner',
-    updated_at: DateTime.iso8601('2025-08-26T12:02:25.814Z')
+    updated_at: DateTime.iso8601('2025-08-27T06:37:40.360Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -299,7 +299,7 @@ req = Models::Operations::UpdateLmsInstructorRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Miranda',
-    id: '79e57a21-7c8c-4fbc-be03-60336ff8f673',
+    id: 'e4a05bc8-a7ab-4063-81de-1a7703ef1f09',
     image_url: 'https://avatars.githubusercontent.com/u/96902788',
     last_name: 'Turcotte',
     metadata: [],
@@ -315,7 +315,7 @@ req = Models::Operations::UpdateLmsInstructorRequest.new(
       ),
     ],
     title: 'Customer Brand Planner',
-    updated_at: DateTime.iso8601('2025-08-26T12:02:25.814Z')
+    updated_at: DateTime.iso8601('2025-08-27T06:37:40.360Z')
   ),
   connection_id: '<id>',
   id: '<id>'

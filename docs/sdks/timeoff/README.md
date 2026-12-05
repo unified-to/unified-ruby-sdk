@@ -28,7 +28,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.timeoff.create_hris_timeoff(hris_timeoff: Models::Shared::HrisTimeoff.new(
-  approved_at: DateTime.iso8601('2022-02-26T17:09:03.585Z'),
+  approved_at: DateTime.iso8601('2022-02-26T19:01:28.686Z'),
   attachments: [
     Models::Shared::HrisAttachment.new(
       content_type: 'application/pdf',
@@ -42,16 +42,16 @@ res = s.timeoff.create_hris_timeoff(hris_timeoff: Models::Shared::HrisTimeoff.ne
   created_at: DateTime.iso8601('2021-10-06T18:00:20.615Z'),
   duration: 4.0,
   duration_type: Models::Shared::DurationType::DAY,
-  end_at: DateTime.iso8601('2025-01-25T20:50:32.040Z'),
-  id: '8aa49568-e863-48a1-ada0-d8708834624e',
+  end_at: DateTime.iso8601('2025-01-26T12:39:44.227Z'),
+  id: '79b23535-3313-4ad1-bddb-728a9460f236',
   is_paid: true,
   metadata: [],
   original_type: 'blandior ventus',
   reason: 'tam',
-  start_at: DateTime.iso8601('2023-09-21T11:23:09.317Z'),
+  start_at: DateTime.iso8601('2023-09-21T20:45:10.211Z'),
   status: Models::Shared::HrisTimeoffStatus::DENIED,
   type: Models::Shared::HrisTimeoffType::IN_LIEU,
-  updated_at: DateTime.iso8601('2022-07-19T11:36:16.334Z'),
+  updated_at: DateTime.iso8601('2022-07-19T15:20:57.313Z'),
   user_id: '<id>'
 ), connection_id: '<id>')
 
@@ -186,7 +186,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchHrisTimeoffRequest.new(
   hris_timeoff: Models::Shared::HrisTimeoff.new(
-    approved_at: DateTime.iso8601('2022-02-26T17:09:03.585Z'),
+    approved_at: DateTime.iso8601('2022-02-26T19:01:28.687Z'),
     attachments: [
       Models::Shared::HrisAttachment.new(
         content_type: 'application/pdf',
@@ -200,16 +200,16 @@ req = Models::Operations::PatchHrisTimeoffRequest.new(
     created_at: DateTime.iso8601('2021-10-06T18:00:20.615Z'),
     duration: 4.0,
     duration_type: Models::Shared::DurationType::DAY,
-    end_at: DateTime.iso8601('2025-01-25T20:50:32.044Z'),
-    id: 'ee1ca35d-32b1-41d8-9d60-fd4869179402',
+    end_at: DateTime.iso8601('2025-01-26T12:39:44.231Z'),
+    id: 'bffbf555-39d2-4104-af33-e1649c45ac7c',
     is_paid: true,
     metadata: [],
     original_type: 'blandior ventus',
     reason: 'tam',
-    start_at: DateTime.iso8601('2023-09-21T11:23:09.319Z'),
+    start_at: DateTime.iso8601('2023-09-21T20:45:10.214Z'),
     status: Models::Shared::HrisTimeoffStatus::DENIED,
     type: Models::Shared::HrisTimeoffType::IN_LIEU,
-    updated_at: DateTime.iso8601('2022-07-19T11:36:16.335Z'),
+    updated_at: DateTime.iso8601('2022-07-19T15:20:57.314Z'),
     user_id: '<id>'
   ),
   connection_id: '<id>',
@@ -300,7 +300,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateHrisTimeoffRequest.new(
   hris_timeoff: Models::Shared::HrisTimeoff.new(
-    approved_at: DateTime.iso8601('2022-02-26T17:09:03.585Z'),
+    approved_at: DateTime.iso8601('2022-02-26T19:01:28.687Z'),
     attachments: [
       Models::Shared::HrisAttachment.new(
         content_type: 'application/pdf',
@@ -314,16 +314,16 @@ req = Models::Operations::UpdateHrisTimeoffRequest.new(
     created_at: DateTime.iso8601('2021-10-06T18:00:20.615Z'),
     duration: 4.0,
     duration_type: Models::Shared::DurationType::DAY,
-    end_at: DateTime.iso8601('2025-01-25T20:50:32.044Z'),
-    id: 'ee1ca35d-32b1-41d8-9d60-fd4869179402',
+    end_at: DateTime.iso8601('2025-01-26T12:39:44.231Z'),
+    id: 'bffbf555-39d2-4104-af33-e1649c45ac7c',
     is_paid: true,
     metadata: [],
     original_type: 'blandior ventus',
     reason: 'tam',
-    start_at: DateTime.iso8601('2023-09-21T11:23:09.319Z'),
+    start_at: DateTime.iso8601('2023-09-21T20:45:10.214Z'),
     status: Models::Shared::HrisTimeoffStatus::DENIED,
     type: Models::Shared::HrisTimeoffType::IN_LIEU,
-    updated_at: DateTime.iso8601('2022-07-19T11:36:16.335Z'),
+    updated_at: DateTime.iso8601('2022-07-19T15:20:57.314Z'),
     user_id: '<id>'
   ),
   connection_id: '<id>',

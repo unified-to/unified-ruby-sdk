@@ -30,14 +30,14 @@ res = s.fax.create_uc_fax(uc_fax: Models::Shared::UcFax.new(
   created_at: DateTime.iso8601('2022-10-25T13:37:51.431Z'),
   currency: 'USD',
   from_telephone: '+15108540908',
-  id: '643dc3db-9567-42c6-a5ab-7b1c1e23eb09',
+  id: 'b3d89d88-9183-4a62-a66f-ebff4a735484',
   media_url: 'https://pitiful-stranger.net/',
   metadata: [],
   pages: 10.0,
   status: Models::Shared::UcFaxStatus::DELIVERED,
   to_telephone: '+13999866972',
   type: Models::Shared::UcFaxType::INBOUND,
-  updated_at: DateTime.iso8601('2023-04-18T22:17:19.576Z')
+  updated_at: DateTime.iso8601('2023-04-19T01:10:29.693Z')
 ), connection_id: '<id>')
 
 unless res.uc_fax.nil?

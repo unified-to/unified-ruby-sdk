@@ -30,11 +30,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.agent.create_genai_agent(genai_agent: Models::Shared::GenaiAgent.new(
   created_at: DateTime.iso8601('2020-12-18T02:23:33.723Z'),
   description: 'Sperno despecto.',
-  id: 'd963f335-1caa-4bca-ab2e-da4b849d774a',
+  id: '102a17de-9e4f-4415-9618-c6881e355160',
   instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
   is_active: false,
   name: 'testimonial suddenly',
-  updated_at: DateTime.iso8601('2025-11-20T18:02:58.421Z')
+  updated_at: DateTime.iso8601('2025-11-21T14:27:10.461Z')
 ), connection_id: '<id>')
 
 unless res.genai_agent.nil?
@@ -170,11 +170,11 @@ req = Models::Operations::PatchGenaiAgentRequest.new(
   genai_agent: Models::Shared::GenaiAgent.new(
     created_at: DateTime.iso8601('2020-12-18T02:23:33.723Z'),
     description: 'Sperno despecto.',
-    id: '11012daa-b00b-456d-a894-7a1f8ffe50a1',
+    id: '1bb23b76-f060-4282-8efe-d8e75f3955d0',
     instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
     is_active: false,
     name: 'testimonial suddenly',
-    updated_at: DateTime.iso8601('2025-11-20T18:02:58.423Z')
+    updated_at: DateTime.iso8601('2025-11-21T14:27:10.462Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -266,11 +266,11 @@ req = Models::Operations::UpdateGenaiAgentRequest.new(
   genai_agent: Models::Shared::GenaiAgent.new(
     created_at: DateTime.iso8601('2020-12-18T02:23:33.723Z'),
     description: 'Sperno despecto.',
-    id: '11012daa-b00b-456d-a894-7a1f8ffe50a1',
+    id: '1bb23b76-f060-4282-8efe-d8e75f3955d0',
     instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
     is_active: false,
     name: 'testimonial suddenly',
-    updated_at: DateTime.iso8601('2025-11-20T18:02:58.423Z')
+    updated_at: DateTime.iso8601('2025-11-21T14:27:10.462Z')
   ),
   connection_id: '<id>',
   id: '<id>'

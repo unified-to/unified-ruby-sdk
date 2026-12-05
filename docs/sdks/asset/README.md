@@ -27,12 +27,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.asset.create_ads_asset(ads_asset: Models::Shared::AdsAsset.new(
   created_at: DateTime.iso8601('2020-03-27T20:14:38.603Z'),
   height: 400.0,
-  id: '70ca6324-e2de-4d54-80f5-6e6dc2f52ce1',
+  id: '32a5fbfb-b7f4-4ba4-8c5f-311f57a33613',
   metadata: [],
   mime_type: 'IMAGE_PNG',
   name: 'Gibson and Sons',
   type: Models::Shared::AdsAssetType::IMAGE,
-  updated_at: DateTime.iso8601('2022-04-07T12:27:29.794Z'),
+  updated_at: DateTime.iso8601('2022-04-07T19:56:51.506Z'),
   url: 'https://soulful-mom.net',
   width: 600.0
 ), connection_id: '<id>')

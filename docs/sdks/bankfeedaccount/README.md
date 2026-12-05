@@ -36,12 +36,12 @@ res = s.bankfeedaccount.create_accounting_bankfeedaccount(accounting_bankfeedacc
   created_at: DateTime.iso8601('2022-10-31T16:42:19.277Z'),
   currency: 'AUD',
   feed_start_at: DateTime.iso8601('2022-10-31T16:42:19.277Z'),
-  id: '3ba458fa-c33a-489f-97ce-526ebb03a6ce',
+  id: '535f2901-028b-4147-b9a9-08a2015047d5',
   metadata: [],
   name: 'Kirlin - Rowe Checking',
   routing_number: '104153154',
   status: Models::Shared::AccountingBankfeedaccountStatus::ACTIVE,
-  updated_at: DateTime.iso8601('2024-05-10T04:38:41.899Z')
+  updated_at: DateTime.iso8601('2024-05-10T13:50:29.449Z')
 ), connection_id: '<id>')
 
 unless res.accounting_bankfeedaccount.nil?
@@ -183,12 +183,12 @@ req = Models::Operations::PatchAccountingBankfeedaccountRequest.new(
     created_at: DateTime.iso8601('2022-10-31T16:42:19.277Z'),
     currency: 'AUD',
     feed_start_at: DateTime.iso8601('2022-10-31T16:42:19.277Z'),
-    id: '8c6a7ab8-9d6d-4eb1-9a82-03879c1eafd6',
+    id: 'e8de0423-ff10-4cff-a069-508d97110bd5',
     metadata: [],
     name: 'Kirlin - Rowe Checking',
     routing_number: '104153154',
     status: Models::Shared::AccountingBankfeedaccountStatus::ACTIVE,
-    updated_at: DateTime.iso8601('2024-05-10T04:38:41.902Z')
+    updated_at: DateTime.iso8601('2024-05-10T13:50:29.451Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -286,12 +286,12 @@ req = Models::Operations::UpdateAccountingBankfeedaccountRequest.new(
     created_at: DateTime.iso8601('2022-10-31T16:42:19.277Z'),
     currency: 'AUD',
     feed_start_at: DateTime.iso8601('2022-10-31T16:42:19.277Z'),
-    id: '8c6a7ab8-9d6d-4eb1-9a82-03879c1eafd6',
+    id: 'e8de0423-ff10-4cff-a069-508d97110bd5',
     metadata: [],
     name: 'Kirlin - Rowe Checking',
     routing_number: '104153154',
     status: Models::Shared::AccountingBankfeedaccountStatus::ACTIVE,
-    updated_at: DateTime.iso8601('2024-05-10T04:38:41.902Z')
+    updated_at: DateTime.iso8601('2024-05-10T13:50:29.451Z')
   ),
   connection_id: '<id>',
   id: '<id>'
