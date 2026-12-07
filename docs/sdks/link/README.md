@@ -37,13 +37,13 @@ res = s.link.create_calendar_link(calendar_link: Models::Shared::CalendarLink.ne
   created_at: '2023-03-07T13:34:11.959Z',
   description: 'Vito confero utilis.',
   duration: 74.0,
-  id: 'dc570c7e-adc5-4a6e-9b6e-71cf19d48643',
+  id: 'de92637e-14c3-461c-9857-7cacada23937',
   is_active: true,
   metadata: [],
   name: 'Animus anser.',
   price_amount: 44.0,
   price_currency: 'USD',
-  updated_at: '2024-03-28T05:58:37.075Z',
+  updated_at: '2024-03-28T06:08:41.537Z',
   url: 'https://whirlwind-entry.name'
 ), connection_id: '<id>')
 
@@ -96,13 +96,13 @@ res = s.link.create_payment_link(payment_link: Models::Shared::PaymentLink.new(
   created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
   currency: 'CAD',
   description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-  id: '7d7170c8-f4a7-489c-9c27-84fd11ae6702',
+  id: 'ce0dad50-aa8b-49f1-86f1-09e81c4cde79',
   is_active: true,
   is_chargeable_now: true,
   lineitems: [
     Models::Shared::PaymentLineitem.new(
       created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-      id: 'b3a11867-2710-42d8-a1d2-6848670c4d5c',
+      id: 'a49227a2-e6a6-47a0-85be-fc86f1afaf81',
       item_description: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
       item_name: 'Electronic Metal Tuna',
       tax_amount: 0.0,
@@ -114,7 +114,7 @@ res = s.link.create_payment_link(payment_link: Models::Shared::PaymentLink.new(
     Models::Shared::PaymentLineitem.new(
       created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
       discount_amount: 424.32,
-      id: '4e39989c-d94f-4d00-ab0c-e891ff750320',
+      id: 'bee47faf-450b-4e8f-884f-b6e29a2ccdf2',
       item_description: 'Soft Computer designed with Bronze for junior performance',
       item_name: 'Rustic Concrete Shoes',
       notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -126,7 +126,7 @@ res = s.link.create_payment_link(payment_link: Models::Shared::PaymentLink.new(
     ),
     Models::Shared::PaymentLineitem.new(
       created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-      id: '898bb613-2d82-4278-a6ec-9218aeb2ba60',
+      id: '3d4116bc-e9ad-475d-ac12-be6c3e476618',
       item_description: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
       item_name: 'Intelligent Marble Keyboard',
       notes: 'Damnatio aut bene.',
@@ -139,8 +139,8 @@ res = s.link.create_payment_link(payment_link: Models::Shared::PaymentLink.new(
   ],
   metadata: [],
   success_url: 'https://finished-retention.com',
-  updated_at: DateTime.iso8601('2024-04-24T19:48:12.508Z'),
-  url: 'https://pay.example.com/7d7170c8-f4a7-489c-9c27-84fd11ae6702'
+  updated_at: DateTime.iso8601('2024-04-24T19:57:16.173Z'),
+  url: 'https://pay.example.com/ce0dad50-aa8b-49f1-86f1-09e81c4cde79'
 ), connection_id: '<id>')
 
 unless res.payment_link.nil?
@@ -364,13 +364,13 @@ req = Models::Operations::PatchCalendarLinkRequest.new(
     created_at: '2023-03-07T13:34:11.959Z',
     description: 'Vito confero utilis.',
     duration: 74.0,
-    id: '9b7f3de0-983e-4131-a767-830a23b41cb6',
+    id: '8f7da2b1-e25a-4cdf-a946-0042c24b90df',
     is_active: true,
     metadata: [],
     name: 'Animus anser.',
     price_amount: 44.0,
     price_currency: 'USD',
-    updated_at: '2024-03-28T05:58:37.076Z',
+    updated_at: '2024-03-28T06:08:41.538Z',
     url: 'https://whirlwind-entry.name'
   ),
   connection_id: '<id>',
@@ -426,13 +426,13 @@ req = Models::Operations::PatchPaymentLinkRequest.new(
     created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
     currency: 'CAD',
     description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-    id: 'ba3907e5-e015-451d-a039-c961a4d27eef',
+    id: '7b84e4b3-1497-4929-b185-1d77e3c82f6b',
     is_active: true,
     is_chargeable_now: true,
     lineitems: [
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-        id: 'a2b5f962-250e-4bca-9696-c708c69b8864',
+        id: '91d57e42-e4a1-4d77-9d53-1798f9f51e83',
         item_description: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
         item_name: 'Electronic Metal Tuna',
         tax_amount: 0.0,
@@ -444,7 +444,7 @@ req = Models::Operations::PatchPaymentLinkRequest.new(
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
         discount_amount: 424.32,
-        id: '449c6ff0-8581-4e33-bd53-37ab90719b4d',
+        id: '39831ff0-3307-43d1-bc1e-80e633bb3d08',
         item_description: 'Soft Computer designed with Bronze for junior performance',
         item_name: 'Rustic Concrete Shoes',
         notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -456,7 +456,7 @@ req = Models::Operations::PatchPaymentLinkRequest.new(
       ),
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-        id: 'd577fb53-1351-4c6b-a2b3-9c4f3af5109b',
+        id: 'b664b978-16e8-446b-8312-d3eb4de09f71',
         item_description: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
         item_name: 'Intelligent Marble Keyboard',
         notes: 'Damnatio aut bene.',
@@ -469,8 +469,8 @@ req = Models::Operations::PatchPaymentLinkRequest.new(
     ],
     metadata: [],
     success_url: 'https://finished-retention.com',
-    updated_at: DateTime.iso8601('2024-04-24T19:48:12.509Z'),
-    url: 'https://pay.example.com/ba3907e5-e015-451d-a039-c961a4d27eef'
+    updated_at: DateTime.iso8601('2024-04-24T19:57:16.175Z'),
+    url: 'https://pay.example.com/7b84e4b3-1497-4929-b185-1d77e3c82f6b'
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -605,13 +605,13 @@ req = Models::Operations::UpdateCalendarLinkRequest.new(
     created_at: '2023-03-07T13:34:11.959Z',
     description: 'Vito confero utilis.',
     duration: 74.0,
-    id: '9b7f3de0-983e-4131-a767-830a23b41cb6',
+    id: '8f7da2b1-e25a-4cdf-a946-0042c24b90df',
     is_active: true,
     metadata: [],
     name: 'Animus anser.',
     price_amount: 44.0,
     price_currency: 'USD',
-    updated_at: '2024-03-28T05:58:37.076Z',
+    updated_at: '2024-03-28T06:08:41.538Z',
     url: 'https://whirlwind-entry.name'
   ),
   connection_id: '<id>',
@@ -667,13 +667,13 @@ req = Models::Operations::UpdatePaymentLinkRequest.new(
     created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
     currency: 'CAD',
     description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-    id: 'ba3907e5-e015-451d-a039-c961a4d27eef',
+    id: '7b84e4b3-1497-4929-b185-1d77e3c82f6b',
     is_active: true,
     is_chargeable_now: true,
     lineitems: [
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-        id: 'a2b5f962-250e-4bca-9696-c708c69b8864',
+        id: '91d57e42-e4a1-4d77-9d53-1798f9f51e83',
         item_description: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
         item_name: 'Electronic Metal Tuna',
         tax_amount: 0.0,
@@ -685,7 +685,7 @@ req = Models::Operations::UpdatePaymentLinkRequest.new(
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
         discount_amount: 424.32,
-        id: '449c6ff0-8581-4e33-bd53-37ab90719b4d',
+        id: '39831ff0-3307-43d1-bc1e-80e633bb3d08',
         item_description: 'Soft Computer designed with Bronze for junior performance',
         item_name: 'Rustic Concrete Shoes',
         notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -697,7 +697,7 @@ req = Models::Operations::UpdatePaymentLinkRequest.new(
       ),
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-        id: 'd577fb53-1351-4c6b-a2b3-9c4f3af5109b',
+        id: 'b664b978-16e8-446b-8312-d3eb4de09f71',
         item_description: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
         item_name: 'Intelligent Marble Keyboard',
         notes: 'Damnatio aut bene.',
@@ -710,8 +710,8 @@ req = Models::Operations::UpdatePaymentLinkRequest.new(
     ],
     metadata: [],
     success_url: 'https://finished-retention.com',
-    updated_at: DateTime.iso8601('2024-04-24T19:48:12.509Z'),
-    url: 'https://pay.example.com/ba3907e5-e015-451d-a039-c961a4d27eef'
+    updated_at: DateTime.iso8601('2024-04-24T19:57:16.175Z'),
+    url: 'https://pay.example.com/7b84e4b3-1497-4929-b185-1d77e3c82f6b'
   ),
   connection_id: '<id>',
   id: '<id>'

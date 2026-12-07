@@ -31,13 +31,13 @@ res = s.invoice.create_accounting_invoice(accounting_invoice: Models::Shared::Ac
   attachments: [
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://simplistic-translation.com',
-      id: '3440759e-b66d-4b00-8505-47f66bb65a62',
+      id: '8f4cc668-b7b5-4538-9dbe-2b3e44a24a46',
       mime_type: 'application/pdf',
       name: 'INV-77705.pdf'
     ),
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://squiggly-amnesty.name/',
-      id: 'd7a96051-2530-4160-9f48-88046d07960b',
+      id: '444a5cd3-4d2a-46f7-9a59-2d60ad5f35ae',
       mime_type: 'application/pdf',
       name: 'INV-77705-1.pdf'
     ),
@@ -49,7 +49,7 @@ res = s.invoice.create_accounting_invoice(accounting_invoice: Models::Shared::Ac
   discount_amount: 0.0,
   due_at: DateTime.iso8601('2022-12-07T14:17:29.587Z'),
   extended_notes: [],
-  id: '61bb611d-0d8e-4ff4-a975-ce64345191a4',
+  id: 'e187cc0b-6578-4842-9f1b-8460c1161e5d',
   invoice_number: 'INV-77705',
   is_inclusive_of_tax: false,
   lineitems: [],
@@ -67,7 +67,7 @@ res = s.invoice.create_accounting_invoice(accounting_invoice: Models::Shared::Ac
   term: Models::Shared::AccountingInvoiceTerm::NET_25,
   total_amount: 0.0,
   type: Models::Shared::AccountingInvoiceType::INVOICE,
-  updated_at: DateTime.iso8601('2026-06-01T21:17:07.696Z'),
+  updated_at: DateTime.iso8601('2026-06-01T21:48:19.118Z'),
   url: 'https://helpful-exterior.com/invoices/INV-77705'
 ), connection_id: '<id>')
 
@@ -205,13 +205,13 @@ req = Models::Operations::PatchAccountingInvoiceRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://simplistic-translation.com',
-        id: '9ecd60a8-197e-44de-9a2b-261d203f3cbf',
+        id: 'd7cfe4cd-f055-42ab-835a-e297d46bb59c',
         mime_type: 'application/pdf',
         name: 'INV-77705.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://squiggly-amnesty.name/',
-        id: '2c7c2452-4f25-42ed-acb1-1e4177caa913',
+        id: '6da5bfcd-9043-4989-92eb-3b684c6b1a42',
         mime_type: 'application/pdf',
         name: 'INV-77705-1.pdf'
       ),
@@ -223,7 +223,7 @@ req = Models::Operations::PatchAccountingInvoiceRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2022-12-07T14:17:29.587Z'),
     extended_notes: [],
-    id: '931c6289-9e54-40ed-8987-8cd4fc9dfb5a',
+    id: 'b8b9dc37-1b99-48d3-b974-4c427ea157ae',
     invoice_number: 'INV-77705',
     is_inclusive_of_tax: false,
     lineitems: [],
@@ -241,7 +241,7 @@ req = Models::Operations::PatchAccountingInvoiceRequest.new(
     term: Models::Shared::AccountingInvoiceTerm::NET_25,
     total_amount: 0.0,
     type: Models::Shared::AccountingInvoiceType::INVOICE,
-    updated_at: DateTime.iso8601('2026-06-01T21:17:07.709Z'),
+    updated_at: DateTime.iso8601('2026-06-01T21:48:19.136Z'),
     url: 'https://helpful-exterior.com/invoices/INV-77705'
   ),
   connection_id: '<id>',
@@ -335,13 +335,13 @@ req = Models::Operations::UpdateAccountingInvoiceRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://simplistic-translation.com',
-        id: '9ecd60a8-197e-44de-9a2b-261d203f3cbf',
+        id: 'd7cfe4cd-f055-42ab-835a-e297d46bb59c',
         mime_type: 'application/pdf',
         name: 'INV-77705.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://squiggly-amnesty.name/',
-        id: '2c7c2452-4f25-42ed-acb1-1e4177caa913',
+        id: '6da5bfcd-9043-4989-92eb-3b684c6b1a42',
         mime_type: 'application/pdf',
         name: 'INV-77705-1.pdf'
       ),
@@ -353,7 +353,7 @@ req = Models::Operations::UpdateAccountingInvoiceRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2022-12-07T14:17:29.587Z'),
     extended_notes: [],
-    id: '931c6289-9e54-40ed-8987-8cd4fc9dfb5a',
+    id: 'b8b9dc37-1b99-48d3-b974-4c427ea157ae',
     invoice_number: 'INV-77705',
     is_inclusive_of_tax: false,
     lineitems: [],
@@ -371,7 +371,7 @@ req = Models::Operations::UpdateAccountingInvoiceRequest.new(
     term: Models::Shared::AccountingInvoiceTerm::NET_25,
     total_amount: 0.0,
     type: Models::Shared::AccountingInvoiceType::INVOICE,
-    updated_at: DateTime.iso8601('2026-06-01T21:17:07.709Z'),
+    updated_at: DateTime.iso8601('2026-06-01T21:48:19.136Z'),
     url: 'https://helpful-exterior.com/invoices/INV-77705'
   ),
   connection_id: '<id>',

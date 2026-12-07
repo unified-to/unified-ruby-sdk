@@ -31,11 +31,11 @@ res = s.saleschannel.create_commerce_saleschannel(commerce_saleschannel: Models:
   collections: [],
   created_at: DateTime.iso8601('2021-12-12T06:19:55.421Z'),
   description: 'Solus speciosus caveo aegrus.',
-  id: '19c73321-d4e3-448a-a3ff-c8d0f9416d40',
+  id: '52f26fb9-cbdd-4938-b915-80d1f362eaba',
   is_active: false,
   metadata: [],
   slug: 'dapifer-utroque-denuncio',
-  updated_at: DateTime.iso8601('2025-02-25T23:16:12.591Z')
+  updated_at: DateTime.iso8601('2025-02-25T23:39:10.655Z')
 ), connection_id: '<id>')
 
 unless res.commerce_saleschannel.nil?
@@ -172,11 +172,11 @@ req = Models::Operations::PatchCommerceSaleschannelRequest.new(
     collections: [],
     created_at: DateTime.iso8601('2021-12-12T06:19:55.421Z'),
     description: 'Solus speciosus caveo aegrus.',
-    id: 'ca471145-14df-45f2-88a8-43e4505d2edc',
+    id: '2bbbf5e5-730c-42c4-8409-553d14219d8a',
     is_active: false,
     metadata: [],
     slug: 'dapifer-utroque-denuncio',
-    updated_at: DateTime.iso8601('2025-02-25T23:16:12.593Z')
+    updated_at: DateTime.iso8601('2025-02-25T23:39:10.659Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -269,11 +269,11 @@ req = Models::Operations::UpdateCommerceSaleschannelRequest.new(
     collections: [],
     created_at: DateTime.iso8601('2021-12-12T06:19:55.421Z'),
     description: 'Solus speciosus caveo aegrus.',
-    id: 'ca471145-14df-45f2-88a8-43e4505d2edc',
+    id: '2bbbf5e5-730c-42c4-8409-553d14219d8a',
     is_active: false,
     metadata: [],
     slug: 'dapifer-utroque-denuncio',
-    updated_at: DateTime.iso8601('2025-02-25T23:16:12.593Z')
+    updated_at: DateTime.iso8601('2025-02-25T23:39:10.659Z')
   ),
   connection_id: '<id>',
   id: '<id>'

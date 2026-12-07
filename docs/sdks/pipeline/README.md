@@ -31,7 +31,7 @@ res = s.pipeline.create_crm_pipeline(crm_pipeline: Models::Shared::CrmPipeline.n
   created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
   deal_probability: 99.0,
   display_order: 8.0,
-  id: '2e8b5031-3841-4741-bfff-63011950e374',
+  id: '7a2c6fbb-3837-48e0-a02f-528c5fbae5e1',
   is_active: true,
   metadata: [],
   name: 'Bespoke Steel Chicken',
@@ -41,13 +41,13 @@ res = s.pipeline.create_crm_pipeline(crm_pipeline: Models::Shared::CrmPipeline.n
       created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
       deal_probability: 84.0,
       display_order: 72.0,
-      id: 'f8e54fcf-1745-4b1c-8d39-d9bf7b87c032',
+      id: '6f453c79-c178-4ec6-b6c3-d38b87884d5f',
       is_closed: true,
       name: 'Barba.',
-      updated_at: DateTime.iso8601('2025-11-12T08:36:56.478Z')
+      updated_at: DateTime.iso8601('2025-11-12T09:02:58.311Z')
     ),
   ],
-  updated_at: DateTime.iso8601('2025-12-04T18:53:33.878Z')
+  updated_at: DateTime.iso8601('2025-12-04T19:20:09.079Z')
 ), connection_id: '<id>')
 
 unless res.crm_pipeline.nil?
@@ -184,7 +184,7 @@ req = Models::Operations::PatchCrmPipelineRequest.new(
     created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
     deal_probability: 99.0,
     display_order: 8.0,
-    id: '8b256125-1d01-4c37-a29f-de9f0cfab6d0',
+    id: '2f2fbbe0-a3ec-49f0-899f-67a10897bf02',
     is_active: true,
     metadata: [],
     name: 'Bespoke Steel Chicken',
@@ -194,13 +194,13 @@ req = Models::Operations::PatchCrmPipelineRequest.new(
         created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
         deal_probability: 84.0,
         display_order: 72.0,
-        id: 'ebbbf81b-d331-40ec-8878-69de4a44b54b',
+        id: 'd27983a2-6f1e-4f9f-bb38-69b051c467bc',
         is_closed: true,
         name: 'Barba.',
-        updated_at: DateTime.iso8601('2025-11-12T08:36:56.480Z')
+        updated_at: DateTime.iso8601('2025-11-12T09:02:58.314Z')
       ),
     ],
-    updated_at: DateTime.iso8601('2025-12-04T18:53:33.881Z')
+    updated_at: DateTime.iso8601('2025-12-04T19:20:09.082Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -293,7 +293,7 @@ req = Models::Operations::UpdateCrmPipelineRequest.new(
     created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
     deal_probability: 99.0,
     display_order: 8.0,
-    id: '8b256125-1d01-4c37-a29f-de9f0cfab6d0',
+    id: '2f2fbbe0-a3ec-49f0-899f-67a10897bf02',
     is_active: true,
     metadata: [],
     name: 'Bespoke Steel Chicken',
@@ -303,13 +303,13 @@ req = Models::Operations::UpdateCrmPipelineRequest.new(
         created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
         deal_probability: 84.0,
         display_order: 72.0,
-        id: 'ebbbf81b-d331-40ec-8878-69de4a44b54b',
+        id: 'd27983a2-6f1e-4f9f-bb38-69b051c467bc',
         is_closed: true,
         name: 'Barba.',
-        updated_at: DateTime.iso8601('2025-11-12T08:36:56.480Z')
+        updated_at: DateTime.iso8601('2025-11-12T09:02:58.314Z')
       ),
     ],
-    updated_at: DateTime.iso8601('2025-12-04T18:53:33.881Z')
+    updated_at: DateTime.iso8601('2025-12-04T19:20:09.082Z')
   ),
   connection_id: '<id>',
   id: '<id>'
