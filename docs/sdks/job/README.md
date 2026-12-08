@@ -71,7 +71,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
     ),
   ],
   hiring_managers: [],
-  id: '8ae14f75-d1a1-4dbb-80da-236cc9c2804d',
+  id: 'cf6c9b56-5487-4583-af0e-565abc3f0e7a',
   industry: 'Refined Ceramic Keyboard',
   language_locale: 'en',
   metadata: [
@@ -80,7 +80,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '70db8099-77c9-42a2-a4d1-0cf4fd6a637b',
+      id: '178fc564-ba78-416e-926b-e4c0da239663',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'cursus'
@@ -93,7 +93,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
   openings: [
     Models::Shared::AtsJobOpening.new(
       close_reason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-      opened_at: DateTime.iso8601('2026-07-17T21:52:20.885Z'),
+      opened_at: DateTime.iso8601('2026-07-20T13:53:10.594Z'),
       status: Models::Shared::AtsJobOpeningStatus::OPEN
     ),
   ],
@@ -107,14 +107,14 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
         region: 'Utah',
         region_code: 'NE'
       ),
-      created_at: DateTime.iso8601('2026-09-13T01:35:01.975Z'),
+      created_at: DateTime.iso8601('2026-09-15T20:50:34.812Z'),
       description: 'Sublime.',
-      id: '79f60a9e-4590-4b37-ab37-dddb960f93ae',
+      id: 'e26aa89d-6069-4d36-ab80-686d03b662d8',
       is_active: false,
       location: '5699 Purdy Motorway',
       name: 'Legacy Implementation Orchestrator',
       posting_url: 'https://elementary-privilege.com/',
-      updated_at: DateTime.iso8601('2026-10-10T08:12:11.363Z')
+      updated_at: DateTime.iso8601('2026-10-13T05:00:39.717Z')
     ),
   ],
   public_job_urls: [
@@ -124,7 +124,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
   questions: [
     Models::Shared::AtsJobQuestion.new(
       description: 'Capitulus.',
-      id: '62b36aee-82f9-493c-b606-7433ae2b9168',
+      id: 'e0214de8-28d5-4bf1-9560-99c779a24b78',
       max_length: 214.0,
       min_length: 1.0,
       options: [
@@ -137,7 +137,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
       type: Models::Shared::AtsJobQuestionType::TEXT
     ),
     Models::Shared::AtsJobQuestion.new(
-      id: 'a5ce002a-5eb4-4570-8093-120672e2cda4',
+      id: '7080cc2e-fb6c-47b6-bb63-8437d0dd9953',
       max_length: 309.0,
       min_length: 1.0,
       options: [
@@ -150,7 +150,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
     ),
     Models::Shared::AtsJobQuestion.new(
       description: 'Confero trepide.',
-      id: '5028d1af-eea0-4ebf-8f74-a700ba85a75c',
+      id: 'c9727294-521b-4ca6-9dc5-c47eb707d775',
       max_length: 428.0,
       min_length: 1.0,
       options: [
@@ -168,7 +168,7 @@ res = s.job.create_ats_job(ats_job: Models::Shared::AtsJob.new(
   ],
   status: Models::Shared::AtsJobStatus::ARCHIVED,
   summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-  updated_at: DateTime.iso8601('2026-04-04T17:26:15.556Z')
+  updated_at: DateTime.iso8601('2026-04-07T03:32:08.586Z')
 ), connection_id: '<id>')
 
 unless res.ats_job.nil?
@@ -217,11 +217,11 @@ res = s.job.create_hris_job(hris_job: Models::Shared::HrisJob.new(
   created_at: DateTime.iso8601('2020-10-28T01:13:19.491Z'),
   description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
   employment_type: Models::Shared::HrisJobEmploymentType::FREELANCE,
-  id: '7ed6b27e-0454-4cd7-a9d2-d8b76da08b63',
+  id: 'c1791240-c031-4ab7-a529-b6ecc9e6d9c7',
   is_active: false,
   metadata: [],
   name: 'Customer Security Assistant',
-  updated_at: DateTime.iso8601('2023-02-16T04:46:31.553Z')
+  updated_at: DateTime.iso8601('2023-02-17T07:56:02.945Z')
 ), connection_id: '<id>')
 
 unless res.hris_job.nil?
@@ -479,7 +479,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
       ),
     ],
     hiring_managers: [],
-    id: '64b29607-421b-4c4d-a812-fb153123dc2d',
+    id: 'bc690a4e-69b3-4e7c-828f-bda619aec1ec',
     industry: 'Refined Ceramic Keyboard',
     language_locale: 'en',
     metadata: [
@@ -488,7 +488,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: 'c775681c-7808-4cb2-894c-24b886f88893',
+        id: 'ee917188-7b51-4c8e-9733-d6b91faac208',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'cursus'
@@ -501,7 +501,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
     openings: [
       Models::Shared::AtsJobOpening.new(
         close_reason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-        opened_at: DateTime.iso8601('2026-07-17T21:52:20.906Z'),
+        opened_at: DateTime.iso8601('2026-07-20T13:53:10.615Z'),
         status: Models::Shared::AtsJobOpeningStatus::OPEN
       ),
     ],
@@ -515,14 +515,14 @@ req = Models::Operations::PatchAtsJobRequest.new(
           region: 'Utah',
           region_code: 'NE'
         ),
-        created_at: DateTime.iso8601('2026-09-13T01:35:01.997Z'),
+        created_at: DateTime.iso8601('2026-09-15T20:50:34.833Z'),
         description: 'Sublime.',
-        id: '48702d47-2604-4b14-ade2-81be22cbbe9f',
+        id: '6233bd8a-bee2-43c4-af90-9f8269e4803b',
         is_active: false,
         location: '5699 Purdy Motorway',
         name: 'Legacy Implementation Orchestrator',
         posting_url: 'https://elementary-privilege.com/',
-        updated_at: DateTime.iso8601('2026-10-10T08:12:11.386Z')
+        updated_at: DateTime.iso8601('2026-10-13T05:00:39.739Z')
       ),
     ],
     public_job_urls: [
@@ -532,7 +532,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
     questions: [
       Models::Shared::AtsJobQuestion.new(
         description: 'Capitulus.',
-        id: '7a5397bd-6adb-465c-92e7-c8b8cbd510db',
+        id: '35860cda-211b-4862-b410-4665c7766cc7',
         max_length: 214.0,
         min_length: 1.0,
         options: [
@@ -545,7 +545,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
         type: Models::Shared::AtsJobQuestionType::TEXT
       ),
       Models::Shared::AtsJobQuestion.new(
-        id: '445e2e8c-6a38-486b-b232-24eccd35a406',
+        id: '943b5226-19b5-40ba-90a8-7e3caabc6501',
         max_length: 309.0,
         min_length: 1.0,
         options: [
@@ -558,7 +558,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
       ),
       Models::Shared::AtsJobQuestion.new(
         description: 'Confero trepide.',
-        id: '991aa601-ebb0-4a74-b585-7dcb0f8dbf8b',
+        id: '5d4295ed-2d8b-4673-8584-4c8e52477660',
         max_length: 428.0,
         min_length: 1.0,
         options: [
@@ -576,7 +576,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
     ],
     status: Models::Shared::AtsJobStatus::ARCHIVED,
     summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-    updated_at: DateTime.iso8601('2026-04-04T17:26:15.575Z')
+    updated_at: DateTime.iso8601('2026-04-07T03:32:08.605Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -628,11 +628,11 @@ req = Models::Operations::PatchHrisJobRequest.new(
     created_at: DateTime.iso8601('2020-10-28T01:13:19.491Z'),
     description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
     employment_type: Models::Shared::HrisJobEmploymentType::FREELANCE,
-    id: 'd4d68e00-1172-49e6-9e3c-96ceb8205347',
+    id: 'd75a0dcc-f0ff-485d-ab44-2b60dbca8497',
     is_active: false,
     metadata: [],
     name: 'Customer Security Assistant',
-    updated_at: DateTime.iso8601('2023-02-16T04:46:31.574Z')
+    updated_at: DateTime.iso8601('2023-02-17T07:56:02.966Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -801,7 +801,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
       ),
     ],
     hiring_managers: [],
-    id: '64b29607-421b-4c4d-a812-fb153123dc2d',
+    id: 'bc690a4e-69b3-4e7c-828f-bda619aec1ec',
     industry: 'Refined Ceramic Keyboard',
     language_locale: 'en',
     metadata: [
@@ -810,7 +810,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: 'c775681c-7808-4cb2-894c-24b886f88893',
+        id: 'ee917188-7b51-4c8e-9733-d6b91faac208',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'cursus'
@@ -823,7 +823,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
     openings: [
       Models::Shared::AtsJobOpening.new(
         close_reason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-        opened_at: DateTime.iso8601('2026-07-17T21:52:20.906Z'),
+        opened_at: DateTime.iso8601('2026-07-20T13:53:10.615Z'),
         status: Models::Shared::AtsJobOpeningStatus::OPEN
       ),
     ],
@@ -837,14 +837,14 @@ req = Models::Operations::UpdateAtsJobRequest.new(
           region: 'Utah',
           region_code: 'NE'
         ),
-        created_at: DateTime.iso8601('2026-09-13T01:35:01.997Z'),
+        created_at: DateTime.iso8601('2026-09-15T20:50:34.833Z'),
         description: 'Sublime.',
-        id: '48702d47-2604-4b14-ade2-81be22cbbe9f',
+        id: '6233bd8a-bee2-43c4-af90-9f8269e4803b',
         is_active: false,
         location: '5699 Purdy Motorway',
         name: 'Legacy Implementation Orchestrator',
         posting_url: 'https://elementary-privilege.com/',
-        updated_at: DateTime.iso8601('2026-10-10T08:12:11.386Z')
+        updated_at: DateTime.iso8601('2026-10-13T05:00:39.739Z')
       ),
     ],
     public_job_urls: [
@@ -854,7 +854,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
     questions: [
       Models::Shared::AtsJobQuestion.new(
         description: 'Capitulus.',
-        id: '7a5397bd-6adb-465c-92e7-c8b8cbd510db',
+        id: '35860cda-211b-4862-b410-4665c7766cc7',
         max_length: 214.0,
         min_length: 1.0,
         options: [
@@ -867,7 +867,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
         type: Models::Shared::AtsJobQuestionType::TEXT
       ),
       Models::Shared::AtsJobQuestion.new(
-        id: '445e2e8c-6a38-486b-b232-24eccd35a406',
+        id: '943b5226-19b5-40ba-90a8-7e3caabc6501',
         max_length: 309.0,
         min_length: 1.0,
         options: [
@@ -880,7 +880,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
       ),
       Models::Shared::AtsJobQuestion.new(
         description: 'Confero trepide.',
-        id: '991aa601-ebb0-4a74-b585-7dcb0f8dbf8b',
+        id: '5d4295ed-2d8b-4673-8584-4c8e52477660',
         max_length: 428.0,
         min_length: 1.0,
         options: [
@@ -898,7 +898,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
     ],
     status: Models::Shared::AtsJobStatus::ARCHIVED,
     summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-    updated_at: DateTime.iso8601('2026-04-04T17:26:15.575Z')
+    updated_at: DateTime.iso8601('2026-04-07T03:32:08.605Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -950,11 +950,11 @@ req = Models::Operations::UpdateHrisJobRequest.new(
     created_at: DateTime.iso8601('2020-10-28T01:13:19.491Z'),
     description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
     employment_type: Models::Shared::HrisJobEmploymentType::FREELANCE,
-    id: 'd4d68e00-1172-49e6-9e3c-96ceb8205347',
+    id: 'd75a0dcc-f0ff-485d-ab44-2b60dbca8497',
     is_active: false,
     metadata: [],
     name: 'Customer Security Assistant',
-    updated_at: DateTime.iso8601('2023-02-16T04:46:31.574Z')
+    updated_at: DateTime.iso8601('2023-02-17T07:56:02.966Z')
   ),
   connection_id: '<id>',
   id: '<id>'

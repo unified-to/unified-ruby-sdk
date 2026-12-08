@@ -18,8 +18,14 @@ module UnifiedRubySDK
         field :call_to_action, Crystalline::Nilable.new(Models::Shared::PropertySocialPostCallToAction), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('call_to_action') } }
         # When the post was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :created_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('created_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # Why publishing failed, when status is FAILED
+        field :error_message, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('error_message') } }
+        # Comment the network posts on the post right after publishing
+        field :first_comment, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('first_comment') } }
         # Unique identifier for the post
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Whether the post is labelled as AI-generated content
+        field :is_ai_generated, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_ai_generated') } }
         # Language code of the post content
         field :language, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('language') } }
         # Media assets attached to the post
@@ -30,8 +36,12 @@ module UnifiedRubySDK
         field :metrics, Crystalline::Nilable.new(Models::Shared::PropertySocialPostMetrics), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metrics') } }
         # The post this one replies to or references
         field :parent_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('parent_id') } }
+        # The social network the post is published on
+        field :platform, Crystalline::Nilable.new(Models::Shared::Platform), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('platform'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::Platform, true) } }
         # The social profile (page/handle/listing) that owns this post
         field :profile_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('profile_id') } }
+        # When the post was published on the network (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+        field :published_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('published_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
         # Raw data from integration
         field :raw, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::Object)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('raw') } }
         # When the post is scheduled to publish (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -46,19 +56,26 @@ module UnifiedRubySDK
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
         # Public permalink to the post
         field :url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('url') } }
+        # Who can see the post
+        field :visibility, Crystalline::Nilable.new(Models::Shared::SocialPostVisibility), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('visibility'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::SocialPostVisibility, true) } }
 
-        sig { params(body: T.nilable(::String), call_to_action: T.nilable(Models::Shared::PropertySocialPostCallToAction), created_at: T.nilable(::DateTime), id: T.nilable(::String), language: T.nilable(::String), media: T.nilable(T::Array[Models::Shared::SocialMedia]), metadata: T.nilable(T::Array[Models::Shared::SocialMetadata]), metrics: T.nilable(Models::Shared::PropertySocialPostMetrics), parent_id: T.nilable(::String), profile_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), scheduled_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::SocialPostStatus), title: T.nilable(::String), type: T.nilable(Models::Shared::SocialPostType), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
-        def initialize(body: nil, call_to_action: nil, created_at: nil, id: nil, language: nil, media: nil, metadata: nil, metrics: nil, parent_id: nil, profile_id: nil, raw: nil, scheduled_at: nil, status: nil, title: nil, type: nil, updated_at: nil, url: nil)
+        sig { params(body: T.nilable(::String), call_to_action: T.nilable(Models::Shared::PropertySocialPostCallToAction), created_at: T.nilable(::DateTime), error_message: T.nilable(::String), first_comment: T.nilable(::String), id: T.nilable(::String), is_ai_generated: T.nilable(T::Boolean), language: T.nilable(::String), media: T.nilable(T::Array[Models::Shared::SocialMedia]), metadata: T.nilable(T::Array[Models::Shared::SocialMetadata]), metrics: T.nilable(Models::Shared::PropertySocialPostMetrics), parent_id: T.nilable(::String), platform: T.nilable(Models::Shared::Platform), profile_id: T.nilable(::String), published_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), scheduled_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::SocialPostStatus), title: T.nilable(::String), type: T.nilable(Models::Shared::SocialPostType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), visibility: T.nilable(Models::Shared::SocialPostVisibility)).void }
+        def initialize(body: nil, call_to_action: nil, created_at: nil, error_message: nil, first_comment: nil, id: nil, is_ai_generated: nil, language: nil, media: nil, metadata: nil, metrics: nil, parent_id: nil, platform: nil, profile_id: nil, published_at: nil, raw: nil, scheduled_at: nil, status: nil, title: nil, type: nil, updated_at: nil, url: nil, visibility: nil)
           @body = body
           @call_to_action = call_to_action
           @created_at = created_at
+          @error_message = error_message
+          @first_comment = first_comment
           @id = id
+          @is_ai_generated = is_ai_generated
           @language = language
           @media = media
           @metadata = metadata
           @metrics = metrics
           @parent_id = parent_id
+          @platform = platform
           @profile_id = profile_id
+          @published_at = published_at
           @raw = raw
           @scheduled_at = scheduled_at
           @status = status
@@ -66,6 +83,7 @@ module UnifiedRubySDK
           @type = type
           @updated_at = updated_at
           @url = url
+          @visibility = visibility
         end
 
         sig { params(other: T.untyped).returns(T::Boolean) }
@@ -74,13 +92,18 @@ module UnifiedRubySDK
           return false unless @body == other.body
           return false unless @call_to_action == other.call_to_action
           return false unless @created_at == other.created_at
+          return false unless @error_message == other.error_message
+          return false unless @first_comment == other.first_comment
           return false unless @id == other.id
+          return false unless @is_ai_generated == other.is_ai_generated
           return false unless @language == other.language
           return false unless @media == other.media
           return false unless @metadata == other.metadata
           return false unless @metrics == other.metrics
           return false unless @parent_id == other.parent_id
+          return false unless @platform == other.platform
           return false unless @profile_id == other.profile_id
+          return false unless @published_at == other.published_at
           return false unless @raw == other.raw
           return false unless @scheduled_at == other.scheduled_at
           return false unless @status == other.status
@@ -88,6 +111,7 @@ module UnifiedRubySDK
           return false unless @type == other.type
           return false unless @updated_at == other.updated_at
           return false unless @url == other.url
+          return false unless @visibility == other.visibility
           true
         end
       end

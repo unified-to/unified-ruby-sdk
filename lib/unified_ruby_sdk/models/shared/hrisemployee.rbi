@@ -48,10 +48,14 @@ class UnifiedRubySDK::Models::Shared::HrisEmployee
   def has_mfa=(str_); end
   def hired_at(); end
   def hired_at=(str_); end
+  def i9_verified_at(); end
+  def i9_verified_at=(str_); end
   def id(); end
   def id=(str_); end
   def image_url(); end
   def image_url=(str_); end
+  def is_i9_verified(); end
+  def is_i9_verified=(str_); end
   def job_id(); end
   def job_id=(str_); end
   def language_locale(); end

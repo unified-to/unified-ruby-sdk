@@ -22,6 +22,8 @@ class UnifiedRubySDK::Models::Shared::UcCall
   def created_at=(str_); end
   def currency(); end
   def currency=(str_); end
+  def disposition(); end
+  def disposition=(str_); end
   def duration_seconds(); end
   def duration_seconds=(str_); end
   def end_at(); end
@@ -34,14 +36,20 @@ class UnifiedRubySDK::Models::Shared::UcCall
   def is_private=(str_); end
   def metadata(); end
   def metadata=(str_); end
+  def notes(); end
+  def notes=(str_); end
   def parent_id(); end
   def parent_id=(str_); end
+  def queue_identifier(); end
+  def queue_identifier=(str_); end
   def raw(); end
   def raw=(str_); end
   def start_at(); end
   def start_at=(str_); end
   def status(); end
   def status=(str_); end
+  def tags(); end
+  def tags=(str_); end
   def telephone(); end
   def telephone=(str_); end
   def type(); end

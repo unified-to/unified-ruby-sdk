@@ -24,6 +24,10 @@ class UnifiedRubySDK::Models::Shared::HealthcareDocument
   def filename=(str_); end
   def id(); end
   def id=(str_); end
+  def is_ai_generated(); end
+  def is_ai_generated=(str_); end
+  def is_draft(); end
+  def is_draft=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def mime_type(); end
@@ -38,6 +42,8 @@ class UnifiedRubySDK::Models::Shared::HealthcareDocument
   def raw=(str_); end
   def status(); end
   def status=(str_); end
+  def text(); end
+  def text=(str_); end
   def type(); end
   def type=(str_); end
   def updated_at(); end

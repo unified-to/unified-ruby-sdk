@@ -22,6 +22,10 @@ class UnifiedRubySDK::Models::Shared::SocialComment
   def created_at=(str_); end
   def id(); end
   def id=(str_); end
+  def is_deleted(); end
+  def is_deleted=(str_); end
+  def is_from_profile(); end
+  def is_from_profile=(str_); end
   def is_hidden(); end
   def is_hidden=(str_); end
   def metrics(); end

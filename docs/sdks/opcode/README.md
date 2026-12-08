@@ -34,7 +34,7 @@ res = s.opcode.create_dms_opcode(dms_opcode: Models::Shared::DmsOpcode.new(
   description: 'Oil and filter change',
   estimated_hours: 3.2,
   flat_rate_hours: 3.5,
-  id: '98a6c75c-dca7-4538-9e16-f7dd001226ff',
+  id: '1ecd7c6b-c183-4e95-a50d-d5dcfae55633',
   is_active: true,
   labor_rate_amount: 216.0,
   metadata: [],
@@ -43,7 +43,7 @@ res = s.opcode.create_dms_opcode(dms_opcode: Models::Shared::DmsOpcode.new(
   pay_type: Models::Shared::DmsOpcodePayType::CUSTOMER,
   skill_code: 'A',
   type: Models::Shared::DmsOpcodeType::LABOR,
-  updated_at: DateTime.iso8601('2021-11-04T18:07:32.954Z')
+  updated_at: DateTime.iso8601('2021-11-05T04:01:20.913Z')
 ), connection_id: '<id>')
 
 unless res.dms_opcode.nil?
@@ -184,7 +184,7 @@ req = Models::Operations::PatchDmsOpcodeRequest.new(
     description: 'Oil and filter change',
     estimated_hours: 3.2,
     flat_rate_hours: 3.5,
-    id: 'fe595f1c-0eea-4af7-97a9-3e4759afd2a3',
+    id: '58532694-c0a6-4597-8f1c-d309fc292c50',
     is_active: true,
     labor_rate_amount: 216.0,
     metadata: [],
@@ -193,7 +193,7 @@ req = Models::Operations::PatchDmsOpcodeRequest.new(
     pay_type: Models::Shared::DmsOpcodePayType::CUSTOMER,
     skill_code: 'A',
     type: Models::Shared::DmsOpcodeType::LABOR,
-    updated_at: DateTime.iso8601('2021-11-04T18:07:32.955Z')
+    updated_at: DateTime.iso8601('2021-11-05T04:01:20.915Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -248,7 +248,7 @@ req = Models::Operations::UpdateDmsOpcodeRequest.new(
     description: 'Oil and filter change',
     estimated_hours: 3.2,
     flat_rate_hours: 3.5,
-    id: 'fe595f1c-0eea-4af7-97a9-3e4759afd2a3',
+    id: '58532694-c0a6-4597-8f1c-d309fc292c50',
     is_active: true,
     labor_rate_amount: 216.0,
     metadata: [],
@@ -257,7 +257,7 @@ req = Models::Operations::UpdateDmsOpcodeRequest.new(
     pay_type: Models::Shared::DmsOpcodePayType::CUSTOMER,
     skill_code: 'A',
     type: Models::Shared::DmsOpcodeType::LABOR,
-    updated_at: DateTime.iso8601('2021-11-04T18:07:32.955Z')
+    updated_at: DateTime.iso8601('2021-11-05T04:01:20.915Z')
   ),
   connection_id: '<id>',
   id: '<id>'

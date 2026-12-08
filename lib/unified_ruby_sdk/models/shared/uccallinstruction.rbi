@@ -26,4 +26,6 @@ class UnifiedRubySDK::Models::Shared::UcCallInstruction
   def timeout_seconds=(str_); end
   def user_phone(); end
   def user_phone=(str_); end
+  def voice(); end
+  def voice=(str_); end
 end

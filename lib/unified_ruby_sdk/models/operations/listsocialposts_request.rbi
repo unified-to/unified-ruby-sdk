@@ -10,6 +10,8 @@ end
 class UnifiedRubySDK::Models::Operations::ListSocialPostsRequest
   def connection_id(); end
   def connection_id=(str_); end
+  def end_lt(); end
+  def end_lt=(str_); end
   def fields_(); end
   def fields_=(str_); end
   def limit(); end
@@ -26,6 +28,12 @@ class UnifiedRubySDK::Models::Operations::ListSocialPostsRequest
   def raw=(str_); end
   def sort(); end
   def sort=(str_); end
+  def start_gte(); end
+  def start_gte=(str_); end
+  def status(); end
+  def status=(str_); end
+  def type(); end
+  def type=(str_); end
   def updated_gte(); end
   def updated_gte=(str_); end
 end

@@ -27,6 +27,7 @@ module UnifiedRubySDK
           IS_VERIFIED = new('is_verified')
           IS_PRIVATE = new('is_private')
           METRICS = new('metrics')
+          PLATFORM = new('platform')
           METADATA = new('metadata')
           RAW = new('raw')
         end

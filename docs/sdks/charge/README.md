@@ -32,14 +32,14 @@ res = s.charge.create_property_charge(property_charge: Models::Shared::PropertyC
   created_at: DateTime.iso8601('2020-02-13T15:06:35.052Z'),
   currency: 'USD',
   due_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
-  id: '37bc3e0a-77f0-4b37-8540-a8e5675399a4',
+  id: '7863a925-9a7a-4882-b5fb-e89662146d1e',
   is_recurring: true,
   metadata: [],
   name: 'Rent',
   posted_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
   total_amount: 2174.0,
   type: Models::Shared::PropertyChargeType::RENT,
-  updated_at: DateTime.iso8601('2021-08-05T01:00:17.184Z')
+  updated_at: DateTime.iso8601('2021-08-05T16:35:20.466Z')
 ), connection_id: '<id>')
 
 unless res.property_charge.nil?
@@ -177,14 +177,14 @@ req = Models::Operations::PatchPropertyChargeRequest.new(
     created_at: DateTime.iso8601('2020-02-13T15:06:35.052Z'),
     currency: 'USD',
     due_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
-    id: '2e3931fc-0655-4d3e-a9d6-bf8b445417de',
+    id: 'a0c697b2-a215-4c88-8f52-87de1b479b75',
     is_recurring: true,
     metadata: [],
     name: 'Rent',
     posted_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
     total_amount: 2174.0,
     type: Models::Shared::PropertyChargeType::RENT,
-    updated_at: DateTime.iso8601('2021-08-05T01:00:17.185Z')
+    updated_at: DateTime.iso8601('2021-08-05T16:35:20.467Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -278,14 +278,14 @@ req = Models::Operations::UpdatePropertyChargeRequest.new(
     created_at: DateTime.iso8601('2020-02-13T15:06:35.052Z'),
     currency: 'USD',
     due_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
-    id: '2e3931fc-0655-4d3e-a9d6-bf8b445417de',
+    id: 'a0c697b2-a215-4c88-8f52-87de1b479b75',
     is_recurring: true,
     metadata: [],
     name: 'Rent',
     posted_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
     total_amount: 2174.0,
     type: Models::Shared::PropertyChargeType::RENT,
-    updated_at: DateTime.iso8601('2021-08-05T01:00:17.185Z')
+    updated_at: DateTime.iso8601('2021-08-05T16:35:20.467Z')
   ),
   connection_id: '<id>',
   id: '<id>'

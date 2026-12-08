@@ -29,21 +29,21 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmployee.new(
   address: Models::Shared::PropertyHrisEmployeeAddress.new(
-    address1: '1636 Anissa Circle',
-    address2: 'Suite 844',
-    city: 'North Breanneberg',
+    address1: '2702 Orlo Lake',
+    address2: 'Apt. 163',
+    city: 'Emardton',
     country_code: 'US',
-    postal_code: '18978',
-    region: 'South Dakota',
-    region_code: 'MN'
+    postal_code: '84400-1711',
+    region: 'California',
+    region_code: 'AZ'
   ),
-  bio: 'sushi devotee, singer',
+  bio: 'awareness supporter, grad',
   compensation: [
     Models::Shared::HrisCompensation.new(
       amount: 95_000.0,
       currency: 'USD',
       frequency: Models::Shared::HrisCompensationFrequency::YEAR,
-      notes: 'Soleo.',
+      notes: 'Eius.',
       start_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
       type: Models::Shared::HrisCompensationType::OTHER
     ),
@@ -57,16 +57,17 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
       type: Models::Shared::HrisEmailType::WORK
     ),
   ],
-  employee_number: '3qaL1eiPnL',
+  employee_number: 'Ot169CGuCk',
   employment_status: Models::Shared::EmploymentStatus::ACTIVE,
   employment_type: Models::Shared::HrisEmployeeEmploymentType::PART_TIME,
   first_name: 'Milo',
   flsa_status: Models::Shared::FlsaStatus::EXEMPT,
-  gender: Models::Shared::HrisEmployeeGender::MALE,
+  gender: Models::Shared::HrisEmployeeGender::INTERSEX,
   has_mfa: true,
   hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-  id: '01708653-5b6c-458c-96bf-826c99f82717',
-  image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
+  id: 'f6b8085c-1a62-4ac2-9658-102735e54d19',
+  image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
+  is_i9_verified: false,
   language_locale: 'in',
   last_name: 'Padberg',
   locations: [],
@@ -77,10 +78,10 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::HrisMetadataFormat::TEXT,
-      id: '54f61816-cb83-4a92-9706-3075a229171b',
+      id: 'f7cf72a3-7eee-4fe3-972c-c5b6d336210e',
       namespace: 'custom',
       slug: 'custom_property',
-      value: 'teneo'
+      value: 'denego'
     ),
   ],
   name: 'Milo Padberg',
@@ -90,44 +91,40 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
     Models::Shared::HrisEmployeerelationship.new(
       emails: [
         Models::Shared::HrisEmail.new(
-          email: 'amanda.padberg@gmail.com'
+          email: 'roy.padberg@gmail.com'
         ),
       ],
-      name: 'Amanda Padberg',
+      name: 'Roy Padberg',
       type: Models::Shared::HrisEmployeerelationshipType::SIBLING
     ),
     Models::Shared::HrisEmployeerelationship.new(
       emails: [
         Models::Shared::HrisEmail.new(
-          email: 'alex.padberg@icloud.com'
+          email: 'savion.padberg@icloud.com'
         ),
       ],
-      name: 'Alex Padberg',
+      name: 'Savion Padberg',
       type: Models::Shared::HrisEmployeerelationshipType::OTHER
     ),
   ],
-  salutation: 'Miss',
+  salutation: 'Mr.',
   seniority_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
   service_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-  ssn_sin: '755-85-7843',
+  ssn_sin: '284-82-8167',
   storage_quota_allocated: 3_653_713.0,
   storage_quota_available: 3_017_275.0,
   storage_quota_used: 367_449.0,
   telephones: [
     Models::Shared::HrisTelephone.new(
       telephone: '(980) 337-0594',
-      type: Models::Shared::HrisTelephoneType::HOME
-    ),
-    Models::Shared::HrisTelephone.new(
-      telephone: '(840) 216-6463',
       type: Models::Shared::HrisTelephoneType::FAX
     ),
   ],
   timeoff_days_total: 17.0,
   timeoff_days_used: 9.0,
-  timezone: 'America/Nome',
+  timezone: 'Europe/Ljubljana',
   title: 'Corporate Functionality Executive',
-  updated_at: DateTime.iso8601('2020-07-24T11:56:16.356Z')
+  updated_at: DateTime.iso8601('2023-03-22T02:49:50.963Z')
 ), connection_id: '<id>')
 
 unless res.hris_employee.nil?
@@ -262,21 +259,21 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchHrisEmployeeRequest.new(
   hris_employee: Models::Shared::HrisEmployee.new(
     address: Models::Shared::PropertyHrisEmployeeAddress.new(
-      address1: '1636 Anissa Circle',
-      address2: 'Suite 844',
-      city: 'North Breanneberg',
+      address1: '2702 Orlo Lake',
+      address2: 'Apt. 163',
+      city: 'Emardton',
       country_code: 'US',
-      postal_code: '18978',
-      region: 'South Dakota',
-      region_code: 'MN'
+      postal_code: '84400-1711',
+      region: 'California',
+      region_code: 'AZ'
     ),
-    bio: 'sushi devotee, singer',
+    bio: 'awareness supporter, grad',
     compensation: [
       Models::Shared::HrisCompensation.new(
         amount: 95_000.0,
         currency: 'USD',
         frequency: Models::Shared::HrisCompensationFrequency::YEAR,
-        notes: 'Soleo.',
+        notes: 'Eius.',
         start_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
         type: Models::Shared::HrisCompensationType::OTHER
       ),
@@ -290,16 +287,17 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
         type: Models::Shared::HrisEmailType::WORK
       ),
     ],
-    employee_number: '3qaL1eiPnL',
+    employee_number: 'Ot169CGuCk',
     employment_status: Models::Shared::EmploymentStatus::ACTIVE,
     employment_type: Models::Shared::HrisEmployeeEmploymentType::PART_TIME,
     first_name: 'Milo',
     flsa_status: Models::Shared::FlsaStatus::EXEMPT,
-    gender: Models::Shared::HrisEmployeeGender::MALE,
+    gender: Models::Shared::HrisEmployeeGender::INTERSEX,
     has_mfa: true,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: 'e65cdebd-3788-44c2-a60b-a09c84d5f961',
-    image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
+    id: '255376e0-ac74-4225-b154-8baaa9af8bbc',
+    image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
+    is_i9_verified: false,
     language_locale: 'in',
     last_name: 'Padberg',
     locations: [],
@@ -310,10 +308,10 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: '90176671-f638-4a70-b794-f21bb47c2f03',
+        id: 'cea6e8bc-e3fb-4807-a024-c72cb75af64b',
         namespace: 'custom',
         slug: 'custom_property',
-        value: 'teneo'
+        value: 'denego'
       ),
     ],
     name: 'Milo Padberg',
@@ -323,44 +321,40 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
       Models::Shared::HrisEmployeerelationship.new(
         emails: [
           Models::Shared::HrisEmail.new(
-            email: 'amanda.padberg@gmail.com'
+            email: 'roy.padberg@gmail.com'
           ),
         ],
-        name: 'Amanda Padberg',
+        name: 'Roy Padberg',
         type: Models::Shared::HrisEmployeerelationshipType::SIBLING
       ),
       Models::Shared::HrisEmployeerelationship.new(
         emails: [
           Models::Shared::HrisEmail.new(
-            email: 'alex.padberg@icloud.com'
+            email: 'savion.padberg@icloud.com'
           ),
         ],
-        name: 'Alex Padberg',
+        name: 'Savion Padberg',
         type: Models::Shared::HrisEmployeerelationshipType::OTHER
       ),
     ],
-    salutation: 'Miss',
+    salutation: 'Mr.',
     seniority_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
     service_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    ssn_sin: '755-85-7843',
+    ssn_sin: '284-82-8167',
     storage_quota_allocated: 3_653_713.0,
     storage_quota_available: 3_017_275.0,
     storage_quota_used: 367_449.0,
     telephones: [
       Models::Shared::HrisTelephone.new(
         telephone: '(980) 337-0594',
-        type: Models::Shared::HrisTelephoneType::HOME
-      ),
-      Models::Shared::HrisTelephone.new(
-        telephone: '(840) 216-6463',
         type: Models::Shared::HrisTelephoneType::FAX
       ),
     ],
     timeoff_days_total: 17.0,
     timeoff_days_used: 9.0,
-    timezone: 'America/Nome',
+    timezone: 'Europe/Ljubljana',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2020-07-24T11:56:16.361Z')
+    updated_at: DateTime.iso8601('2023-03-22T02:49:50.981Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -451,21 +445,21 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateHrisEmployeeRequest.new(
   hris_employee: Models::Shared::HrisEmployee.new(
     address: Models::Shared::PropertyHrisEmployeeAddress.new(
-      address1: '1636 Anissa Circle',
-      address2: 'Suite 844',
-      city: 'North Breanneberg',
+      address1: '2702 Orlo Lake',
+      address2: 'Apt. 163',
+      city: 'Emardton',
       country_code: 'US',
-      postal_code: '18978',
-      region: 'South Dakota',
-      region_code: 'MN'
+      postal_code: '84400-1711',
+      region: 'California',
+      region_code: 'AZ'
     ),
-    bio: 'sushi devotee, singer',
+    bio: 'awareness supporter, grad',
     compensation: [
       Models::Shared::HrisCompensation.new(
         amount: 95_000.0,
         currency: 'USD',
         frequency: Models::Shared::HrisCompensationFrequency::YEAR,
-        notes: 'Soleo.',
+        notes: 'Eius.',
         start_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
         type: Models::Shared::HrisCompensationType::OTHER
       ),
@@ -479,16 +473,17 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
         type: Models::Shared::HrisEmailType::WORK
       ),
     ],
-    employee_number: '3qaL1eiPnL',
+    employee_number: 'Ot169CGuCk',
     employment_status: Models::Shared::EmploymentStatus::ACTIVE,
     employment_type: Models::Shared::HrisEmployeeEmploymentType::PART_TIME,
     first_name: 'Milo',
     flsa_status: Models::Shared::FlsaStatus::EXEMPT,
-    gender: Models::Shared::HrisEmployeeGender::MALE,
+    gender: Models::Shared::HrisEmployeeGender::INTERSEX,
     has_mfa: true,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: 'e65cdebd-3788-44c2-a60b-a09c84d5f961',
-    image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
+    id: '255376e0-ac74-4225-b154-8baaa9af8bbc',
+    image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
+    is_i9_verified: false,
     language_locale: 'in',
     last_name: 'Padberg',
     locations: [],
@@ -499,10 +494,10 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: '90176671-f638-4a70-b794-f21bb47c2f03',
+        id: 'cea6e8bc-e3fb-4807-a024-c72cb75af64b',
         namespace: 'custom',
         slug: 'custom_property',
-        value: 'teneo'
+        value: 'denego'
       ),
     ],
     name: 'Milo Padberg',
@@ -512,44 +507,40 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
       Models::Shared::HrisEmployeerelationship.new(
         emails: [
           Models::Shared::HrisEmail.new(
-            email: 'amanda.padberg@gmail.com'
+            email: 'roy.padberg@gmail.com'
           ),
         ],
-        name: 'Amanda Padberg',
+        name: 'Roy Padberg',
         type: Models::Shared::HrisEmployeerelationshipType::SIBLING
       ),
       Models::Shared::HrisEmployeerelationship.new(
         emails: [
           Models::Shared::HrisEmail.new(
-            email: 'alex.padberg@icloud.com'
+            email: 'savion.padberg@icloud.com'
           ),
         ],
-        name: 'Alex Padberg',
+        name: 'Savion Padberg',
         type: Models::Shared::HrisEmployeerelationshipType::OTHER
       ),
     ],
-    salutation: 'Miss',
+    salutation: 'Mr.',
     seniority_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
     service_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    ssn_sin: '755-85-7843',
+    ssn_sin: '284-82-8167',
     storage_quota_allocated: 3_653_713.0,
     storage_quota_available: 3_017_275.0,
     storage_quota_used: 367_449.0,
     telephones: [
       Models::Shared::HrisTelephone.new(
         telephone: '(980) 337-0594',
-        type: Models::Shared::HrisTelephoneType::HOME
-      ),
-      Models::Shared::HrisTelephone.new(
-        telephone: '(840) 216-6463',
         type: Models::Shared::HrisTelephoneType::FAX
       ),
     ],
     timeoff_days_total: 17.0,
     timeoff_days_used: 9.0,
-    timezone: 'America/Nome',
+    timezone: 'Europe/Ljubljana',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2020-07-24T11:56:16.361Z')
+    updated_at: DateTime.iso8601('2023-03-22T02:49:50.981Z')
   ),
   connection_id: '<id>',
   id: '<id>'

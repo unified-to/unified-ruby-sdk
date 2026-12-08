@@ -40,6 +40,8 @@ module UnifiedRubySDK
         field :parent_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('parent_id') } }
         # Contact phone number
         field :phone, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('phone') } }
+        # The social network the profile belongs to
+        field :platform, Crystalline::Nilable.new(Models::Shared::SocialProfilePlatform), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('platform'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::SocialProfilePlatform, true) } }
         # Raw data from integration
         field :raw, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::Object)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('raw') } }
         # When the profile was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -51,8 +53,8 @@ module UnifiedRubySDK
         # External website linked from the profile
         field :website_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('website_url') } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertySocialProfileAddress), avatar_url: T.nilable(::String), category: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), is_private: T.nilable(T::Boolean), is_verified: T.nilable(T::Boolean), location: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::SocialMetadata]), metrics: T.nilable(Models::Shared::PropertySocialProfileMetrics), name: T.nilable(::String), parent_id: T.nilable(::String), phone: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), url: T.nilable(::String), username: T.nilable(::String), website_url: T.nilable(::String)).void }
-        def initialize(address: nil, avatar_url: nil, category: nil, created_at: nil, description: nil, id: nil, is_private: nil, is_verified: nil, location: nil, metadata: nil, metrics: nil, name: nil, parent_id: nil, phone: nil, raw: nil, updated_at: nil, url: nil, username: nil, website_url: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertySocialProfileAddress), avatar_url: T.nilable(::String), category: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), is_private: T.nilable(T::Boolean), is_verified: T.nilable(T::Boolean), location: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::SocialMetadata]), metrics: T.nilable(Models::Shared::PropertySocialProfileMetrics), name: T.nilable(::String), parent_id: T.nilable(::String), phone: T.nilable(::String), platform: T.nilable(Models::Shared::SocialProfilePlatform), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), url: T.nilable(::String), username: T.nilable(::String), website_url: T.nilable(::String)).void }
+        def initialize(address: nil, avatar_url: nil, category: nil, created_at: nil, description: nil, id: nil, is_private: nil, is_verified: nil, location: nil, metadata: nil, metrics: nil, name: nil, parent_id: nil, phone: nil, platform: nil, raw: nil, updated_at: nil, url: nil, username: nil, website_url: nil)
           @address = address
           @avatar_url = avatar_url
           @category = category
@@ -67,6 +69,7 @@ module UnifiedRubySDK
           @name = name
           @parent_id = parent_id
           @phone = phone
+          @platform = platform
           @raw = raw
           @updated_at = updated_at
           @url = url
@@ -91,6 +94,7 @@ module UnifiedRubySDK
           return false unless @name == other.name
           return false unless @parent_id == other.parent_id
           return false unless @phone == other.phone
+          return false unless @platform == other.platform
           return false unless @raw == other.raw
           return false unless @updated_at == other.updated_at
           return false unless @url == other.url

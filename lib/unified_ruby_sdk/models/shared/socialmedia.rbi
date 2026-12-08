@@ -18,6 +18,8 @@ class UnifiedRubySDK::Models::Shared::SocialMedia
   def id=(str_); end
   def position(); end
   def position=(str_); end
+  def thumbnail_url(); end
+  def thumbnail_url=(str_); end
   def type(); end
   def type=(str_); end
   def width(); end

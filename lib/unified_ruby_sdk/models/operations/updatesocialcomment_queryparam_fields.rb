@@ -22,6 +22,8 @@ module UnifiedRubySDK
           CONTENT = new('content')
           URL = new('url')
           IS_HIDDEN = new('is_hidden')
+          IS_DELETED = new('is_deleted')
+          IS_FROM_PROFILE = new('is_from_profile')
           METRICS = new('metrics')
           RAW = new('raw')
         end

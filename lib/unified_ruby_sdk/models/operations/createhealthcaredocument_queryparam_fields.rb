@@ -27,6 +27,9 @@ module UnifiedRubySDK
           AUTHORED_AT = new('authored_at')
           METADATA = new('metadata')
           RAW = new('raw')
+          IS_DRAFT = new('is_draft')
+          IS_AI_GENERATED = new('is_ai_generated')
+          TEXT = new('text')
         end
       end
     end

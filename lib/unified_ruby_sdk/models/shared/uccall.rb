@@ -26,6 +26,8 @@ module UnifiedRubySDK
         field :created_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('created_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
         # ISO 4217 currency of cost_amount
         field :currency, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('currency') } }
+        # The vendor disposition / wrap-up code set on the call
+        field :disposition, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('disposition') } }
         # Call length in seconds
         field :duration_seconds, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('duration_seconds') } }
         # The end time of the call (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -38,14 +40,20 @@ module UnifiedRubySDK
         field :is_private, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_private') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::UcMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
+        # Agent notes on the call (wrap-up or disposition notes)
+        field :notes, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('notes') } }
         # The parent call (leg) that this call belongs to
         field :parent_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('parent_id') } }
+        # The vendor queue, skill, campaign or dialing list the call was routed through or placed into
+        field :queue_identifier, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('queue_identifier') } }
         # The raw data returned by the integration for this call
         field :raw, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::Object)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('raw') } }
         # The start time of the call (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :start_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('start_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
         # The current or final status of the call
         field :status, Crystalline::Nilable.new(Models::Shared::UcCallStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::UcCallStatus, true) } }
+        # Tags set on the call
+        field :tags, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('tags') } }
         # The telephone number called
         field :telephone, Crystalline::Nilable.new(Models::Shared::PropertyUcCallTelephone), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('telephone') } }
 
@@ -59,8 +67,8 @@ module UnifiedRubySDK
 
         field :user_phone, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_phone') } }
 
-        sig { params(answer_at: T.nilable(::DateTime), contact_id: T.nilable(::String), contacts: T.nilable(T::Array[Models::Shared::UcContact]), conversation_identifier: T.nilable(::String), cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), duration_seconds: T.nilable(::Float), end_at: T.nilable(::DateTime), id: T.nilable(::String), instructions: T.nilable(T::Array[Models::Shared::UcCallInstruction]), is_private: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::UcMetadata]), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::UcCallStatus), telephone: T.nilable(Models::Shared::PropertyUcCallTelephone), type: T.nilable(Models::Shared::UcCallType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), user_name: T.nilable(::String), user_phone: T.nilable(::String)).void }
-        def initialize(answer_at: nil, contact_id: nil, contacts: nil, conversation_identifier: nil, cost_amount: nil, created_at: nil, currency: nil, duration_seconds: nil, end_at: nil, id: nil, instructions: nil, is_private: nil, metadata: nil, parent_id: nil, raw: nil, start_at: nil, status: nil, telephone: nil, type: nil, updated_at: nil, user_id: nil, user_name: nil, user_phone: nil)
+        sig { params(answer_at: T.nilable(::DateTime), contact_id: T.nilable(::String), contacts: T.nilable(T::Array[Models::Shared::UcContact]), conversation_identifier: T.nilable(::String), cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), disposition: T.nilable(::String), duration_seconds: T.nilable(::Float), end_at: T.nilable(::DateTime), id: T.nilable(::String), instructions: T.nilable(T::Array[Models::Shared::UcCallInstruction]), is_private: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::UcMetadata]), notes: T.nilable(::String), parent_id: T.nilable(::String), queue_identifier: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::UcCallStatus), tags: T.nilable(T::Array[::String]), telephone: T.nilable(Models::Shared::PropertyUcCallTelephone), type: T.nilable(Models::Shared::UcCallType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), user_name: T.nilable(::String), user_phone: T.nilable(::String)).void }
+        def initialize(answer_at: nil, contact_id: nil, contacts: nil, conversation_identifier: nil, cost_amount: nil, created_at: nil, currency: nil, disposition: nil, duration_seconds: nil, end_at: nil, id: nil, instructions: nil, is_private: nil, metadata: nil, notes: nil, parent_id: nil, queue_identifier: nil, raw: nil, start_at: nil, status: nil, tags: nil, telephone: nil, type: nil, updated_at: nil, user_id: nil, user_name: nil, user_phone: nil)
           @answer_at = answer_at
           @contact_id = contact_id
           @contacts = contacts
@@ -68,16 +76,20 @@ module UnifiedRubySDK
           @cost_amount = cost_amount
           @created_at = created_at
           @currency = currency
+          @disposition = disposition
           @duration_seconds = duration_seconds
           @end_at = end_at
           @id = id
           @instructions = instructions
           @is_private = is_private
           @metadata = metadata
+          @notes = notes
           @parent_id = parent_id
+          @queue_identifier = queue_identifier
           @raw = raw
           @start_at = start_at
           @status = status
+          @tags = tags
           @telephone = telephone
           @type = type
           @updated_at = updated_at
@@ -96,16 +108,20 @@ module UnifiedRubySDK
           return false unless @cost_amount == other.cost_amount
           return false unless @created_at == other.created_at
           return false unless @currency == other.currency
+          return false unless @disposition == other.disposition
           return false unless @duration_seconds == other.duration_seconds
           return false unless @end_at == other.end_at
           return false unless @id == other.id
           return false unless @instructions == other.instructions
           return false unless @is_private == other.is_private
           return false unless @metadata == other.metadata
+          return false unless @notes == other.notes
           return false unless @parent_id == other.parent_id
+          return false unless @queue_identifier == other.queue_identifier
           return false unless @raw == other.raw
           return false unless @start_at == other.start_at
           return false unless @status == other.status
+          return false unless @tags == other.tags
           return false unless @telephone == other.telephone
           return false unless @type == other.type
           return false unless @updated_at == other.updated_at

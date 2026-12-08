@@ -35,7 +35,7 @@ res = s.bankaccount.create_hris_bankaccount(hris_bankaccount: Models::Shared::Hr
   country_code: 'US',
   created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
   currency: 'USD',
-  id: 'd7059b5a-a083-43e7-91ce-c69202fbee05',
+  id: '6fd8925a-6d56-4f0d-917c-716d3ee1f874',
   is_primary: true,
   metadata: [],
   name: 'Rafaela Romaguera - Checking',
@@ -43,7 +43,7 @@ res = s.bankaccount.create_hris_bankaccount(hris_bankaccount: Models::Shared::Hr
   routing_number: '021172195',
   split_amount: 98.0,
   split_type: Models::Shared::SplitType::PERCENTAGE,
-  updated_at: DateTime.iso8601('2025-08-06T18:39:07.026Z')
+  updated_at: DateTime.iso8601('2025-08-09T05:03:35.134Z')
 ), connection_id: '<id>')
 
 unless res.hris_bankaccount.nil?
@@ -184,7 +184,7 @@ req = Models::Operations::PatchHrisBankaccountRequest.new(
     country_code: 'US',
     created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
     currency: 'USD',
-    id: 'c22f943e-63f4-4010-95d8-871bdc149627',
+    id: '66af5ff2-69d7-40da-b8d1-081ff03fbef8',
     is_primary: true,
     metadata: [],
     name: 'Rafaela Romaguera - Checking',
@@ -192,7 +192,7 @@ req = Models::Operations::PatchHrisBankaccountRequest.new(
     routing_number: '021172195',
     split_amount: 98.0,
     split_type: Models::Shared::SplitType::PERCENTAGE,
-    updated_at: DateTime.iso8601('2025-08-06T18:39:07.030Z')
+    updated_at: DateTime.iso8601('2025-08-09T05:03:35.140Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -289,7 +289,7 @@ req = Models::Operations::UpdateHrisBankaccountRequest.new(
     country_code: 'US',
     created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
     currency: 'USD',
-    id: 'c22f943e-63f4-4010-95d8-871bdc149627',
+    id: '66af5ff2-69d7-40da-b8d1-081ff03fbef8',
     is_primary: true,
     metadata: [],
     name: 'Rafaela Romaguera - Checking',
@@ -297,7 +297,7 @@ req = Models::Operations::UpdateHrisBankaccountRequest.new(
     routing_number: '021172195',
     split_amount: 98.0,
     split_type: Models::Shared::SplitType::PERCENTAGE,
-    updated_at: DateTime.iso8601('2025-08-06T18:39:07.030Z')
+    updated_at: DateTime.iso8601('2025-08-09T05:03:35.140Z')
   ),
   connection_id: '<id>',
   id: '<id>'

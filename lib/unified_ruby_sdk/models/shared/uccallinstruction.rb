@@ -30,9 +30,11 @@ module UnifiedRubySDK
         field :timeout_seconds, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('timeout_seconds') } }
         # DIAL: caller ID on the dialed leg (defaults to the call's user_phone)
         field :user_phone, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_phone') } }
+        # SAY: integration voice name (e.g. Polly.Joanna, Mariana), passed to the integration as-is
+        field :voice, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('voice') } }
 
-        sig { params(type: Models::Shared::UcCallInstructionType, audio_url: T.nilable(::String), language: T.nilable(::String), seconds: T.nilable(::Float), sip_uri: T.nilable(::String), telephone: T.nilable(Models::Shared::PropertyUcCallInstructionTelephone), text: T.nilable(::String), timeout_seconds: T.nilable(::Float), user_phone: T.nilable(::String)).void }
-        def initialize(type:, audio_url: nil, language: nil, seconds: nil, sip_uri: nil, telephone: nil, text: nil, timeout_seconds: nil, user_phone: nil)
+        sig { params(type: Models::Shared::UcCallInstructionType, audio_url: T.nilable(::String), language: T.nilable(::String), seconds: T.nilable(::Float), sip_uri: T.nilable(::String), telephone: T.nilable(Models::Shared::PropertyUcCallInstructionTelephone), text: T.nilable(::String), timeout_seconds: T.nilable(::Float), user_phone: T.nilable(::String), voice: T.nilable(::String)).void }
+        def initialize(type:, audio_url: nil, language: nil, seconds: nil, sip_uri: nil, telephone: nil, text: nil, timeout_seconds: nil, user_phone: nil, voice: nil)
           @type = type
           @audio_url = audio_url
           @language = language
@@ -42,6 +44,7 @@ module UnifiedRubySDK
           @text = text
           @timeout_seconds = timeout_seconds
           @user_phone = user_phone
+          @voice = voice
         end
 
         sig { params(other: T.untyped).returns(T::Boolean) }
@@ -56,6 +59,7 @@ module UnifiedRubySDK
           return false unless @text == other.text
           return false unless @timeout_seconds == other.timeout_seconds
           return false unless @user_phone == other.user_phone
+          return false unless @voice == other.voice
           true
         end
       end

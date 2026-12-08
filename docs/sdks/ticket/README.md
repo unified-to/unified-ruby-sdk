@@ -32,8 +32,9 @@ res = s.ticket.create_ticketing_ticket(ticketing_ticket: Models::Shared::Ticketi
   created_at: DateTime.iso8601('2021-06-25T19:19:31.279Z'),
   description: 'Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.',
   due_at: DateTime.iso8601('2021-07-07T17:39:49.813Z'),
-  id: '9a03389d-6c5d-403e-b62d-fdc3ba099733',
+  id: '2d93a57e-9744-49b8-aefe-2226645a70a9',
   metadata: [],
+  original_status: 'Pending',
   priority: 'MEDIUM',
   source: 'email',
   status: Models::Shared::TicketingTicketStatus::ACTIVE,
@@ -41,7 +42,7 @@ res = s.ticket.create_ticketing_ticket(ticketing_ticket: Models::Shared::Ticketi
   tags: [
     'cotidie',
   ],
-  updated_at: DateTime.iso8601('2021-07-03T22:54:29.137Z'),
+  updated_at: DateTime.iso8601('2021-07-03T23:12:11.078Z'),
   url: 'https://royal-flu.com'
 ), connection_id: '<id>')
 
@@ -180,8 +181,9 @@ req = Models::Operations::PatchTicketingTicketRequest.new(
     created_at: DateTime.iso8601('2021-06-25T19:19:31.279Z'),
     description: 'Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.',
     due_at: DateTime.iso8601('2021-07-07T17:39:49.813Z'),
-    id: '7e30f526-8deb-437d-be5f-13b1e156edae',
+    id: '8d5c2af3-4f10-472c-af0a-fe3cea756f6b',
     metadata: [],
+    original_status: 'Pending',
     priority: 'MEDIUM',
     source: 'email',
     status: Models::Shared::TicketingTicketStatus::ACTIVE,
@@ -189,7 +191,7 @@ req = Models::Operations::PatchTicketingTicketRequest.new(
     tags: [
       'cotidie',
     ],
-    updated_at: DateTime.iso8601('2021-07-03T22:54:29.137Z'),
+    updated_at: DateTime.iso8601('2021-07-03T23:12:11.078Z'),
     url: 'https://royal-flu.com'
   ),
   connection_id: '<id>',
@@ -284,8 +286,9 @@ req = Models::Operations::UpdateTicketingTicketRequest.new(
     created_at: DateTime.iso8601('2021-06-25T19:19:31.279Z'),
     description: 'Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.',
     due_at: DateTime.iso8601('2021-07-07T17:39:49.813Z'),
-    id: '7e30f526-8deb-437d-be5f-13b1e156edae',
+    id: '8d5c2af3-4f10-472c-af0a-fe3cea756f6b',
     metadata: [],
+    original_status: 'Pending',
     priority: 'MEDIUM',
     source: 'email',
     status: Models::Shared::TicketingTicketStatus::ACTIVE,
@@ -293,7 +296,7 @@ req = Models::Operations::UpdateTicketingTicketRequest.new(
     tags: [
       'cotidie',
     ],
-    updated_at: DateTime.iso8601('2021-07-03T22:54:29.137Z'),
+    updated_at: DateTime.iso8601('2021-07-03T23:12:11.078Z'),
     url: 'https://royal-flu.com'
   ),
   connection_id: '<id>',

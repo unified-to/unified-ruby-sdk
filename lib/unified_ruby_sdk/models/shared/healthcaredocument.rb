@@ -28,6 +28,10 @@ module UnifiedRubySDK
         field :filename, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('filename') } }
         # Unique identifier for the document
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Whether the document was written by an AI or automated system rather than a person
+        field :is_ai_generated, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_ai_generated') } }
+        # Whether the document is an unsigned draft awaiting clinician review and sign-off (e.g. FHIR docStatus preliminary)
+        field :is_draft, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_draft') } }
         # Custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HealthcareMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # MIME type of the document content (e.g. text/plain, application/pdf)
@@ -42,13 +46,15 @@ module UnifiedRubySDK
         field :raw, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::Object)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('raw') } }
         # Status of the document
         field :status, Crystalline::Nilable.new(Models::Shared::HealthcareDocumentStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::HealthcareDocumentStatus, true) } }
+        # Plain-text content of the document; on create, may be sent instead of document_data where text notes are accepted
+        field :text, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('text') } }
         # Unified, normalized kind of clinical document (OTHER when unmappable)
         field :type, Crystalline::Nilable.new(Models::Shared::HealthcareDocumentType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::HealthcareDocumentType, true) } }
         # When the document record was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(authored_at: T.nilable(::DateTime), codes: T.nilable(T::Array[Models::Shared::HealthcareCode]), created_at: T.nilable(::DateTime), document_data: T.nilable(::String), document_url: T.nilable(::String), encounter_id: T.nilable(::String), filename: T.nilable(::String), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), mime_type: T.nilable(::String), name: T.nilable(::String), patient_id: T.nilable(::String), practitioner_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::HealthcareDocumentStatus), type: T.nilable(Models::Shared::HealthcareDocumentType), updated_at: T.nilable(::DateTime)).void }
-        def initialize(authored_at: nil, codes: nil, created_at: nil, document_data: nil, document_url: nil, encounter_id: nil, filename: nil, id: nil, metadata: nil, mime_type: nil, name: nil, patient_id: nil, practitioner_id: nil, raw: nil, status: nil, type: nil, updated_at: nil)
+        sig { params(authored_at: T.nilable(::DateTime), codes: T.nilable(T::Array[Models::Shared::HealthcareCode]), created_at: T.nilable(::DateTime), document_data: T.nilable(::String), document_url: T.nilable(::String), encounter_id: T.nilable(::String), filename: T.nilable(::String), id: T.nilable(::String), is_ai_generated: T.nilable(T::Boolean), is_draft: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), mime_type: T.nilable(::String), name: T.nilable(::String), patient_id: T.nilable(::String), practitioner_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::HealthcareDocumentStatus), text: T.nilable(::String), type: T.nilable(Models::Shared::HealthcareDocumentType), updated_at: T.nilable(::DateTime)).void }
+        def initialize(authored_at: nil, codes: nil, created_at: nil, document_data: nil, document_url: nil, encounter_id: nil, filename: nil, id: nil, is_ai_generated: nil, is_draft: nil, metadata: nil, mime_type: nil, name: nil, patient_id: nil, practitioner_id: nil, raw: nil, status: nil, text: nil, type: nil, updated_at: nil)
           @authored_at = authored_at
           @codes = codes
           @created_at = created_at
@@ -57,6 +63,8 @@ module UnifiedRubySDK
           @encounter_id = encounter_id
           @filename = filename
           @id = id
+          @is_ai_generated = is_ai_generated
+          @is_draft = is_draft
           @metadata = metadata
           @mime_type = mime_type
           @name = name
@@ -64,6 +72,7 @@ module UnifiedRubySDK
           @practitioner_id = practitioner_id
           @raw = raw
           @status = status
+          @text = text
           @type = type
           @updated_at = updated_at
         end
@@ -79,6 +88,8 @@ module UnifiedRubySDK
           return false unless @encounter_id == other.encounter_id
           return false unless @filename == other.filename
           return false unless @id == other.id
+          return false unless @is_ai_generated == other.is_ai_generated
+          return false unless @is_draft == other.is_draft
           return false unless @metadata == other.metadata
           return false unless @mime_type == other.mime_type
           return false unless @name == other.name
@@ -86,6 +97,7 @@ module UnifiedRubySDK
           return false unless @practitioner_id == other.practitioner_id
           return false unless @raw == other.raw
           return false unless @status == other.status
+          return false unless @text == other.text
           return false unless @type == other.type
           return false unless @updated_at == other.updated_at
           true

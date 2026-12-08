@@ -22,18 +22,21 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Ordering of the media within the post; 1 is the first
         field :position, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('position') } }
+        # Thumbnail or cover image URL for video media
+        field :thumbnail_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('thumbnail_url') } }
         # Type of media
         field :type, Crystalline::Nilable.new(Models::Shared::SocialMediaType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::SocialMediaType, true) } }
         # Media width in pixels
         field :width, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('width') } }
 
-        sig { params(url: ::String, alt: T.nilable(::String), height: T.nilable(::Float), id: T.nilable(::String), position: T.nilable(::Float), type: T.nilable(Models::Shared::SocialMediaType), width: T.nilable(::Float)).void }
-        def initialize(url:, alt: nil, height: nil, id: nil, position: nil, type: nil, width: nil)
+        sig { params(url: ::String, alt: T.nilable(::String), height: T.nilable(::Float), id: T.nilable(::String), position: T.nilable(::Float), thumbnail_url: T.nilable(::String), type: T.nilable(Models::Shared::SocialMediaType), width: T.nilable(::Float)).void }
+        def initialize(url:, alt: nil, height: nil, id: nil, position: nil, thumbnail_url: nil, type: nil, width: nil)
           @url = url
           @alt = alt
           @height = height
           @id = id
           @position = position
+          @thumbnail_url = thumbnail_url
           @type = type
           @width = width
         end
@@ -46,6 +49,7 @@ module UnifiedRubySDK
           return false unless @height == other.height
           return false unless @id == other.id
           return false unless @position == other.position
+          return false unless @thumbnail_url == other.thumbnail_url
           return false unless @type == other.type
           return false unless @width == other.width
           true

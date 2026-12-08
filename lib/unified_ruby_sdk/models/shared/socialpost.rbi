@@ -14,8 +14,14 @@ class UnifiedRubySDK::Models::Shared::SocialPost
   def call_to_action=(str_); end
   def created_at(); end
   def created_at=(str_); end
+  def error_message(); end
+  def error_message=(str_); end
+  def first_comment(); end
+  def first_comment=(str_); end
   def id(); end
   def id=(str_); end
+  def is_ai_generated(); end
+  def is_ai_generated=(str_); end
   def language(); end
   def language=(str_); end
   def media(); end
@@ -26,8 +32,12 @@ class UnifiedRubySDK::Models::Shared::SocialPost
   def metrics=(str_); end
   def parent_id(); end
   def parent_id=(str_); end
+  def platform(); end
+  def platform=(str_); end
   def profile_id(); end
   def profile_id=(str_); end
+  def published_at(); end
+  def published_at=(str_); end
   def raw(); end
   def raw=(str_); end
   def scheduled_at(); end
@@ -42,4 +52,6 @@ class UnifiedRubySDK::Models::Shared::SocialPost
   def updated_at=(str_); end
   def url(); end
   def url=(str_); end
+  def visibility(); end
+  def visibility=(str_); end
 end

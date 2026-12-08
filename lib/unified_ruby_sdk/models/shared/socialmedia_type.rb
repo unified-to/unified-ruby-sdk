@@ -14,6 +14,7 @@ module UnifiedRubySDK
           PHOTO = new('PHOTO')
           VIDEO = new('VIDEO')
           GIF = new('GIF')
+          DOCUMENT = new('DOCUMENT')
           OTHER = new('OTHER')
         end
         open!

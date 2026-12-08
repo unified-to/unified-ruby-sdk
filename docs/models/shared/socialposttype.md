@@ -16,14 +16,17 @@ custom = SocialPostType.deserialize("custom_value")
 
 ## Values
 
-| Name     | Value    |
-| -------- | -------- |
-| `POST`   | POST     |
-| `REPLY`  | REPLY    |
-| `REPOST` | REPOST   |
-| `QUOTE`  | QUOTE    |
-| `EVENT`  | EVENT    |
-| `OFFER`  | OFFER    |
-| `ALERT`  | ALERT    |
-| `STORY`  | STORY    |
-| `OTHER`  | OTHER    |
+| Name       | Value      |
+| ---------- | ---------- |
+| `POST`     | POST       |
+| `REPLY`    | REPLY      |
+| `REPOST`   | REPOST     |
+| `QUOTE`    | QUOTE      |
+| `EVENT`    | EVENT      |
+| `OFFER`    | OFFER      |
+| `ALERT`    | ALERT      |
+| `STORY`    | STORY      |
+| `REEL`     | REEL       |
+| `SHORT`    | SHORT      |
+| `CAROUSEL` | CAROUSEL   |
+| `OTHER`    | OTHER      |

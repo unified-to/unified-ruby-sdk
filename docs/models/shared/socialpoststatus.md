@@ -24,4 +24,5 @@ custom = SocialPostStatus.deserialize("custom_value")
 | `REJECTED`   | REJECTED     |
 | `PROCESSING` | PROCESSING   |
 | `DELETED`    | DELETED      |
+| `FAILED`     | FAILED       |
 | `OTHER`      | OTHER        |

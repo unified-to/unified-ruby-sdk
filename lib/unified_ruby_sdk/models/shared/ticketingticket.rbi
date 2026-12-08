@@ -26,6 +26,8 @@ class UnifiedRubySDK::Models::Shared::TicketingTicket
   def id=(str_); end
   def metadata(); end
   def metadata=(str_); end
+  def original_status(); end
+  def original_status=(str_); end
   def priority(); end
   def priority=(str_); end
   def raw(); end

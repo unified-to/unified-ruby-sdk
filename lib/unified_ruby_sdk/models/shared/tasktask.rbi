@@ -36,6 +36,8 @@ class UnifiedRubySDK::Models::Shared::TaskTask
   def name=(str_); end
   def notes(); end
   def notes=(str_); end
+  def original_status(); end
+  def original_status=(str_); end
   def parent_id(); end
   def parent_id=(str_); end
   def priority(); end

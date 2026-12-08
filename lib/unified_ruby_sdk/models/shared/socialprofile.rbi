@@ -36,6 +36,8 @@ class UnifiedRubySDK::Models::Shared::SocialProfile
   def parent_id=(str_); end
   def phone(); end
   def phone=(str_); end
+  def platform(); end
+  def platform=(str_); end
   def raw(); end
   def raw=(str_); end
   def updated_at(); end

@@ -26,6 +26,10 @@ module UnifiedRubySDK
         field :created_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('created_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
         # Unique identifier for the comment
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # True if the comment was deleted but is still reported by the network
+        field :is_deleted, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_deleted') } }
+        # True if the connected social profile wrote the comment
+        field :is_from_profile, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_from_profile') } }
         # True if the comment is hidden or held for moderation
         field :is_hidden, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_hidden') } }
 
@@ -41,8 +45,8 @@ module UnifiedRubySDK
         # Permalink to the comment, when available
         field :url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('url') } }
 
-        sig { params(author_avatar_url: T.nilable(::String), author_identifier: T.nilable(::String), author_name: T.nilable(::String), author_username: T.nilable(::String), content: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), is_hidden: T.nilable(T::Boolean), metrics: T.nilable(Models::Shared::PropertySocialCommentMetrics), parent_id: T.nilable(::String), post_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
-        def initialize(author_avatar_url: nil, author_identifier: nil, author_name: nil, author_username: nil, content: nil, created_at: nil, id: nil, is_hidden: nil, metrics: nil, parent_id: nil, post_id: nil, raw: nil, updated_at: nil, url: nil)
+        sig { params(author_avatar_url: T.nilable(::String), author_identifier: T.nilable(::String), author_name: T.nilable(::String), author_username: T.nilable(::String), content: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), is_deleted: T.nilable(T::Boolean), is_from_profile: T.nilable(T::Boolean), is_hidden: T.nilable(T::Boolean), metrics: T.nilable(Models::Shared::PropertySocialCommentMetrics), parent_id: T.nilable(::String), post_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
+        def initialize(author_avatar_url: nil, author_identifier: nil, author_name: nil, author_username: nil, content: nil, created_at: nil, id: nil, is_deleted: nil, is_from_profile: nil, is_hidden: nil, metrics: nil, parent_id: nil, post_id: nil, raw: nil, updated_at: nil, url: nil)
           @author_avatar_url = author_avatar_url
           @author_identifier = author_identifier
           @author_name = author_name
@@ -50,6 +54,8 @@ module UnifiedRubySDK
           @content = content
           @created_at = created_at
           @id = id
+          @is_deleted = is_deleted
+          @is_from_profile = is_from_profile
           @is_hidden = is_hidden
           @metrics = metrics
           @parent_id = parent_id
@@ -69,6 +75,8 @@ module UnifiedRubySDK
           return false unless @content == other.content
           return false unless @created_at == other.created_at
           return false unless @id == other.id
+          return false unless @is_deleted == other.is_deleted
+          return false unless @is_from_profile == other.is_from_profile
           return false unless @is_hidden == other.is_hidden
           return false unless @metrics == other.metrics
           return false unless @parent_id == other.parent_id

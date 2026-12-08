@@ -33,6 +33,10 @@ module UnifiedRubySDK
           CURRENCY = new('currency')
           PARENT_ID = new('parent_id')
           INSTRUCTIONS = new('instructions')
+          QUEUE_IDENTIFIER = new('queue_identifier')
+          DISPOSITION = new('disposition')
+          NOTES = new('notes')
+          TAGS = new('tags')
         end
       end
     end

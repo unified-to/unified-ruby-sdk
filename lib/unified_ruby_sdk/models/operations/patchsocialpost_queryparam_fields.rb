@@ -25,6 +25,12 @@ module UnifiedRubySDK
           SCHEDULED_AT = new('scheduled_at')
           CALL_TO_ACTION = new('call_to_action')
           METRICS = new('metrics')
+          PLATFORM = new('platform')
+          PUBLISHED_AT = new('published_at')
+          ERROR_MESSAGE = new('error_message')
+          FIRST_COMMENT = new('first_comment')
+          VISIBILITY = new('visibility')
+          IS_AI_GENERATED = new('is_ai_generated')
           METADATA = new('metadata')
           RAW = new('raw')
         end

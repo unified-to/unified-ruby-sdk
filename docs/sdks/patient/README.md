@@ -7,6 +7,7 @@
 * [create_healthcare_patient](#create_healthcare_patient) - Create a patient
 * [get_fhir_patient](#get_fhir_patient) - Read a Patient
 * [get_healthcare_patient](#get_healthcare_patient) - Retrieve a patient
+* [get_healthcare_patient_record](#get_healthcare_patient_record) - Retrieve a patient's record
 * [list_fhir_patients](#list_fhir_patients) - Search Patient resources
 * [list_healthcare_patients](#list_healthcare_patients) - List all patients
 * [patch_healthcare_patient](#patch_healthcare_patient) - Update a patient
@@ -36,7 +37,7 @@ res = s.patient.create_healthcare_patient(healthcare_patient: Models::Shared::He
     postal_code: '99263-6004',
     region: 'New Jersey'
   ),
-  birthdate: '1942-01-03',
+  birthdate: '1942-01-06',
   contacts: [
     Models::Shared::HealthcarePatientContact.new(
       emails: [],
@@ -59,7 +60,7 @@ res = s.patient.create_healthcare_patient(healthcare_patient: Models::Shared::He
   ],
   first_name: 'Monroe',
   gender: Models::Shared::HealthcarePatientGender::FEMALE,
-  id: '31dc40ca-13dd-4e48-be10-5d7978771e6f',
+  id: '4d6900f1-ae00-47b0-b992-6c4136ae8036',
   identifiers: [
     Models::Shared::HealthcareIdentifier.new(
       type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -79,7 +80,7 @@ res = s.patient.create_healthcare_patient(healthcare_patient: Models::Shared::He
       type: Models::Shared::HealthcareTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2026-08-04T01:57:10.332Z')
+  updated_at: DateTime.iso8601('2026-08-06T21:30:55.319Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_patient.nil?
@@ -184,6 +185,51 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::GetHealthcarePatientResponse)](../../models/operations/gethealthcarepatientresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_healthcare_patient_record
+
+Returns the patient and their encounters, conditions, allergies, medications, observations, immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one response. Each object type is read with its own list endpoint (`patient_id` filter), which is billed and logged as a separate API call; this endpoint adds no call of its own. Each object type is read up to 500 items, in at most 10 pages. An object type that the integration doesn't support, that the connection may not read, that was cut off or that failed is listed in `issues` instead of failing the request. `updated_gte`, `start_gte` and `end_lt` only filter the object types whose integration supports that filter on its list endpoint; the other object types are returned unfiltered.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getHealthcarePatientRecord" method="get" path="/healthcare/{connection_id}/patient/{id}/record" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::GetHealthcarePatientRecordRequest.new(
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.patient.get_healthcare_patient_record(request: req)
+
+unless res.healthcare_patient_record.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                             | Type                                                                                                                  | Required                                                                                                              | Description                                                                                                           |
+| --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                             | [Models::Operations::GetHealthcarePatientRecordRequest](../../models/operations/gethealthcarepatientrecordrequest.md) | :heavy_check_mark:                                                                                                    | The request object to use for the request.                                                                            |
+
+### Response
+
+**[T.nilable(Models::Operations::GetHealthcarePatientRecordResponse)](../../models/operations/gethealthcarepatientrecordresponse.md)**
 
 ### Errors
 
@@ -305,7 +351,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
       postal_code: '99263-6004',
       region: 'New Jersey'
     ),
-    birthdate: '1942-01-03',
+    birthdate: '1942-01-06',
     contacts: [
       Models::Shared::HealthcarePatientContact.new(
         emails: [],
@@ -328,7 +374,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: '2ea8298e-f504-4612-b9e1-5f0b0c75718b',
+    id: 'fd9fd6f6-d380-4ba3-be85-7fec766ed007',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -348,7 +394,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-04T01:57:10.345Z')
+    updated_at: DateTime.iso8601('2026-08-06T21:30:55.335Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -403,7 +449,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
       postal_code: '99263-6004',
       region: 'New Jersey'
     ),
-    birthdate: '1942-01-03',
+    birthdate: '1942-01-06',
     contacts: [
       Models::Shared::HealthcarePatientContact.new(
         emails: [],
@@ -426,7 +472,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: '2ea8298e-f504-4612-b9e1-5f0b0c75718b',
+    id: 'fd9fd6f6-d380-4ba3-be85-7fec766ed007',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -446,7 +492,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-04T01:57:10.345Z')
+    updated_at: DateTime.iso8601('2026-08-06T21:30:55.335Z')
   ),
   connection_id: '<id>',
   id: '<id>'

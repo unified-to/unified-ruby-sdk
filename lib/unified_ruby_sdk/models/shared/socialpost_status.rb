@@ -17,6 +17,7 @@ module UnifiedRubySDK
           REJECTED = new('REJECTED')
           PROCESSING = new('PROCESSING')
           DELETED = new('DELETED')
+          FAILED = new('FAILED')
           OTHER = new('OTHER')
         end
         open!

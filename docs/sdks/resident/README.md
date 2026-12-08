@@ -38,7 +38,7 @@ res = s.resident.create_property_resident(property_resident: Models::Shared::Pro
     ),
   ],
   first_name: 'Sallie',
-  id: '24572af1-5c4e-4ec3-a0d6-97d475a807c2',
+  id: '47965e4f-016f-4070-9e64-8927a802a1bb',
   last_name: 'Daniel',
   metadata: [],
   move_in_at: DateTime.iso8601('2022-12-15T17:17:10.101Z'),
@@ -52,7 +52,7 @@ res = s.resident.create_property_resident(property_resident: Models::Shared::Pro
     ),
   ],
   type: Models::Shared::PropertyResidentType::CO_RESIDENT,
-  updated_at: DateTime.iso8601('2021-12-28T12:58:34.588Z')
+  updated_at: DateTime.iso8601('2021-12-29T05:30:17.166Z')
 ), connection_id: '<id>')
 
 unless res.property_resident.nil?
@@ -196,7 +196,7 @@ req = Models::Operations::PatchPropertyResidentRequest.new(
       ),
     ],
     first_name: 'Sallie',
-    id: '13721028-897b-491a-b351-52e3e0431576',
+    id: '6896ea5a-68ce-4cec-9057-bc987d9aefcb',
     last_name: 'Daniel',
     metadata: [],
     move_in_at: DateTime.iso8601('2022-12-15T17:17:10.101Z'),
@@ -210,7 +210,7 @@ req = Models::Operations::PatchPropertyResidentRequest.new(
       ),
     ],
     type: Models::Shared::PropertyResidentType::CO_RESIDENT,
-    updated_at: DateTime.iso8601('2021-12-28T12:58:34.591Z')
+    updated_at: DateTime.iso8601('2021-12-29T05:30:17.169Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -310,7 +310,7 @@ req = Models::Operations::UpdatePropertyResidentRequest.new(
       ),
     ],
     first_name: 'Sallie',
-    id: '13721028-897b-491a-b351-52e3e0431576',
+    id: '6896ea5a-68ce-4cec-9057-bc987d9aefcb',
     last_name: 'Daniel',
     metadata: [],
     move_in_at: DateTime.iso8601('2022-12-15T17:17:10.101Z'),
@@ -324,7 +324,7 @@ req = Models::Operations::UpdatePropertyResidentRequest.new(
       ),
     ],
     type: Models::Shared::PropertyResidentType::CO_RESIDENT,
-    updated_at: DateTime.iso8601('2021-12-28T12:58:34.591Z')
+    updated_at: DateTime.iso8601('2021-12-29T05:30:17.169Z')
   ),
   connection_id: '<id>',
   id: '<id>'

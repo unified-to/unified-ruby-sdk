@@ -19,6 +19,9 @@ module UnifiedRubySDK
           OFFER = new('OFFER')
           ALERT = new('ALERT')
           STORY = new('STORY')
+          REEL = new('REEL')
+          SHORT = new('SHORT')
+          CAROUSEL = new('CAROUSEL')
           OTHER = new('OTHER')
         end
         open!

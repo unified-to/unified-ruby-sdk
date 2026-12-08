@@ -34,15 +34,15 @@ res = s.bankfeedtransaction.create_accounting_bankfeedtransaction(accounting_ban
   created_at: DateTime.iso8601('2022-03-24T23:41:08.374Z'),
   currency: 'CAD',
   description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-  id: 'b3139be8-1c44-4498-b1c9-65b791de5062',
+  id: 'ea7e8318-021d-46fb-b79e-42fd2543f5ac',
   is_pending: true,
   merchant_name: 'McKenzie Inc',
   metadata: [],
-  posted_at: DateTime.iso8601('2025-05-14T21:37:12.097Z'),
+  posted_at: DateTime.iso8601('2025-05-16T21:43:13.542Z'),
   reference: '09339705',
-  transaction_at: DateTime.iso8601('2022-08-02T18:27:35.844Z'),
+  transaction_at: DateTime.iso8601('2022-08-02T23:56:41.394Z'),
   type: Models::Shared::AccountingBankfeedtransactionType::CREDIT,
-  updated_at: DateTime.iso8601('2022-05-26T17:12:53.838Z')
+  updated_at: DateTime.iso8601('2022-05-26T19:50:44.893Z')
 ), connection_id: '<id>')
 
 unless res.accounting_bankfeedtransaction.nil?
@@ -182,15 +182,15 @@ req = Models::Operations::PatchAccountingBankfeedtransactionRequest.new(
     created_at: DateTime.iso8601('2022-03-24T23:41:08.374Z'),
     currency: 'CAD',
     description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-    id: '8a9ee130-f616-4549-b070-0a26f66254dc',
+    id: '45d64033-d40a-4d65-8ce7-f54e220d78c5',
     is_pending: true,
     merchant_name: 'McKenzie Inc',
     metadata: [],
-    posted_at: DateTime.iso8601('2025-05-14T21:37:12.102Z'),
+    posted_at: DateTime.iso8601('2025-05-16T21:43:13.546Z'),
     reference: '09339705',
-    transaction_at: DateTime.iso8601('2022-08-02T18:27:35.845Z'),
+    transaction_at: DateTime.iso8601('2022-08-02T23:56:41.394Z'),
     type: Models::Shared::AccountingBankfeedtransactionType::CREDIT,
-    updated_at: DateTime.iso8601('2022-05-26T17:12:53.839Z')
+    updated_at: DateTime.iso8601('2022-05-26T19:50:44.893Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -286,15 +286,15 @@ req = Models::Operations::UpdateAccountingBankfeedtransactionRequest.new(
     created_at: DateTime.iso8601('2022-03-24T23:41:08.374Z'),
     currency: 'CAD',
     description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-    id: '8a9ee130-f616-4549-b070-0a26f66254dc',
+    id: '45d64033-d40a-4d65-8ce7-f54e220d78c5',
     is_pending: true,
     merchant_name: 'McKenzie Inc',
     metadata: [],
-    posted_at: DateTime.iso8601('2025-05-14T21:37:12.102Z'),
+    posted_at: DateTime.iso8601('2025-05-16T21:43:13.546Z'),
     reference: '09339705',
-    transaction_at: DateTime.iso8601('2022-08-02T18:27:35.845Z'),
+    transaction_at: DateTime.iso8601('2022-08-02T23:56:41.394Z'),
     type: Models::Shared::AccountingBankfeedtransactionType::CREDIT,
-    updated_at: DateTime.iso8601('2022-05-26T17:12:53.839Z')
+    updated_at: DateTime.iso8601('2022-05-26T19:50:44.893Z')
   ),
   connection_id: '<id>',
   id: '<id>'

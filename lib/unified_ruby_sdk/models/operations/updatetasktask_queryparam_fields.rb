@@ -37,6 +37,7 @@ module UnifiedRubySDK
           TIME_SPENT_UNIT = new('time_spent_unit')
           PROGRESS = new('progress')
           STORY_POINTS = new('story_points')
+          ORIGINAL_STATUS = new('original_status')
           RAW = new('raw')
         end
       end

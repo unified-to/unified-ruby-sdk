@@ -60,6 +60,8 @@ module UnifiedRubySDK
           LEAVE_START_AT = new('leave_start_at')
           LEAVE_END_AT = new('leave_end_at')
           EMPLOYMENT_STATUS_REASON = new('employment_status_reason')
+          IS_I9_VERIFIED = new('is_i9_verified')
+          I9_VERIFIED_AT = new('i9_verified_at')
           RAW = new('raw')
           UNIFIED_PERSON_IDS = new('__unified_person_ids')
         end
