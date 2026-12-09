@@ -48,10 +48,10 @@ res = s.company.create_ats_company(ats_company: Models::Shared::AtsCompany.new(
       type: Models::Shared::AtsFeeType::CONTINGENCY
     ),
   ],
-  id: 'd468378d-f834-41b8-989e-d406eae0732c',
+  id: '562addab-a3fa-4f88-befa-898a169dae58',
   name: 'Streich, Mohr and Barton',
   phone: '245-586-5728 x0090',
-  updated_at: DateTime.iso8601('2020-10-10T10:14:22.473Z'),
+  updated_at: DateTime.iso8601('2020-10-10T14:29:32.786Z'),
   website_url: 'https://www.streichmohr.com'
 ), connection_id: '<id>')
 
@@ -126,7 +126,7 @@ res = s.company.create_crm_company(crm_company: Models::Shared::CrmCompany.new(
     ),
   ],
   employees: 4177.0,
-  id: '74a6b12c-bd02-499b-8fb7-afcf0ca232f7',
+  id: '3bb78104-cd5b-4cc1-b4ce-87e650c04a0a',
   industry: 'Accounts',
   is_active: true,
   link_urls: [
@@ -138,7 +138,7 @@ res = s.company.create_crm_company(crm_company: Models::Shared::CrmCompany.new(
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CrmMetadataFormat::TEXT,
-      id: '155d4147-c19b-4903-8b5a-a0162a012427',
+      id: '655e15d5-47de-4213-81f4-63b5c27905cc',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'crur'
@@ -157,7 +157,7 @@ res = s.company.create_crm_company(crm_company: Models::Shared::CrmCompany.new(
     ),
   ],
   timezone: 'Australia/Hobart',
-  updated_at: DateTime.iso8601('2025-04-07T23:20:06.080Z'),
+  updated_at: DateTime.iso8601('2025-04-08T15:47:59.444Z'),
   websites: [
     'https://www.muellergroup.com',
   ]
@@ -214,11 +214,11 @@ res = s.company.create_hris_company(hris_company: Models::Shared::HrisCompany.ne
     region_code: 'DE'
   ),
   created_at: DateTime.iso8601('2021-05-02T22:27:38.970Z'),
-  id: '279bfc88-08cd-4f6a-8746-c2aebaeb1a67',
+  id: '982d13e2-0dc8-4cdf-85a7-24c4960f4faa',
   legal_name: 'Robel LLC LLC',
   metadata: [],
   name: 'Robel LLC',
-  updated_at: DateTime.iso8601('2026-11-25T08:58:34.146Z')
+  updated_at: DateTime.iso8601('2026-11-26T06:53:59.821Z')
 ), connection_id: '<id>')
 
 unless res.hris_company.nil?
@@ -575,10 +575,10 @@ req = Models::Operations::PatchAtsCompanyRequest.new(
         type: Models::Shared::AtsFeeType::CONTINGENCY
       ),
     ],
-    id: '561a98a0-5daa-4ee9-afe5-cfbfb5c1eaa1',
+    id: '867f4b7e-20b4-491c-9594-c2e86c60dd33',
     name: 'Streich, Mohr and Barton',
     phone: '245-586-5728 x0090',
-    updated_at: DateTime.iso8601('2020-10-10T10:14:22.474Z'),
+    updated_at: DateTime.iso8601('2020-10-10T14:29:32.787Z'),
     website_url: 'https://www.streichmohr.com'
   ),
   connection_id: '<id>',
@@ -656,7 +656,7 @@ req = Models::Operations::PatchCrmCompanyRequest.new(
       ),
     ],
     employees: 4177.0,
-    id: '26ea2c54-957f-4a71-9f50-c3a4d3c014e4',
+    id: '4299d207-7b9a-4edf-a1ad-f7a34553a37f',
     industry: 'Accounts',
     is_active: true,
     link_urls: [
@@ -668,7 +668,7 @@ req = Models::Operations::PatchCrmCompanyRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: 'e59b9b6f-057d-44b4-8e2e-e2dda77a53f0',
+        id: '82c0dea0-e7ed-4662-9391-ccfba7337c8d',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'crur'
@@ -687,7 +687,7 @@ req = Models::Operations::PatchCrmCompanyRequest.new(
       ),
     ],
     timezone: 'Australia/Hobart',
-    updated_at: DateTime.iso8601('2025-04-07T23:20:06.087Z'),
+    updated_at: DateTime.iso8601('2025-04-08T15:47:59.455Z'),
     websites: [
       'https://www.muellergroup.com',
     ]
@@ -747,11 +747,11 @@ req = Models::Operations::PatchHrisCompanyRequest.new(
       region_code: 'DE'
     ),
     created_at: DateTime.iso8601('2021-05-02T22:27:38.970Z'),
-    id: 'a22da846-60bc-48da-954a-b0a7e8419579',
+    id: '4c516223-88b9-4760-bc7d-ebc6d4d1d139',
     legal_name: 'Robel LLC LLC',
     metadata: [],
     name: 'Robel LLC',
-    updated_at: DateTime.iso8601('2026-11-25T08:58:34.152Z')
+    updated_at: DateTime.iso8601('2026-11-26T06:53:59.827Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -932,10 +932,10 @@ req = Models::Operations::UpdateAtsCompanyRequest.new(
         type: Models::Shared::AtsFeeType::CONTINGENCY
       ),
     ],
-    id: '561a98a0-5daa-4ee9-afe5-cfbfb5c1eaa1',
+    id: '867f4b7e-20b4-491c-9594-c2e86c60dd33',
     name: 'Streich, Mohr and Barton',
     phone: '245-586-5728 x0090',
-    updated_at: DateTime.iso8601('2020-10-10T10:14:22.474Z'),
+    updated_at: DateTime.iso8601('2020-10-10T14:29:32.787Z'),
     website_url: 'https://www.streichmohr.com'
   ),
   connection_id: '<id>',
@@ -1013,7 +1013,7 @@ req = Models::Operations::UpdateCrmCompanyRequest.new(
       ),
     ],
     employees: 4177.0,
-    id: '26ea2c54-957f-4a71-9f50-c3a4d3c014e4',
+    id: '4299d207-7b9a-4edf-a1ad-f7a34553a37f',
     industry: 'Accounts',
     is_active: true,
     link_urls: [
@@ -1025,7 +1025,7 @@ req = Models::Operations::UpdateCrmCompanyRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: 'e59b9b6f-057d-44b4-8e2e-e2dda77a53f0',
+        id: '82c0dea0-e7ed-4662-9391-ccfba7337c8d',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'crur'
@@ -1044,7 +1044,7 @@ req = Models::Operations::UpdateCrmCompanyRequest.new(
       ),
     ],
     timezone: 'Australia/Hobart',
-    updated_at: DateTime.iso8601('2025-04-07T23:20:06.087Z'),
+    updated_at: DateTime.iso8601('2025-04-08T15:47:59.455Z'),
     websites: [
       'https://www.muellergroup.com',
     ]
@@ -1104,11 +1104,11 @@ req = Models::Operations::UpdateHrisCompanyRequest.new(
       region_code: 'DE'
     ),
     created_at: DateTime.iso8601('2021-05-02T22:27:38.970Z'),
-    id: 'a22da846-60bc-48da-954a-b0a7e8419579',
+    id: '4c516223-88b9-4760-bc7d-ebc6d4d1d139',
     legal_name: 'Robel LLC LLC',
     metadata: [],
     name: 'Robel LLC',
-    updated_at: DateTime.iso8601('2026-11-25T08:58:34.152Z')
+    updated_at: DateTime.iso8601('2026-11-26T06:53:59.827Z')
   ),
   connection_id: '<id>',
   id: '<id>'

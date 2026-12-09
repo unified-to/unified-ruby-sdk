@@ -32,14 +32,14 @@ res = s.vendorcredit.create_accounting_vendorcredit(accounting_vendorcredit: Mod
   balance_amount: 0.0,
   created_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
   currency: 'USD',
-  id: '69e3c93a-7db9-4f21-ac38-6788c2b17257',
+  id: '63b049f6-925a-41cb-a8b7-7b693ad56044',
   lineitems: [],
   metadata: [],
   notes: 'Avaritia tantum campana comitatus atrox.',
   posted_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
   status: Models::Shared::AccountingVendorcreditStatus::AUTHORIZED,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2023-10-09T10:20:26.014Z')
+  updated_at: DateTime.iso8601('2023-10-09T13:15:51.147Z')
 ), connection_id: '<id>')
 
 unless res.accounting_vendorcredit.nil?
@@ -177,14 +177,14 @@ req = Models::Operations::PatchAccountingVendorcreditRequest.new(
     balance_amount: 0.0,
     created_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     currency: 'USD',
-    id: 'c45c5a49-6de6-4a41-bf08-ca6633c0a12c',
+    id: '20852df5-0c00-43f1-8106-f73d8579f0fe',
     lineitems: [],
     metadata: [],
     notes: 'Avaritia tantum campana comitatus atrox.',
     posted_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     status: Models::Shared::AccountingVendorcreditStatus::AUTHORIZED,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-09T10:20:26.016Z')
+    updated_at: DateTime.iso8601('2023-10-09T13:15:51.149Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -278,14 +278,14 @@ req = Models::Operations::UpdateAccountingVendorcreditRequest.new(
     balance_amount: 0.0,
     created_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     currency: 'USD',
-    id: 'c45c5a49-6de6-4a41-bf08-ca6633c0a12c',
+    id: '20852df5-0c00-43f1-8106-f73d8579f0fe',
     lineitems: [],
     metadata: [],
     notes: 'Avaritia tantum campana comitatus atrox.',
     posted_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     status: Models::Shared::AccountingVendorcreditStatus::AUTHORIZED,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-09T10:20:26.016Z')
+    updated_at: DateTime.iso8601('2023-10-09T13:15:51.149Z')
   ),
   connection_id: '<id>',
   id: '<id>'

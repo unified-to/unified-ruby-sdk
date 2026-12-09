@@ -40,18 +40,18 @@ res = s.campaign.create_ads_campaign(ads_campaign: Models::Shared::AdsCampaign.n
   created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
   currency: 'USD',
   effective_status: Models::Shared::EffectiveStatus::NOT_ELIGIBLE,
-  end_at: DateTime.iso8601('2025-07-03T21:19:43.404Z'),
-  id: '85255e8a-24bc-4f26-9ef1-bd986627e0eb',
+  end_at: DateTime.iso8601('2025-07-04T12:27:25.975Z'),
+  id: '2a90e146-d7c7-4942-8ff0-caf410dd0eba',
   labels: [
     'adsuesco',
   ],
   metadata: [],
   name: 'Davis-Ziemann - Gerhold',
-  start_at: DateTime.iso8601('2022-07-23T06:26:08.418Z'),
+  start_at: DateTime.iso8601('2022-07-23T07:16:14.630Z'),
   status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
   targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
   total_spend_amount: 2349.8_642_875_347_286,
-  updated_at: DateTime.iso8601('2026-02-09T21:07:33.759Z')
+  updated_at: DateTime.iso8601('2026-02-10T15:11:18.473Z')
 ), connection_id: '<id>')
 
 unless res.ads_campaign.nil?
@@ -99,7 +99,7 @@ res = s.campaign.create_martech_campaign(marketing_campaign: Models::Shared::Mar
   created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
   from_email: 'liana.dare@gmail.com',
   from_name: 'Liana Dare',
-  id: '6b60ab75-e727-4220-930f-9555cfb021d5',
+  id: '8bf0ea3a-2a8b-4bc0-8001-77e783deb0a1',
   metadata: [],
   name: 'Sumo trepide utpote conculco tibi solio supplanto.',
   preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -108,7 +108,7 @@ res = s.campaign.create_martech_campaign(marketing_campaign: Models::Shared::Mar
   status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
   subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
   type: 'absplit',
-  updated_at: DateTime.iso8601('2022-07-12T02:38:47.450Z')
+  updated_at: DateTime.iso8601('2022-07-12T11:50:12.542Z')
 ), connection_id: '<id>')
 
 unless res.marketing_campaign.nil?
@@ -335,18 +335,18 @@ req = Models::Operations::PatchAdsCampaignRequest.new(
     created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
     currency: 'USD',
     effective_status: Models::Shared::EffectiveStatus::NOT_ELIGIBLE,
-    end_at: DateTime.iso8601('2025-07-03T21:19:43.443Z'),
-    id: '16966b7b-ad40-4ebe-b1c2-1a691d2acdac',
+    end_at: DateTime.iso8601('2025-07-04T12:27:26.027Z'),
+    id: '438fd6fa-b717-4fea-813e-8700a27d4b7c',
     labels: [
       'adsuesco',
     ],
     metadata: [],
     name: 'Davis-Ziemann - Gerhold',
-    start_at: DateTime.iso8601('2022-07-23T06:26:08.420Z'),
+    start_at: DateTime.iso8601('2022-07-23T07:16:14.633Z'),
     status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
     targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
     total_spend_amount: 2349.8_642_875_347_286,
-    updated_at: DateTime.iso8601('2026-02-09T21:07:33.805Z')
+    updated_at: DateTime.iso8601('2026-02-10T15:11:18.535Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -397,7 +397,7 @@ req = Models::Operations::PatchMartechCampaignRequest.new(
     created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
     from_email: 'liana.dare@gmail.com',
     from_name: 'Liana Dare',
-    id: 'd1bb5a50-2499-48b0-b783-0f00d7058872',
+    id: '64633b5b-1d4f-4c28-a351-ebc53b0047b4',
     metadata: [],
     name: 'Sumo trepide utpote conculco tibi solio supplanto.',
     preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -406,7 +406,7 @@ req = Models::Operations::PatchMartechCampaignRequest.new(
     status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
     subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
     type: 'absplit',
-    updated_at: DateTime.iso8601('2022-07-12T02:38:47.453Z')
+    updated_at: DateTime.iso8601('2022-07-12T11:50:12.545Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -544,18 +544,18 @@ req = Models::Operations::UpdateAdsCampaignRequest.new(
     created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
     currency: 'USD',
     effective_status: Models::Shared::EffectiveStatus::NOT_ELIGIBLE,
-    end_at: DateTime.iso8601('2025-07-03T21:19:43.443Z'),
-    id: '16966b7b-ad40-4ebe-b1c2-1a691d2acdac',
+    end_at: DateTime.iso8601('2025-07-04T12:27:26.027Z'),
+    id: '438fd6fa-b717-4fea-813e-8700a27d4b7c',
     labels: [
       'adsuesco',
     ],
     metadata: [],
     name: 'Davis-Ziemann - Gerhold',
-    start_at: DateTime.iso8601('2022-07-23T06:26:08.420Z'),
+    start_at: DateTime.iso8601('2022-07-23T07:16:14.633Z'),
     status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
     targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
     total_spend_amount: 2349.8_642_875_347_286,
-    updated_at: DateTime.iso8601('2026-02-09T21:07:33.805Z')
+    updated_at: DateTime.iso8601('2026-02-10T15:11:18.535Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -606,7 +606,7 @@ req = Models::Operations::UpdateMartechCampaignRequest.new(
     created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
     from_email: 'liana.dare@gmail.com',
     from_name: 'Liana Dare',
-    id: 'd1bb5a50-2499-48b0-b783-0f00d7058872',
+    id: '64633b5b-1d4f-4c28-a351-ebc53b0047b4',
     metadata: [],
     name: 'Sumo trepide utpote conculco tibi solio supplanto.',
     preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -615,7 +615,7 @@ req = Models::Operations::UpdateMartechCampaignRequest.new(
     status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
     subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
     type: 'absplit',
-    updated_at: DateTime.iso8601('2022-07-12T02:38:47.453Z')
+    updated_at: DateTime.iso8601('2022-07-12T11:50:12.545Z')
   ),
   connection_id: '<id>',
   id: '<id>'

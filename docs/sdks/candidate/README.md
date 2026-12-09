@@ -80,7 +80,7 @@ res = s.candidate.create_ats_candidate(ats_candidate: Models::Shared::AtsCandida
   ],
   first_name: 'Alyce',
   has_do_not_contact: false,
-  id: 'd87733c9-ad48-4cda-a544-ac78a094eb27',
+  id: '93c9adfc-6b47-434b-b4f4-ceb43fd9982c',
   image_url: 'https://avatars.githubusercontent.com/u/99913246',
   is_private: true,
   job_ids: [],
@@ -94,7 +94,7 @@ res = s.candidate.create_ats_candidate(ats_candidate: Models::Shared::AtsCandida
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: 'a154e0af-3619-4db5-9186-0bdd5271b60d',
+      id: '81ad9076-5a48-4ff3-9d89-2d35ff087332',
       namespace: 'custom',
       slug: 'custom_field',
       value: 'chirographum'
@@ -121,7 +121,7 @@ res = s.candidate.create_ats_candidate(ats_candidate: Models::Shared::AtsCandida
     ),
   ],
   title: 'Internal Paradigm Consultant',
-  updated_at: DateTime.iso8601('2024-05-07T06:20:35.539Z'),
+  updated_at: DateTime.iso8601('2024-05-07T10:15:40.364Z'),
   web_url: 'https://light-meander.com/'
 ), connection_id: '<id>')
 
@@ -308,7 +308,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
     ],
     first_name: 'Alyce',
     has_do_not_contact: false,
-    id: 'd4841025-056d-4462-9e27-62c095dbc73d',
+    id: '2db39872-73f6-477e-a089-132288670760',
     image_url: 'https://avatars.githubusercontent.com/u/99913246',
     is_private: true,
     job_ids: [],
@@ -322,7 +322,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: 'fbef7649-4005-46c5-91f6-47c3fa5e38ee',
+        id: '71d4e0ab-d44f-49bb-a154-3ec91f8a2d19',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'chirographum'
@@ -349,7 +349,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
       ),
     ],
     title: 'Internal Paradigm Consultant',
-    updated_at: DateTime.iso8601('2024-05-07T06:20:35.542Z'),
+    updated_at: DateTime.iso8601('2024-05-07T10:15:40.367Z'),
     web_url: 'https://light-meander.com/'
   ),
   connection_id: '<id>',
@@ -492,7 +492,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
     ],
     first_name: 'Alyce',
     has_do_not_contact: false,
-    id: 'd4841025-056d-4462-9e27-62c095dbc73d',
+    id: '2db39872-73f6-477e-a089-132288670760',
     image_url: 'https://avatars.githubusercontent.com/u/99913246',
     is_private: true,
     job_ids: [],
@@ -506,7 +506,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: 'fbef7649-4005-46c5-91f6-47c3fa5e38ee',
+        id: '71d4e0ab-d44f-49bb-a154-3ec91f8a2d19',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'chirographum'
@@ -533,7 +533,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
       ),
     ],
     title: 'Internal Paradigm Consultant',
-    updated_at: DateTime.iso8601('2024-05-07T06:20:35.542Z'),
+    updated_at: DateTime.iso8601('2024-05-07T10:15:40.367Z'),
     web_url: 'https://light-meander.com/'
   ),
   connection_id: '<id>',

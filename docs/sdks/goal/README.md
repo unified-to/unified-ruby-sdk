@@ -5,8 +5,10 @@
 ### Available Operations
 
 * [create_performance_goal](#create_performance_goal) - Create a goal
+* [get_fhir_goal](#get_fhir_goal) - Read a Goal
 * [get_healthcare_goal](#get_healthcare_goal) - Retrieve a goal
 * [get_performance_goal](#get_performance_goal) - Retrieve a goal
+* [list_fhir_goals](#list_fhir_goals) - Search Goal resources
 * [list_healthcare_goals](#list_healthcare_goals) - List all goals
 * [list_performance_goals](#list_performance_goals) - List all goals
 * [patch_performance_goal](#patch_performance_goal) - Update a goal
@@ -32,14 +34,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.goal.create_performance_goal(performance_goal: Models::Shared::PerformanceGoal.new(
   created_at: DateTime.iso8601('2020-01-09T20:43:07.380Z'),
   description: 'Vel facere valeo vallum degero vado thymum patruus.',
-  due_at: DateTime.iso8601('2026-09-14T03:23:40.956Z'),
-  id: 'e8dff2f6-28f9-4eb6-8214-0f94d0d0a49b',
+  due_at: DateTime.iso8601('2026-09-15T00:42:47.461Z'),
+  id: '409531c9-b445-4e8c-b8c3-a08ce615d5da',
   metadata: [],
   milestones: [
     Models::Shared::PerformanceGoalMilestone.new(
       current_value: 10.0,
-      due_at: DateTime.iso8601('2026-07-19T04:05:51.956Z'),
-      id: 'd697864e-ba33-4ed2-9ef9-2364ebd95856',
+      due_at: DateTime.iso8601('2026-07-20T00:55:06.002Z'),
+      id: '1e95dc86-03a3-4e72-8dc9-a8109cb8a978',
       is_completed: true,
       name: 'Balanced system-worthy collaboration',
       target_value: 32.0,
@@ -48,8 +50,8 @@ res = s.goal.create_performance_goal(performance_goal: Models::Shared::Performan
     ),
     Models::Shared::PerformanceGoalMilestone.new(
       current_value: 0.0,
-      due_at: DateTime.iso8601('2026-09-24T00:45:14.378Z'),
-      id: '86c25487-1740-4756-ba18-2d73808f52f8',
+      due_at: DateTime.iso8601('2026-09-24T22:09:32.048Z'),
+      id: 'ac26f57f-b75b-4cbc-8572-5d53f733f8d1',
       is_completed: true,
       name: 'Persevering zero tolerance forecast',
       target_value: 32.0,
@@ -58,8 +60,8 @@ res = s.goal.create_performance_goal(performance_goal: Models::Shared::Performan
     Models::Shared::PerformanceGoalMilestone.new(
       current_value: 31.0,
       description: 'Adiuvo ullus magnam eos cohors.',
-      due_at: DateTime.iso8601('2026-11-27T04:52:01.822Z'),
-      id: 'af25afa2-42d8-464d-b010-d7cfd732f7a5',
+      due_at: DateTime.iso8601('2026-11-28T02:49:58.503Z'),
+      id: 'c9c5bdf3-70a9-43a8-99aa-d398b4decab9',
       is_completed: true,
       name: 'Networked logistical toolset',
       target_value: 32.0,
@@ -68,10 +70,10 @@ res = s.goal.create_performance_goal(performance_goal: Models::Shared::Performan
   ],
   name: 'User-centric radical parallelism',
   progress: 3.0,
-  start_at: DateTime.iso8601('2025-08-31T13:26:33.876Z'),
+  start_at: DateTime.iso8601('2025-09-01T07:27:09.154Z'),
   status: Models::Shared::PerformanceGoalStatus::CLOSED,
   type: Models::Shared::PerformanceGoalSchemasType::COMPANY,
-  updated_at: DateTime.iso8601('2022-10-01T23:59:49.568Z'),
+  updated_at: DateTime.iso8601('2022-10-02T08:42:10.808Z'),
   weight: 5.0
 ), connection_id: '<id>')
 
@@ -93,6 +95,47 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::CreatePerformanceGoalResponse)](../../models/operations/createperformancegoalresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_fhir_goal
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getFhirGoal" method="get" path="/fhir/{connection_id}/Goal/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.goal.get_fhir_goal(connection_id: '<id>', id: '<id>')
+
+unless res.fhir_goal.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter            | Type                 | Required             | Description          |
+| -------------------- | -------------------- | -------------------- | -------------------- |
+| `connection_id`      | *::String*           | :heavy_check_mark:   | ID of the connection |
+| `id`                 | *::String*           | :heavy_check_mark:   | ID of the Goal       |
+
+### Response
+
+**[T.nilable(Models::Operations::GetFhirGoalResponse)](../../models/operations/getfhirgoalresponse.md)**
 
 ### Errors
 
@@ -179,6 +222,50 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::GetPerformanceGoalResponse)](../../models/operations/getperformancegoalresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## list_fhir_goals
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listFhirGoals" method="get" path="/fhir/{connection_id}/Goal" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListFhirGoalsRequest.new(
+  connection_id: '<id>'
+)
+res = s.goal.list_fhir_goals(request: req)
+
+unless res.fhir_bundle.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                   | Type                                                                                        | Required                                                                                    | Description                                                                                 |
+| ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `request`                                                                                   | [Models::Operations::ListFhirGoalsRequest](../../models/operations/listfhirgoalsrequest.md) | :heavy_check_mark:                                                                          | The request object to use for the request.                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::ListFhirGoalsResponse)](../../models/operations/listfhirgoalsresponse.md)**
 
 ### Errors
 
@@ -295,14 +382,14 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
   performance_goal: Models::Shared::PerformanceGoal.new(
     created_at: DateTime.iso8601('2020-01-09T20:43:07.380Z'),
     description: 'Vel facere valeo vallum degero vado thymum patruus.',
-    due_at: DateTime.iso8601('2026-09-14T03:23:40.966Z'),
-    id: '1d16c1ae-f14c-433d-8508-e24f7032883d',
+    due_at: DateTime.iso8601('2026-09-15T00:42:47.474Z'),
+    id: '9e93ef43-5240-4af0-9c87-daa92fb4c55d',
     metadata: [],
     milestones: [
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 10.0,
-        due_at: DateTime.iso8601('2026-07-19T04:05:51.965Z'),
-        id: '39ebfa27-1655-4ec9-833f-91028af210ae',
+        due_at: DateTime.iso8601('2026-07-20T00:55:06.015Z'),
+        id: '532f21f1-5f70-4a7b-ab1f-861fd62730f4',
         is_completed: true,
         name: 'Balanced system-worthy collaboration',
         target_value: 32.0,
@@ -311,8 +398,8 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
       ),
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 0.0,
-        due_at: DateTime.iso8601('2026-09-24T00:45:14.388Z'),
-        id: 'f8b8afca-426d-414b-8e76-b34b697c4e89',
+        due_at: DateTime.iso8601('2026-09-24T22:09:32.062Z'),
+        id: '971f0361-69d1-4c9b-90ec-656d5aff411d',
         is_completed: true,
         name: 'Persevering zero tolerance forecast',
         target_value: 32.0,
@@ -321,8 +408,8 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 31.0,
         description: 'Adiuvo ullus magnam eos cohors.',
-        due_at: DateTime.iso8601('2026-11-27T04:52:01.832Z'),
-        id: 'fa8a8be9-d19d-45ce-8d70-a9824b83bccb',
+        due_at: DateTime.iso8601('2026-11-28T02:49:58.517Z'),
+        id: '61448e2f-0da1-4164-9cd6-229d5df33740',
         is_completed: true,
         name: 'Networked logistical toolset',
         target_value: 32.0,
@@ -331,10 +418,10 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
     ],
     name: 'User-centric radical parallelism',
     progress: 3.0,
-    start_at: DateTime.iso8601('2025-08-31T13:26:33.884Z'),
+    start_at: DateTime.iso8601('2025-09-01T07:27:09.165Z'),
     status: Models::Shared::PerformanceGoalStatus::CLOSED,
     type: Models::Shared::PerformanceGoalSchemasType::COMPANY,
-    updated_at: DateTime.iso8601('2022-10-01T23:59:49.572Z'),
+    updated_at: DateTime.iso8601('2022-10-02T08:42:10.813Z'),
     weight: 5.0
   ),
   connection_id: '<id>',
@@ -427,14 +514,14 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
   performance_goal: Models::Shared::PerformanceGoal.new(
     created_at: DateTime.iso8601('2020-01-09T20:43:07.380Z'),
     description: 'Vel facere valeo vallum degero vado thymum patruus.',
-    due_at: DateTime.iso8601('2026-09-14T03:23:40.966Z'),
-    id: '1d16c1ae-f14c-433d-8508-e24f7032883d',
+    due_at: DateTime.iso8601('2026-09-15T00:42:47.474Z'),
+    id: '9e93ef43-5240-4af0-9c87-daa92fb4c55d',
     metadata: [],
     milestones: [
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 10.0,
-        due_at: DateTime.iso8601('2026-07-19T04:05:51.965Z'),
-        id: '39ebfa27-1655-4ec9-833f-91028af210ae',
+        due_at: DateTime.iso8601('2026-07-20T00:55:06.015Z'),
+        id: '532f21f1-5f70-4a7b-ab1f-861fd62730f4',
         is_completed: true,
         name: 'Balanced system-worthy collaboration',
         target_value: 32.0,
@@ -443,8 +530,8 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
       ),
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 0.0,
-        due_at: DateTime.iso8601('2026-09-24T00:45:14.388Z'),
-        id: 'f8b8afca-426d-414b-8e76-b34b697c4e89',
+        due_at: DateTime.iso8601('2026-09-24T22:09:32.062Z'),
+        id: '971f0361-69d1-4c9b-90ec-656d5aff411d',
         is_completed: true,
         name: 'Persevering zero tolerance forecast',
         target_value: 32.0,
@@ -453,8 +540,8 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 31.0,
         description: 'Adiuvo ullus magnam eos cohors.',
-        due_at: DateTime.iso8601('2026-11-27T04:52:01.832Z'),
-        id: 'fa8a8be9-d19d-45ce-8d70-a9824b83bccb',
+        due_at: DateTime.iso8601('2026-11-28T02:49:58.517Z'),
+        id: '61448e2f-0da1-4164-9cd6-229d5df33740',
         is_completed: true,
         name: 'Networked logistical toolset',
         target_value: 32.0,
@@ -463,10 +550,10 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
     ],
     name: 'User-centric radical parallelism',
     progress: 3.0,
-    start_at: DateTime.iso8601('2025-08-31T13:26:33.884Z'),
+    start_at: DateTime.iso8601('2025-09-01T07:27:09.165Z'),
     status: Models::Shared::PerformanceGoalStatus::CLOSED,
     type: Models::Shared::PerformanceGoalSchemasType::COMPANY,
-    updated_at: DateTime.iso8601('2022-10-01T23:59:49.572Z'),
+    updated_at: DateTime.iso8601('2022-10-02T08:42:10.813Z'),
     weight: 5.0
   ),
   connection_id: '<id>',

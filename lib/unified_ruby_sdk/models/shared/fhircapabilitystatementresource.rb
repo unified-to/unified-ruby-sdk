@@ -16,13 +16,16 @@ module UnifiedRubySDK
         field :type, ::String, { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('type'), required: true } }
         # What operations are supported?
         field :interaction, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::FhirCapabilityStatementInteraction)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('interaction') } }
+        # Definition of a resource operation
+        field :operation, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::FhirCapabilityStatementOperation)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('operation') } }
         # Search parameters supported by implementation
         field :search_param, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::FhirCapabilityStatementSearchParam)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('searchParam') } }
 
-        sig { params(type: ::String, interaction: T.nilable(T::Array[Models::Shared::FhirCapabilityStatementInteraction]), search_param: T.nilable(T::Array[Models::Shared::FhirCapabilityStatementSearchParam])).void }
-        def initialize(type:, interaction: nil, search_param: nil)
+        sig { params(type: ::String, interaction: T.nilable(T::Array[Models::Shared::FhirCapabilityStatementInteraction]), operation: T.nilable(T::Array[Models::Shared::FhirCapabilityStatementOperation]), search_param: T.nilable(T::Array[Models::Shared::FhirCapabilityStatementSearchParam])).void }
+        def initialize(type:, interaction: nil, operation: nil, search_param: nil)
           @type = type
           @interaction = interaction
+          @operation = operation
           @search_param = search_param
         end
 
@@ -31,6 +34,7 @@ module UnifiedRubySDK
           return false unless other.is_a? self.class
           return false unless @type == other.type
           return false unless @interaction == other.interaction
+          return false unless @operation == other.operation
           return false unless @search_param == other.search_param
           true
         end

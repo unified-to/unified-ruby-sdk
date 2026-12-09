@@ -12,6 +12,8 @@ class UnifiedRubySDK::Models::Shared::FhirCapabilityStatementResource
   def type=(str_); end
   def interaction(); end
   def interaction=(str_); end
+  def operation(); end
+  def operation=(str_); end
   def search_param(); end
   def search_param=(str_); end
 end

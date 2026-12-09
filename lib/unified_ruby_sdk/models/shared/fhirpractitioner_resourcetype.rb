@@ -23,6 +23,13 @@ module UnifiedRubySDK
           OPERATION_OUTCOME = new('OperationOutcome')
           CAPABILITY_STATEMENT = new('CapabilityStatement')
           DIAGNOSTIC_REPORT = new('DiagnosticReport')
+          DOCUMENT_REFERENCE = new('DocumentReference')
+          PROCEDURE = new('Procedure')
+          CARE_PLAN = new('CarePlan')
+          GOAL = new('Goal')
+          COVERAGE = new('Coverage')
+          APPOINTMENT = new('Appointment')
+          LOCATION = new('Location')
         end
         open!
       end

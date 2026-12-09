@@ -65,7 +65,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
   gender: Models::Shared::HrisEmployeeGender::INTERSEX,
   has_mfa: true,
   hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-  id: 'f6b8085c-1a62-4ac2-9658-102735e54d19',
+  id: 'c0de3dcf-be87-468a-8f84-655fda177a30',
   image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
   is_i9_verified: false,
   language_locale: 'in',
@@ -78,7 +78,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::HrisMetadataFormat::TEXT,
-      id: 'f7cf72a3-7eee-4fe3-972c-c5b6d336210e',
+      id: '28b5c7bb-1170-4681-b6c4-e99211abf7eb',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'denego'
@@ -124,7 +124,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
   timeoff_days_used: 9.0,
   timezone: 'Europe/Ljubljana',
   title: 'Corporate Functionality Executive',
-  updated_at: DateTime.iso8601('2023-03-22T02:49:50.963Z')
+  updated_at: DateTime.iso8601('2023-03-22T13:32:59.588Z')
 ), connection_id: '<id>')
 
 unless res.hris_employee.nil?
@@ -295,7 +295,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     gender: Models::Shared::HrisEmployeeGender::INTERSEX,
     has_mfa: true,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: '255376e0-ac74-4225-b154-8baaa9af8bbc',
+    id: 'ef77bbac-5936-4381-a155-b1b8972eefeb',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
     is_i9_verified: false,
     language_locale: 'in',
@@ -308,7 +308,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: 'cea6e8bc-e3fb-4807-a024-c72cb75af64b',
+        id: 'a6d8ee17-3b1a-4602-b15f-bf992c7df12e',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'denego'
@@ -354,7 +354,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     timeoff_days_used: 9.0,
     timezone: 'Europe/Ljubljana',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2023-03-22T02:49:50.981Z')
+    updated_at: DateTime.iso8601('2023-03-22T13:32:59.615Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -481,7 +481,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     gender: Models::Shared::HrisEmployeeGender::INTERSEX,
     has_mfa: true,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: '255376e0-ac74-4225-b154-8baaa9af8bbc',
+    id: 'ef77bbac-5936-4381-a155-b1b8972eefeb',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
     is_i9_verified: false,
     language_locale: 'in',
@@ -494,7 +494,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: 'cea6e8bc-e3fb-4807-a024-c72cb75af64b',
+        id: 'a6d8ee17-3b1a-4602-b15f-bf992c7df12e',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'denego'
@@ -540,7 +540,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     timeoff_days_used: 9.0,
     timezone: 'Europe/Ljubljana',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2023-03-22T02:49:50.981Z')
+    updated_at: DateTime.iso8601('2023-03-22T13:32:59.615Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -1,6 +1,6 @@
 # PropertyFhirBundleEntrySearchMode
 
-match
+match | include | outcome
 
 ## Example Usage
 
@@ -16,6 +16,8 @@ custom = PropertyFhirBundleEntrySearchMode.deserialize("custom_value")
 
 ## Values
 
-| Name    | Value   |
-| ------- | ------- |
-| `MATCH` | match   |
+| Name      | Value     |
+| --------- | --------- |
+| `MATCH`   | match     |
+| `INCLUDE` | include   |
+| `OUTCOME` | outcome   |

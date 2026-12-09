@@ -12,7 +12,7 @@ module UnifiedRubySDK
         extend T::Sig
         include Crystalline::MetadataFields
 
-        # match
+        # match | include | outcome
         field :mode, Crystalline::Nilable.new(Models::Shared::PropertyFhirBundleEntrySearchMode), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mode'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::PropertyFhirBundleEntrySearchMode, true) } }
 
         sig { params(mode: T.nilable(Models::Shared::PropertyFhirBundleEntrySearchMode)).void }

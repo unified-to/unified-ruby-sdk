@@ -7,11 +7,13 @@
 module UnifiedRubySDK
   module Models
     module Shared
-      # PropertyFhirBundleEntrySearchMode - match
+      # PropertyFhirBundleEntrySearchMode - match | include | outcome
       class PropertyFhirBundleEntrySearchMode
         include ::Crystalline::Enum
         enums do
           MATCH = new('match')
+          INCLUDE = new('include')
+          OUTCOME = new('outcome')
         end
         open!
       end

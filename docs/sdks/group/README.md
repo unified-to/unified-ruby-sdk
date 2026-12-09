@@ -48,15 +48,15 @@ res = s.group.create_ads_group(ads_group: Models::Shared::AdsGroup.new(
   created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
   currency: 'USD',
   effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-  end_at: DateTime.iso8601('2026-08-09T21:13:15.486Z'),
-  id: '54fa3594-6eff-498f-a301-05fbf0a3afb1',
+  end_at: DateTime.iso8601('2026-08-10T18:17:01.792Z'),
+  id: '1020ccac-f17b-4929-b79a-3ce1e978e8d0',
   language_locale: 'fr-FR',
   metadata: [],
   name: 'Shanahan, Schumm and Emard',
-  start_at: DateTime.iso8601('2026-02-21T00:50:38.544Z'),
+  start_at: DateTime.iso8601('2026-02-21T20:29:48.641Z'),
   status: Models::Shared::AdsGroupStatus::PROCESSING,
   targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-  updated_at: DateTime.iso8601('2022-01-29T15:19:37.280Z')
+  updated_at: DateTime.iso8601('2022-01-29T22:39:53.707Z')
 ), connection_id: '<id>')
 
 unless res.ads_group.nil?
@@ -103,12 +103,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.group.create_hris_group(hris_group: Models::Shared::HrisGroup.new(
   created_at: DateTime.iso8601('2023-11-01T13:13:40.714Z'),
   description: 'Umbra comptus temporibus.',
-  id: '665351bd-e9fc-4eeb-a9bf-507fefbd8669',
+  id: 'fbb14247-b5db-4125-98f0-1394ff05da02',
   is_active: false,
   metadata: [],
   name: 'Computers',
   type: Models::Shared::HrisGroupType::BRANCH,
-  updated_at: DateTime.iso8601('2026-07-02T05:42:54.325Z')
+  updated_at: DateTime.iso8601('2026-07-03T00:40:57.435Z')
 ), connection_id: '<id>')
 
 unless res.hris_group.nil?
@@ -550,15 +550,15 @@ req = Models::Operations::PatchAdsGroupRequest.new(
     created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-    end_at: DateTime.iso8601('2026-08-09T21:13:15.565Z'),
-    id: '3120acd3-cf44-4c53-8049-8e36fed2b605',
+    end_at: DateTime.iso8601('2026-08-10T18:17:01.874Z'),
+    id: 'c0ad55c1-a8b0-44ae-af1c-78ab1dee2bdb',
     language_locale: 'fr-FR',
     metadata: [],
     name: 'Shanahan, Schumm and Emard',
-    start_at: DateTime.iso8601('2026-02-21T00:50:38.617Z'),
+    start_at: DateTime.iso8601('2026-02-21T20:29:48.718Z'),
     status: Models::Shared::AdsGroupStatus::PROCESSING,
     targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-    updated_at: DateTime.iso8601('2022-01-29T15:19:37.307Z')
+    updated_at: DateTime.iso8601('2022-01-29T22:39:53.736Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -608,12 +608,12 @@ req = Models::Operations::PatchHrisGroupRequest.new(
   hris_group: Models::Shared::HrisGroup.new(
     created_at: DateTime.iso8601('2023-11-01T13:13:40.714Z'),
     description: 'Umbra comptus temporibus.',
-    id: '3b74f899-d4b0-4ba2-a14e-bd15e102dab6',
+    id: 'f76d6fd6-3b2e-4b0c-97aa-a8928dbd67e3',
     is_active: false,
     metadata: [],
     name: 'Computers',
     type: Models::Shared::HrisGroupType::BRANCH,
-    updated_at: DateTime.iso8601('2026-07-02T05:42:54.330Z')
+    updated_at: DateTime.iso8601('2026-07-03T00:40:57.440Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -836,15 +836,15 @@ req = Models::Operations::UpdateAdsGroupRequest.new(
     created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-    end_at: DateTime.iso8601('2026-08-09T21:13:15.565Z'),
-    id: '3120acd3-cf44-4c53-8049-8e36fed2b605',
+    end_at: DateTime.iso8601('2026-08-10T18:17:01.874Z'),
+    id: 'c0ad55c1-a8b0-44ae-af1c-78ab1dee2bdb',
     language_locale: 'fr-FR',
     metadata: [],
     name: 'Shanahan, Schumm and Emard',
-    start_at: DateTime.iso8601('2026-02-21T00:50:38.617Z'),
+    start_at: DateTime.iso8601('2026-02-21T20:29:48.718Z'),
     status: Models::Shared::AdsGroupStatus::PROCESSING,
     targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-    updated_at: DateTime.iso8601('2022-01-29T15:19:37.307Z')
+    updated_at: DateTime.iso8601('2022-01-29T22:39:53.736Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -894,12 +894,12 @@ req = Models::Operations::UpdateHrisGroupRequest.new(
   hris_group: Models::Shared::HrisGroup.new(
     created_at: DateTime.iso8601('2023-11-01T13:13:40.714Z'),
     description: 'Umbra comptus temporibus.',
-    id: '3b74f899-d4b0-4ba2-a14e-bd15e102dab6',
+    id: 'f76d6fd6-3b2e-4b0c-97aa-a8928dbd67e3',
     is_active: false,
     metadata: [],
     name: 'Computers',
     type: Models::Shared::HrisGroupType::BRANCH,
-    updated_at: DateTime.iso8601('2026-07-02T05:42:54.330Z')
+    updated_at: DateTime.iso8601('2026-07-03T00:40:57.440Z')
   ),
   connection_id: '<id>',
   id: '<id>'

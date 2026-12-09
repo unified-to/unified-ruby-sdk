@@ -16,7 +16,7 @@ module UnifiedRubySDK
   class UnifiedTo
     extend T::Sig
 
-    attr_accessor :accounting, :account, :agedpayable, :agedreceivable, :balancesheet, :bankfeedaccount, :bankfeedtransaction, :bill, :cashflow, :category, :contact, :creditmemo, :expense, :expensereport, :invoice, :journal, :order, :organization, :paymentterm, :profitloss, :project, :purchaseorder, :purchasereceipt, :quote, :salesorder, :salesreceipt, :taxrate, :transaction, :trialbalance, :vendorcredit, :ads, :ad, :asset, :campaign, :creative, :group, :insertionorder, :inventory, :promoted, :report, :target, :analytics, :event, :property, :session, :visitor, :assessment, :package, :ats, :activity, :application, :applicationstatus, :candidate, :company, :document, :interview, :job, :scorecard, :calendar, :bot, :busy, :link, :location, :recording, :room, :webinar, :cdp, :activation, :destination, :profile, :segment, :source, :clubs, :member, :commerce, :availability, :collection, :item, :itemvariant, :reservation, :return_, :review, :saleschannel, :table, :compute, :deployment, :domain, :envvar, :gputype, :instance, :key, :region, :service, :snapshot, :template, :usage, :volume, :crm, :deal, :lead, :pipeline, :taxonomy, :datastore, :database, :query, :record, :dms, :appointment, :opcode, :part, :partsale, :repairorder, :vehicle, :vehiclesale, :enrich, :person, :fhir, :allergyintolerance, :condition, :diagnosticreport, :encounter, :immunization, :medicationrequest, :observation, :patient, :practitioner, :metadata, :forms, :form, :submission, :genai, :agent, :embedding, :memory, :model, :prompt, :skill, :task, :healthcare, :allergy, :careplan, :coverage, :goal, :medication, :procedure, :slot, :hris, :attendance, :bankaccount, :benefit, :deduction, :device, :earning, :employee, :paycode, :payroll, :payslip, :taxwithholding, :timeoff, :timeshift, :kms, :comment, :page, :space, :legal, :matter, :practicearea, :timeentry, :lms, :class_, :content, :course, :instructor, :student, :martech, :list, :messaging, :channel, :message, :passthrough, :payment, :payout, :refund, :subscription, :performance, :cycle, :feedback, :plm, :bomline, :change, :printing, :file, :product, :building, :charge, :conversation, :guest, :lease, :listing, :prospect, :rateplan, :resident, :unit, :unittype, :workorder, :qms, :action, :audit, :inspection, :issue, :repo, :branch, :commit, :pullrequest, :repository, :scim, :user, :shipping, :carrier, :label, :rate, :shipment, :tracking, :signing, :signatory, :social, :insight, :post, :storage, :ticketing, :customer, :note, :ticket, :uc, :call, :fax, :scorecardtemplate, :unified, :apicall, :connection, :environment, :integration, :auth, :login, :saml, :notification, :secretsmanager, :webhook, :workspaceintegration, :verification, :request
+    attr_accessor :accounting, :account, :agedpayable, :agedreceivable, :balancesheet, :bankfeedaccount, :bankfeedtransaction, :bill, :cashflow, :category, :contact, :creditmemo, :expense, :expensereport, :invoice, :journal, :order, :organization, :paymentterm, :profitloss, :project, :purchaseorder, :purchasereceipt, :quote, :salesorder, :salesreceipt, :taxrate, :transaction, :trialbalance, :vendorcredit, :ads, :ad, :asset, :campaign, :creative, :group, :insertionorder, :inventory, :promoted, :report, :target, :analytics, :event, :property, :session, :visitor, :assessment, :package, :ats, :activity, :application, :applicationstatus, :candidate, :company, :document, :interview, :job, :scorecard, :calendar, :bot, :busy, :link, :location, :recording, :room, :webinar, :cdp, :activation, :destination, :profile, :segment, :source, :clubs, :member, :commerce, :availability, :collection, :item, :itemvariant, :reservation, :return_, :review, :saleschannel, :table, :compute, :deployment, :domain, :envvar, :gputype, :instance, :key, :region, :service, :snapshot, :template, :usage, :volume, :crm, :deal, :lead, :pipeline, :taxonomy, :datastore, :database, :query, :record, :dms, :appointment, :opcode, :part, :partsale, :repairorder, :vehicle, :vehiclesale, :enrich, :person, :fhir, :allergyintolerance, :careplan, :condition, :coverage, :diagnosticreport, :documentreference, :encounter, :goal, :immunization, :medicationrequest, :observation, :patient, :practitioner, :procedure, :metadata, :forms, :form, :submission, :genai, :agent, :embedding, :memory, :model, :prompt, :skill, :task, :healthcare, :allergy, :medication, :slot, :hris, :attendance, :bankaccount, :benefit, :deduction, :device, :earning, :employee, :paycode, :payroll, :payslip, :taxwithholding, :timeoff, :timeshift, :kms, :comment, :page, :space, :legal, :matter, :practicearea, :timeentry, :lms, :class_, :content, :course, :instructor, :student, :martech, :list, :messaging, :channel, :message, :passthrough, :payment, :payout, :refund, :subscription, :performance, :cycle, :feedback, :plm, :bomline, :change, :printing, :file, :product, :building, :charge, :conversation, :guest, :lease, :listing, :prospect, :rateplan, :resident, :unit, :unittype, :workorder, :qms, :action, :audit, :inspection, :issue, :repo, :branch, :commit, :pullrequest, :repository, :scim, :user, :shipping, :carrier, :label, :rate, :shipment, :tracking, :signing, :signatory, :social, :insight, :post, :storage, :ticketing, :customer, :note, :ticket, :uc, :call, :fax, :scorecardtemplate, :unified, :apicall, :connection, :environment, :integration, :auth, :login, :saml, :notification, :secretsmanager, :webhook, :workspaceintegration, :verification, :request
 
     # Instantiates the SDK, configuring it with the provided parameters.
     #
@@ -196,14 +196,19 @@ module UnifiedRubySDK
       @person = Person.new(@sdk_configuration)
       @fhir = Fhir.new(@sdk_configuration)
       @allergyintolerance = Allergyintolerance.new(@sdk_configuration)
+      @careplan = Careplan.new(@sdk_configuration)
       @condition = Condition.new(@sdk_configuration)
+      @coverage = Coverage.new(@sdk_configuration)
       @diagnosticreport = Diagnosticreport.new(@sdk_configuration)
+      @documentreference = Documentreference.new(@sdk_configuration)
       @encounter = Encounter.new(@sdk_configuration)
+      @goal = Goal.new(@sdk_configuration)
       @immunization = Immunization.new(@sdk_configuration)
       @medicationrequest = Medicationrequest.new(@sdk_configuration)
       @observation = Observation.new(@sdk_configuration)
       @patient = Patient.new(@sdk_configuration)
       @practitioner = Practitioner.new(@sdk_configuration)
+      @procedure = Procedure.new(@sdk_configuration)
       @metadata = Metadata.new(@sdk_configuration)
       @forms = Forms.new(@sdk_configuration)
       @form = Form.new(@sdk_configuration)
@@ -218,11 +223,7 @@ module UnifiedRubySDK
       @task = Task.new(@sdk_configuration)
       @healthcare = Healthcare.new(@sdk_configuration)
       @allergy = Allergy.new(@sdk_configuration)
-      @careplan = Careplan.new(@sdk_configuration)
-      @coverage = Coverage.new(@sdk_configuration)
-      @goal = Goal.new(@sdk_configuration)
       @medication = Medication.new(@sdk_configuration)
-      @procedure = Procedure.new(@sdk_configuration)
       @slot = Slot.new(@sdk_configuration)
       @hris = Hris.new(@sdk_configuration)
       @attendance = Attendance.new(@sdk_configuration)

@@ -265,8 +265,8 @@ module UnifiedRubySDK
 
     sig { params(gte: ::String, lte: ::String, env: T.nilable(::String), group_by: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::ListUnifiedApicallusagesResponse) }
     def list_unified_apicallusages(gte:, lte:, env: nil, group_by: nil, timeout_ms: nil, http_headers: nil)
-      # list_unified_apicallusages - Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
-      # Counts the API calls of your workspace between two dates, for one environment or for every environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates are counted as whole UTC days, and the response shows the days used (gte and lte). The range is limited to 92 days.
+      # list_unified_apicallusages - Returns API call usage
+      # Counts the API calls of your workspace (billable, non-billable and total) between two dates, grouped by environment, by day or by both, for one environment or for every environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates are counted as whole UTC days, and the response shows the days used (gte and lte). The range is limited to 92 days.
       request = Models::Operations::ListUnifiedApicallusagesRequest.new(
         gte: gte,
         lte: lte,
