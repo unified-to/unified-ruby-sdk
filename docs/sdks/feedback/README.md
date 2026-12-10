@@ -26,7 +26,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.feedback.create_performance_feedback(performance_feedback: Models::Shared::PerformanceFeedback.new(
   created_at: DateTime.iso8601('2023-04-11T16:21:53.862Z'),
-  id: 'b53811e3-974d-4564-a577-e42e3d6989cb',
+  id: '557431a7-7b82-48d4-802f-ca3ae8600652',
   is_visible: true,
   message: 'Aestus viscus curo iure cernuus contigo damno decor carpo succedo est tergiversatio.',
   metadata: [],
@@ -35,7 +35,7 @@ res = s.feedback.create_performance_feedback(performance_feedback: Models::Share
     'mathematics',
   ],
   type: Models::Shared::PerformanceFeedbackType::PRAISE,
-  updated_at: DateTime.iso8601('2025-10-07T08:57:25.151Z'),
+  updated_at: DateTime.iso8601('2025-10-08T00:15:29.513Z'),
   user_id: '<id>'
 ), connection_id: '<id>')
 

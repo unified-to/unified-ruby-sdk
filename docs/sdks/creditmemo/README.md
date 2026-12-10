@@ -35,7 +35,7 @@ res = s.creditmemo.create_accounting_creditmemo(accounting_creditmemo: Models::S
   creditmemo_number: 'CM-99537',
   currency: 'AUD',
   discount_amount: 0.0,
-  id: 'fb82f209-3327-4843-a0be-80e0458eb4a7',
+  id: 'a2ea3352-f82b-4e45-b188-9daa4f1a24f3',
   lineitems: [],
   metadata: [],
   notes: 'Amo adfero torqueo quas victoria.',
@@ -44,7 +44,7 @@ res = s.creditmemo.create_accounting_creditmemo(accounting_creditmemo: Models::S
   status: Models::Shared::AccountingCreditmemoStatus::AUTHORIZED,
   tax_amount: 0.0,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2025-10-12T16:13:55.566Z')
+  updated_at: DateTime.iso8601('2025-10-13T06:38:52.138Z')
 ), connection_id: '<id>')
 
 unless res.accounting_creditmemo.nil?
@@ -185,7 +185,7 @@ req = Models::Operations::PatchAccountingCreditmemoRequest.new(
     creditmemo_number: 'CM-99537',
     currency: 'AUD',
     discount_amount: 0.0,
-    id: '22ee981f-1861-47ed-a5af-0908af43a222',
+    id: '8a5d9e24-5889-412d-8c53-38339a2726a0',
     lineitems: [],
     metadata: [],
     notes: 'Amo adfero torqueo quas victoria.',
@@ -194,7 +194,7 @@ req = Models::Operations::PatchAccountingCreditmemoRequest.new(
     status: Models::Shared::AccountingCreditmemoStatus::AUTHORIZED,
     tax_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2025-10-12T16:13:55.578Z')
+    updated_at: DateTime.iso8601('2025-10-13T06:38:52.147Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -291,7 +291,7 @@ req = Models::Operations::UpdateAccountingCreditmemoRequest.new(
     creditmemo_number: 'CM-99537',
     currency: 'AUD',
     discount_amount: 0.0,
-    id: '22ee981f-1861-47ed-a5af-0908af43a222',
+    id: '8a5d9e24-5889-412d-8c53-38339a2726a0',
     lineitems: [],
     metadata: [],
     notes: 'Amo adfero torqueo quas victoria.',
@@ -300,7 +300,7 @@ req = Models::Operations::UpdateAccountingCreditmemoRequest.new(
     status: Models::Shared::AccountingCreditmemoStatus::AUTHORIZED,
     tax_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2025-10-12T16:13:55.578Z')
+    updated_at: DateTime.iso8601('2025-10-13T06:38:52.147Z')
   ),
   connection_id: '<id>',
   id: '<id>'

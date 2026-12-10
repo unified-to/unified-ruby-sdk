@@ -28,7 +28,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.timeshift.create_hris_timeshift(hris_timeshift: Models::Shared::HrisTimeshift.new(
-  approved_at: DateTime.iso8601('2022-08-07T11:05:53.310Z'),
+  approved_at: DateTime.iso8601('2022-08-07T20:28:24.530Z'),
   compensation: [
     Models::Shared::HrisCompensation.new(
       amount: 76_761.0,
@@ -40,13 +40,13 @@ res = s.timeshift.create_hris_timeshift(hris_timeshift: Models::Shared::HrisTime
   ],
   created_at: DateTime.iso8601('2019-07-01T23:53:15.738Z'),
   employee_user_id: '<id>',
-  end_at: DateTime.iso8601('2026-11-14T12:40:10.574Z'),
+  end_at: DateTime.iso8601('2026-11-15T10:57:36.843Z'),
   hours: 6.0,
-  id: '32a544c9-f40c-42d1-b828-914ec9784f3f',
+  id: 'f71d5c55-d1ae-49e1-aff0-40c802011280',
   is_approved: false,
   metadata: [],
-  start_at: DateTime.iso8601('2023-08-09T00:06:33.414Z'),
-  updated_at: DateTime.iso8601('2021-07-15T07:26:28.019Z')
+  start_at: DateTime.iso8601('2023-08-09T12:31:08.787Z'),
+  updated_at: DateTime.iso8601('2021-07-15T13:36:11.030Z')
 ), connection_id: '<id>')
 
 unless res.hris_timeshift.nil?
@@ -180,7 +180,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchHrisTimeshiftRequest.new(
   hris_timeshift: Models::Shared::HrisTimeshift.new(
-    approved_at: DateTime.iso8601('2022-08-07T11:05:53.315Z'),
+    approved_at: DateTime.iso8601('2022-08-07T20:28:24.534Z'),
     compensation: [
       Models::Shared::HrisCompensation.new(
         amount: 76_761.0,
@@ -192,13 +192,13 @@ req = Models::Operations::PatchHrisTimeshiftRequest.new(
     ],
     created_at: DateTime.iso8601('2019-07-01T23:53:15.738Z'),
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2026-11-14T12:40:10.585Z'),
+    end_at: DateTime.iso8601('2026-11-15T10:57:36.852Z'),
     hours: 6.0,
-    id: 'c11c9ab7-a373-4562-9b29-de17d2d7f1c0',
+    id: 'b89d931b-7ee4-4d62-bad7-68e75572d155',
     is_approved: false,
     metadata: [],
-    start_at: DateTime.iso8601('2023-08-09T00:06:33.420Z'),
-    updated_at: DateTime.iso8601('2021-07-15T07:26:28.022Z')
+    start_at: DateTime.iso8601('2023-08-09T12:31:08.792Z'),
+    updated_at: DateTime.iso8601('2021-07-15T13:36:11.032Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -288,7 +288,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateHrisTimeshiftRequest.new(
   hris_timeshift: Models::Shared::HrisTimeshift.new(
-    approved_at: DateTime.iso8601('2022-08-07T11:05:53.315Z'),
+    approved_at: DateTime.iso8601('2022-08-07T20:28:24.534Z'),
     compensation: [
       Models::Shared::HrisCompensation.new(
         amount: 76_761.0,
@@ -300,13 +300,13 @@ req = Models::Operations::UpdateHrisTimeshiftRequest.new(
     ],
     created_at: DateTime.iso8601('2019-07-01T23:53:15.738Z'),
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2026-11-14T12:40:10.585Z'),
+    end_at: DateTime.iso8601('2026-11-15T10:57:36.852Z'),
     hours: 6.0,
-    id: 'c11c9ab7-a373-4562-9b29-de17d2d7f1c0',
+    id: 'b89d931b-7ee4-4d62-bad7-68e75572d155',
     is_approved: false,
     metadata: [],
-    start_at: DateTime.iso8601('2023-08-09T00:06:33.420Z'),
-    updated_at: DateTime.iso8601('2021-07-15T07:26:28.022Z')
+    start_at: DateTime.iso8601('2023-08-09T12:31:08.792Z'),
+    updated_at: DateTime.iso8601('2021-07-15T13:36:11.032Z')
   ),
   connection_id: '<id>',
   id: '<id>'

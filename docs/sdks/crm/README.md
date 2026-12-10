@@ -88,7 +88,7 @@ res = s.crm.create_crm_company(crm_company: Models::Shared::CrmCompany.new(
     ),
   ],
   employees: 4177.0,
-  id: '3bb78104-cd5b-4cc1-b4ce-87e650c04a0a',
+  id: '10ca9748-6983-4a46-8948-fe5d9ecd2872',
   industry: 'Accounts',
   is_active: true,
   link_urls: [
@@ -100,7 +100,7 @@ res = s.crm.create_crm_company(crm_company: Models::Shared::CrmCompany.new(
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CrmMetadataFormat::TEXT,
-      id: '655e15d5-47de-4213-81f4-63b5c27905cc',
+      id: 'c64b2b21-e24f-464f-95d5-7006607e4320',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'crur'
@@ -119,7 +119,7 @@ res = s.crm.create_crm_company(crm_company: Models::Shared::CrmCompany.new(
     ),
   ],
   timezone: 'Australia/Hobart',
-  updated_at: DateTime.iso8601('2025-04-08T15:47:59.444Z'),
+  updated_at: DateTime.iso8601('2025-04-09T08:35:15.495Z'),
   websites: [
     'https://www.muellergroup.com',
   ]
@@ -185,7 +185,7 @@ res = s.crm.create_crm_contact(crm_contact: Models::Shared::CrmContact.new(
     ),
   ],
   first_name: 'Alexandro',
-  id: '45859970-93cf-4bb8-9ebb-8d0018aed115',
+  id: 'badac9c3-b146-4dbe-a376-1fa77c4970e7',
   image_url: 'https://avatars.githubusercontent.com/u/26594214',
   last_name: 'Kuphal',
   link_urls: [
@@ -197,7 +197,7 @@ res = s.crm.create_crm_contact(crm_contact: Models::Shared::CrmContact.new(
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CrmMetadataFormat::TEXT,
-      id: 'add00293-7695-4a46-aa27-9ae679c08979',
+      id: '74321943-6911-42f7-b93b-b2b91bfc3851',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'amplus'
@@ -215,7 +215,7 @@ res = s.crm.create_crm_contact(crm_contact: Models::Shared::CrmContact.new(
     ),
   ],
   title: 'Direct Infrastructure Administrator',
-  updated_at: DateTime.iso8601('2021-02-25T10:34:58.560Z')
+  updated_at: DateTime.iso8601('2021-02-25T11:08:51.859Z')
 ), connection_id: '<id>')
 
 unless res.crm_contact.nil?
@@ -261,19 +261,19 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.crm.create_crm_deal(crm_deal: Models::Shared::CrmDeal.new(
   amount: 98_162.0,
-  closed_at: DateTime.iso8601('2024-03-20T13:37:38.671Z'),
-  closing_at: DateTime.iso8601('2025-10-02T13:30:42.474Z'),
+  closed_at: DateTime.iso8601('2024-03-20T18:17:38.026Z'),
+  closing_at: DateTime.iso8601('2025-10-03T04:14:44.629Z'),
   created_at: DateTime.iso8601('2023-07-04T12:48:48.470Z'),
   currency: 'USD',
   description: 'Trans tubineus adfectus cubo causa suus.',
-  id: '278017d2-4203-4802-96f9-333983211330',
+  id: 'bd8b4a41-974e-4030-ad05-166bf066c9f6',
   metadata: [
     Models::Shared::CrmMetadata.new(
       extra_data: {
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CrmMetadataFormat::TEXT,
-      id: 'b66c77ee-b5ce-47bd-a092-4dc4bb52b98f',
+      id: '89191baa-d3f2-404f-b4ba-9fa6d0a69348',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'tandem'
@@ -286,7 +286,7 @@ res = s.crm.create_crm_deal(crm_deal: Models::Shared::CrmDeal.new(
     'sol',
     'odit',
   ],
-  updated_at: DateTime.iso8601('2024-10-30T18:42:14.792Z'),
+  updated_at: DateTime.iso8601('2024-10-31T03:23:39.216Z'),
   won_reason: 'Libero soleo cetera unus caterva.'
 ), connection_id: '<id>')
 
@@ -335,13 +335,13 @@ res = s.crm.create_crm_event(crm_event: Models::Shared::CrmEvent.new(
   call: Models::Shared::PropertyCrmEventCall.new(
     description: 'Accusantium attero deludo.',
     duration: 64.0,
-    start_at: DateTime.iso8601('2025-01-14T10:31:18.816Z')
+    start_at: DateTime.iso8601('2025-01-15T02:20:41.874Z')
   ),
   created_at: DateTime.iso8601('2020-07-14T04:53:23.784Z'),
-  id: 'e7714f95-c083-4bf2-b62e-b660651ade25',
+  id: 'e5860bd8-de1e-4b44-bfc5-9a02b239ba67',
   metadata: [],
   type: Models::Shared::CrmEventType::CALL,
-  updated_at: DateTime.iso8601('2026-11-29T05:50:08.132Z')
+  updated_at: DateTime.iso8601('2026-11-30T04:14:06.601Z')
 ), connection_id: '<id>')
 
 unless res.crm_event.nil?
@@ -403,7 +403,7 @@ res = s.crm.create_crm_lead(crm_lead: Models::Shared::CrmLead.new(
     ),
   ],
   first_name: 'Robbie',
-  id: '9f65db0c-cc08-42ba-80d6-9c84ae85ce2f',
+  id: '07d4f7b2-b315-48bf-84c3-1de6ac3048fa',
   is_active: true,
   last_name: 'Wiegand',
   link_urls: [
@@ -415,7 +415,7 @@ res = s.crm.create_crm_lead(crm_lead: Models::Shared::CrmLead.new(
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CrmMetadataFormat::TEXT,
-      id: '31725306-4328-4302-a9cb-91fc2747d519',
+      id: '04b3ee99-7f33-4a26-8a4a-65b4c36e9221',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'tripudio'
@@ -439,7 +439,7 @@ res = s.crm.create_crm_lead(crm_lead: Models::Shared::CrmLead.new(
     ),
   ],
   title: 'Future Response Specialist',
-  updated_at: DateTime.iso8601('2020-05-22T01:30:39.125Z')
+  updated_at: DateTime.iso8601('2020-05-22T03:25:32.940Z')
 ), connection_id: '<id>')
 
 unless res.crm_lead.nil?
@@ -487,7 +487,7 @@ res = s.crm.create_crm_pipeline(crm_pipeline: Models::Shared::CrmPipeline.new(
   created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
   deal_probability: 99.0,
   display_order: 8.0,
-  id: 'a5a8f900-e753-4da2-93e5-5ec9aa0abda3',
+  id: '1f5ddf95-b5ca-48b1-be93-a38b8ec73abb',
   is_active: true,
   metadata: [],
   name: 'Bespoke Steel Chicken',
@@ -497,13 +497,13 @@ res = s.crm.create_crm_pipeline(crm_pipeline: Models::Shared::CrmPipeline.new(
       created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
       deal_probability: 84.0,
       display_order: 72.0,
-      id: 'b912793d-4c6b-4450-8a8d-0682f453be1e',
+      id: '979bd4a5-f1ba-4052-bb98-486d82efefe9',
       is_closed: true,
       name: 'Barba.',
-      updated_at: DateTime.iso8601('2025-11-15T05:43:17.767Z')
+      updated_at: DateTime.iso8601('2025-11-15T22:08:55.936Z')
     ),
   ],
-  updated_at: DateTime.iso8601('2025-12-07T17:28:30.271Z')
+  updated_at: DateTime.iso8601('2025-12-08T10:15:11.901Z')
 ), connection_id: '<id>')
 
 unless res.crm_pipeline.nil?
@@ -1145,7 +1145,7 @@ req = Models::Operations::PatchCrmCompanyRequest.new(
       ),
     ],
     employees: 4177.0,
-    id: '4299d207-7b9a-4edf-a1ad-f7a34553a37f',
+    id: '3498fe6a-b000-4f91-b03d-ae02c37495bf',
     industry: 'Accounts',
     is_active: true,
     link_urls: [
@@ -1157,7 +1157,7 @@ req = Models::Operations::PatchCrmCompanyRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '82c0dea0-e7ed-4662-9391-ccfba7337c8d',
+        id: '60a58347-ce80-4c31-9d0a-ee6ee9e26e9e',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'crur'
@@ -1176,7 +1176,7 @@ req = Models::Operations::PatchCrmCompanyRequest.new(
       ),
     ],
     timezone: 'Australia/Hobart',
-    updated_at: DateTime.iso8601('2025-04-08T15:47:59.455Z'),
+    updated_at: DateTime.iso8601('2025-04-09T08:35:15.502Z'),
     websites: [
       'https://www.muellergroup.com',
     ]
@@ -1245,7 +1245,7 @@ req = Models::Operations::PatchCrmContactRequest.new(
       ),
     ],
     first_name: 'Alexandro',
-    id: 'de1d27f4-8eeb-437e-8184-39877e674485',
+    id: '5b222765-8e80-4242-b56b-a0bfe614bcab',
     image_url: 'https://avatars.githubusercontent.com/u/26594214',
     last_name: 'Kuphal',
     link_urls: [
@@ -1257,7 +1257,7 @@ req = Models::Operations::PatchCrmContactRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: 'f9739a33-f8ba-4d90-8fec-0f0db9993343',
+        id: '70590f8b-dff7-42a6-bcc4-0ba7f72532ff',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'amplus'
@@ -1275,7 +1275,7 @@ req = Models::Operations::PatchCrmContactRequest.new(
       ),
     ],
     title: 'Direct Infrastructure Administrator',
-    updated_at: DateTime.iso8601('2021-02-25T10:34:58.561Z')
+    updated_at: DateTime.iso8601('2021-02-25T11:08:51.860Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1324,19 +1324,19 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchCrmDealRequest.new(
   crm_deal: Models::Shared::CrmDeal.new(
     amount: 98_162.0,
-    closed_at: DateTime.iso8601('2024-03-20T13:37:38.673Z'),
-    closing_at: DateTime.iso8601('2025-10-02T13:30:42.481Z'),
+    closed_at: DateTime.iso8601('2024-03-20T18:17:38.028Z'),
+    closing_at: DateTime.iso8601('2025-10-03T04:14:44.634Z'),
     created_at: DateTime.iso8601('2023-07-04T12:48:48.470Z'),
     currency: 'USD',
     description: 'Trans tubineus adfectus cubo causa suus.',
-    id: '360eed56-8fc6-405c-a453-adcc3c48371b',
+    id: '207b4d69-f96f-43f4-af7d-b4cd6eaaeaff',
     metadata: [
       Models::Shared::CrmMetadata.new(
         extra_data: {
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '7c7ea45f-6a4b-41c4-adc2-3b225eace173',
+        id: 'dce3f44b-4754-4cf7-9eef-fc5e71098985',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'tandem'
@@ -1349,7 +1349,7 @@ req = Models::Operations::PatchCrmDealRequest.new(
       'sol',
       'odit',
     ],
-    updated_at: DateTime.iso8601('2024-10-30T18:42:14.797Z'),
+    updated_at: DateTime.iso8601('2024-10-31T03:23:39.219Z'),
     won_reason: 'Libero soleo cetera unus caterva.'
   ),
   connection_id: '<id>',
@@ -1401,13 +1401,13 @@ req = Models::Operations::PatchCrmEventRequest.new(
     call: Models::Shared::PropertyCrmEventCall.new(
       description: 'Accusantium attero deludo.',
       duration: 64.0,
-      start_at: DateTime.iso8601('2025-01-14T10:31:18.832Z')
+      start_at: DateTime.iso8601('2025-01-15T02:20:41.886Z')
     ),
     created_at: DateTime.iso8601('2020-07-14T04:53:23.784Z'),
-    id: 'bfaa2148-ad4d-42e9-9bfa-ba0b85a14e6b',
+    id: '33a100a4-0177-45d3-abbe-780bb5712d86',
     metadata: [],
     type: Models::Shared::CrmEventType::CALL,
-    updated_at: DateTime.iso8601('2026-11-29T05:50:08.154Z')
+    updated_at: DateTime.iso8601('2026-11-30T04:14:06.619Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1472,7 +1472,7 @@ req = Models::Operations::PatchCrmLeadRequest.new(
       ),
     ],
     first_name: 'Robbie',
-    id: '68c1825a-6837-4383-860b-e0b6f0b54d86',
+    id: 'b964e713-32f3-4e65-85e6-9e3cc48f2671',
     is_active: true,
     last_name: 'Wiegand',
     link_urls: [
@@ -1484,7 +1484,7 @@ req = Models::Operations::PatchCrmLeadRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: 'ddbc3e18-99c3-4ed6-8462-cae968397641',
+        id: '2ed3489e-3e8d-4105-a21a-a1896d60929e',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'tripudio'
@@ -1508,7 +1508,7 @@ req = Models::Operations::PatchCrmLeadRequest.new(
       ),
     ],
     title: 'Future Response Specialist',
-    updated_at: DateTime.iso8601('2020-05-22T01:30:39.126Z')
+    updated_at: DateTime.iso8601('2020-05-22T03:25:32.940Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1559,7 +1559,7 @@ req = Models::Operations::PatchCrmPipelineRequest.new(
     created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
     deal_probability: 99.0,
     display_order: 8.0,
-    id: 'a0320975-3957-4456-ba9b-f291393997d6',
+    id: 'c6a47159-66f8-4078-bc9f-689cbf9e8cb2',
     is_active: true,
     metadata: [],
     name: 'Bespoke Steel Chicken',
@@ -1569,13 +1569,13 @@ req = Models::Operations::PatchCrmPipelineRequest.new(
         created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
         deal_probability: 84.0,
         display_order: 72.0,
-        id: '99f6e81c-53aa-44ad-8a5f-2b9e25bd2fe9',
+        id: 'df75e910-3022-4627-8494-3c9fe55a7cea',
         is_closed: true,
         name: 'Barba.',
-        updated_at: DateTime.iso8601('2025-11-15T05:43:17.772Z')
+        updated_at: DateTime.iso8601('2025-11-15T22:08:55.940Z')
       ),
     ],
-    updated_at: DateTime.iso8601('2025-12-07T17:28:30.275Z')
+    updated_at: DateTime.iso8601('2025-12-08T10:15:11.905Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1904,7 +1904,7 @@ req = Models::Operations::UpdateCrmCompanyRequest.new(
       ),
     ],
     employees: 4177.0,
-    id: '4299d207-7b9a-4edf-a1ad-f7a34553a37f',
+    id: '3498fe6a-b000-4f91-b03d-ae02c37495bf',
     industry: 'Accounts',
     is_active: true,
     link_urls: [
@@ -1916,7 +1916,7 @@ req = Models::Operations::UpdateCrmCompanyRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '82c0dea0-e7ed-4662-9391-ccfba7337c8d',
+        id: '60a58347-ce80-4c31-9d0a-ee6ee9e26e9e',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'crur'
@@ -1935,7 +1935,7 @@ req = Models::Operations::UpdateCrmCompanyRequest.new(
       ),
     ],
     timezone: 'Australia/Hobart',
-    updated_at: DateTime.iso8601('2025-04-08T15:47:59.455Z'),
+    updated_at: DateTime.iso8601('2025-04-09T08:35:15.502Z'),
     websites: [
       'https://www.muellergroup.com',
     ]
@@ -2004,7 +2004,7 @@ req = Models::Operations::UpdateCrmContactRequest.new(
       ),
     ],
     first_name: 'Alexandro',
-    id: 'de1d27f4-8eeb-437e-8184-39877e674485',
+    id: '5b222765-8e80-4242-b56b-a0bfe614bcab',
     image_url: 'https://avatars.githubusercontent.com/u/26594214',
     last_name: 'Kuphal',
     link_urls: [
@@ -2016,7 +2016,7 @@ req = Models::Operations::UpdateCrmContactRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: 'f9739a33-f8ba-4d90-8fec-0f0db9993343',
+        id: '70590f8b-dff7-42a6-bcc4-0ba7f72532ff',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'amplus'
@@ -2034,7 +2034,7 @@ req = Models::Operations::UpdateCrmContactRequest.new(
       ),
     ],
     title: 'Direct Infrastructure Administrator',
-    updated_at: DateTime.iso8601('2021-02-25T10:34:58.561Z')
+    updated_at: DateTime.iso8601('2021-02-25T11:08:51.860Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2083,19 +2083,19 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateCrmDealRequest.new(
   crm_deal: Models::Shared::CrmDeal.new(
     amount: 98_162.0,
-    closed_at: DateTime.iso8601('2024-03-20T13:37:38.673Z'),
-    closing_at: DateTime.iso8601('2025-10-02T13:30:42.481Z'),
+    closed_at: DateTime.iso8601('2024-03-20T18:17:38.028Z'),
+    closing_at: DateTime.iso8601('2025-10-03T04:14:44.634Z'),
     created_at: DateTime.iso8601('2023-07-04T12:48:48.470Z'),
     currency: 'USD',
     description: 'Trans tubineus adfectus cubo causa suus.',
-    id: '360eed56-8fc6-405c-a453-adcc3c48371b',
+    id: '207b4d69-f96f-43f4-af7d-b4cd6eaaeaff',
     metadata: [
       Models::Shared::CrmMetadata.new(
         extra_data: {
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '7c7ea45f-6a4b-41c4-adc2-3b225eace173',
+        id: 'dce3f44b-4754-4cf7-9eef-fc5e71098985',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'tandem'
@@ -2108,7 +2108,7 @@ req = Models::Operations::UpdateCrmDealRequest.new(
       'sol',
       'odit',
     ],
-    updated_at: DateTime.iso8601('2024-10-30T18:42:14.797Z'),
+    updated_at: DateTime.iso8601('2024-10-31T03:23:39.219Z'),
     won_reason: 'Libero soleo cetera unus caterva.'
   ),
   connection_id: '<id>',
@@ -2160,13 +2160,13 @@ req = Models::Operations::UpdateCrmEventRequest.new(
     call: Models::Shared::PropertyCrmEventCall.new(
       description: 'Accusantium attero deludo.',
       duration: 64.0,
-      start_at: DateTime.iso8601('2025-01-14T10:31:18.832Z')
+      start_at: DateTime.iso8601('2025-01-15T02:20:41.886Z')
     ),
     created_at: DateTime.iso8601('2020-07-14T04:53:23.784Z'),
-    id: 'bfaa2148-ad4d-42e9-9bfa-ba0b85a14e6b',
+    id: '33a100a4-0177-45d3-abbe-780bb5712d86',
     metadata: [],
     type: Models::Shared::CrmEventType::CALL,
-    updated_at: DateTime.iso8601('2026-11-29T05:50:08.154Z')
+    updated_at: DateTime.iso8601('2026-11-30T04:14:06.619Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2231,7 +2231,7 @@ req = Models::Operations::UpdateCrmLeadRequest.new(
       ),
     ],
     first_name: 'Robbie',
-    id: '68c1825a-6837-4383-860b-e0b6f0b54d86',
+    id: 'b964e713-32f3-4e65-85e6-9e3cc48f2671',
     is_active: true,
     last_name: 'Wiegand',
     link_urls: [
@@ -2243,7 +2243,7 @@ req = Models::Operations::UpdateCrmLeadRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: 'ddbc3e18-99c3-4ed6-8462-cae968397641',
+        id: '2ed3489e-3e8d-4105-a21a-a1896d60929e',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'tripudio'
@@ -2267,7 +2267,7 @@ req = Models::Operations::UpdateCrmLeadRequest.new(
       ),
     ],
     title: 'Future Response Specialist',
-    updated_at: DateTime.iso8601('2020-05-22T01:30:39.126Z')
+    updated_at: DateTime.iso8601('2020-05-22T03:25:32.940Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2318,7 +2318,7 @@ req = Models::Operations::UpdateCrmPipelineRequest.new(
     created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
     deal_probability: 99.0,
     display_order: 8.0,
-    id: 'a0320975-3957-4456-ba9b-f291393997d6',
+    id: 'c6a47159-66f8-4078-bc9f-689cbf9e8cb2',
     is_active: true,
     metadata: [],
     name: 'Bespoke Steel Chicken',
@@ -2328,13 +2328,13 @@ req = Models::Operations::UpdateCrmPipelineRequest.new(
         created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
         deal_probability: 84.0,
         display_order: 72.0,
-        id: '99f6e81c-53aa-44ad-8a5f-2b9e25bd2fe9',
+        id: 'df75e910-3022-4627-8494-3c9fe55a7cea',
         is_closed: true,
         name: 'Barba.',
-        updated_at: DateTime.iso8601('2025-11-15T05:43:17.772Z')
+        updated_at: DateTime.iso8601('2025-11-15T22:08:55.940Z')
       ),
     ],
-    updated_at: DateTime.iso8601('2025-12-07T17:28:30.275Z')
+    updated_at: DateTime.iso8601('2025-12-08T10:15:11.905Z')
   ),
   connection_id: '<id>',
   id: '<id>'

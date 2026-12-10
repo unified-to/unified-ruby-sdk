@@ -35,11 +35,11 @@ res = s.ad.create_ads_ad(ads_ad: Models::Shared::AdsAd.new(
   creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
   description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
   final_url: 'https://tight-horde.biz',
-  id: '9d4872f4-e40f-4c0d-ba2e-0cb03c7f2431',
+  id: '9a986a44-76ec-49be-86f7-f072b04b7537',
   metadata: [],
   name: 'Rau, Runolfsson and Leannon',
   status: Models::Shared::AdsAdStatus::ARCHIVED,
-  updated_at: DateTime.iso8601('2024-07-08T12:20:20.678Z')
+  updated_at: DateTime.iso8601('2024-07-08T21:30:42.723Z')
 ), connection_id: '<id>')
 
 unless res.ads_ad.nil?
@@ -180,11 +180,11 @@ req = Models::Operations::PatchAdsAdRequest.new(
     creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
     final_url: 'https://tight-horde.biz',
-    id: '4f3c4c3f-8f3b-43de-b151-e685e10b2b47',
+    id: '2a012498-4f0c-4d70-bf59-d4e037df88f4',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-08T12:20:20.684Z')
+    updated_at: DateTime.iso8601('2024-07-08T21:30:42.728Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -281,11 +281,11 @@ req = Models::Operations::UpdateAdsAdRequest.new(
     creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
     final_url: 'https://tight-horde.biz',
-    id: '4f3c4c3f-8f3b-43de-b151-e685e10b2b47',
+    id: '2a012498-4f0c-4d70-bf59-d4e037df88f4',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-08T12:20:20.684Z')
+    updated_at: DateTime.iso8601('2024-07-08T21:30:42.728Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -38,7 +38,7 @@ res = s.prospect.create_property_prospect(property_prospect: Models::Shared::Pro
     ),
   ],
   first_name: 'Kristian',
-  id: '999cc634-981d-4ddd-84b8-2098a999a0f8',
+  id: 'e2b55666-cc1a-469c-9410-64b19b42bd1f',
   last_name: 'Howe',
   max_rent_amount: 1113.0,
   metadata: [],
@@ -51,7 +51,7 @@ res = s.prospect.create_property_prospect(property_prospect: Models::Shared::Pro
       type: Models::Shared::PropertyTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2026-11-03T21:06:28.679Z')
+  updated_at: DateTime.iso8601('2026-11-04T19:14:48.478Z')
 ), connection_id: '<id>')
 
 unless res.property_prospect.nil?
@@ -195,7 +195,7 @@ req = Models::Operations::PatchPropertyProspectRequest.new(
       ),
     ],
     first_name: 'Kristian',
-    id: '5e5c7cab-314e-4cfc-b30c-65333e2f2185',
+    id: 'cc654492-726e-477f-9bcd-b76631a33b4c',
     last_name: 'Howe',
     max_rent_amount: 1113.0,
     metadata: [],
@@ -208,7 +208,7 @@ req = Models::Operations::PatchPropertyProspectRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-11-03T21:06:28.691Z')
+    updated_at: DateTime.iso8601('2026-11-04T19:14:48.485Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -308,7 +308,7 @@ req = Models::Operations::UpdatePropertyProspectRequest.new(
       ),
     ],
     first_name: 'Kristian',
-    id: '5e5c7cab-314e-4cfc-b30c-65333e2f2185',
+    id: 'cc654492-726e-477f-9bcd-b76631a33b4c',
     last_name: 'Howe',
     max_rent_amount: 1113.0,
     metadata: [],
@@ -321,7 +321,7 @@ req = Models::Operations::UpdatePropertyProspectRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-11-03T21:06:28.691Z')
+    updated_at: DateTime.iso8601('2026-11-04T19:14:48.485Z')
   ),
   connection_id: '<id>',
   id: '<id>'

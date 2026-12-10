@@ -50,7 +50,7 @@ res = s.legal.create_legal_expense(legal_expense: Models::Shared::LegalExpense.n
   created_at: DateTime.iso8601('2020-11-08T00:41:42.356Z'),
   currency: 'GBP',
   description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-  id: '597d4d9b-f809-44f4-8f48-a68f01ac2860',
+  id: '6105f769-e2ef-4d4b-8a94-e0861c8ef76e',
   incurred_at: DateTime.iso8601('2020-11-08T00:41:42.356Z'),
   is_billed: false,
   metadata: [],
@@ -58,7 +58,7 @@ res = s.legal.create_legal_expense(legal_expense: Models::Shared::LegalExpense.n
   quantity: 3.0,
   total_amount: 300.0,
   type: Models::Shared::LegalExpenseType::OTHER,
-  updated_at: DateTime.iso8601('2024-04-27T20:35:01.109Z')
+  updated_at: DateTime.iso8601('2024-04-28T09:24:28.406Z')
 ), connection_id: '<id>')
 
 unless res.legal_expense.nil?
@@ -110,11 +110,11 @@ res = s.legal.create_legal_matter(legal_matter: Models::Shared::LegalMatter.new(
   created_at: DateTime.iso8601('2023-05-28T04:10:42.375Z'),
   currency: 'CRC',
   description: 'Arma currus curiositas utilis decor color summa peior occaecati.',
-  id: '831e37f3-f17b-4222-ac27-ab442d8847e5',
+  id: '3dd534ab-833d-47f2-9abf-294fa57a2485',
   metadata: [],
   name: 'Spinka v. Dickinson Inc',
   number: '2023-3062',
-  opened_at: DateTime.iso8601('2023-07-06T18:18:48.081Z'),
+  opened_at: DateTime.iso8601('2023-07-06T19:00:11.652Z'),
   parties: [
     Models::Shared::LegalParty.new(
       description: 'Tremayne Spinka',
@@ -123,8 +123,8 @@ res = s.legal.create_legal_matter(legal_matter: Models::Shared::LegalMatter.new(
   ],
   stage: 'recusandae',
   status: Models::Shared::LegalMatterStatus::OPEN,
-  statute_of_limitations_at: DateTime.iso8601('2029-09-28T05:12:13.392Z'),
-  updated_at: DateTime.iso8601('2023-07-19T09:34:56.576Z')
+  statute_of_limitations_at: DateTime.iso8601('2029-09-29T03:41:45.223Z'),
+  updated_at: DateTime.iso8601('2023-07-19T10:29:32.866Z')
 ), connection_id: '<id>')
 
 unless res.legal_matter.nil?
@@ -171,11 +171,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.legal.create_legal_practicearea(legal_practicearea: Models::Shared::LegalPracticearea.new(
   code: 'TLV',
   created_at: DateTime.iso8601('2023-01-28T21:00:26.264Z'),
-  id: 'd957f972-5ff8-4345-971e-bd1e1a3082ae',
+  id: 'ceb3327f-be98-4480-8e3b-949bab784497',
   metadata: [],
   name: 'advanced Law',
   type: Models::Shared::LegalPracticeareaType::EDUCATION,
-  updated_at: DateTime.iso8601('2025-09-30T13:20:10.532Z')
+  updated_at: DateTime.iso8601('2025-10-01T04:54:00.082Z')
 ), connection_id: '<id>')
 
 unless res.legal_practicearea.nil?
@@ -224,13 +224,13 @@ res = s.legal.create_legal_timeentry(legal_timeentry: Models::Shared::LegalTimee
   created_at: DateTime.iso8601('2022-05-06T03:26:03.756Z'),
   currency: 'JOD',
   description: 'Torrens volaticus comburo.',
-  id: '8ae6ab4a-5cd9-40ca-88c5-3d796d39c4f4',
+  id: 'ef945cab-65b8-40af-aefb-5120d625b684',
   is_billable: true,
   metadata: [],
   minutes: 390.0,
   rate_amount: 637.0,
   total_amount: 4140.5,
-  updated_at: DateTime.iso8601('2022-07-01T17:24:31.767Z'),
+  updated_at: DateTime.iso8601('2022-07-01T18:10:02.550Z'),
   worked_at: DateTime.iso8601('2022-05-06T03:26:03.756Z')
 ), connection_id: '<id>')
 
@@ -630,7 +630,7 @@ req = Models::Operations::PatchLegalExpenseRequest.new(
     created_at: DateTime.iso8601('2020-11-08T00:41:42.356Z'),
     currency: 'GBP',
     description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-    id: '3464b817-4b90-403f-8f5d-c97ce224dded',
+    id: 'bd342620-f8dd-4c88-8963-c4e7cb648296',
     incurred_at: DateTime.iso8601('2020-11-08T00:41:42.356Z'),
     is_billed: false,
     metadata: [],
@@ -638,7 +638,7 @@ req = Models::Operations::PatchLegalExpenseRequest.new(
     quantity: 3.0,
     total_amount: 300.0,
     type: Models::Shared::LegalExpenseType::OTHER,
-    updated_at: DateTime.iso8601('2024-04-27T20:35:01.115Z')
+    updated_at: DateTime.iso8601('2024-04-28T09:24:28.409Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -693,11 +693,11 @@ req = Models::Operations::PatchLegalMatterRequest.new(
     created_at: DateTime.iso8601('2023-05-28T04:10:42.375Z'),
     currency: 'CRC',
     description: 'Arma currus curiositas utilis decor color summa peior occaecati.',
-    id: 'e143377e-8de6-4a6e-a428-8045e245bbf3',
+    id: 'f45e1fbf-1f66-422c-b413-f8af98b7fc92',
     metadata: [],
     name: 'Spinka v. Dickinson Inc',
     number: '2023-3062',
-    opened_at: DateTime.iso8601('2023-07-06T18:18:48.081Z'),
+    opened_at: DateTime.iso8601('2023-07-06T19:00:11.652Z'),
     parties: [
       Models::Shared::LegalParty.new(
         description: 'Tremayne Spinka',
@@ -706,8 +706,8 @@ req = Models::Operations::PatchLegalMatterRequest.new(
     ],
     stage: 'recusandae',
     status: Models::Shared::LegalMatterStatus::OPEN,
-    statute_of_limitations_at: DateTime.iso8601('2029-09-28T05:12:13.406Z'),
-    updated_at: DateTime.iso8601('2023-07-19T09:34:56.576Z')
+    statute_of_limitations_at: DateTime.iso8601('2029-09-29T03:41:45.237Z'),
+    updated_at: DateTime.iso8601('2023-07-19T10:29:32.866Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -757,11 +757,11 @@ req = Models::Operations::PatchLegalPracticeareaRequest.new(
   legal_practicearea: Models::Shared::LegalPracticearea.new(
     code: 'TLV',
     created_at: DateTime.iso8601('2023-01-28T21:00:26.264Z'),
-    id: 'eb3358d7-aa13-4df4-9e0d-f04f7698e93d',
+    id: '77ed9d7c-44b7-45da-b5b0-bde1a2e1cff7',
     metadata: [],
     name: 'advanced Law',
     type: Models::Shared::LegalPracticeareaType::EDUCATION,
-    updated_at: DateTime.iso8601('2025-09-30T13:20:10.537Z')
+    updated_at: DateTime.iso8601('2025-10-01T04:54:00.087Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -813,13 +813,13 @@ req = Models::Operations::PatchLegalTimeentryRequest.new(
     created_at: DateTime.iso8601('2022-05-06T03:26:03.756Z'),
     currency: 'JOD',
     description: 'Torrens volaticus comburo.',
-    id: '8d6b87e9-ccc5-4978-89d5-9c061718512a',
+    id: '4ac7a1b8-d387-4442-aea1-fa6f57018af1',
     is_billable: true,
     metadata: [],
     minutes: 390.0,
     rate_amount: 637.0,
     total_amount: 4140.5,
-    updated_at: DateTime.iso8601('2022-07-01T17:24:31.767Z'),
+    updated_at: DateTime.iso8601('2022-07-01T18:10:02.550Z'),
     worked_at: DateTime.iso8601('2022-05-06T03:26:03.756Z')
   ),
   connection_id: '<id>',
@@ -1040,7 +1040,7 @@ req = Models::Operations::UpdateLegalExpenseRequest.new(
     created_at: DateTime.iso8601('2020-11-08T00:41:42.356Z'),
     currency: 'GBP',
     description: 'Nihil sono villa voluptate cohibeo quas volo succurro.',
-    id: '3464b817-4b90-403f-8f5d-c97ce224dded',
+    id: 'bd342620-f8dd-4c88-8963-c4e7cb648296',
     incurred_at: DateTime.iso8601('2020-11-08T00:41:42.356Z'),
     is_billed: false,
     metadata: [],
@@ -1048,7 +1048,7 @@ req = Models::Operations::UpdateLegalExpenseRequest.new(
     quantity: 3.0,
     total_amount: 300.0,
     type: Models::Shared::LegalExpenseType::OTHER,
-    updated_at: DateTime.iso8601('2024-04-27T20:35:01.115Z')
+    updated_at: DateTime.iso8601('2024-04-28T09:24:28.409Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1103,11 +1103,11 @@ req = Models::Operations::UpdateLegalMatterRequest.new(
     created_at: DateTime.iso8601('2023-05-28T04:10:42.375Z'),
     currency: 'CRC',
     description: 'Arma currus curiositas utilis decor color summa peior occaecati.',
-    id: 'e143377e-8de6-4a6e-a428-8045e245bbf3',
+    id: 'f45e1fbf-1f66-422c-b413-f8af98b7fc92',
     metadata: [],
     name: 'Spinka v. Dickinson Inc',
     number: '2023-3062',
-    opened_at: DateTime.iso8601('2023-07-06T18:18:48.081Z'),
+    opened_at: DateTime.iso8601('2023-07-06T19:00:11.652Z'),
     parties: [
       Models::Shared::LegalParty.new(
         description: 'Tremayne Spinka',
@@ -1116,8 +1116,8 @@ req = Models::Operations::UpdateLegalMatterRequest.new(
     ],
     stage: 'recusandae',
     status: Models::Shared::LegalMatterStatus::OPEN,
-    statute_of_limitations_at: DateTime.iso8601('2029-09-28T05:12:13.406Z'),
-    updated_at: DateTime.iso8601('2023-07-19T09:34:56.576Z')
+    statute_of_limitations_at: DateTime.iso8601('2029-09-29T03:41:45.237Z'),
+    updated_at: DateTime.iso8601('2023-07-19T10:29:32.866Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1167,11 +1167,11 @@ req = Models::Operations::UpdateLegalPracticeareaRequest.new(
   legal_practicearea: Models::Shared::LegalPracticearea.new(
     code: 'TLV',
     created_at: DateTime.iso8601('2023-01-28T21:00:26.264Z'),
-    id: 'eb3358d7-aa13-4df4-9e0d-f04f7698e93d',
+    id: '77ed9d7c-44b7-45da-b5b0-bde1a2e1cff7',
     metadata: [],
     name: 'advanced Law',
     type: Models::Shared::LegalPracticeareaType::EDUCATION,
-    updated_at: DateTime.iso8601('2025-09-30T13:20:10.537Z')
+    updated_at: DateTime.iso8601('2025-10-01T04:54:00.087Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1223,13 +1223,13 @@ req = Models::Operations::UpdateLegalTimeentryRequest.new(
     created_at: DateTime.iso8601('2022-05-06T03:26:03.756Z'),
     currency: 'JOD',
     description: 'Torrens volaticus comburo.',
-    id: '8d6b87e9-ccc5-4978-89d5-9c061718512a',
+    id: '4ac7a1b8-d387-4442-aea1-fa6f57018af1',
     is_billable: true,
     metadata: [],
     minutes: 390.0,
     rate_amount: 637.0,
     total_amount: 4140.5,
-    updated_at: DateTime.iso8601('2022-07-01T17:24:31.767Z'),
+    updated_at: DateTime.iso8601('2022-07-01T18:10:02.550Z'),
     worked_at: DateTime.iso8601('2022-05-06T03:26:03.756Z')
   ),
   connection_id: '<id>',

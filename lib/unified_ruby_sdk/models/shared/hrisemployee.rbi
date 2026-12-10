@@ -116,4 +116,6 @@ class UnifiedRubySDK::Models::Shared::HrisEmployee
   def title=(str_); end
   def updated_at(); end
   def updated_at=(str_); end
+  def visas(); end
+  def visas=(str_); end
 end
