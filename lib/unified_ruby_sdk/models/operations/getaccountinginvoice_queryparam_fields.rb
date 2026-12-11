@@ -50,6 +50,10 @@ module UnifiedRubySDK
           EXCHANGE_RATE = new('exchange_rate')
           IS_INCLUSIVE_OF_TAX = new('is_inclusive_of_tax')
           SALESORDER_IDS = new('salesorder_ids')
+          ISSUED_AT = new('issued_at')
+          DELIVERED_AT = new('delivered_at')
+          SERVICE_START_AT = new('service_start_at')
+          SERVICE_END_AT = new('service_end_at')
           RAW = new('raw')
         end
       end

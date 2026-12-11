@@ -47,6 +47,10 @@ module UnifiedRubySDK
           SUB_TOTAL_AMOUNT = new('sub_total_amount')
           EXCHANGE_RATE = new('exchange_rate')
           PURCHASEORDER_IDS = new('purchaseorder_ids')
+          ISSUED_AT = new('issued_at')
+          DELIVERED_AT = new('delivered_at')
+          SERVICE_START_AT = new('service_start_at')
+          SERVICE_END_AT = new('service_end_at')
           RAW = new('raw')
         end
       end

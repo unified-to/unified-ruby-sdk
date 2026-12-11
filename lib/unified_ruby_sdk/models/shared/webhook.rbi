@@ -14,6 +14,8 @@ class UnifiedRubySDK::Models::Shared::Webhook
   def event=(str_); end
   def object_type(); end
   def object_type=(str_); end
+  def callback_url(); end
+  def callback_url=(str_); end
   def checked_at(); end
   def checked_at=(str_); end
   def created_at(); end

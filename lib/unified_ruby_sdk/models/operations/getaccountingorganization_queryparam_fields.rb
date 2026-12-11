@@ -27,6 +27,7 @@ module UnifiedRubySDK
           IS_ELIMINATION = new('is_elimination')
           BOOKS_CLOSE_AT = new('books_close_at')
           METADATA = new('metadata')
+          REGISTRATION_NUMBER = new('registration_number')
           RAW = new('raw')
         end
       end

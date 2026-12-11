@@ -41,12 +41,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.kms.create_kms_comment(kms_comment: Models::Shared::KmsComment.new(
   content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
-  content_type: Models::Shared::ContentType::HTML,
+  content_type: Models::Shared::KmsCommentContentType::HTML,
   created_at: DateTime.iso8601('2022-08-26T14:40:49.732Z'),
-  id: 'f9ceff83-4f28-4b5d-84b5-e5d59767deba',
+  id: '34ea2a2a-c890-4ac9-9041-7a595f2be335',
   metadata: [],
   type: Models::Shared::KmsCommentType::PAGE,
-  updated_at: DateTime.iso8601('2023-12-11T07:03:15.607Z')
+  updated_at: DateTime.iso8601('2023-12-11T15:04:18.329Z')
 ), connection_id: '<id>')
 
 unless res.kms_comment.nil?
@@ -94,12 +94,12 @@ res = s.kms.create_kms_page(kms_page: Models::Shared::KmsPage.new(
   created_at: DateTime.iso8601('2019-05-20T18:06:50.749Z'),
   download_url: 'https://rusty-amnesty.name/',
   has_children: true,
-  id: 'ae4236c5-b924-485a-beb1-d389baff30b7',
+  id: 'ec8f52b4-154a-452c-8f4f-b0634ac4096f',
   is_active: true,
   metadata: [],
   title: 'unbearably phooey validity',
   type: Models::Shared::KmsPageType::HTML,
-  updated_at: DateTime.iso8601('2025-11-21T02:18:14.951Z'),
+  updated_at: DateTime.iso8601('2025-11-22T01:13:28.997Z'),
   web_url: 'https://spiffy-bend.org/'
 ), connection_id: '<id>')
 
@@ -147,11 +147,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.kms.create_kms_space(kms_space: Models::Shared::KmsSpace.new(
   created_at: DateTime.iso8601('2022-10-31T00:56:54.246Z'),
   description: 'Ante statua defluo virga autem.',
-  id: '97b1dd3b-31f2-4611-b885-197b9811f93f',
+  id: '14be4774-af92-4cf5-aa2c-09950d4f477f',
   is_active: false,
   metadata: [],
   name: 'remark',
-  updated_at: DateTime.iso8601('2026-02-07T15:52:30.132Z')
+  updated_at: DateTime.iso8601('2026-02-08T13:05:00.978Z')
 ), connection_id: '<id>')
 
 unless res.kms_space.nil?
@@ -460,12 +460,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchKmsCommentRequest.new(
   kms_comment: Models::Shared::KmsComment.new(
     content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
-    content_type: Models::Shared::ContentType::HTML,
+    content_type: Models::Shared::KmsCommentContentType::HTML,
     created_at: DateTime.iso8601('2022-08-26T14:40:49.732Z'),
-    id: '276764af-5d77-4b47-9042-f1e3e3ec5e2c',
+    id: 'f94f1aa7-87f9-48e6-ac37-e49feba3438d',
     metadata: [],
     type: Models::Shared::KmsCommentType::PAGE,
-    updated_at: DateTime.iso8601('2023-12-11T07:03:15.608Z')
+    updated_at: DateTime.iso8601('2023-12-11T15:04:18.331Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -516,12 +516,12 @@ req = Models::Operations::PatchKmsPageRequest.new(
     created_at: DateTime.iso8601('2019-05-20T18:06:50.749Z'),
     download_url: 'https://rusty-amnesty.name/',
     has_children: true,
-    id: '64c002dc-d9fc-4a15-9112-8c13ad9958dc',
+    id: '27d626be-f99a-4371-a944-f79ad00507de',
     is_active: true,
     metadata: [],
     title: 'unbearably phooey validity',
     type: Models::Shared::KmsPageType::HTML,
-    updated_at: DateTime.iso8601('2025-11-21T02:18:14.958Z'),
+    updated_at: DateTime.iso8601('2025-11-22T01:13:29.004Z'),
     web_url: 'https://spiffy-bend.org/'
   ),
   connection_id: '<id>',
@@ -572,11 +572,11 @@ req = Models::Operations::PatchKmsSpaceRequest.new(
   kms_space: Models::Shared::KmsSpace.new(
     created_at: DateTime.iso8601('2022-10-31T00:56:54.246Z'),
     description: 'Ante statua defluo virga autem.',
-    id: '2d4b2a36-a8cb-41ef-8686-7089796966e8',
+    id: '1420804a-d767-4b5a-a2f6-da0789e1888e',
     is_active: false,
     metadata: [],
     name: 'remark',
-    updated_at: DateTime.iso8601('2026-02-07T15:52:30.136Z')
+    updated_at: DateTime.iso8601('2026-02-08T13:05:00.982Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -751,12 +751,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateKmsCommentRequest.new(
   kms_comment: Models::Shared::KmsComment.new(
     content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
-    content_type: Models::Shared::ContentType::HTML,
+    content_type: Models::Shared::KmsCommentContentType::HTML,
     created_at: DateTime.iso8601('2022-08-26T14:40:49.732Z'),
-    id: '276764af-5d77-4b47-9042-f1e3e3ec5e2c',
+    id: 'f94f1aa7-87f9-48e6-ac37-e49feba3438d',
     metadata: [],
     type: Models::Shared::KmsCommentType::PAGE,
-    updated_at: DateTime.iso8601('2023-12-11T07:03:15.608Z')
+    updated_at: DateTime.iso8601('2023-12-11T15:04:18.331Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -807,12 +807,12 @@ req = Models::Operations::UpdateKmsPageRequest.new(
     created_at: DateTime.iso8601('2019-05-20T18:06:50.749Z'),
     download_url: 'https://rusty-amnesty.name/',
     has_children: true,
-    id: '64c002dc-d9fc-4a15-9112-8c13ad9958dc',
+    id: '27d626be-f99a-4371-a944-f79ad00507de',
     is_active: true,
     metadata: [],
     title: 'unbearably phooey validity',
     type: Models::Shared::KmsPageType::HTML,
-    updated_at: DateTime.iso8601('2025-11-21T02:18:14.958Z'),
+    updated_at: DateTime.iso8601('2025-11-22T01:13:29.004Z'),
     web_url: 'https://spiffy-bend.org/'
   ),
   connection_id: '<id>',
@@ -863,11 +863,11 @@ req = Models::Operations::UpdateKmsSpaceRequest.new(
   kms_space: Models::Shared::KmsSpace.new(
     created_at: DateTime.iso8601('2022-10-31T00:56:54.246Z'),
     description: 'Ante statua defluo virga autem.',
-    id: '2d4b2a36-a8cb-41ef-8686-7089796966e8',
+    id: '1420804a-d767-4b5a-a2f6-da0789e1888e',
     is_active: false,
     metadata: [],
     name: 'remark',
-    updated_at: DateTime.iso8601('2026-02-07T15:52:30.136Z')
+    updated_at: DateTime.iso8601('2026-02-08T13:05:00.982Z')
   ),
   connection_id: '<id>',
   id: '<id>'

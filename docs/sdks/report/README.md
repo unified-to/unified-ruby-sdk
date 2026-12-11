@@ -6,6 +6,7 @@
 
 * [get_healthcare_report](#get_healthcare_report) - Retrieve a report
 * [list_ads_reports](#list_ads_reports) - List all reports
+* [list_affiliate_reports](#list_affiliate_reports) - List all reports
 * [list_analytics_reports](#list_analytics_reports) - List all reports
 * [list_healthcare_reports](#list_healthcare_reports) - List all reports
 * [list_martech_reports](#list_martech_reports) - List all reports
@@ -90,6 +91,50 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::ListAdsReportsResponse)](../../models/operations/listadsreportsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## list_affiliate_reports
+
+Returns a list of AffiliateReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listAffiliateReports" method="get" path="/affiliate/{connection_id}/report" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListAffiliateReportsRequest.new(
+  connection_id: '<id>'
+)
+res = s.report.list_affiliate_reports(request: req)
+
+unless res.affiliate_reports.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                 | Type                                                                                                      | Required                                                                                                  | Description                                                                                               |
+| --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                 | [Models::Operations::ListAffiliateReportsRequest](../../models/operations/listaffiliatereportsrequest.md) | :heavy_check_mark:                                                                                        | The request object to use for the request.                                                                |
+
+### Response
+
+**[T.nilable(Models::Operations::ListAffiliateReportsResponse)](../../models/operations/listaffiliatereportsresponse.md)**
 
 ### Errors
 

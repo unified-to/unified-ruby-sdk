@@ -7,13 +7,13 @@
 module UnifiedRubySDK
   module Models
     module Shared
-
+      # ContentType - The content that drove the sale
       class ContentType
         include ::Crystalline::Enum
         enums do
-          HTML = new('HTML')
-          MARKDOWN = new('MARKDOWN')
-          TEXT = new('TEXT')
+          VIDEO = new('VIDEO')
+          LIVE = new('LIVE')
+          SHOWCASE = new('SHOWCASE')
           OTHER = new('OTHER')
         end
         open!

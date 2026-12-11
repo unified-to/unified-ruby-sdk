@@ -1,11 +1,13 @@
 # ContentType
 
+The content that drove the sale
+
 ## Example Usage
 
 ```ruby
 require "unified_ruby_sdk"
 
-value = ContentType::HTML
+value = ContentType::VIDEO
 
 # Open enum: use .deserialize() to create instances from custom string values
 custom = ContentType.deserialize("custom_value")
@@ -16,7 +18,7 @@ custom = ContentType.deserialize("custom_value")
 
 | Name       | Value      |
 | ---------- | ---------- |
-| `HTML`     | HTML       |
-| `MARKDOWN` | MARKDOWN   |
-| `TEXT`     | TEXT       |
+| `VIDEO`    | VIDEO      |
+| `LIVE`     | LIVE       |
+| `SHOWCASE` | SHOWCASE   |
 | `OTHER`    | OTHER      |

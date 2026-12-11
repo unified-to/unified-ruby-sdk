@@ -32,7 +32,7 @@ res = s.itemvariant.create_commerce_itemvariant(commerce_itemvariant: Models::Sh
   created_at: DateTime.iso8601('2022-01-20T13:49:12.968Z'),
   description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
   height: 54.0,
-  id: 'e4847c98-3914-4f77-9595-eb81283fefcf',
+  id: '457c0d1b-ed57-4213-8b97-75e1a8394c33',
   is_active: true,
   is_featured: false,
   is_visible: false,
@@ -41,10 +41,10 @@ res = s.itemvariant.create_commerce_itemvariant(commerce_itemvariant: Models::Sh
     Models::Shared::CommerceItemMedia.new(
       alt: 'Calcar delibero cursim summisse.',
       height: 961.0,
-      id: '494019f4-7bec-44d8-b4d7-d19ebf7cf81e',
+      id: 'd45026b8-7f90-47c8-a780-a2cc1d19983f',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '70e7b544-d301-4358-abfb-22240887f640',
+          id: '97e91f51-0f91-4bcc-a0ad-88080b2241d3',
           slug: 'illo',
           value: 'quia'
         ),
@@ -61,7 +61,7 @@ res = s.itemvariant.create_commerce_itemvariant(commerce_itemvariant: Models::Sh
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CommerceMetadataFormat::TEXT,
-      id: '4de1228f-0b96-4c42-a95a-75493b8e7556',
+      id: '7e1b18bd-4922-4784-ac8a-11214799bd65',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'colligo'
@@ -70,7 +70,7 @@ res = s.itemvariant.create_commerce_itemvariant(commerce_itemvariant: Models::Sh
   name: 'Table',
   options: [
     Models::Shared::CommerceItemOption.new(
-      id: 'b222528a-9eb6-4c18-ad65-ca4d6a33f681',
+      id: '70e9ce58-62fe-4c6d-94e9-89616813f42f',
       name: 'Color',
       position: 1.0,
       values: [
@@ -78,7 +78,7 @@ res = s.itemvariant.create_commerce_itemvariant(commerce_itemvariant: Models::Sh
       ]
     ),
     Models::Shared::CommerceItemOption.new(
-      id: 'f9aefc45-cd7b-4a0d-a6d9-ac3f836eb5a8',
+      id: '2f17f3cb-841f-4f9f-997a-b1a30bc14054',
       name: 'Size',
       position: 2.0,
       values: [
@@ -101,7 +101,7 @@ res = s.itemvariant.create_commerce_itemvariant(commerce_itemvariant: Models::Sh
     'labore',
   ],
   total_stock: 436.0,
-  updated_at: DateTime.iso8601('2026-04-22T01:11:27.975Z'),
+  updated_at: DateTime.iso8601('2026-04-23T00:21:16.715Z'),
   weight: 46.0,
   weight_unit: Models::Shared::CommerceItemvariantWeightUnit::OZ,
   width: 40.0
@@ -242,7 +242,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
     created_at: DateTime.iso8601('2022-01-20T13:49:12.968Z'),
     description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
     height: 54.0,
-    id: 'a87e6adf-163b-4c50-92be-7003e47b2fb5',
+    id: 'f9b3ca67-95c1-4d9d-bc24-d9cdb112b8e0',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -251,10 +251,10 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Calcar delibero cursim summisse.',
         height: 961.0,
-        id: 'a0583178-3c49-4d0e-be52-3be685066a05',
+        id: 'a2d525f8-b8e9-4798-adcd-d36d6f1d78b1',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '6635ae7f-0005-4135-8e6f-de2da945eb46',
+            id: 'bbc8549b-beeb-4c31-9338-4e55023f9a7b',
             slug: 'illo',
             value: 'quia'
           ),
@@ -271,7 +271,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: '7d7073fc-8fe8-4275-8f11-825d428de866',
+        id: 'bddc404e-ebb2-4624-9baf-d7d9f8163b4d',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'colligo'
@@ -280,7 +280,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
     name: 'Table',
     options: [
       Models::Shared::CommerceItemOption.new(
-        id: 'b7dd0b0f-8019-48a8-b94f-547b415a06db',
+        id: '38ae1c29-395c-41f6-818a-dc8ae2bbe719',
         name: 'Color',
         position: 1.0,
         values: [
@@ -288,7 +288,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
         ]
       ),
       Models::Shared::CommerceItemOption.new(
-        id: '25c65236-9654-42ef-8175-96fa8db28590',
+        id: '97027f1e-b41f-401f-aef2-41ee6de4a38e',
         name: 'Size',
         position: 2.0,
         values: [
@@ -311,7 +311,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
       'labore',
     ],
     total_stock: 436.0,
-    updated_at: DateTime.iso8601('2026-04-22T01:11:27.987Z'),
+    updated_at: DateTime.iso8601('2026-04-23T00:21:16.729Z'),
     weight: 46.0,
     weight_unit: Models::Shared::CommerceItemvariantWeightUnit::OZ,
     width: 40.0
@@ -408,7 +408,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
     created_at: DateTime.iso8601('2022-01-20T13:49:12.968Z'),
     description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
     height: 54.0,
-    id: 'a87e6adf-163b-4c50-92be-7003e47b2fb5',
+    id: 'f9b3ca67-95c1-4d9d-bc24-d9cdb112b8e0',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -417,10 +417,10 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Calcar delibero cursim summisse.',
         height: 961.0,
-        id: 'a0583178-3c49-4d0e-be52-3be685066a05',
+        id: 'a2d525f8-b8e9-4798-adcd-d36d6f1d78b1',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '6635ae7f-0005-4135-8e6f-de2da945eb46',
+            id: 'bbc8549b-beeb-4c31-9338-4e55023f9a7b',
             slug: 'illo',
             value: 'quia'
           ),
@@ -437,7 +437,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: '7d7073fc-8fe8-4275-8f11-825d428de866',
+        id: 'bddc404e-ebb2-4624-9baf-d7d9f8163b4d',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'colligo'
@@ -446,7 +446,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
     name: 'Table',
     options: [
       Models::Shared::CommerceItemOption.new(
-        id: 'b7dd0b0f-8019-48a8-b94f-547b415a06db',
+        id: '38ae1c29-395c-41f6-818a-dc8ae2bbe719',
         name: 'Color',
         position: 1.0,
         values: [
@@ -454,7 +454,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
         ]
       ),
       Models::Shared::CommerceItemOption.new(
-        id: '25c65236-9654-42ef-8175-96fa8db28590',
+        id: '97027f1e-b41f-401f-aef2-41ee6de4a38e',
         name: 'Size',
         position: 2.0,
         values: [
@@ -477,7 +477,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
       'labore',
     ],
     total_stock: 436.0,
-    updated_at: DateTime.iso8601('2026-04-22T01:11:27.987Z'),
+    updated_at: DateTime.iso8601('2026-04-23T00:21:16.729Z'),
     weight: 46.0,
     weight_unit: Models::Shared::CommerceItemvariantWeightUnit::OZ,
     width: 40.0

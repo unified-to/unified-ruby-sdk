@@ -18,6 +18,8 @@ module UnifiedRubySDK
         field :event, Models::Shared::WebhookEvent, { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('event'), required: true, 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::WebhookEvent, false) } }
         # The object to return (eg. CRM "contact")
         field :object_type, Models::Shared::WebhookObjectType, { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('object_type'), required: true, 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::WebhookObjectType, false) } }
+        # Read-only. For native webhooks the integration has no API to register: the URL to paste into the integration's webhook settings. It carries a per-connection security token; deliveries to the plain URL are rejected.
+        field :callback_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('callback_url') } }
         # Read-only. The time Unified.to last recorded a check on this webhook. Behaviour varies by webhook implementation, so don't use this field to tell whether a webhook is still running. Use is_healthy, and subscribe to WEBHOOK_UNHEALTHY on the notifications webhook, to monitor health. (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :checked_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('checked_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -61,11 +63,12 @@ module UnifiedRubySDK
 
         field :environment, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('environment') } }
 
-        sig { params(connection_id: ::String, event: Models::Shared::WebhookEvent, object_type: Models::Shared::WebhookObjectType, checked_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), db_name_prefix: T.nilable(::String), db_schema: T.nilable(::String), db_type: T.nilable(Models::Shared::DbType), db_url: T.nilable(::String), fields_: T.nilable(::String), filters: T.nilable(T::Hash[::Symbol, ::String]), hook_url: T.nilable(::String), id: T.nilable(::String), integration_type: T.nilable(::String), interval: T.nilable(::Float), is_beta: T.nilable(T::Boolean), is_healthy: T.nilable(T::Boolean), is_paused: T.nilable(T::Boolean), page_max_limit: T.nilable(::Float), runs: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), webhook_type: T.nilable(Models::Shared::WebhookType), workspace_id: T.nilable(::String), environment: T.nilable(::String)).void }
-        def initialize(connection_id:, event:, object_type:, checked_at: nil, created_at: nil, db_name_prefix: nil, db_schema: nil, db_type: nil, db_url: nil, fields_: nil, filters: nil, hook_url: nil, id: nil, integration_type: nil, interval: nil, is_beta: nil, is_healthy: nil, is_paused: nil, page_max_limit: nil, runs: nil, updated_at: nil, webhook_type: nil, workspace_id: nil, environment: 'Production')
+        sig { params(connection_id: ::String, event: Models::Shared::WebhookEvent, object_type: Models::Shared::WebhookObjectType, callback_url: T.nilable(::String), checked_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), db_name_prefix: T.nilable(::String), db_schema: T.nilable(::String), db_type: T.nilable(Models::Shared::DbType), db_url: T.nilable(::String), fields_: T.nilable(::String), filters: T.nilable(T::Hash[::Symbol, ::String]), hook_url: T.nilable(::String), id: T.nilable(::String), integration_type: T.nilable(::String), interval: T.nilable(::Float), is_beta: T.nilable(T::Boolean), is_healthy: T.nilable(T::Boolean), is_paused: T.nilable(T::Boolean), page_max_limit: T.nilable(::Float), runs: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), webhook_type: T.nilable(Models::Shared::WebhookType), workspace_id: T.nilable(::String), environment: T.nilable(::String)).void }
+        def initialize(connection_id:, event:, object_type:, callback_url: nil, checked_at: nil, created_at: nil, db_name_prefix: nil, db_schema: nil, db_type: nil, db_url: nil, fields_: nil, filters: nil, hook_url: nil, id: nil, integration_type: nil, interval: nil, is_beta: nil, is_healthy: nil, is_paused: nil, page_max_limit: nil, runs: nil, updated_at: nil, webhook_type: nil, workspace_id: nil, environment: 'Production')
           @connection_id = connection_id
           @event = event
           @object_type = object_type
+          @callback_url = callback_url
           @checked_at = checked_at
           @created_at = created_at
           @db_name_prefix = db_name_prefix
@@ -95,6 +98,7 @@ module UnifiedRubySDK
           return false unless @connection_id == other.connection_id
           return false unless @event == other.event
           return false unless @object_type == other.object_type
+          return false unless @callback_url == other.callback_url
           return false unless @checked_at == other.checked_at
           return false unless @created_at == other.created_at
           return false unless @db_name_prefix == other.db_name_prefix

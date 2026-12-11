@@ -40,6 +40,10 @@ module UnifiedRubySDK
           APPLY_AMOUNT = new('apply_amount')
           APPLICATIONS = new('applications')
           METADATA = new('metadata')
+          ISSUED_AT = new('issued_at')
+          DELIVERED_AT = new('delivered_at')
+          SERVICE_START_AT = new('service_start_at')
+          SERVICE_END_AT = new('service_end_at')
           RAW = new('raw')
         end
       end

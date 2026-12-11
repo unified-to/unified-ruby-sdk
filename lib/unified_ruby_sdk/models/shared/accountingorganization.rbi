@@ -34,6 +34,8 @@ class UnifiedRubySDK::Models::Shared::AccountingOrganization
   def parent_id=(str_); end
   def raw(); end
   def raw=(str_); end
+  def registration_number(); end
+  def registration_number=(str_); end
   def tax_number(); end
   def tax_number=(str_); end
   def timezone(); end

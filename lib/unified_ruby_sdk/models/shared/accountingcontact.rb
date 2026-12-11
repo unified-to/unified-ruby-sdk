@@ -58,6 +58,8 @@ module UnifiedRubySDK
         field :portal_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('portal_url') } }
 
         field :raw, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::Object)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('raw') } }
+        # Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House number (UK). The VAT / tax ID stays in tax_number
+        field :registration_number, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('registration_number') } }
 
         field :shipping_address, Crystalline::Nilable.new(Models::Shared::PropertyAccountingContactShippingAddress), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('shipping_address') } }
 
@@ -73,8 +75,8 @@ module UnifiedRubySDK
 
         field :currency, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('currency') } }
 
-        sig { params(unified_person_ids: T.nilable(T::Array[::String]), associated_contacts: T.nilable(T::Array[Models::Shared::AccountingAssociatedContact]), balance_amount: T.nilable(::Float), billing_address: T.nilable(Models::Shared::PropertyAccountingContactBillingAddress), company_name: T.nilable(::String), created_at: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::AccountingEmail]), first_name: T.nilable(::String), id: T.nilable(::String), identification: T.nilable(::String), is_active: T.nilable(T::Boolean), is_customer: T.nilable(T::Boolean), is_supplier: T.nilable(T::Boolean), last_name: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), name: T.nilable(::String), notes: T.nilable(::String), organization_id: T.nilable(::String), payment_methods: T.nilable(T::Array[Models::Shared::AccountingContactPaymentMethod]), payment_terms: T.nilable(Models::Shared::AccountingContactPaymentTerms), paymentterm_id: T.nilable(::String), portal_url: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), shipping_address: T.nilable(Models::Shared::PropertyAccountingContactShippingAddress), tax_exemption: T.nilable(Models::Shared::TaxExemption), tax_number: T.nilable(::String), telephones: T.nilable(T::Array[Models::Shared::AccountingTelephone]), updated_at: T.nilable(::DateTime), website: T.nilable(::String), currency: T.nilable(::String)).void }
-        def initialize(unified_person_ids: nil, associated_contacts: nil, balance_amount: nil, billing_address: nil, company_name: nil, created_at: nil, emails: nil, first_name: nil, id: nil, identification: nil, is_active: nil, is_customer: nil, is_supplier: nil, last_name: nil, metadata: nil, name: nil, notes: nil, organization_id: nil, payment_methods: nil, payment_terms: nil, paymentterm_id: nil, portal_url: nil, raw: nil, shipping_address: nil, tax_exemption: nil, tax_number: nil, telephones: nil, updated_at: nil, website: nil, currency: 'USD')
+        sig { params(unified_person_ids: T.nilable(T::Array[::String]), associated_contacts: T.nilable(T::Array[Models::Shared::AccountingAssociatedContact]), balance_amount: T.nilable(::Float), billing_address: T.nilable(Models::Shared::PropertyAccountingContactBillingAddress), company_name: T.nilable(::String), created_at: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::AccountingEmail]), first_name: T.nilable(::String), id: T.nilable(::String), identification: T.nilable(::String), is_active: T.nilable(T::Boolean), is_customer: T.nilable(T::Boolean), is_supplier: T.nilable(T::Boolean), last_name: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), name: T.nilable(::String), notes: T.nilable(::String), organization_id: T.nilable(::String), payment_methods: T.nilable(T::Array[Models::Shared::AccountingContactPaymentMethod]), payment_terms: T.nilable(Models::Shared::AccountingContactPaymentTerms), paymentterm_id: T.nilable(::String), portal_url: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), registration_number: T.nilable(::String), shipping_address: T.nilable(Models::Shared::PropertyAccountingContactShippingAddress), tax_exemption: T.nilable(Models::Shared::TaxExemption), tax_number: T.nilable(::String), telephones: T.nilable(T::Array[Models::Shared::AccountingTelephone]), updated_at: T.nilable(::DateTime), website: T.nilable(::String), currency: T.nilable(::String)).void }
+        def initialize(unified_person_ids: nil, associated_contacts: nil, balance_amount: nil, billing_address: nil, company_name: nil, created_at: nil, emails: nil, first_name: nil, id: nil, identification: nil, is_active: nil, is_customer: nil, is_supplier: nil, last_name: nil, metadata: nil, name: nil, notes: nil, organization_id: nil, payment_methods: nil, payment_terms: nil, paymentterm_id: nil, portal_url: nil, raw: nil, registration_number: nil, shipping_address: nil, tax_exemption: nil, tax_number: nil, telephones: nil, updated_at: nil, website: nil, currency: 'USD')
           @unified_person_ids = unified_person_ids
           @associated_contacts = associated_contacts
           @balance_amount = balance_amount
@@ -98,6 +100,7 @@ module UnifiedRubySDK
           @paymentterm_id = paymentterm_id
           @portal_url = portal_url
           @raw = raw
+          @registration_number = registration_number
           @shipping_address = shipping_address
           @tax_exemption = tax_exemption
           @tax_number = tax_number
@@ -133,6 +136,7 @@ module UnifiedRubySDK
           return false unless @paymentterm_id == other.paymentterm_id
           return false unless @portal_url == other.portal_url
           return false unless @raw == other.raw
+          return false unless @registration_number == other.registration_number
           return false unless @shipping_address == other.shipping_address
           return false unless @tax_exemption == other.tax_exemption
           return false unless @tax_number == other.tax_number

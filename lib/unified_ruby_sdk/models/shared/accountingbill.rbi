@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Shared::AccountingBill
   def created_at=(str_); end
   def currency(); end
   def currency=(str_); end
+  def delivered_at(); end
+  def delivered_at=(str_); end
   def discount_amount(); end
   def discount_amount=(str_); end
   def due_at(); end
@@ -34,6 +36,8 @@ class UnifiedRubySDK::Models::Shared::AccountingBill
   def extended_notes=(str_); end
   def id(); end
   def id=(str_); end
+  def issued_at(); end
+  def issued_at=(str_); end
   def lineitems(); end
   def lineitems=(str_); end
   def metadata(); end
@@ -70,6 +74,10 @@ class UnifiedRubySDK::Models::Shared::AccountingBill
   def refunded_at=(str_); end
   def send(); end
   def send=(str_); end
+  def service_end_at(); end
+  def service_end_at=(str_); end
+  def service_start_at(); end
+  def service_start_at=(str_); end
   def status(); end
   def status=(str_); end
   def sub_total_amount(); end

@@ -31,13 +31,13 @@ res = s.invoice.create_accounting_invoice(accounting_invoice: Models::Shared::Ac
   attachments: [
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://simplistic-translation.com',
-      id: '1eef37b8-62e6-47ce-a773-1faab5e3611f',
+      id: '4278bd7e-028f-4ef0-bf3c-c05c6a47bfc3',
       mime_type: 'application/pdf',
       name: 'INV-77705.pdf'
     ),
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://squiggly-amnesty.name/',
-      id: 'e2bae599-d077-423e-ad45-1365f5c64736',
+      id: '4d94c77f-ab75-4ad7-816b-cd95c88d8150',
       mime_type: 'application/pdf',
       name: 'INV-77705-1.pdf'
     ),
@@ -49,9 +49,10 @@ res = s.invoice.create_accounting_invoice(accounting_invoice: Models::Shared::Ac
   discount_amount: 0.0,
   due_at: DateTime.iso8601('2022-12-07T14:17:29.587Z'),
   extended_notes: [],
-  id: '580d69ce-abe8-4c6f-8136-5e7a77ef7839',
+  id: 'a923ae4c-722a-47d0-8a17-1bbf989f896a',
   invoice_number: 'INV-77705',
   is_inclusive_of_tax: false,
+  issued_at: DateTime.iso8601('2022-11-07T14:17:29.587Z'),
   lineitems: [],
   metadata: [],
   notes: 'Auctus comburo clarus ubi deprimo comburo vulgus.',
@@ -67,7 +68,7 @@ res = s.invoice.create_accounting_invoice(accounting_invoice: Models::Shared::Ac
   term: Models::Shared::AccountingInvoiceTerm::NET_25,
   total_amount: 0.0,
   type: Models::Shared::AccountingInvoiceType::INVOICE,
-  updated_at: DateTime.iso8601('2026-06-06T03:45:28.166Z'),
+  updated_at: DateTime.iso8601('2026-06-07T03:03:05.442Z'),
   url: 'https://helpful-exterior.com/invoices/INV-77705'
 ), connection_id: '<id>')
 
@@ -205,13 +206,13 @@ req = Models::Operations::PatchAccountingInvoiceRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://simplistic-translation.com',
-        id: 'eb129cea-587f-4c3c-a465-ff4aa6c6ce2f',
+        id: 'd4af7734-12fb-4f17-acf6-93f2feb158dc',
         mime_type: 'application/pdf',
         name: 'INV-77705.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://squiggly-amnesty.name/',
-        id: 'db7e9eb5-7f4b-4b20-8c6b-91a121ff101f',
+        id: '6a90d919-c1f1-4ba3-ba15-94bdad681498',
         mime_type: 'application/pdf',
         name: 'INV-77705-1.pdf'
       ),
@@ -223,9 +224,10 @@ req = Models::Operations::PatchAccountingInvoiceRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2022-12-07T14:17:29.587Z'),
     extended_notes: [],
-    id: '29d3dc86-1bf0-4352-8cda-eda414ebdb72',
+    id: '6d00b632-a81d-413d-9c25-ab7009438a03',
     invoice_number: 'INV-77705',
     is_inclusive_of_tax: false,
+    issued_at: DateTime.iso8601('2022-11-07T14:17:29.587Z'),
     lineitems: [],
     metadata: [],
     notes: 'Auctus comburo clarus ubi deprimo comburo vulgus.',
@@ -241,7 +243,7 @@ req = Models::Operations::PatchAccountingInvoiceRequest.new(
     term: Models::Shared::AccountingInvoiceTerm::NET_25,
     total_amount: 0.0,
     type: Models::Shared::AccountingInvoiceType::INVOICE,
-    updated_at: DateTime.iso8601('2026-06-06T03:45:28.184Z'),
+    updated_at: DateTime.iso8601('2026-06-07T03:03:05.465Z'),
     url: 'https://helpful-exterior.com/invoices/INV-77705'
   ),
   connection_id: '<id>',
@@ -335,13 +337,13 @@ req = Models::Operations::UpdateAccountingInvoiceRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://simplistic-translation.com',
-        id: 'eb129cea-587f-4c3c-a465-ff4aa6c6ce2f',
+        id: 'd4af7734-12fb-4f17-acf6-93f2feb158dc',
         mime_type: 'application/pdf',
         name: 'INV-77705.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://squiggly-amnesty.name/',
-        id: 'db7e9eb5-7f4b-4b20-8c6b-91a121ff101f',
+        id: '6a90d919-c1f1-4ba3-ba15-94bdad681498',
         mime_type: 'application/pdf',
         name: 'INV-77705-1.pdf'
       ),
@@ -353,9 +355,10 @@ req = Models::Operations::UpdateAccountingInvoiceRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2022-12-07T14:17:29.587Z'),
     extended_notes: [],
-    id: '29d3dc86-1bf0-4352-8cda-eda414ebdb72',
+    id: '6d00b632-a81d-413d-9c25-ab7009438a03',
     invoice_number: 'INV-77705',
     is_inclusive_of_tax: false,
+    issued_at: DateTime.iso8601('2022-11-07T14:17:29.587Z'),
     lineitems: [],
     metadata: [],
     notes: 'Auctus comburo clarus ubi deprimo comburo vulgus.',
@@ -371,7 +374,7 @@ req = Models::Operations::UpdateAccountingInvoiceRequest.new(
     term: Models::Shared::AccountingInvoiceTerm::NET_25,
     total_amount: 0.0,
     type: Models::Shared::AccountingInvoiceType::INVOICE,
-    updated_at: DateTime.iso8601('2026-06-06T03:45:28.184Z'),
+    updated_at: DateTime.iso8601('2026-06-07T03:03:05.465Z'),
     url: 'https://helpful-exterior.com/invoices/INV-77705'
   ),
   connection_id: '<id>',

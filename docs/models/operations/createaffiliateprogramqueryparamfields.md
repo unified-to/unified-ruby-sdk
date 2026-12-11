@@ -1,0 +1,31 @@
+# CreateAffiliateProgramQueryParamFields
+
+## Example Usage
+
+```ruby
+require "unified_ruby_sdk"
+
+value = CreateAffiliateProgramQueryParamFields::ID
+```
+
+
+## Values
+
+| Name              | Value             |
+| ----------------- | ----------------- |
+| `ID`              | id                |
+| `CREATED_AT`      | created_at        |
+| `UPDATED_AT`      | updated_at        |
+| `NAME`            | name              |
+| `DESCRIPTION`     | description       |
+| `TYPE`            | type              |
+| `STATUS`          | status            |
+| `COMMISSION_RATE` | commission_rate   |
+| `START_AT`        | start_at          |
+| `END_AT`          | end_at            |
+| `HAS_FREE_SAMPLE` | has_free_sample   |
+| `PARTNER_IDS`     | partner_ids       |
+| `ITEM_IDS`        | item_ids          |
+| `METRICS`         | metrics           |
+| `METADATA`        | metadata          |
+| `RAW`             | raw               |

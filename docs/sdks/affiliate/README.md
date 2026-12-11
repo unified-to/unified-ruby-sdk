@@ -1,0 +1,845 @@
+# Affiliate
+
+## Overview
+
+### Available Operations
+
+* [create_affiliate_partner](#create_affiliate_partner) - Create a partner
+* [create_affiliate_program](#create_affiliate_program) - Create a program
+* [get_affiliate_conversion](#get_affiliate_conversion) - Retrieve a conversion
+* [get_affiliate_partner](#get_affiliate_partner) - Retrieve a partner
+* [get_affiliate_program](#get_affiliate_program) - Retrieve a program
+* [list_affiliate_conversions](#list_affiliate_conversions) - List all conversions
+* [list_affiliate_partners](#list_affiliate_partners) - List all partners
+* [list_affiliate_programs](#list_affiliate_programs) - List all programs
+* [list_affiliate_reports](#list_affiliate_reports) - List all reports
+* [patch_affiliate_partner](#patch_affiliate_partner) - Update a partner
+* [patch_affiliate_program](#patch_affiliate_program) - Update a program
+* [remove_affiliate_partner](#remove_affiliate_partner) - Remove a partner
+* [remove_affiliate_program](#remove_affiliate_program) - Remove a program
+* [update_affiliate_partner](#update_affiliate_partner) - Update a partner
+* [update_affiliate_program](#update_affiliate_program) - Update a program
+
+## create_affiliate_partner
+
+Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Returns the created AffiliatePartner.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createAffiliatePartner" method="post" path="/affiliate/{connection_id}/partner" example="affiliate_partner" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.affiliate.create_affiliate_partner(affiliate_partner: Models::Shared::AffiliatePartner.new(
+  avatar_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/55.jpg',
+  created_at: DateTime.iso8601('2020-05-07T10:20:02.883Z'),
+  description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
+  has_collaborated: false,
+  id: 'f76af811-d701-4e2b-80a2-cc70f2cfe8b0',
+  metadata: [],
+  metrics: [
+    Models::Shared::AffiliateMetric.new(
+      type: Models::Shared::AffiliateMetricType::FOLLOWERS,
+      value: 1_077_486.0
+    ),
+    Models::Shared::AffiliateMetric.new(
+      currency: 'USD',
+      type: Models::Shared::AffiliateMetricType::REVENUE,
+      value: 8212.79
+    ),
+    Models::Shared::AffiliateMetric.new(
+      type: Models::Shared::AffiliateMetricType::UNITS_SOLD,
+      value: 25_160.0
+    ),
+    Models::Shared::AffiliateMetric.new(
+      type: Models::Shared::AffiliateMetricType::ENGAGEMENT_RATE,
+      value: 13.37
+    ),
+  ],
+  name: 'Harry Schumm',
+  region: 'VN',
+  updated_at: DateTime.iso8601('2024-08-28T00:16:06.979Z'),
+  username: 'harry.grant'
+), connection_id: '<id>')
+
+unless res.affiliate_partner.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `affiliate_partner`                                                                                                                              | [Models::Shared::AffiliatePartner](../../models/shared/affiliatepartner.md)                                                                      | :heavy_check_mark:                                                                                                                               | An affiliate, creator or influencer who promotes products for commission                                                                         |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreateAffiliatePartnerQueryParamFields](../../models/operations/createaffiliatepartnerqueryparamfields.md)>        | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreateAffiliatePartnerResponse)](../../models/operations/createaffiliatepartnerresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_affiliate_program
+
+Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider's API. Returns the created AffiliateProgram.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createAffiliateProgram" method="post" path="/affiliate/{connection_id}/program" example="affiliate_program" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.affiliate.create_affiliate_program(affiliate_program: Models::Shared::AffiliateProgram.new(
+  commission_rate: 23.1,
+  created_at: DateTime.iso8601('2022-01-28T02:01:16.336Z'),
+  description: 'Summopere acervus triumphus est necessitatibus.',
+  end_at: DateTime.iso8601('2025-03-24T14:30:30.914Z'),
+  has_free_sample: true,
+  id: 'f9a6e257-55df-4fad-99b9-f62fd83996d3',
+  item_ids: [],
+  metadata: [],
+  metrics: [
+    Models::Shared::AffiliateMetric.new(
+      type: Models::Shared::AffiliateMetricType::INVITED_PARTNERS,
+      value: 0.0
+    ),
+    Models::Shared::AffiliateMetric.new(
+      type: Models::Shared::AffiliateMetricType::PRODUCTS,
+      value: 0.0
+    ),
+  ],
+  name: 'Handcrafted Baby collaboration',
+  partner_ids: [],
+  start_at: DateTime.iso8601('2025-03-05T18:03:25.781Z'),
+  status: Models::Shared::AffiliateProgramStatus::ACTIVE,
+  type: Models::Shared::AffiliateProgramType::OTHER,
+  updated_at: DateTime.iso8601('2026-07-22T17:43:58.527Z')
+), connection_id: '<id>')
+
+unless res.affiliate_program.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `affiliate_program`                                                                                                                              | [Models::Shared::AffiliateProgram](../../models/shared/affiliateprogram.md)                                                                      | :heavy_check_mark:                                                                                                                               | An affiliate program or collaboration that sets the commission partners earn on products                                                         |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreateAffiliateProgramQueryParamFields](../../models/operations/createaffiliateprogramqueryparamfields.md)>        | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreateAffiliateProgramResponse)](../../models/operations/createaffiliateprogramresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_affiliate_conversion
+
+Retrieves a single AffiliateConversion by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getAffiliateConversion" method="get" path="/affiliate/{connection_id}/conversion/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.affiliate.get_affiliate_conversion(connection_id: '<id>', id: '<id>')
+
+unless res.affiliate_conversion.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Conversion                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetAffiliateConversionQueryParamFields](../../models/operations/getaffiliateconversionqueryparamfields.md)>        | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetAffiliateConversionResponse)](../../models/operations/getaffiliateconversionresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_affiliate_partner
+
+Retrieves a single AffiliatePartner by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getAffiliatePartner" method="get" path="/affiliate/{connection_id}/partner/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.affiliate.get_affiliate_partner(connection_id: '<id>', id: '<id>')
+
+unless res.affiliate_partner.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Partner                                                                                                                                |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetAffiliatePartnerQueryParamFields](../../models/operations/getaffiliatepartnerqueryparamfields.md)>              | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetAffiliatePartnerResponse)](../../models/operations/getaffiliatepartnerresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_affiliate_program
+
+Retrieves a single AffiliateProgram by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getAffiliateProgram" method="get" path="/affiliate/{connection_id}/program/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.affiliate.get_affiliate_program(connection_id: '<id>', id: '<id>')
+
+unless res.affiliate_program.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Program                                                                                                                                |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetAffiliateProgramQueryParamFields](../../models/operations/getaffiliateprogramqueryparamfields.md)>              | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetAffiliateProgramResponse)](../../models/operations/getaffiliateprogramresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## list_affiliate_conversions
+
+Returns a list of AffiliateConversions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listAffiliateConversions" method="get" path="/affiliate/{connection_id}/conversion" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListAffiliateConversionsRequest.new(
+  connection_id: '<id>'
+)
+res = s.affiliate.list_affiliate_conversions(request: req)
+
+unless res.affiliate_conversions.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                         | Type                                                                                                              | Required                                                                                                          | Description                                                                                                       |
+| ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                         | [Models::Operations::ListAffiliateConversionsRequest](../../models/operations/listaffiliateconversionsrequest.md) | :heavy_check_mark:                                                                                                | The request object to use for the request.                                                                        |
+
+### Response
+
+**[T.nilable(Models::Operations::ListAffiliateConversionsResponse)](../../models/operations/listaffiliateconversionsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## list_affiliate_partners
+
+Returns a list of AffiliatePartners. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listAffiliatePartners" method="get" path="/affiliate/{connection_id}/partner" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListAffiliatePartnersRequest.new(
+  connection_id: '<id>'
+)
+res = s.affiliate.list_affiliate_partners(request: req)
+
+unless res.affiliate_partners.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                   | [Models::Operations::ListAffiliatePartnersRequest](../../models/operations/listaffiliatepartnersrequest.md) | :heavy_check_mark:                                                                                          | The request object to use for the request.                                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::ListAffiliatePartnersResponse)](../../models/operations/listaffiliatepartnersresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## list_affiliate_programs
+
+Returns a list of AffiliatePrograms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listAffiliatePrograms" method="get" path="/affiliate/{connection_id}/program" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListAffiliateProgramsRequest.new(
+  connection_id: '<id>'
+)
+res = s.affiliate.list_affiliate_programs(request: req)
+
+unless res.affiliate_programs.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                   | [Models::Operations::ListAffiliateProgramsRequest](../../models/operations/listaffiliateprogramsrequest.md) | :heavy_check_mark:                                                                                          | The request object to use for the request.                                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::ListAffiliateProgramsResponse)](../../models/operations/listaffiliateprogramsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## list_affiliate_reports
+
+Returns a list of AffiliateReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listAffiliateReports" method="get" path="/affiliate/{connection_id}/report" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListAffiliateReportsRequest.new(
+  connection_id: '<id>'
+)
+res = s.affiliate.list_affiliate_reports(request: req)
+
+unless res.affiliate_reports.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                 | Type                                                                                                      | Required                                                                                                  | Description                                                                                               |
+| --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                 | [Models::Operations::ListAffiliateReportsRequest](../../models/operations/listaffiliatereportsrequest.md) | :heavy_check_mark:                                                                                        | The request object to use for the request.                                                                |
+
+### Response
+
+**[T.nilable(Models::Operations::ListAffiliateReportsResponse)](../../models/operations/listaffiliatereportsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_affiliate_partner
+
+Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchAffiliatePartner" method="patch" path="/affiliate/{connection_id}/partner/{id}" example="affiliate_partner" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchAffiliatePartnerRequest.new(
+  affiliate_partner: Models::Shared::AffiliatePartner.new(
+    avatar_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/55.jpg',
+    created_at: DateTime.iso8601('2020-05-07T10:20:02.883Z'),
+    description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
+    has_collaborated: false,
+    id: 'bd46f4d0-175f-4ed8-946f-f1c47eb77b85',
+    metadata: [],
+    metrics: [
+      Models::Shared::AffiliateMetric.new(
+        type: Models::Shared::AffiliateMetricType::FOLLOWERS,
+        value: 1_077_486.0
+      ),
+      Models::Shared::AffiliateMetric.new(
+        currency: 'USD',
+        type: Models::Shared::AffiliateMetricType::REVENUE,
+        value: 8212.79
+      ),
+      Models::Shared::AffiliateMetric.new(
+        type: Models::Shared::AffiliateMetricType::UNITS_SOLD,
+        value: 25_160.0
+      ),
+      Models::Shared::AffiliateMetric.new(
+        type: Models::Shared::AffiliateMetricType::ENGAGEMENT_RATE,
+        value: 13.37
+      ),
+    ],
+    name: 'Harry Schumm',
+    region: 'VN',
+    updated_at: DateTime.iso8601('2024-08-28T00:16:06.983Z'),
+    username: 'harry.grant'
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.affiliate.patch_affiliate_partner(request: req)
+
+unless res.affiliate_partner.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                   | [Models::Operations::PatchAffiliatePartnerRequest](../../models/operations/patchaffiliatepartnerrequest.md) | :heavy_check_mark:                                                                                          | The request object to use for the request.                                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchAffiliatePartnerResponse)](../../models/operations/patchaffiliatepartnerresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_affiliate_program
+
+Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchAffiliateProgram" method="patch" path="/affiliate/{connection_id}/program/{id}" example="affiliate_program" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchAffiliateProgramRequest.new(
+  affiliate_program: Models::Shared::AffiliateProgram.new(
+    commission_rate: 23.1,
+    created_at: DateTime.iso8601('2022-01-28T02:01:16.336Z'),
+    description: 'Summopere acervus triumphus est necessitatibus.',
+    end_at: DateTime.iso8601('2025-03-24T14:30:30.919Z'),
+    has_free_sample: true,
+    id: '6f6eada9-cffa-4e41-9b04-fbae4a176620',
+    item_ids: [],
+    metadata: [],
+    metrics: [
+      Models::Shared::AffiliateMetric.new(
+        type: Models::Shared::AffiliateMetricType::INVITED_PARTNERS,
+        value: 0.0
+      ),
+      Models::Shared::AffiliateMetric.new(
+        type: Models::Shared::AffiliateMetricType::PRODUCTS,
+        value: 0.0
+      ),
+    ],
+    name: 'Handcrafted Baby collaboration',
+    partner_ids: [],
+    start_at: DateTime.iso8601('2025-03-05T18:03:25.786Z'),
+    status: Models::Shared::AffiliateProgramStatus::ACTIVE,
+    type: Models::Shared::AffiliateProgramType::OTHER,
+    updated_at: DateTime.iso8601('2026-07-22T17:43:58.535Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.affiliate.patch_affiliate_program(request: req)
+
+unless res.affiliate_program.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                   | [Models::Operations::PatchAffiliateProgramRequest](../../models/operations/patchaffiliateprogramrequest.md) | :heavy_check_mark:                                                                                          | The request object to use for the request.                                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchAffiliateProgramResponse)](../../models/operations/patchaffiliateprogramresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## remove_affiliate_partner
+
+Deletes the AffiliatePartner identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removeAffiliatePartner" method="delete" path="/affiliate/{connection_id}/partner/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.affiliate.remove_affiliate_partner(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Partner                                                                                                                                                                                                                             |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
+
+### Response
+
+**[T.nilable(Models::Operations::RemoveAffiliatePartnerResponse)](../../models/operations/removeaffiliatepartnerresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## remove_affiliate_program
+
+Deletes the AffiliateProgram identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removeAffiliateProgram" method="delete" path="/affiliate/{connection_id}/program/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.affiliate.remove_affiliate_program(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Program                                                                                                                                                                                                                             |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
+
+### Response
+
+**[T.nilable(Models::Operations::RemoveAffiliateProgramResponse)](../../models/operations/removeaffiliateprogramresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_affiliate_partner
+
+Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updateAffiliatePartner" method="put" path="/affiliate/{connection_id}/partner/{id}" example="affiliate_partner" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdateAffiliatePartnerRequest.new(
+  affiliate_partner: Models::Shared::AffiliatePartner.new(
+    avatar_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/55.jpg',
+    created_at: DateTime.iso8601('2020-05-07T10:20:02.883Z'),
+    description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
+    has_collaborated: false,
+    id: 'bd46f4d0-175f-4ed8-946f-f1c47eb77b85',
+    metadata: [],
+    metrics: [
+      Models::Shared::AffiliateMetric.new(
+        type: Models::Shared::AffiliateMetricType::FOLLOWERS,
+        value: 1_077_486.0
+      ),
+      Models::Shared::AffiliateMetric.new(
+        currency: 'USD',
+        type: Models::Shared::AffiliateMetricType::REVENUE,
+        value: 8212.79
+      ),
+      Models::Shared::AffiliateMetric.new(
+        type: Models::Shared::AffiliateMetricType::UNITS_SOLD,
+        value: 25_160.0
+      ),
+      Models::Shared::AffiliateMetric.new(
+        type: Models::Shared::AffiliateMetricType::ENGAGEMENT_RATE,
+        value: 13.37
+      ),
+    ],
+    name: 'Harry Schumm',
+    region: 'VN',
+    updated_at: DateTime.iso8601('2024-08-28T00:16:06.983Z'),
+    username: 'harry.grant'
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.affiliate.update_affiliate_partner(request: req)
+
+unless res.affiliate_partner.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                     | Type                                                                                                          | Required                                                                                                      | Description                                                                                                   |
+| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                     | [Models::Operations::UpdateAffiliatePartnerRequest](../../models/operations/updateaffiliatepartnerrequest.md) | :heavy_check_mark:                                                                                            | The request object to use for the request.                                                                    |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdateAffiliatePartnerResponse)](../../models/operations/updateaffiliatepartnerresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_affiliate_program
+
+Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updateAffiliateProgram" method="put" path="/affiliate/{connection_id}/program/{id}" example="affiliate_program" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdateAffiliateProgramRequest.new(
+  affiliate_program: Models::Shared::AffiliateProgram.new(
+    commission_rate: 23.1,
+    created_at: DateTime.iso8601('2022-01-28T02:01:16.336Z'),
+    description: 'Summopere acervus triumphus est necessitatibus.',
+    end_at: DateTime.iso8601('2025-03-24T14:30:30.919Z'),
+    has_free_sample: true,
+    id: '6f6eada9-cffa-4e41-9b04-fbae4a176620',
+    item_ids: [],
+    metadata: [],
+    metrics: [
+      Models::Shared::AffiliateMetric.new(
+        type: Models::Shared::AffiliateMetricType::INVITED_PARTNERS,
+        value: 0.0
+      ),
+      Models::Shared::AffiliateMetric.new(
+        type: Models::Shared::AffiliateMetricType::PRODUCTS,
+        value: 0.0
+      ),
+    ],
+    name: 'Handcrafted Baby collaboration',
+    partner_ids: [],
+    start_at: DateTime.iso8601('2025-03-05T18:03:25.786Z'),
+    status: Models::Shared::AffiliateProgramStatus::ACTIVE,
+    type: Models::Shared::AffiliateProgramType::OTHER,
+    updated_at: DateTime.iso8601('2026-07-22T17:43:58.535Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.affiliate.update_affiliate_program(request: req)
+
+unless res.affiliate_program.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                     | Type                                                                                                          | Required                                                                                                      | Description                                                                                                   |
+| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                     | [Models::Operations::UpdateAffiliateProgramRequest](../../models/operations/updateaffiliateprogramrequest.md) | :heavy_check_mark:                                                                                            | The request object to use for the request.                                                                    |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdateAffiliateProgramResponse)](../../models/operations/updateaffiliateprogramresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |

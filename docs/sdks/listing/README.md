@@ -59,7 +59,7 @@ res = s.listing.create_property_listing(property_listing: Models::Shared::Proper
   currency: 'USD',
   description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
   house_rules: 'No smoking. No parties or events.',
-  id: 'bd6b9405-6972-43bc-9f71-8c4ffb9c1a90',
+  id: '1a87a7b1-ac9a-40c3-b95a-b87de2bb17b2',
   image_urls: [
     'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
     'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -76,7 +76,7 @@ res = s.listing.create_property_listing(property_listing: Models::Shared::Proper
   start_price_amount: 470.0,
   timezone: 'America/Los_Angeles',
   type: Models::Shared::PropertyListingType::ROOM,
-  updated_at: DateTime.iso8601('2026-10-16T16:26:21.076Z'),
+  updated_at: DateTime.iso8601('2026-10-17T18:23:39.157Z'),
   web_url: 'https://oval-junior.info'
 ), connection_id: '<id>')
 
@@ -242,7 +242,7 @@ req = Models::Operations::PatchPropertyListingRequest.new(
     currency: 'USD',
     description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
     house_rules: 'No smoking. No parties or events.',
-    id: '7823273a-9614-43a6-b0fc-c3fee51b7d74',
+    id: 'b52afff1-4ce7-427b-8321-edb1721a3cda',
     image_urls: [
       'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
       'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -259,7 +259,7 @@ req = Models::Operations::PatchPropertyListingRequest.new(
     start_price_amount: 470.0,
     timezone: 'America/Los_Angeles',
     type: Models::Shared::PropertyListingType::ROOM,
-    updated_at: DateTime.iso8601('2026-10-16T16:26:21.091Z'),
+    updated_at: DateTime.iso8601('2026-10-17T18:23:39.174Z'),
     web_url: 'https://oval-junior.info'
   ),
   connection_id: '<id>',
@@ -381,7 +381,7 @@ req = Models::Operations::UpdatePropertyListingRequest.new(
     currency: 'USD',
     description: 'Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.',
     house_rules: 'No smoking. No parties or events.',
-    id: '7823273a-9614-43a6-b0fc-c3fee51b7d74',
+    id: 'b52afff1-4ce7-427b-8321-edb1721a3cda',
     image_urls: [
       'https://picsum.photos/seed/cCdY57x3Vw/2822/2061',
       'https://picsum.photos/seed/nH6zsBCr/1004/2259',
@@ -398,7 +398,7 @@ req = Models::Operations::UpdatePropertyListingRequest.new(
     start_price_amount: 470.0,
     timezone: 'America/Los_Angeles',
     type: Models::Shared::PropertyListingType::ROOM,
-    updated_at: DateTime.iso8601('2026-10-16T16:26:21.091Z'),
+    updated_at: DateTime.iso8601('2026-10-17T18:23:39.174Z'),
     web_url: 'https://oval-junior.info'
   ),
   connection_id: '<id>',

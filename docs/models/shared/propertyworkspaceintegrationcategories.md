@@ -60,3 +60,4 @@ custom = PropertyWorkspaceIntegrationCategories.deserialize("custom_value")
 | `DMS`          | dms            |
 | `FHIR`         | fhir           |
 | `PRINTING`     | printing       |
+| `AFFILIATE`    | affiliate      |

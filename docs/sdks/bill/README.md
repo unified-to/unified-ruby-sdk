@@ -31,13 +31,13 @@ res = s.bill.create_accounting_bill(accounting_bill: Models::Shared::AccountingB
   attachments: [
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://mixed-flame.biz',
-      id: 'b88a3fe2-b5cd-4cdc-b7a8-37b5e2a8b09e',
+      id: '4d33c2b7-b748-4e59-ae68-eb483289ae03',
       mime_type: 'application/pdf',
       name: 'BILL-2466.pdf'
     ),
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://minor-testimonial.biz',
-      id: '47777231-6a72-4936-a381-e433c1ca82cf',
+      id: '39848703-b8db-44ce-b938-bed5752d67c2',
       mime_type: 'application/pdf',
       name: 'BILL-2466-1.pdf'
     ),
@@ -50,7 +50,8 @@ res = s.bill.create_accounting_bill(accounting_bill: Models::Shared::AccountingB
   discount_amount: 0.0,
   due_at: DateTime.iso8601('2019-09-07T23:03:14.104Z'),
   extended_notes: [],
-  id: '31aa8fdd-bf58-4145-90e6-ae52bf775b6f',
+  id: '3a9f5eed-65da-4b37-9436-c14aaf6aad00',
+  issued_at: DateTime.iso8601('2019-08-08T23:03:14.104Z'),
   lineitems: [],
   metadata: [],
   notes: 'Cilicium infit amissio ante demulceo annus defluo tumultus.',
@@ -66,7 +67,7 @@ res = s.bill.create_accounting_bill(accounting_bill: Models::Shared::AccountingB
   tax_amount: 0.0,
   term: Models::Shared::Term::NET_90,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2020-06-06T18:16:56.044Z'),
+  updated_at: DateTime.iso8601('2020-06-06T21:13:49.779Z'),
   url: 'https://utilized-partridge.info/bills/BILL-2466'
 ), connection_id: '<id>')
 
@@ -204,13 +205,13 @@ req = Models::Operations::PatchAccountingBillRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://mixed-flame.biz',
-        id: '17d52df6-d1a2-4d1d-bf86-40a2034da6f2',
+        id: 'a13fcb8b-c7f3-4fb6-9c5e-03589a179322',
         mime_type: 'application/pdf',
         name: 'BILL-2466.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://minor-testimonial.biz',
-        id: 'c3e49b37-ba55-45c9-b3da-2556b1eef362',
+        id: '70af3a77-485d-42c8-926e-cca5b25d8952',
         mime_type: 'application/pdf',
         name: 'BILL-2466-1.pdf'
       ),
@@ -223,7 +224,8 @@ req = Models::Operations::PatchAccountingBillRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2019-09-07T23:03:14.104Z'),
     extended_notes: [],
-    id: 'b2c7e8db-1a1e-4c2f-860a-950e4f208155',
+    id: '7f96698e-dd5d-4c09-9cac-e35d73241363',
+    issued_at: DateTime.iso8601('2019-08-08T23:03:14.104Z'),
     lineitems: [],
     metadata: [],
     notes: 'Cilicium infit amissio ante demulceo annus defluo tumultus.',
@@ -239,7 +241,7 @@ req = Models::Operations::PatchAccountingBillRequest.new(
     tax_amount: 0.0,
     term: Models::Shared::Term::NET_90,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2020-06-06T18:16:56.046Z'),
+    updated_at: DateTime.iso8601('2020-06-06T21:13:49.782Z'),
     url: 'https://utilized-partridge.info/bills/BILL-2466'
   ),
   connection_id: '<id>',
@@ -333,13 +335,13 @@ req = Models::Operations::UpdateAccountingBillRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://mixed-flame.biz',
-        id: '17d52df6-d1a2-4d1d-bf86-40a2034da6f2',
+        id: 'a13fcb8b-c7f3-4fb6-9c5e-03589a179322',
         mime_type: 'application/pdf',
         name: 'BILL-2466.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://minor-testimonial.biz',
-        id: 'c3e49b37-ba55-45c9-b3da-2556b1eef362',
+        id: '70af3a77-485d-42c8-926e-cca5b25d8952',
         mime_type: 'application/pdf',
         name: 'BILL-2466-1.pdf'
       ),
@@ -352,7 +354,8 @@ req = Models::Operations::UpdateAccountingBillRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2019-09-07T23:03:14.104Z'),
     extended_notes: [],
-    id: 'b2c7e8db-1a1e-4c2f-860a-950e4f208155',
+    id: '7f96698e-dd5d-4c09-9cac-e35d73241363',
+    issued_at: DateTime.iso8601('2019-08-08T23:03:14.104Z'),
     lineitems: [],
     metadata: [],
     notes: 'Cilicium infit amissio ante demulceo annus defluo tumultus.',
@@ -368,7 +371,7 @@ req = Models::Operations::UpdateAccountingBillRequest.new(
     tax_amount: 0.0,
     term: Models::Shared::Term::NET_90,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2020-06-06T18:16:56.046Z'),
+    updated_at: DateTime.iso8601('2020-06-06T21:13:49.782Z'),
     url: 'https://utilized-partridge.info/bills/BILL-2466'
   ),
   connection_id: '<id>',

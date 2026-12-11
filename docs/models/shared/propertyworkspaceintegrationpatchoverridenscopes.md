@@ -78,6 +78,14 @@
 | `ads_promoted_read`                    | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_report_read`                      | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_target_read`                      | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_conversion_read`            | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_conversion_write`           | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_partner_read`               | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_partner_write`              | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_program_read`               | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_program_write`              | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_report_read`                | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_report_write`               | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `analytics_event_read`                 | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `analytics_event_write`                | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `analytics_property_read`              | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |

@@ -30,7 +30,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.class_.create_lms_class(lms_class: Models::Shared::LmsClass.new(
   created_at: DateTime.iso8601('2020-02-20T14:48:51.845Z'),
   description: 'Animus callide corpus.',
-  id: 'a9b2abdb-2577-4bd6-a299-03eb42a63034',
+  id: '1375d89d-7763-4e5a-b9cc-0a8ef643ee6e',
   instructors: [],
   languages: [
     'in',
@@ -52,7 +52,7 @@ res = s.class_.create_lms_class(lms_class: Models::Shared::LmsClass.new(
   metadata: [],
   name: 'sperno',
   students: [],
-  updated_at: DateTime.iso8601('2025-09-13T16:01:12.318Z')
+  updated_at: DateTime.iso8601('2025-09-14T13:47:46.961Z')
 ), connection_id: '<id>')
 
 unless res.lms_class.nil?
@@ -188,7 +188,7 @@ req = Models::Operations::PatchLmsClassRequest.new(
   lms_class: Models::Shared::LmsClass.new(
     created_at: DateTime.iso8601('2020-02-20T14:48:51.845Z'),
     description: 'Animus callide corpus.',
-    id: 'ccc09df5-afcc-44af-a87e-96186fde2a79',
+    id: 'b49a40f8-b95d-47bd-9065-5c85d0c748cf',
     instructors: [],
     languages: [
       'in',
@@ -210,7 +210,7 @@ req = Models::Operations::PatchLmsClassRequest.new(
     metadata: [],
     name: 'sperno',
     students: [],
-    updated_at: DateTime.iso8601('2025-09-13T16:01:12.323Z')
+    updated_at: DateTime.iso8601('2025-09-14T13:47:46.970Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -302,7 +302,7 @@ req = Models::Operations::UpdateLmsClassRequest.new(
   lms_class: Models::Shared::LmsClass.new(
     created_at: DateTime.iso8601('2020-02-20T14:48:51.845Z'),
     description: 'Animus callide corpus.',
-    id: 'ccc09df5-afcc-44af-a87e-96186fde2a79',
+    id: 'b49a40f8-b95d-47bd-9065-5c85d0c748cf',
     instructors: [],
     languages: [
       'in',
@@ -324,7 +324,7 @@ req = Models::Operations::UpdateLmsClassRequest.new(
     metadata: [],
     name: 'sperno',
     students: [],
-    updated_at: DateTime.iso8601('2025-09-13T16:01:12.323Z')
+    updated_at: DateTime.iso8601('2025-09-14T13:47:46.970Z')
   ),
   connection_id: '<id>',
   id: '<id>'

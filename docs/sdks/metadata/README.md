@@ -31,17 +31,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.metadata.create_metadata_metadata(metadata_metadata: Models::Shared::MetadataMetadata.new(
   created_at: DateTime.iso8601('2021-03-25T03:02:17.656Z'),
   format: Models::Shared::MetadataMetadataFormat::PRICE,
-  id: '6a3be69d-a274-4282-bf30-c7e04bf087e6',
+  id: '99cc1a2d-1518-4a58-ab0f-7ea282506ea2',
   is_required: false,
   name: 'tollo',
-  object_type: 'property_guest',
+  object_type: 'property_unittype',
   objects: {
 
   },
   options: [],
   original_format: 'deputo',
   slug: 'acidus',
-  updated_at: DateTime.iso8601('2025-04-26T15:47:54.893Z')
+  updated_at: DateTime.iso8601('2025-04-27T10:51:43.117Z')
 ), connection_id: '<id>')
 
 unless res.metadata_metadata.nil?
@@ -217,17 +217,17 @@ req = Models::Operations::PatchMetadataMetadataRequest.new(
   metadata_metadata: Models::Shared::MetadataMetadata.new(
     created_at: DateTime.iso8601('2021-03-25T03:02:17.656Z'),
     format: Models::Shared::MetadataMetadataFormat::PRICE,
-    id: 'e825c6a0-2fcb-4b4b-bdb7-e9f7c0ebfa04',
+    id: 'f97ebfa2-5ea1-4f49-be04-beeee50e51d1',
     is_required: false,
     name: 'tollo',
-    object_type: 'property_guest',
+    object_type: 'property_unittype',
     objects: {
 
     },
     options: [],
     original_format: 'deputo',
     slug: 'acidus',
-    updated_at: DateTime.iso8601('2025-04-26T15:47:54.896Z')
+    updated_at: DateTime.iso8601('2025-04-27T10:51:43.120Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -319,17 +319,17 @@ req = Models::Operations::UpdateMetadataMetadataRequest.new(
   metadata_metadata: Models::Shared::MetadataMetadata.new(
     created_at: DateTime.iso8601('2021-03-25T03:02:17.656Z'),
     format: Models::Shared::MetadataMetadataFormat::PRICE,
-    id: 'e825c6a0-2fcb-4b4b-bdb7-e9f7c0ebfa04',
+    id: 'f97ebfa2-5ea1-4f49-be04-beeee50e51d1',
     is_required: false,
     name: 'tollo',
-    object_type: 'property_guest',
+    object_type: 'property_unittype',
     objects: {
 
     },
     options: [],
     original_format: 'deputo',
     slug: 'acidus',
-    updated_at: DateTime.iso8601('2025-04-26T15:47:54.896Z')
+    updated_at: DateTime.iso8601('2025-04-27T10:51:43.120Z')
   ),
   connection_id: '<id>',
   id: '<id>'

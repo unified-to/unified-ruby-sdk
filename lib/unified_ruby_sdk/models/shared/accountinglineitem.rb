@@ -50,6 +50,12 @@ module UnifiedRubySDK
         field :refund_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('refund_amount') } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :refunded_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('refunded_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # End of the period this line covers (EN 16931 BT-135) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+        field :service_end_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('service_end_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # Start of the period this line covers (EN 16931 BT-134) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+        field :service_start_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('service_start_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # Line amount before tax, after the line discount
+        field :sub_total_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('sub_total_amount') } }
 
         field :tax_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('tax_amount') } }
 
@@ -63,8 +69,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(account_id: T.nilable(::String), category_ids: T.nilable(T::Array[::String]), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), discount_amount: T.nilable(::Float), exchange_rate: T.nilable(::Float), fees: T.nilable(T::Array[Models::Shared::AccountingFee]), id: T.nilable(::String), is_billable: T.nilable(T::Boolean), item_description: T.nilable(::String), item_id: T.nilable(::String), item_name: T.nilable(::String), item_sku: T.nilable(::String), item_variants: T.nilable(T::Array[Models::Shared::AccountingReference]), locations: T.nilable(T::Array[Models::Shared::AccountingReference]), notes: T.nilable(::String), project_id: T.nilable(::String), refund_amount: T.nilable(::Float), refunded_at: T.nilable(::DateTime), tax_amount: T.nilable(::Float), taxrate_id: T.nilable(::String), total_amount: T.nilable(::Float), unit_amount: T.nilable(::Float), unit_quantity: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(account_id: nil, category_ids: nil, contact_id: nil, created_at: nil, discount_amount: nil, exchange_rate: nil, fees: nil, id: nil, is_billable: nil, item_description: nil, item_id: nil, item_name: nil, item_sku: nil, item_variants: nil, locations: nil, notes: nil, project_id: nil, refund_amount: nil, refunded_at: nil, tax_amount: nil, taxrate_id: nil, total_amount: nil, unit_amount: nil, unit_quantity: nil, updated_at: nil)
+        sig { params(account_id: T.nilable(::String), category_ids: T.nilable(T::Array[::String]), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), discount_amount: T.nilable(::Float), exchange_rate: T.nilable(::Float), fees: T.nilable(T::Array[Models::Shared::AccountingFee]), id: T.nilable(::String), is_billable: T.nilable(T::Boolean), item_description: T.nilable(::String), item_id: T.nilable(::String), item_name: T.nilable(::String), item_sku: T.nilable(::String), item_variants: T.nilable(T::Array[Models::Shared::AccountingReference]), locations: T.nilable(T::Array[Models::Shared::AccountingReference]), notes: T.nilable(::String), project_id: T.nilable(::String), refund_amount: T.nilable(::Float), refunded_at: T.nilable(::DateTime), service_end_at: T.nilable(::DateTime), service_start_at: T.nilable(::DateTime), sub_total_amount: T.nilable(::Float), tax_amount: T.nilable(::Float), taxrate_id: T.nilable(::String), total_amount: T.nilable(::Float), unit_amount: T.nilable(::Float), unit_quantity: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(account_id: nil, category_ids: nil, contact_id: nil, created_at: nil, discount_amount: nil, exchange_rate: nil, fees: nil, id: nil, is_billable: nil, item_description: nil, item_id: nil, item_name: nil, item_sku: nil, item_variants: nil, locations: nil, notes: nil, project_id: nil, refund_amount: nil, refunded_at: nil, service_end_at: nil, service_start_at: nil, sub_total_amount: nil, tax_amount: nil, taxrate_id: nil, total_amount: nil, unit_amount: nil, unit_quantity: nil, updated_at: nil)
           @account_id = account_id
           @category_ids = category_ids
           @contact_id = contact_id
@@ -84,6 +90,9 @@ module UnifiedRubySDK
           @project_id = project_id
           @refund_amount = refund_amount
           @refunded_at = refunded_at
+          @service_end_at = service_end_at
+          @service_start_at = service_start_at
+          @sub_total_amount = sub_total_amount
           @tax_amount = tax_amount
           @taxrate_id = taxrate_id
           @total_amount = total_amount
@@ -114,6 +123,9 @@ module UnifiedRubySDK
           return false unless @project_id == other.project_id
           return false unless @refund_amount == other.refund_amount
           return false unless @refunded_at == other.refunded_at
+          return false unless @service_end_at == other.service_end_at
+          return false unless @service_start_at == other.service_start_at
+          return false unless @sub_total_amount == other.sub_total_amount
           return false unless @tax_amount == other.tax_amount
           return false unless @taxrate_id == other.taxrate_id
           return false unless @total_amount == other.total_amount

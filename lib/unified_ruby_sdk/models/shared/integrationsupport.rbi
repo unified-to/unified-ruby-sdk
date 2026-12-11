@@ -154,6 +154,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def list_parent_id=(str_); end
   def list_part_id(); end
   def list_part_id=(str_); end
+  def list_partner_id(); end
+  def list_partner_id=(str_); end
   def list_patient_id(); end
   def list_patient_id=(str_); end
   def list_payment_id(); end
@@ -170,6 +172,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def list_practitioner_id=(str_); end
   def list_profile_id(); end
   def list_profile_id=(str_); end
+  def list_program_id(); end
+  def list_program_id=(str_); end
   def list_project_id(); end
   def list_project_id=(str_); end
   def list_property_id(); end

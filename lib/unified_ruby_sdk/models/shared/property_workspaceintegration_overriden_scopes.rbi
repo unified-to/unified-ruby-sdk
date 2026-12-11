@@ -154,6 +154,22 @@ class UnifiedRubySDK::Models::Shared::PropertyWorkspaceIntegrationOverridenScope
   def ads_report_read=(str_); end
   def ads_target_read(); end
   def ads_target_read=(str_); end
+  def affiliate_conversion_read(); end
+  def affiliate_conversion_read=(str_); end
+  def affiliate_conversion_write(); end
+  def affiliate_conversion_write=(str_); end
+  def affiliate_partner_read(); end
+  def affiliate_partner_read=(str_); end
+  def affiliate_partner_write(); end
+  def affiliate_partner_write=(str_); end
+  def affiliate_program_read(); end
+  def affiliate_program_read=(str_); end
+  def affiliate_program_write(); end
+  def affiliate_program_write=(str_); end
+  def affiliate_report_read(); end
+  def affiliate_report_read=(str_); end
+  def affiliate_report_write(); end
+  def affiliate_report_write=(str_); end
   def analytics_event_read(); end
   def analytics_event_read=(str_); end
   def analytics_event_write(); end

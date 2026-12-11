@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :creditmemo_number, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('creditmemo_number') } }
 
         field :currency, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('currency') } }
+        # Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+        field :delivered_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('delivered_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :discount_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('discount_amount') } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -38,6 +40,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # (reference to AccountingInvoice)
         field :invoice_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('invoice_id') } }
+        # Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+        field :issued_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('issued_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :lineitems, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingLineitem)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lineitems') } }
 
@@ -64,6 +68,10 @@ module UnifiedRubySDK
         field :refunded_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('refunded_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :send, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('send') } }
+        # End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+        field :service_end_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('service_end_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+        field :service_start_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('service_start_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :status, Crystalline::Nilable.new(Models::Shared::AccountingCreditmemoStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AccountingCreditmemoStatus, true) } }
 
@@ -75,8 +83,8 @@ module UnifiedRubySDK
         # The public URL for the invoice to send to a customer to view or pay.
         field :url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('url') } }
 
-        sig { params(applications: T.nilable(T::Array[Models::Shared::AccountingCreditApplication]), apply_amount: T.nilable(::Float), attachments: T.nilable(T::Array[Models::Shared::AccountingAttachment]), balance_amount: T.nilable(::Float), cancelled_at: T.nilable(::DateTime), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), creditmemo_number: T.nilable(::String), currency: T.nilable(::String), discount_amount: T.nilable(::Float), due_at: T.nilable(::DateTime), id: T.nilable(::String), invoice_id: T.nilable(::String), lineitems: T.nilable(T::Array[Models::Shared::AccountingLineitem]), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), notes: T.nilable(::String), organization_id: T.nilable(::String), paid_amount: T.nilable(::Float), paid_at: T.nilable(::DateTime), payment_collection_method: T.nilable(Models::Shared::AccountingCreditmemoPaymentCollectionMethod), posted_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), refund_amount: T.nilable(::Float), refund_reason: T.nilable(::String), refunded_at: T.nilable(::DateTime), send: T.nilable(T::Boolean), status: T.nilable(Models::Shared::AccountingCreditmemoStatus), tax_amount: T.nilable(::Float), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
-        def initialize(applications: nil, apply_amount: nil, attachments: nil, balance_amount: nil, cancelled_at: nil, contact_id: nil, created_at: nil, creditmemo_number: nil, currency: nil, discount_amount: nil, due_at: nil, id: nil, invoice_id: nil, lineitems: nil, metadata: nil, notes: nil, organization_id: nil, paid_amount: nil, paid_at: nil, payment_collection_method: nil, posted_at: nil, raw: nil, refund_amount: nil, refund_reason: nil, refunded_at: nil, send: nil, status: nil, tax_amount: nil, total_amount: nil, updated_at: nil, url: nil)
+        sig { params(applications: T.nilable(T::Array[Models::Shared::AccountingCreditApplication]), apply_amount: T.nilable(::Float), attachments: T.nilable(T::Array[Models::Shared::AccountingAttachment]), balance_amount: T.nilable(::Float), cancelled_at: T.nilable(::DateTime), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), creditmemo_number: T.nilable(::String), currency: T.nilable(::String), delivered_at: T.nilable(::DateTime), discount_amount: T.nilable(::Float), due_at: T.nilable(::DateTime), id: T.nilable(::String), invoice_id: T.nilable(::String), issued_at: T.nilable(::DateTime), lineitems: T.nilable(T::Array[Models::Shared::AccountingLineitem]), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), notes: T.nilable(::String), organization_id: T.nilable(::String), paid_amount: T.nilable(::Float), paid_at: T.nilable(::DateTime), payment_collection_method: T.nilable(Models::Shared::AccountingCreditmemoPaymentCollectionMethod), posted_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), refund_amount: T.nilable(::Float), refund_reason: T.nilable(::String), refunded_at: T.nilable(::DateTime), send: T.nilable(T::Boolean), service_end_at: T.nilable(::DateTime), service_start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::AccountingCreditmemoStatus), tax_amount: T.nilable(::Float), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
+        def initialize(applications: nil, apply_amount: nil, attachments: nil, balance_amount: nil, cancelled_at: nil, contact_id: nil, created_at: nil, creditmemo_number: nil, currency: nil, delivered_at: nil, discount_amount: nil, due_at: nil, id: nil, invoice_id: nil, issued_at: nil, lineitems: nil, metadata: nil, notes: nil, organization_id: nil, paid_amount: nil, paid_at: nil, payment_collection_method: nil, posted_at: nil, raw: nil, refund_amount: nil, refund_reason: nil, refunded_at: nil, send: nil, service_end_at: nil, service_start_at: nil, status: nil, tax_amount: nil, total_amount: nil, updated_at: nil, url: nil)
           @applications = applications
           @apply_amount = apply_amount
           @attachments = attachments
@@ -86,10 +94,12 @@ module UnifiedRubySDK
           @created_at = created_at
           @creditmemo_number = creditmemo_number
           @currency = currency
+          @delivered_at = delivered_at
           @discount_amount = discount_amount
           @due_at = due_at
           @id = id
           @invoice_id = invoice_id
+          @issued_at = issued_at
           @lineitems = lineitems
           @metadata = metadata
           @notes = notes
@@ -103,6 +113,8 @@ module UnifiedRubySDK
           @refund_reason = refund_reason
           @refunded_at = refunded_at
           @send = send
+          @service_end_at = service_end_at
+          @service_start_at = service_start_at
           @status = status
           @tax_amount = tax_amount
           @total_amount = total_amount
@@ -122,10 +134,12 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @creditmemo_number == other.creditmemo_number
           return false unless @currency == other.currency
+          return false unless @delivered_at == other.delivered_at
           return false unless @discount_amount == other.discount_amount
           return false unless @due_at == other.due_at
           return false unless @id == other.id
           return false unless @invoice_id == other.invoice_id
+          return false unless @issued_at == other.issued_at
           return false unless @lineitems == other.lineitems
           return false unless @metadata == other.metadata
           return false unless @notes == other.notes
@@ -139,6 +153,8 @@ module UnifiedRubySDK
           return false unless @refund_reason == other.refund_reason
           return false unless @refunded_at == other.refunded_at
           return false unless @send == other.send
+          return false unless @service_end_at == other.service_end_at
+          return false unless @service_start_at == other.service_start_at
           return false unless @status == other.status
           return false unless @tax_amount == other.tax_amount
           return false unless @total_amount == other.total_amount

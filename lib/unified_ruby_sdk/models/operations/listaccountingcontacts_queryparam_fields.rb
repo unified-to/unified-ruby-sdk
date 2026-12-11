@@ -38,6 +38,7 @@ module UnifiedRubySDK
           WEBSITE = new('website')
           NOTES = new('notes')
           METADATA = new('metadata')
+          REGISTRATION_NUMBER = new('registration_number')
           RAW = new('raw')
           UNIFIED_PERSON_IDS = new('__unified_person_ids')
         end

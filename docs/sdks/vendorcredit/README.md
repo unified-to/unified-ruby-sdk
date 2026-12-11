@@ -32,14 +32,15 @@ res = s.vendorcredit.create_accounting_vendorcredit(accounting_vendorcredit: Mod
   balance_amount: 0.0,
   created_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
   currency: 'USD',
-  id: '5941147f-34ca-4d88-8e5d-a9974de92f74',
+  id: '021490d7-48dc-4e6b-a81a-722422ac0c6b',
+  issued_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
   lineitems: [],
   metadata: [],
   notes: 'Avaritia tantum campana comitatus atrox.',
   posted_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
   status: Models::Shared::AccountingVendorcreditStatus::AUTHORIZED,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2023-10-09T16:14:42.677Z')
+  updated_at: DateTime.iso8601('2023-10-09T19:46:24.440Z')
 ), connection_id: '<id>')
 
 unless res.accounting_vendorcredit.nil?
@@ -177,14 +178,15 @@ req = Models::Operations::PatchAccountingVendorcreditRequest.new(
     balance_amount: 0.0,
     created_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     currency: 'USD',
-    id: '18d94f66-b2d6-44b5-aaeb-615ca6d93557',
+    id: '5b0184c2-4b76-4f3f-bd1e-035df8fcc525',
+    issued_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     lineitems: [],
     metadata: [],
     notes: 'Avaritia tantum campana comitatus atrox.',
     posted_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     status: Models::Shared::AccountingVendorcreditStatus::AUTHORIZED,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-09T16:14:42.679Z')
+    updated_at: DateTime.iso8601('2023-10-09T19:46:24.442Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -278,14 +280,15 @@ req = Models::Operations::UpdateAccountingVendorcreditRequest.new(
     balance_amount: 0.0,
     created_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     currency: 'USD',
-    id: '18d94f66-b2d6-44b5-aaeb-615ca6d93557',
+    id: '5b0184c2-4b76-4f3f-bd1e-035df8fcc525',
+    issued_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     lineitems: [],
     metadata: [],
     notes: 'Avaritia tantum campana comitatus atrox.',
     posted_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     status: Models::Shared::AccountingVendorcreditStatus::AUTHORIZED,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-09T16:14:42.679Z')
+    updated_at: DateTime.iso8601('2023-10-09T19:46:24.442Z')
   ),
   connection_id: '<id>',
   id: '<id>'

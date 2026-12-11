@@ -54,6 +54,7 @@ module UnifiedRubySDK
           DMS = new('dms')
           FHIR = new('fhir')
           PRINTING = new('printing')
+          AFFILIATE = new('affiliate')
         end
       end
     end

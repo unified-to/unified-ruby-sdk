@@ -65,7 +65,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
   gender: Models::Shared::HrisEmployeeGender::INTERSEX,
   has_mfa: false,
   hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-  id: 'b2dd07b7-81cd-4728-a6ba-acdc39b21a3e',
+  id: '9d08c9d5-cf6e-42d9-88e1-9208883cede6',
   image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
   is_i9_verified: false,
   language_locale: 'in',
@@ -78,7 +78,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::HrisMetadataFormat::TEXT,
-      id: '1215871c-38ef-4dfd-be94-628a935c0b24',
+      id: 'c4c8b1ed-bfec-48a5-8c2b-6429e79f77fd',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'celo'
@@ -124,7 +124,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
   timeoff_days_used: 9.0,
   timezone: 'Europe/Ljubljana',
   title: 'Corporate Functionality Executive',
-  updated_at: DateTime.iso8601('2023-03-23T00:28:45.048Z'),
+  updated_at: DateTime.iso8601('2023-03-23T13:24:53.868Z'),
   visas: [
     Models::Shared::HrisVisa.new(
       country_code: 'GB',
@@ -306,7 +306,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     gender: Models::Shared::HrisEmployeeGender::INTERSEX,
     has_mfa: false,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: 'c9b9f9fa-3739-4685-8306-1a62ed47f85d',
+    id: '3f1f853d-04e6-406d-9054-a3df8d4fe4ee',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
     is_i9_verified: false,
     language_locale: 'in',
@@ -319,7 +319,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: 'd836d695-f9a8-417a-a917-58e25d19fe9a',
+        id: '0fc01492-e1cc-4b9e-9021-4ddfaa89b16b',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'celo'
@@ -365,7 +365,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     timeoff_days_used: 9.0,
     timezone: 'Europe/Ljubljana',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2023-03-23T00:28:45.067Z'),
+    updated_at: DateTime.iso8601('2023-03-23T13:24:53.890Z'),
     visas: [
       Models::Shared::HrisVisa.new(
         country_code: 'GB',
@@ -503,7 +503,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     gender: Models::Shared::HrisEmployeeGender::INTERSEX,
     has_mfa: false,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: 'c9b9f9fa-3739-4685-8306-1a62ed47f85d',
+    id: '3f1f853d-04e6-406d-9054-a3df8d4fe4ee',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
     is_i9_verified: false,
     language_locale: 'in',
@@ -516,7 +516,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: 'd836d695-f9a8-417a-a917-58e25d19fe9a',
+        id: '0fc01492-e1cc-4b9e-9021-4ddfaa89b16b',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'celo'
@@ -562,7 +562,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     timeoff_days_used: 9.0,
     timezone: 'Europe/Ljubljana',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2023-03-23T00:28:45.067Z'),
+    updated_at: DateTime.iso8601('2023-03-23T13:24:53.890Z'),
     visas: [
       Models::Shared::HrisVisa.new(
         country_code: 'GB',

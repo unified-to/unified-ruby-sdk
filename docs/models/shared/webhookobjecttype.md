@@ -63,6 +63,10 @@ custom = WebhookObjectType.deserialize("custom_value")
 | `COMMERCE_TABLE`                 | commerce_table                   |
 | `COMMERCE_RETURN`                | commerce_return                  |
 | `COMMERCE_AVAILABILITY`          | commerce_availability            |
+| `AFFILIATE_PARTNER`              | affiliate_partner                |
+| `AFFILIATE_PROGRAM`              | affiliate_program                |
+| `AFFILIATE_CONVERSION`           | affiliate_conversion             |
+| `AFFILIATE_REPORT`               | affiliate_report                 |
 | `VERIFICATION_PACKAGE`           | verification_package             |
 | `VERIFICATION_REQUEST`           | verification_request             |
 | `ASSESSMENT_PACKAGE`             | assessment_package               |

@@ -46,6 +46,12 @@ class UnifiedRubySDK::Models::Shared::AccountingLineitem
   def refund_amount=(str_); end
   def refunded_at(); end
   def refunded_at=(str_); end
+  def service_end_at(); end
+  def service_end_at=(str_); end
+  def service_start_at(); end
+  def service_start_at=(str_); end
+  def sub_total_amount(); end
+  def sub_total_amount=(str_); end
   def tax_amount(); end
   def tax_amount=(str_); end
   def taxrate_id(); end

@@ -54,6 +54,8 @@ class UnifiedRubySDK::Models::Shared::AccountingContact
   def portal_url=(str_); end
   def raw(); end
   def raw=(str_); end
+  def registration_number(); end
+  def registration_number=(str_); end
   def shipping_address(); end
   def shipping_address=(str_); end
   def tax_exemption(); end
