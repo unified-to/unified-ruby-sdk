@@ -25,6 +25,7 @@ module UnifiedRubySDK
           USERS = new('users')
           COMPENSATION = new('compensation')
           METADATA = new('metadata')
+          JOB_LEVEL = new('job_level')
           RAW = new('raw')
         end
       end

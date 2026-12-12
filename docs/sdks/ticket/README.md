@@ -32,7 +32,7 @@ res = s.ticket.create_ticketing_ticket(ticketing_ticket: Models::Shared::Ticketi
   created_at: DateTime.iso8601('2021-06-25T19:19:31.279Z'),
   description: 'Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.',
   due_at: DateTime.iso8601('2021-07-07T17:39:49.813Z'),
-  id: '10cbca43-138b-4161-9a70-96368e449fc9',
+  id: '90c0290a-ee39-48ae-b9e3-2a532b14a70e',
   metadata: [],
   original_status: 'Pending',
   priority: 'MEDIUM',
@@ -42,7 +42,7 @@ res = s.ticket.create_ticketing_ticket(ticketing_ticket: Models::Shared::Ticketi
   tags: [
     'cotidie',
   ],
-  updated_at: DateTime.iso8601('2021-07-03T23:29:41.316Z'),
+  updated_at: DateTime.iso8601('2021-07-03T23:35:39.238Z'),
   url: 'https://royal-flu.com'
 ), connection_id: '<id>')
 
@@ -181,7 +181,7 @@ req = Models::Operations::PatchTicketingTicketRequest.new(
     created_at: DateTime.iso8601('2021-06-25T19:19:31.279Z'),
     description: 'Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.',
     due_at: DateTime.iso8601('2021-07-07T17:39:49.813Z'),
-    id: 'f3f16ad7-7bb7-4d8d-b597-7914f0ce72b7',
+    id: 'c74f0416-bd1c-4ad2-9c8b-5e9428bae6bb',
     metadata: [],
     original_status: 'Pending',
     priority: 'MEDIUM',
@@ -191,7 +191,7 @@ req = Models::Operations::PatchTicketingTicketRequest.new(
     tags: [
       'cotidie',
     ],
-    updated_at: DateTime.iso8601('2021-07-03T23:29:41.317Z'),
+    updated_at: DateTime.iso8601('2021-07-03T23:35:39.238Z'),
     url: 'https://royal-flu.com'
   ),
   connection_id: '<id>',
@@ -286,7 +286,7 @@ req = Models::Operations::UpdateTicketingTicketRequest.new(
     created_at: DateTime.iso8601('2021-06-25T19:19:31.279Z'),
     description: 'Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.',
     due_at: DateTime.iso8601('2021-07-07T17:39:49.813Z'),
-    id: 'f3f16ad7-7bb7-4d8d-b597-7914f0ce72b7',
+    id: 'c74f0416-bd1c-4ad2-9c8b-5e9428bae6bb',
     metadata: [],
     original_status: 'Pending',
     priority: 'MEDIUM',
@@ -296,7 +296,7 @@ req = Models::Operations::UpdateTicketingTicketRequest.new(
     tags: [
       'cotidie',
     ],
-    updated_at: DateTime.iso8601('2021-07-03T23:29:41.317Z'),
+    updated_at: DateTime.iso8601('2021-07-03T23:35:39.238Z'),
     url: 'https://royal-flu.com'
   ),
   connection_id: '<id>',

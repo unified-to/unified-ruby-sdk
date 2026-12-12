@@ -32,8 +32,17 @@ module UnifiedRubySDK
           PATH2 = new('path2')
           PROMOTED = new('promoted')
           LOGO_CREATIVE_ID = new('logo_creative_id')
+          HEADLINES = new('headlines')
+          DESCRIPTIONS = new('descriptions')
+          LONG_HEADLINE = new('long_headline')
+          BUSINESS_NAME = new('business_name')
+          ASSET_IDS = new('asset_ids')
+          APPROVAL_STATUS = new('approval_status')
+          POLICY_ISSUES = new('policy_issues')
+          AD_STRENGTH = new('ad_strength')
           METADATA = new('metadata')
           RAW = new('raw')
+          EFFECTIVE_STATUS = new('effective_status')
         end
       end
     end

@@ -34,12 +34,13 @@ res = s.ad.create_ads_ad(ads_ad: Models::Shared::AdsAd.new(
   created_at: DateTime.iso8601('2022-11-08T03:38:20.978Z'),
   creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
   description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
+  effective_status: Models::Shared::EffectiveStatus::REMOVED,
   final_url: 'https://tight-horde.biz',
-  id: '10bf9541-6a45-44d8-b1e5-191f98a03976',
+  id: '34d1599c-bdef-4537-b224-813ad3378e72',
   metadata: [],
   name: 'Rau, Runolfsson and Leannon',
   status: Models::Shared::AdsAdStatus::ARCHIVED,
-  updated_at: DateTime.iso8601('2024-07-09T08:22:07.671Z')
+  updated_at: DateTime.iso8601('2024-07-09T18:15:38.744Z')
 ), connection_id: '<id>')
 
 unless res.ads_ad.nil?
@@ -179,12 +180,13 @@ req = Models::Operations::PatchAdsAdRequest.new(
     created_at: DateTime.iso8601('2022-11-08T03:38:20.978Z'),
     creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
+    effective_status: Models::Shared::EffectiveStatus::REMOVED,
     final_url: 'https://tight-horde.biz',
-    id: 'e7a0bba2-4bae-4481-971a-974eb0d87893',
+    id: 'ff224003-6ec8-40ce-82d5-a9f21fb3f77f',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-09T08:22:07.677Z')
+    updated_at: DateTime.iso8601('2024-07-09T18:15:38.749Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -280,12 +282,13 @@ req = Models::Operations::UpdateAdsAdRequest.new(
     created_at: DateTime.iso8601('2022-11-08T03:38:20.978Z'),
     creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
+    effective_status: Models::Shared::EffectiveStatus::REMOVED,
     final_url: 'https://tight-horde.biz',
-    id: 'e7a0bba2-4bae-4481-971a-974eb0d87893',
+    id: 'ff224003-6ec8-40ce-82d5-a9f21fb3f77f',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-09T08:22:07.677Z')
+    updated_at: DateTime.iso8601('2024-07-09T18:15:38.749Z')
   ),
   connection_id: '<id>',
   id: '<id>'

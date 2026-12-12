@@ -35,7 +35,7 @@ res = s.creditmemo.create_accounting_creditmemo(accounting_creditmemo: Models::S
   creditmemo_number: 'CM-99537',
   currency: 'AUD',
   discount_amount: 0.0,
-  id: 'eb9fcec3-e78c-403f-b4fd-cfc379d65cd5',
+  id: 'c5753d6c-85c8-4342-b795-02ea223ac5ef',
   issued_at: DateTime.iso8601('2023-09-20T01:47:01.571Z'),
   lineitems: [],
   metadata: [],
@@ -45,7 +45,7 @@ res = s.creditmemo.create_accounting_creditmemo(accounting_creditmemo: Models::S
   status: Models::Shared::AccountingCreditmemoStatus::AUTHORIZED,
   tax_amount: 0.0,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2025-10-13T23:42:36.541Z')
+  updated_at: DateTime.iso8601('2025-10-14T15:15:22.079Z')
 ), connection_id: '<id>')
 
 unless res.accounting_creditmemo.nil?
@@ -186,7 +186,7 @@ req = Models::Operations::PatchAccountingCreditmemoRequest.new(
     creditmemo_number: 'CM-99537',
     currency: 'AUD',
     discount_amount: 0.0,
-    id: '0aaed744-b1e5-485e-a772-23e0f64d6d64',
+    id: '43e9cf50-8b49-4fc9-9595-3de96d55d531',
     issued_at: DateTime.iso8601('2023-09-20T01:47:01.571Z'),
     lineitems: [],
     metadata: [],
@@ -196,7 +196,7 @@ req = Models::Operations::PatchAccountingCreditmemoRequest.new(
     status: Models::Shared::AccountingCreditmemoStatus::AUTHORIZED,
     tax_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2025-10-13T23:42:36.554Z')
+    updated_at: DateTime.iso8601('2025-10-14T15:15:22.087Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -293,7 +293,7 @@ req = Models::Operations::UpdateAccountingCreditmemoRequest.new(
     creditmemo_number: 'CM-99537',
     currency: 'AUD',
     discount_amount: 0.0,
-    id: '0aaed744-b1e5-485e-a772-23e0f64d6d64',
+    id: '43e9cf50-8b49-4fc9-9595-3de96d55d531',
     issued_at: DateTime.iso8601('2023-09-20T01:47:01.571Z'),
     lineitems: [],
     metadata: [],
@@ -303,7 +303,7 @@ req = Models::Operations::UpdateAccountingCreditmemoRequest.new(
     status: Models::Shared::AccountingCreditmemoStatus::AUTHORIZED,
     tax_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2025-10-13T23:42:36.554Z')
+    updated_at: DateTime.iso8601('2025-10-14T15:15:22.087Z')
   ),
   connection_id: '<id>',
   id: '<id>'

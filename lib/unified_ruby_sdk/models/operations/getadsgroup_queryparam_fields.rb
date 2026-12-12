@@ -49,6 +49,10 @@ module UnifiedRubySDK
           DELIVERY_GOAL = new('delivery_goal')
           CREATIVE_SIZES = new('creative_sizes')
           CONVERSION_TRACKING = new('conversion_tracking')
+          BENEFICIARY_NAME = new('beneficiary_name')
+          PAYER_NAME = new('payer_name')
+          DESTINATION_TYPE = new('destination_type')
+          FINAL_URL = new('final_url')
         end
       end
     end

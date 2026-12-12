@@ -7,17 +7,16 @@
 module UnifiedRubySDK
   module Models
     module Shared
-      # Unit - Unit of quantity
+
       class Unit
         include ::Crystalline::Enum
         enums do
-          GPU_HOUR = new('GPU_HOUR')
-          VCPU_SECOND = new('VCPU_SECOND')
-          GB_SECOND = new('GB_SECOND')
-          GB_MONTH = new('GB_MONTH')
-          BYTE = new('BYTE')
-          SECOND = new('SECOND')
-          OTHER = new('OTHER')
+          PER_HOUR = new('PER_HOUR')
+          PER_DAY = new('PER_DAY')
+          PER_WEEK = new('PER_WEEK')
+          PER_MONTH = new('PER_MONTH')
+          PER_YEAR = new('PER_YEAR')
+          PER_NIGHT = new('PER_NIGHT')
         end
         open!
       end

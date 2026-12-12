@@ -43,7 +43,7 @@ module UnifiedRubySDK
         # Revision label, e.g. B
         field :revision, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('revision') } }
         # Whether a part is made in-house or bought
-        field :source, Crystalline::Nilable.new(Models::Shared::Source), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('source'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::Source, true) } }
+        field :source, Crystalline::Nilable.new(Models::Shared::PlmPartSource), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('source'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::PlmPartSource, true) } }
         # Normalized lifecycle status
         field :status, Crystalline::Nilable.new(Models::Shared::PlmPartStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::PlmPartStatus, true) } }
         # Normalized part type
@@ -57,7 +57,7 @@ module UnifiedRubySDK
         # Owner or creator (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(category_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), document_ids: T.nilable(T::Array[::String]), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), is_assembly: T.nilable(T::Boolean), lifecycle_state: T.nilable(::String), master_identifier: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PlmMetadata]), name: T.nilable(::String), number: T.nilable(::String), original_type: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), revision: T.nilable(::String), source: T.nilable(Models::Shared::Source), status: T.nilable(Models::Shared::PlmPartStatus), type: T.nilable(Models::Shared::PlmPartType), unit_of_measure: T.nilable(::String), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
+        sig { params(category_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), document_ids: T.nilable(T::Array[::String]), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), is_assembly: T.nilable(T::Boolean), lifecycle_state: T.nilable(::String), master_identifier: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PlmMetadata]), name: T.nilable(::String), number: T.nilable(::String), original_type: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), revision: T.nilable(::String), source: T.nilable(Models::Shared::PlmPartSource), status: T.nilable(Models::Shared::PlmPartStatus), type: T.nilable(Models::Shared::PlmPartType), unit_of_measure: T.nilable(::String), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
         def initialize(category_id: nil, created_at: nil, description: nil, document_ids: nil, file_ids: nil, id: nil, is_assembly: nil, lifecycle_state: nil, master_identifier: nil, metadata: nil, name: nil, number: nil, original_type: nil, raw: nil, revision: nil, source: nil, status: nil, type: nil, unit_of_measure: nil, updated_at: nil, url: nil, user_id: nil)
           @category_id = category_id
           @created_at = created_at

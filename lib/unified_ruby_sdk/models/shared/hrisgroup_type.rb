@@ -19,6 +19,7 @@ module UnifiedRubySDK
           BRANCH = new('BRANCH')
           SUB_DEPARTMENT = new('SUB_DEPARTMENT')
           PAY_GROUP = new('PAY_GROUP')
+          COST_CENTER = new('COST_CENTER')
         end
         open!
       end

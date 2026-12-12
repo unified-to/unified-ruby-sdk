@@ -48,11 +48,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.plm.create_plm_bomline(plm_bomline: Models::Shared::PlmBomline.new(
   created_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
   effective_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
-  id: '3c5e08b9-7bbb-4740-a3f5-da5728643bf1',
+  id: '9b67ea09-6553-4869-80ea-7dd164693fd8',
   quantity: 7.0,
   reference_designators: [],
   unit_of_measure: 'EA',
-  updated_at: DateTime.iso8601('2023-04-26T02:04:45.576Z')
+  updated_at: DateTime.iso8601('2023-04-26T07:34:56.543Z')
 ), connection_id: '<id>')
 
 unless res.plm_bomline.nil?
@@ -100,14 +100,14 @@ res = s.plm.create_plm_change(plm_change: Models::Shared::PlmChange.new(
   affected_items: [],
   created_at: DateTime.iso8601('2021-08-02T05:58:32.287Z'),
   description: 'Adipiscor callide caelestis vigilo.',
-  id: '5bc2deca-0efc-45ce-822a-b2e7869d51cc',
+  id: 'cac841e7-4cef-4c48-bfe7-4f39bf858db5',
   metadata: [],
   name: 'Update planula',
   number: 'ECO-6591',
   priority: 'Medium',
   status: Models::Shared::PlmChangeStatus::IN_REVIEW,
   type: Models::Shared::PlmChangeType::ORDER,
-  updated_at: DateTime.iso8601('2026-10-23T16:54:39.851Z'),
+  updated_at: DateTime.iso8601('2026-10-24T16:34:07.010Z'),
   url: 'https://candid-integer.org/'
 ), connection_id: '<id>')
 
@@ -155,9 +155,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.plm.create_plm_document(plm_document: Models::Shared::PlmDocument.new(
   created_at: DateTime.iso8601('2020-10-16T01:44:30.293Z'),
   file_ids: [],
-  id: '69c3fcb1-8158-4181-85d8-6b9d3c01803c',
+  id: '70bb8b6d-e564-4ab4-8110-c9024f51b1c1',
   lifecycle_state: 'Under Review',
-  master_identifier: '4b123824-acdb-495d-83d4-1aef39f5fc0b',
+  master_identifier: '4a471e8c-e61a-495a-8fad-70da7d11a4a3',
   metadata: [],
   name: 'Procedure going',
   number: 'DOC-086886',
@@ -165,7 +165,7 @@ res = s.plm.create_plm_document(plm_document: Models::Shared::PlmDocument.new(
   revision: 'C',
   status: Models::Shared::PlmDocumentStatus::IN_REVIEW,
   type: Models::Shared::PlmDocumentType::PROCEDURE,
-  updated_at: DateTime.iso8601('2026-10-04T06:48:55.635Z'),
+  updated_at: DateTime.iso8601('2026-10-05T06:20:26.051Z'),
   url: 'https://young-corporation.name'
 ), connection_id: '<id>')
 
@@ -215,20 +215,20 @@ res = s.plm.create_plm_part(plm_part: Models::Shared::PlmPart.new(
   description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
   document_ids: [],
   file_ids: [],
-  id: '19607e2e-1fc1-4551-b363-e7cc5b46c741',
+  id: '648dd1d8-db63-4b2d-b0a1-1ba3360ee50e',
   is_assembly: false,
   lifecycle_state: 'Design',
-  master_identifier: 'c3d55241-0198-465e-acad-196bc7bf9be7',
+  master_identifier: '6d8ab028-054d-4b14-bb40-53cbe35d31db',
   metadata: [],
   name: 'speedy PCB',
   number: 'PRT-009154',
   original_type: 'Software',
   revision: 'B',
-  source: Models::Shared::Source::MAKE,
+  source: Models::Shared::PlmPartSource::MAKE,
   status: Models::Shared::PlmPartStatus::IN_WORK,
   type: Models::Shared::PlmPartType::SOFTWARE,
   unit_of_measure: 'EA',
-  updated_at: DateTime.iso8601('2021-04-19T12:39:08.860Z'),
+  updated_at: DateTime.iso8601('2021-04-19T19:02:31.657Z'),
   url: 'https://digital-pop.com'
 ), connection_id: '<id>')
 
@@ -713,11 +713,11 @@ req = Models::Operations::PatchPlmBomlineRequest.new(
   plm_bomline: Models::Shared::PlmBomline.new(
     created_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
     effective_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
-    id: '4038ad4b-3921-446a-ae91-428a5a01f888',
+    id: '10cb4e27-c0f7-40fb-b90d-c08cfdf64ffc',
     quantity: 7.0,
     reference_designators: [],
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2023-04-26T02:04:45.577Z')
+    updated_at: DateTime.iso8601('2023-04-26T07:34:56.544Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -768,14 +768,14 @@ req = Models::Operations::PatchPlmChangeRequest.new(
     affected_items: [],
     created_at: DateTime.iso8601('2021-08-02T05:58:32.287Z'),
     description: 'Adipiscor callide caelestis vigilo.',
-    id: 'b7863353-4ebd-4e63-a86f-2f892359aba6',
+    id: '42c7231d-d925-4cca-8028-0d1b83608c61',
     metadata: [],
     name: 'Update planula',
     number: 'ECO-6591',
     priority: 'Medium',
     status: Models::Shared::PlmChangeStatus::IN_REVIEW,
     type: Models::Shared::PlmChangeType::ORDER,
-    updated_at: DateTime.iso8601('2026-10-23T16:54:39.860Z'),
+    updated_at: DateTime.iso8601('2026-10-24T16:34:07.015Z'),
     url: 'https://candid-integer.org/'
   ),
   connection_id: '<id>',
@@ -826,9 +826,9 @@ req = Models::Operations::PatchPlmDocumentRequest.new(
   plm_document: Models::Shared::PlmDocument.new(
     created_at: DateTime.iso8601('2020-10-16T01:44:30.293Z'),
     file_ids: [],
-    id: 'a3154489-e841-4dd0-9ddf-9117c046060b',
+    id: 'aaa77ec8-06fa-4083-a803-ccd0462fa631',
     lifecycle_state: 'Under Review',
-    master_identifier: '193da528-d5e9-4d40-b3cf-d80776b21804',
+    master_identifier: '1a2a9042-90bb-41d4-a3d2-088ecea1e2b7',
     metadata: [],
     name: 'Procedure going',
     number: 'DOC-086886',
@@ -836,7 +836,7 @@ req = Models::Operations::PatchPlmDocumentRequest.new(
     revision: 'C',
     status: Models::Shared::PlmDocumentStatus::IN_REVIEW,
     type: Models::Shared::PlmDocumentType::PROCEDURE,
-    updated_at: DateTime.iso8601('2026-10-04T06:48:55.643Z'),
+    updated_at: DateTime.iso8601('2026-10-05T06:20:26.055Z'),
     url: 'https://young-corporation.name'
   ),
   connection_id: '<id>',
@@ -889,20 +889,20 @@ req = Models::Operations::PatchPlmPartRequest.new(
     description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
     document_ids: [],
     file_ids: [],
-    id: 'ea7dadf0-9765-4c44-a5cc-00f5b8f10c3c',
+    id: 'aa245d62-0107-4be4-abba-bc955d5fc499',
     is_assembly: false,
     lifecycle_state: 'Design',
-    master_identifier: '70d8975b-1cb8-4e4a-8d8e-de0122d2c525',
+    master_identifier: '7bc8d8e9-f686-43b6-9a01-09a638e0f369',
     metadata: [],
     name: 'speedy PCB',
     number: 'PRT-009154',
     original_type: 'Software',
     revision: 'B',
-    source: Models::Shared::Source::MAKE,
+    source: Models::Shared::PlmPartSource::MAKE,
     status: Models::Shared::PlmPartStatus::IN_WORK,
     type: Models::Shared::PlmPartType::SOFTWARE,
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2021-04-19T12:39:08.862Z'),
+    updated_at: DateTime.iso8601('2021-04-19T19:02:31.658Z'),
     url: 'https://digital-pop.com'
   ),
   connection_id: '<id>',
@@ -1037,11 +1037,11 @@ req = Models::Operations::UpdatePlmBomlineRequest.new(
   plm_bomline: Models::Shared::PlmBomline.new(
     created_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
     effective_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
-    id: '4038ad4b-3921-446a-ae91-428a5a01f888',
+    id: '10cb4e27-c0f7-40fb-b90d-c08cfdf64ffc',
     quantity: 7.0,
     reference_designators: [],
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2023-04-26T02:04:45.577Z')
+    updated_at: DateTime.iso8601('2023-04-26T07:34:56.544Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1092,14 +1092,14 @@ req = Models::Operations::UpdatePlmChangeRequest.new(
     affected_items: [],
     created_at: DateTime.iso8601('2021-08-02T05:58:32.287Z'),
     description: 'Adipiscor callide caelestis vigilo.',
-    id: 'b7863353-4ebd-4e63-a86f-2f892359aba6',
+    id: '42c7231d-d925-4cca-8028-0d1b83608c61',
     metadata: [],
     name: 'Update planula',
     number: 'ECO-6591',
     priority: 'Medium',
     status: Models::Shared::PlmChangeStatus::IN_REVIEW,
     type: Models::Shared::PlmChangeType::ORDER,
-    updated_at: DateTime.iso8601('2026-10-23T16:54:39.860Z'),
+    updated_at: DateTime.iso8601('2026-10-24T16:34:07.015Z'),
     url: 'https://candid-integer.org/'
   ),
   connection_id: '<id>',
@@ -1150,9 +1150,9 @@ req = Models::Operations::UpdatePlmDocumentRequest.new(
   plm_document: Models::Shared::PlmDocument.new(
     created_at: DateTime.iso8601('2020-10-16T01:44:30.293Z'),
     file_ids: [],
-    id: 'a3154489-e841-4dd0-9ddf-9117c046060b',
+    id: 'aaa77ec8-06fa-4083-a803-ccd0462fa631',
     lifecycle_state: 'Under Review',
-    master_identifier: '193da528-d5e9-4d40-b3cf-d80776b21804',
+    master_identifier: '1a2a9042-90bb-41d4-a3d2-088ecea1e2b7',
     metadata: [],
     name: 'Procedure going',
     number: 'DOC-086886',
@@ -1160,7 +1160,7 @@ req = Models::Operations::UpdatePlmDocumentRequest.new(
     revision: 'C',
     status: Models::Shared::PlmDocumentStatus::IN_REVIEW,
     type: Models::Shared::PlmDocumentType::PROCEDURE,
-    updated_at: DateTime.iso8601('2026-10-04T06:48:55.643Z'),
+    updated_at: DateTime.iso8601('2026-10-05T06:20:26.055Z'),
     url: 'https://young-corporation.name'
   ),
   connection_id: '<id>',
@@ -1213,20 +1213,20 @@ req = Models::Operations::UpdatePlmPartRequest.new(
     description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
     document_ids: [],
     file_ids: [],
-    id: 'ea7dadf0-9765-4c44-a5cc-00f5b8f10c3c',
+    id: 'aa245d62-0107-4be4-abba-bc955d5fc499',
     is_assembly: false,
     lifecycle_state: 'Design',
-    master_identifier: '70d8975b-1cb8-4e4a-8d8e-de0122d2c525',
+    master_identifier: '7bc8d8e9-f686-43b6-9a01-09a638e0f369',
     metadata: [],
     name: 'speedy PCB',
     number: 'PRT-009154',
     original_type: 'Software',
     revision: 'B',
-    source: Models::Shared::Source::MAKE,
+    source: Models::Shared::PlmPartSource::MAKE,
     status: Models::Shared::PlmPartStatus::IN_WORK,
     type: Models::Shared::PlmPartType::SOFTWARE,
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2021-04-19T12:39:08.862Z'),
+    updated_at: DateTime.iso8601('2021-04-19T19:02:31.658Z'),
     url: 'https://digital-pop.com'
   ),
   connection_id: '<id>',

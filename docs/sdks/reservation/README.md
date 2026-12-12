@@ -39,13 +39,13 @@ res = s.reservation.create_commerce_reservation(commerce_reservation: Models::Sh
   guest_email: 'alford.schiller@icloud.com',
   guest_name: 'Alford Schiller',
   guest_phone: '(849) 626-2062',
-  id: 'be588a19-38f0-472a-9bb5-895e881c85c2',
+  id: '2584c672-73f5-4a0c-8911-6bc91804a06e',
   metadata: [],
   notes: 'Despecto stultus calculus.',
   size: 10.0,
   start_at: DateTime.iso8601('2021-12-18T00:40:25.125Z'),
   status: Models::Shared::CommerceReservationStatus::PENDING,
-  updated_at: DateTime.iso8601('2023-01-14T23:15:27.932Z'),
+  updated_at: DateTime.iso8601('2023-01-15T04:31:52.172Z'),
   url: 'https://wee-tuba.biz/'
 ), connection_id: '<id>')
 
@@ -102,7 +102,7 @@ res = s.reservation.create_property_reservation(property_reservation: Models::Sh
   guest_email: 'mariam.metz@hotmail.com',
   guest_name: 'Mariam Metz',
   guests: 6.0,
-  id: '941979aa-e771-4224-a878-b72956943516',
+  id: 'eed8cc59-2cfe-4cf5-adcf-3d6e67801860',
   line_items: [
     Models::Shared::PropertyLineitem.new(
       amount: 1980.0,
@@ -139,7 +139,7 @@ res = s.reservation.create_property_reservation(property_reservation: Models::Sh
   start_at: DateTime.iso8601('2022-09-25T17:17:08.838Z'),
   status: Models::Shared::PropertyReservationStatus::PENDING,
   total_amount: 2181.6,
-  updated_at: DateTime.iso8601('2022-11-20T18:46:59.511Z'),
+  updated_at: DateTime.iso8601('2022-11-20T21:17:23.610Z'),
   web_url: 'https://winged-lox.name/'
 ), connection_id: '<id>')
 
@@ -366,13 +366,13 @@ req = Models::Operations::PatchCommerceReservationRequest.new(
     guest_email: 'alford.schiller@icloud.com',
     guest_name: 'Alford Schiller',
     guest_phone: '(849) 626-2062',
-    id: '3c273eeb-9e19-4ceb-9ade-c08270aeec4c',
+    id: 'd325fa43-65fa-4a9d-8d80-79beec9e2616',
     metadata: [],
     notes: 'Despecto stultus calculus.',
     size: 10.0,
     start_at: DateTime.iso8601('2021-12-18T00:40:25.125Z'),
     status: Models::Shared::CommerceReservationStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-01-14T23:15:27.934Z'),
+    updated_at: DateTime.iso8601('2023-01-15T04:31:52.173Z'),
     url: 'https://wee-tuba.biz/'
   ),
   connection_id: '<id>',
@@ -432,7 +432,7 @@ req = Models::Operations::PatchPropertyReservationRequest.new(
     guest_email: 'mariam.metz@hotmail.com',
     guest_name: 'Mariam Metz',
     guests: 6.0,
-    id: '1c9b4470-53bc-4eb0-a08e-087a55881ea6',
+    id: '95147896-6621-4a86-aa86-cb02ebb79efe',
     line_items: [
       Models::Shared::PropertyLineitem.new(
         amount: 1980.0,
@@ -469,7 +469,7 @@ req = Models::Operations::PatchPropertyReservationRequest.new(
     start_at: DateTime.iso8601('2022-09-25T17:17:08.838Z'),
     status: Models::Shared::PropertyReservationStatus::PENDING,
     total_amount: 2181.6,
-    updated_at: DateTime.iso8601('2022-11-20T18:46:59.512Z'),
+    updated_at: DateTime.iso8601('2022-11-20T21:17:23.611Z'),
     web_url: 'https://winged-lox.name/'
   ),
   connection_id: '<id>',
@@ -607,13 +607,13 @@ req = Models::Operations::UpdateCommerceReservationRequest.new(
     guest_email: 'alford.schiller@icloud.com',
     guest_name: 'Alford Schiller',
     guest_phone: '(849) 626-2062',
-    id: '3c273eeb-9e19-4ceb-9ade-c08270aeec4c',
+    id: 'd325fa43-65fa-4a9d-8d80-79beec9e2616',
     metadata: [],
     notes: 'Despecto stultus calculus.',
     size: 10.0,
     start_at: DateTime.iso8601('2021-12-18T00:40:25.125Z'),
     status: Models::Shared::CommerceReservationStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-01-14T23:15:27.934Z'),
+    updated_at: DateTime.iso8601('2023-01-15T04:31:52.173Z'),
     url: 'https://wee-tuba.biz/'
   ),
   connection_id: '<id>',
@@ -673,7 +673,7 @@ req = Models::Operations::UpdatePropertyReservationRequest.new(
     guest_email: 'mariam.metz@hotmail.com',
     guest_name: 'Mariam Metz',
     guests: 6.0,
-    id: '1c9b4470-53bc-4eb0-a08e-087a55881ea6',
+    id: '95147896-6621-4a86-aa86-cb02ebb79efe',
     line_items: [
       Models::Shared::PropertyLineitem.new(
         amount: 1980.0,
@@ -710,7 +710,7 @@ req = Models::Operations::UpdatePropertyReservationRequest.new(
     start_at: DateTime.iso8601('2022-09-25T17:17:08.838Z'),
     status: Models::Shared::PropertyReservationStatus::PENDING,
     total_amount: 2181.6,
-    updated_at: DateTime.iso8601('2022-11-20T18:46:59.512Z'),
+    updated_at: DateTime.iso8601('2022-11-20T21:17:23.611Z'),
     web_url: 'https://winged-lox.name/'
   ),
   connection_id: '<id>',

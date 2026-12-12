@@ -81,14 +81,14 @@ res = s.project.create_task_project(task_project: Models::Shared::TaskProject.ne
   description: 'Curiositas.',
   has_children: false,
   has_tasks: false,
-  id: '196d900f-0076-4585-b315-fa7e1c56da0c',
+  id: '2e30fe3c-c73c-4716-828f-602fc3cb8598',
   metadata: [
     Models::Shared::TaskMetadata.new(
       extra_data: {
 
       },
       format: Models::Shared::TaskMetadataFormat::TEXT,
-      id: '0393e155-1d93-48a9-b8d5-620e5a2dfc23',
+      id: '445c6f1c-316e-45c2-b6bb-3e1869b49913',
       namespace: 'custom',
       slug: 'vox',
       value: 'decens'
@@ -98,14 +98,14 @@ res = s.project.create_task_project(task_project: Models::Shared::TaskProject.ne
 
       },
       format: Models::Shared::TaskMetadataFormat::TEXT,
-      id: '989e7cfd-36b7-4d3d-b9a1-b3d6963a448a',
+      id: '67332af3-06d1-4863-92ae-dcca21a2aa89',
       namespace: 'custom',
       slug: 'uterque',
       value: 'benevolentia'
     ),
   ],
   name: 'Baby',
-  updated_at: DateTime.iso8601('2023-10-16T05:06:15.205Z')
+  updated_at: DateTime.iso8601('2023-10-16T07:17:52.427Z')
 ), connection_id: '<id>')
 
 unless res.task_project.nil?
@@ -376,14 +376,14 @@ req = Models::Operations::PatchTaskProjectRequest.new(
     description: 'Curiositas.',
     has_children: false,
     has_tasks: false,
-    id: '011038b2-dd0f-4bb7-a82b-4fef7c9fa4a6',
+    id: 'e3f1e93a-1a4e-4a52-b024-0cfc2efb8dc9',
     metadata: [
       Models::Shared::TaskMetadata.new(
         extra_data: {
 
         },
         format: Models::Shared::TaskMetadataFormat::TEXT,
-        id: '4b72716f-285a-4b0f-a70d-cc5e16f64e3d',
+        id: 'f3746fe9-713f-4a1b-8590-e2325c2ea0cd',
         namespace: 'custom',
         slug: 'vox',
         value: 'decens'
@@ -393,14 +393,14 @@ req = Models::Operations::PatchTaskProjectRequest.new(
 
         },
         format: Models::Shared::TaskMetadataFormat::TEXT,
-        id: 'd4f50bee-c51b-4db8-b357-0648c378a195',
+        id: '9704515f-45a9-45f5-ae6c-6916f2696887',
         namespace: 'custom',
         slug: 'uterque',
         value: 'benevolentia'
       ),
     ],
     name: 'Baby',
-    updated_at: DateTime.iso8601('2023-10-16T05:06:15.206Z')
+    updated_at: DateTime.iso8601('2023-10-16T07:17:52.427Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -582,14 +582,14 @@ req = Models::Operations::UpdateTaskProjectRequest.new(
     description: 'Curiositas.',
     has_children: false,
     has_tasks: false,
-    id: '011038b2-dd0f-4bb7-a82b-4fef7c9fa4a6',
+    id: 'e3f1e93a-1a4e-4a52-b024-0cfc2efb8dc9',
     metadata: [
       Models::Shared::TaskMetadata.new(
         extra_data: {
 
         },
         format: Models::Shared::TaskMetadataFormat::TEXT,
-        id: '4b72716f-285a-4b0f-a70d-cc5e16f64e3d',
+        id: 'f3746fe9-713f-4a1b-8590-e2325c2ea0cd',
         namespace: 'custom',
         slug: 'vox',
         value: 'decens'
@@ -599,14 +599,14 @@ req = Models::Operations::UpdateTaskProjectRequest.new(
 
         },
         format: Models::Shared::TaskMetadataFormat::TEXT,
-        id: 'd4f50bee-c51b-4db8-b357-0648c378a195',
+        id: '9704515f-45a9-45f5-ae6c-6916f2696887',
         namespace: 'custom',
         slug: 'uterque',
         value: 'benevolentia'
       ),
     ],
     name: 'Baby',
-    updated_at: DateTime.iso8601('2023-10-16T05:06:15.206Z')
+    updated_at: DateTime.iso8601('2023-10-16T07:17:52.427Z')
   ),
   connection_id: '<id>',
   id: '<id>'

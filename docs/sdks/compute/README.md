@@ -86,13 +86,13 @@ res = s.compute.create_compute_deployment(compute_deployment: Models::Shared::Co
   commit_message: 'transmit auxiliary microchip',
   created_at: DateTime.iso8601('2022-06-07T03:52:04.613Z'),
   environment: Models::Shared::Environment::PREVIEW,
-  finished_at: DateTime.iso8601('2025-10-06T06:20:38.871Z'),
-  id: '048ad1e9-c21e-4025-afdb-1a584b406f05',
+  finished_at: DateTime.iso8601('2025-10-07T00:15:36.253Z'),
+  id: '087f7dcc-0d0b-4a11-8e42-84ffd1c9fd55',
   metadata: [],
-  started_at: DateTime.iso8601('2025-05-13T10:31:43.111Z'),
+  started_at: DateTime.iso8601('2025-05-14T02:17:52.823Z'),
   status: Models::Shared::ComputeDeploymentStatus::LIVE,
   trigger: Models::Shared::Trigger::API,
-  updated_at: DateTime.iso8601('2026-04-13T05:32:14.808Z'),
+  updated_at: DateTime.iso8601('2026-04-14T02:14:05.999Z'),
   url: 'https://dismal-creature.info'
 ), connection_id: '<id>')
 
@@ -139,12 +139,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.compute.create_compute_domain(compute_domain: Models::Shared::ComputeDomain.new(
   created_at: DateTime.iso8601('2019-11-22T16:38:26.009Z'),
-  id: '6b80c070-2ca4-4f60-92ec-40e989f28bf2',
+  id: 'f4f12588-2c90-4178-9b59-1112504ab6c7',
   is_primary: false,
   metadata: [],
   name: 'steel-hovercraft.humiliating-lender.com',
   status: Models::Shared::ComputeDomainStatus::PENDING,
-  updated_at: DateTime.iso8601('2023-12-02T17:43:37.450Z')
+  updated_at: DateTime.iso8601('2023-12-03T07:34:56.787Z')
 ), connection_id: '<id>')
 
 unless res.compute_domain.nil?
@@ -193,11 +193,11 @@ res = s.compute.create_compute_envvar(compute_envvar: Models::Shared::ComputeEnv
   environments: [
     Models::Shared::PropertyComputeEnvvarEnvironments::PREVIEW,
   ],
-  id: '3c38240c-55ef-42a8-b4bd-87fa0b9cbcc5',
+  id: '1be61d68-71e9-4d74-9463-7e388663156c',
   is_secret: true,
   metadata: [],
   name: 'CLAMO_TOLLO',
-  updated_at: DateTime.iso8601('2025-08-10T18:33:46.741Z')
+  updated_at: DateTime.iso8601('2025-08-11T12:44:08.674Z')
 ), connection_id: '<id>')
 
 unless res.compute_envvar.nil?
@@ -260,7 +260,7 @@ res = s.compute.create_compute_instance(compute_instance: Models::Shared::Comput
   ],
   gpu_count: 0.0,
   has_internet_access: true,
-  id: '836e791b-29f5-4e59-9374-5be2af6dfd72',
+  id: '996ee30e-771d-43c0-ace4-10a0db152ef6',
   image: 'ubuntu:24.04',
   market: Models::Shared::Market::SPOT,
   memory_mb: 2048.0,
@@ -275,11 +275,11 @@ res = s.compute.create_compute_instance(compute_instance: Models::Shared::Comput
     port: 22.0,
     username: 'root'
   ),
-  started_at: DateTime.iso8601('2025-04-24T00:25:00.675Z'),
+  started_at: DateTime.iso8601('2025-04-24T15:11:46.465Z'),
   status: Models::Shared::ComputeInstanceStatus::ERROR,
   status_reason: 'Alioqui reiciendis arca.',
   type: Models::Shared::ComputeInstanceType::BAREMETAL,
-  updated_at: DateTime.iso8601('2025-07-20T03:49:15.122Z')
+  updated_at: DateTime.iso8601('2025-07-20T19:59:09.448Z')
 ), connection_id: '<id>')
 
 unless res.compute_instance.nil?
@@ -325,11 +325,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.compute.create_compute_key(compute_key: Models::Shared::ComputeKey.new(
   created_at: DateTime.iso8601('2023-08-19T14:31:46.492Z'),
-  id: '9c740f5f-9e99-47f5-b851-757eb80d8cf7',
+  id: '1f426bc9-825b-4201-9517-a08845f6e293',
   metadata: [],
   name: 'huels-secret',
   type: Models::Shared::ComputeKeyType::SECRET,
-  updated_at: DateTime.iso8601('2024-10-25T04:46:43.298Z')
+  updated_at: DateTime.iso8601('2024-10-25T13:27:18.736Z')
 ), connection_id: '<id>')
 
 unless res.compute_key.nil?
@@ -377,7 +377,7 @@ res = s.compute.create_compute_service(compute_service: Models::Shared::ComputeS
   branch: 'main',
   build_command: 'npm run build',
   created_at: DateTime.iso8601('2023-10-04T02:06:29.391Z'),
-  id: 'af0ddc23-f502-437c-8cd1-090e15b05015',
+  id: '707d0f82-9ece-407b-94fe-2ab9cde07b27',
   instance_count: 6.0,
   max_instance_count: 6.0,
   metadata: [],
@@ -388,7 +388,7 @@ res = s.compute.create_compute_service(compute_service: Models::Shared::ComputeS
   runtime: 'python',
   status: Models::Shared::ComputeServiceStatus::SUSPENDED,
   type: Models::Shared::ComputeServiceType::OTHER,
-  updated_at: DateTime.iso8601('2025-04-29T19:18:49.555Z'),
+  updated_at: DateTime.iso8601('2025-04-30T07:16:13.655Z'),
   url: 'https://infatuated-operating.warlike-publication.name'
 ), connection_id: '<id>')
 
@@ -435,13 +435,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.compute.create_compute_snapshot(compute_snapshot: Models::Shared::ComputeSnapshot.new(
   created_at: DateTime.iso8601('2021-09-24T14:40:06.110Z'),
-  id: 'd345f779-2352-4409-af2f-79b023edb003',
+  id: '2f2267ff-a45c-411f-afa0-230405ce7863',
   metadata: [],
   name: 'snap-cito',
   size_mb: 169_984.0,
   status: Models::Shared::ComputeSnapshotStatus::DELETING,
   type: Models::Shared::ComputeSnapshotType::DISK,
-  updated_at: DateTime.iso8601('2026-05-15T05:32:04.868Z')
+  updated_at: DateTime.iso8601('2026-05-16T03:07:03.950Z')
 ), connection_id: '<id>')
 
 unless res.compute_snapshot.nil?
@@ -492,10 +492,10 @@ res = s.compute.create_compute_template(compute_template: Models::Shared::Comput
   dockerfile: "FROM ubuntu:24.04\nRUN apt-get update",
   gpu_count: 2.0,
   gpu_model: Models::Shared::ComputeTemplateGpuModel::NVIDIA_GH200,
-  id: '7e51a17d-5a5e-47fb-b49b-616af2a73758',
+  id: 'd01d08a4-abab-42dc-a832-9d475a2c08d5',
   image: 'jaunty-tarragon/demum:5.2',
   is_public: false,
-  last_used_at: DateTime.iso8601('2026-05-05T18:02:21.450Z'),
+  last_used_at: DateTime.iso8601('2026-05-06T14:27:40.245Z'),
   memory_mb: 8192.0,
   metadata: [],
   name: 'online-matrix',
@@ -503,7 +503,7 @@ res = s.compute.create_compute_template(compute_template: Models::Shared::Comput
     8080.0,
   ],
   status: Models::Shared::ComputeTemplateStatus::OTHER,
-  updated_at: DateTime.iso8601('2025-03-12T06:19:54.818Z')
+  updated_at: DateTime.iso8601('2025-03-12T19:25:00.401Z')
 ), connection_id: '<id>')
 
 unless res.compute_template.nil?
@@ -549,14 +549,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.compute.create_compute_volume(compute_volume: Models::Shared::ComputeVolume.new(
   created_at: DateTime.iso8601('2022-11-15T15:12:48.055Z'),
-  id: '95fad4b6-0e67-41eb-ac3a-62c831a2be77',
+  id: 'eee580da-e5d1-4bed-9cc2-15916c1d08d7',
   instance_ids: [],
   metadata: [],
   name: 'vol-accommodo',
   size_mb: 1_024_000.0,
   status: Models::Shared::ComputeVolumeStatus::OTHER,
   type: Models::Shared::ComputeVolumeType::HIGH_PERFORMANCE,
-  updated_at: DateTime.iso8601('2024-02-25T22:19:22.955Z'),
+  updated_at: DateTime.iso8601('2024-02-26T05:56:56.473Z'),
   used_mb: 524_986.0
 ), connection_id: '<id>')
 
@@ -1610,13 +1610,13 @@ req = Models::Operations::PatchComputeDeploymentRequest.new(
     commit_message: 'transmit auxiliary microchip',
     created_at: DateTime.iso8601('2022-06-07T03:52:04.613Z'),
     environment: Models::Shared::Environment::PREVIEW,
-    finished_at: DateTime.iso8601('2025-10-06T06:20:38.878Z'),
-    id: 'cc42f5eb-9232-410f-87e1-59ab46ee22c4',
+    finished_at: DateTime.iso8601('2025-10-07T00:15:36.256Z'),
+    id: 'bf588c97-78c7-469c-b84e-6d995610ec11',
     metadata: [],
-    started_at: DateTime.iso8601('2025-05-13T10:31:43.117Z'),
+    started_at: DateTime.iso8601('2025-05-14T02:17:52.825Z'),
     status: Models::Shared::ComputeDeploymentStatus::LIVE,
     trigger: Models::Shared::Trigger::API,
-    updated_at: DateTime.iso8601('2026-04-13T05:32:14.816Z'),
+    updated_at: DateTime.iso8601('2026-04-14T02:14:06.002Z'),
     url: 'https://dismal-creature.info'
   ),
   connection_id: '<id>',
@@ -1666,12 +1666,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchComputeDomainRequest.new(
   compute_domain: Models::Shared::ComputeDomain.new(
     created_at: DateTime.iso8601('2019-11-22T16:38:26.009Z'),
-    id: 'ed5ca70c-3892-4267-b6d1-bd7845b0e835',
+    id: '3583ec4d-922b-4ef4-a2ea-5cf863cb12e2',
     is_primary: false,
     metadata: [],
     name: 'steel-hovercraft.humiliating-lender.com',
     status: Models::Shared::ComputeDomainStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-12-02T17:43:37.453Z')
+    updated_at: DateTime.iso8601('2023-12-03T07:34:56.789Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1723,11 +1723,11 @@ req = Models::Operations::PatchComputeEnvvarRequest.new(
     environments: [
       Models::Shared::PropertyComputeEnvvarEnvironments::PREVIEW,
     ],
-    id: '9f34219a-697a-4860-9254-97390224afd7',
+    id: '5bb036b2-a0fe-4b45-a18e-c73a07319c23',
     is_secret: true,
     metadata: [],
     name: 'CLAMO_TOLLO',
-    updated_at: DateTime.iso8601('2025-08-10T18:33:46.745Z')
+    updated_at: DateTime.iso8601('2025-08-11T12:44:08.677Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1793,7 +1793,7 @@ req = Models::Operations::PatchComputeInstanceRequest.new(
     ],
     gpu_count: 0.0,
     has_internet_access: true,
-    id: '49ba224a-3314-4606-9acb-9249ed74e447',
+    id: 'a54c2714-813b-46b6-bc2c-c739a46e1fbb',
     image: 'ubuntu:24.04',
     market: Models::Shared::Market::SPOT,
     memory_mb: 2048.0,
@@ -1808,11 +1808,11 @@ req = Models::Operations::PatchComputeInstanceRequest.new(
       port: 22.0,
       username: 'root'
     ),
-    started_at: DateTime.iso8601('2025-04-24T00:25:00.687Z'),
+    started_at: DateTime.iso8601('2025-04-24T15:11:46.471Z'),
     status: Models::Shared::ComputeInstanceStatus::ERROR,
     status_reason: 'Alioqui reiciendis arca.',
     type: Models::Shared::ComputeInstanceType::BAREMETAL,
-    updated_at: DateTime.iso8601('2025-07-20T03:49:15.135Z')
+    updated_at: DateTime.iso8601('2025-07-20T19:59:09.455Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1861,11 +1861,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchComputeKeyRequest.new(
   compute_key: Models::Shared::ComputeKey.new(
     created_at: DateTime.iso8601('2023-08-19T14:31:46.492Z'),
-    id: '01bd4da6-3b39-41b5-9966-14c11e6777a5',
+    id: '472ce41d-d682-4168-9cb0-14a7f3c6ef0d',
     metadata: [],
     name: 'huels-secret',
     type: Models::Shared::ComputeKeyType::SECRET,
-    updated_at: DateTime.iso8601('2024-10-25T04:46:43.302Z')
+    updated_at: DateTime.iso8601('2024-10-25T13:27:18.737Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1916,7 +1916,7 @@ req = Models::Operations::PatchComputeServiceRequest.new(
     branch: 'main',
     build_command: 'npm run build',
     created_at: DateTime.iso8601('2023-10-04T02:06:29.391Z'),
-    id: 'bf4964b5-a394-4913-935f-49952aab6ae7',
+    id: '4c90e112-764c-4c61-840e-514b7b7d320c',
     instance_count: 6.0,
     max_instance_count: 6.0,
     metadata: [],
@@ -1927,7 +1927,7 @@ req = Models::Operations::PatchComputeServiceRequest.new(
     runtime: 'python',
     status: Models::Shared::ComputeServiceStatus::SUSPENDED,
     type: Models::Shared::ComputeServiceType::OTHER,
-    updated_at: DateTime.iso8601('2025-04-29T19:18:49.561Z'),
+    updated_at: DateTime.iso8601('2025-04-30T07:16:13.659Z'),
     url: 'https://infatuated-operating.warlike-publication.name'
   ),
   connection_id: '<id>',
@@ -1977,13 +1977,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchComputeSnapshotRequest.new(
   compute_snapshot: Models::Shared::ComputeSnapshot.new(
     created_at: DateTime.iso8601('2021-09-24T14:40:06.110Z'),
-    id: 'f24f3045-4150-473e-bb3b-56f24d97dc7f',
+    id: '9f6fe909-5110-41bf-bcff-06d4179e30eb',
     metadata: [],
     name: 'snap-cito',
     size_mb: 169_984.0,
     status: Models::Shared::ComputeSnapshotStatus::DELETING,
     type: Models::Shared::ComputeSnapshotType::DISK,
-    updated_at: DateTime.iso8601('2026-05-15T05:32:04.876Z')
+    updated_at: DateTime.iso8601('2026-05-16T03:07:03.953Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2037,10 +2037,10 @@ req = Models::Operations::PatchComputeTemplateRequest.new(
     dockerfile: "FROM ubuntu:24.04\nRUN apt-get update",
     gpu_count: 2.0,
     gpu_model: Models::Shared::ComputeTemplateGpuModel::NVIDIA_GH200,
-    id: '56113e93-5f62-4069-ac4f-6767e91ab804',
+    id: '8e62bc3f-d6fa-4d62-8e8b-8eee282f7f34',
     image: 'jaunty-tarragon/demum:5.2',
     is_public: false,
-    last_used_at: DateTime.iso8601('2026-05-05T18:02:21.457Z'),
+    last_used_at: DateTime.iso8601('2026-05-06T14:27:40.249Z'),
     memory_mb: 8192.0,
     metadata: [],
     name: 'online-matrix',
@@ -2048,7 +2048,7 @@ req = Models::Operations::PatchComputeTemplateRequest.new(
       8080.0,
     ],
     status: Models::Shared::ComputeTemplateStatus::OTHER,
-    updated_at: DateTime.iso8601('2025-03-12T06:19:54.823Z')
+    updated_at: DateTime.iso8601('2025-03-12T19:25:00.403Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2097,14 +2097,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchComputeVolumeRequest.new(
   compute_volume: Models::Shared::ComputeVolume.new(
     created_at: DateTime.iso8601('2022-11-15T15:12:48.055Z'),
-    id: 'fef7965e-dae9-414a-83da-ff79a6183c0b',
+    id: '5f8a8f44-5829-4820-8173-c869215721ef',
     instance_ids: [],
     metadata: [],
     name: 'vol-accommodo',
     size_mb: 1_024_000.0,
     status: Models::Shared::ComputeVolumeStatus::OTHER,
     type: Models::Shared::ComputeVolumeType::HIGH_PERFORMANCE,
-    updated_at: DateTime.iso8601('2024-02-25T22:19:22.957Z'),
+    updated_at: DateTime.iso8601('2024-02-26T05:56:56.475Z'),
     used_mb: 524_986.0
   ),
   connection_id: '<id>',
@@ -2536,13 +2536,13 @@ req = Models::Operations::UpdateComputeDeploymentRequest.new(
     commit_message: 'transmit auxiliary microchip',
     created_at: DateTime.iso8601('2022-06-07T03:52:04.613Z'),
     environment: Models::Shared::Environment::PREVIEW,
-    finished_at: DateTime.iso8601('2025-10-06T06:20:38.878Z'),
-    id: 'cc42f5eb-9232-410f-87e1-59ab46ee22c4',
+    finished_at: DateTime.iso8601('2025-10-07T00:15:36.256Z'),
+    id: 'bf588c97-78c7-469c-b84e-6d995610ec11',
     metadata: [],
-    started_at: DateTime.iso8601('2025-05-13T10:31:43.117Z'),
+    started_at: DateTime.iso8601('2025-05-14T02:17:52.825Z'),
     status: Models::Shared::ComputeDeploymentStatus::LIVE,
     trigger: Models::Shared::Trigger::API,
-    updated_at: DateTime.iso8601('2026-04-13T05:32:14.816Z'),
+    updated_at: DateTime.iso8601('2026-04-14T02:14:06.002Z'),
     url: 'https://dismal-creature.info'
   ),
   connection_id: '<id>',
@@ -2592,12 +2592,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateComputeDomainRequest.new(
   compute_domain: Models::Shared::ComputeDomain.new(
     created_at: DateTime.iso8601('2019-11-22T16:38:26.009Z'),
-    id: 'ed5ca70c-3892-4267-b6d1-bd7845b0e835',
+    id: '3583ec4d-922b-4ef4-a2ea-5cf863cb12e2',
     is_primary: false,
     metadata: [],
     name: 'steel-hovercraft.humiliating-lender.com',
     status: Models::Shared::ComputeDomainStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-12-02T17:43:37.453Z')
+    updated_at: DateTime.iso8601('2023-12-03T07:34:56.789Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2649,11 +2649,11 @@ req = Models::Operations::UpdateComputeEnvvarRequest.new(
     environments: [
       Models::Shared::PropertyComputeEnvvarEnvironments::PREVIEW,
     ],
-    id: '9f34219a-697a-4860-9254-97390224afd7',
+    id: '5bb036b2-a0fe-4b45-a18e-c73a07319c23',
     is_secret: true,
     metadata: [],
     name: 'CLAMO_TOLLO',
-    updated_at: DateTime.iso8601('2025-08-10T18:33:46.745Z')
+    updated_at: DateTime.iso8601('2025-08-11T12:44:08.677Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2719,7 +2719,7 @@ req = Models::Operations::UpdateComputeInstanceRequest.new(
     ],
     gpu_count: 0.0,
     has_internet_access: true,
-    id: '49ba224a-3314-4606-9acb-9249ed74e447',
+    id: 'a54c2714-813b-46b6-bc2c-c739a46e1fbb',
     image: 'ubuntu:24.04',
     market: Models::Shared::Market::SPOT,
     memory_mb: 2048.0,
@@ -2734,11 +2734,11 @@ req = Models::Operations::UpdateComputeInstanceRequest.new(
       port: 22.0,
       username: 'root'
     ),
-    started_at: DateTime.iso8601('2025-04-24T00:25:00.687Z'),
+    started_at: DateTime.iso8601('2025-04-24T15:11:46.471Z'),
     status: Models::Shared::ComputeInstanceStatus::ERROR,
     status_reason: 'Alioqui reiciendis arca.',
     type: Models::Shared::ComputeInstanceType::BAREMETAL,
-    updated_at: DateTime.iso8601('2025-07-20T03:49:15.135Z')
+    updated_at: DateTime.iso8601('2025-07-20T19:59:09.455Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2787,11 +2787,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateComputeKeyRequest.new(
   compute_key: Models::Shared::ComputeKey.new(
     created_at: DateTime.iso8601('2023-08-19T14:31:46.492Z'),
-    id: '01bd4da6-3b39-41b5-9966-14c11e6777a5',
+    id: '472ce41d-d682-4168-9cb0-14a7f3c6ef0d',
     metadata: [],
     name: 'huels-secret',
     type: Models::Shared::ComputeKeyType::SECRET,
-    updated_at: DateTime.iso8601('2024-10-25T04:46:43.302Z')
+    updated_at: DateTime.iso8601('2024-10-25T13:27:18.737Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2842,7 +2842,7 @@ req = Models::Operations::UpdateComputeServiceRequest.new(
     branch: 'main',
     build_command: 'npm run build',
     created_at: DateTime.iso8601('2023-10-04T02:06:29.391Z'),
-    id: 'bf4964b5-a394-4913-935f-49952aab6ae7',
+    id: '4c90e112-764c-4c61-840e-514b7b7d320c',
     instance_count: 6.0,
     max_instance_count: 6.0,
     metadata: [],
@@ -2853,7 +2853,7 @@ req = Models::Operations::UpdateComputeServiceRequest.new(
     runtime: 'python',
     status: Models::Shared::ComputeServiceStatus::SUSPENDED,
     type: Models::Shared::ComputeServiceType::OTHER,
-    updated_at: DateTime.iso8601('2025-04-29T19:18:49.561Z'),
+    updated_at: DateTime.iso8601('2025-04-30T07:16:13.659Z'),
     url: 'https://infatuated-operating.warlike-publication.name'
   ),
   connection_id: '<id>',
@@ -2903,13 +2903,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateComputeSnapshotRequest.new(
   compute_snapshot: Models::Shared::ComputeSnapshot.new(
     created_at: DateTime.iso8601('2021-09-24T14:40:06.110Z'),
-    id: 'f24f3045-4150-473e-bb3b-56f24d97dc7f',
+    id: '9f6fe909-5110-41bf-bcff-06d4179e30eb',
     metadata: [],
     name: 'snap-cito',
     size_mb: 169_984.0,
     status: Models::Shared::ComputeSnapshotStatus::DELETING,
     type: Models::Shared::ComputeSnapshotType::DISK,
-    updated_at: DateTime.iso8601('2026-05-15T05:32:04.876Z')
+    updated_at: DateTime.iso8601('2026-05-16T03:07:03.953Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2963,10 +2963,10 @@ req = Models::Operations::UpdateComputeTemplateRequest.new(
     dockerfile: "FROM ubuntu:24.04\nRUN apt-get update",
     gpu_count: 2.0,
     gpu_model: Models::Shared::ComputeTemplateGpuModel::NVIDIA_GH200,
-    id: '56113e93-5f62-4069-ac4f-6767e91ab804',
+    id: '8e62bc3f-d6fa-4d62-8e8b-8eee282f7f34',
     image: 'jaunty-tarragon/demum:5.2',
     is_public: false,
-    last_used_at: DateTime.iso8601('2026-05-05T18:02:21.457Z'),
+    last_used_at: DateTime.iso8601('2026-05-06T14:27:40.249Z'),
     memory_mb: 8192.0,
     metadata: [],
     name: 'online-matrix',
@@ -2974,7 +2974,7 @@ req = Models::Operations::UpdateComputeTemplateRequest.new(
       8080.0,
     ],
     status: Models::Shared::ComputeTemplateStatus::OTHER,
-    updated_at: DateTime.iso8601('2025-03-12T06:19:54.823Z')
+    updated_at: DateTime.iso8601('2025-03-12T19:25:00.403Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3023,14 +3023,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateComputeVolumeRequest.new(
   compute_volume: Models::Shared::ComputeVolume.new(
     created_at: DateTime.iso8601('2022-11-15T15:12:48.055Z'),
-    id: 'fef7965e-dae9-414a-83da-ff79a6183c0b',
+    id: '5f8a8f44-5829-4820-8173-c869215721ef',
     instance_ids: [],
     metadata: [],
     name: 'vol-accommodo',
     size_mb: 1_024_000.0,
     status: Models::Shared::ComputeVolumeStatus::OTHER,
     type: Models::Shared::ComputeVolumeType::HIGH_PERFORMANCE,
-    updated_at: DateTime.iso8601('2024-02-25T22:19:22.957Z'),
+    updated_at: DateTime.iso8601('2024-02-26T05:56:56.475Z'),
     used_mb: 524_986.0
   ),
   connection_id: '<id>',

@@ -12,16 +12,36 @@ module UnifiedRubySDK
         extend T::Sig
         include Crystalline::MetadataFields
 
+        # Campaigns the asset is attached to
+        field :campaign_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('campaign_ids') } }
         # inbound create-only: base64-encoded image/media bytes to upload
         field :content, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('content') } }
+        # CALL: ISO 3166-1 alpha-2 country of the phone number
+        field :country, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('country') } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :created_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('created_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # PRICE, PROMOTION: ISO 4217 currency of the amounts
+        field :currency, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('currency') } }
+        # SITELINK description lines
+        field :descriptions, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('descriptions') } }
+        # Last day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+        field :end_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('end_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :file_size, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('file_size') } }
+        # Landing page (SITELINK, PROMOTION)
+        field :final_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('final_url') } }
+        # Ad groups the asset is attached to
+        field :group_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('group_ids') } }
 
         field :height, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('height') } }
         # provider asset resource name/id (e.g. Google Ads customers/{cid}/assets/{id}, TikTok image/video id, DV360 mediaId)
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Attached to the whole account
+        field :is_organization_level, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_organization_level') } }
+        # The discount is "up to" the percent or amount
+        field :is_promotion_up_to, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_promotion_up_to') } }
+        # PRICE, PROMOTION: BCP 47 language tag
+        field :language, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('language') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -31,7 +51,35 @@ module UnifiedRubySDK
 
         field :organization_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('organization_id') } }
 
+        field :price_offerings, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsAssetPriceOffering)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('price_offerings') } }
+
+        field :price_qualifier, Crystalline::Nilable.new(Models::Shared::PriceQualifier), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('price_qualifier'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::PriceQualifier, true) } }
+
+        field :price_type, Crystalline::Nilable.new(Models::Shared::PriceType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('price_type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::PriceType, true) } }
+
+        field :promotion_code, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('promotion_code') } }
+        # Money off; set this or promotion_percent_off
+        field :promotion_discount_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('promotion_discount_amount') } }
+        # Minimum order total to qualify
+        field :promotion_min_order_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('promotion_min_order_amount') } }
+        # Platform occasion value (e.g. BLACK_FRIDAY)
+        field :promotion_occasion, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('promotion_occasion') } }
+        # 0-100; set this or promotion_discount_amount
+        field :promotion_percent_off, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('promotion_percent_off') } }
+        # What the promotion is for (e.g. "Summer shoes")
+        field :promotion_target, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('promotion_target') } }
+
         field :raw, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::Object)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('raw') } }
+        # STRUCTURED_SNIPPET: header from the platform's predefined list (e.g. Brands, Services)
+        field :snippet_header, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('snippet_header') } }
+        # STRUCTURED_SNIPPET values
+        field :snippet_values, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('snippet_values') } }
+        # First day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+        field :start_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('start_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # CALL: phone number
+        field :telephone, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('telephone') } }
+        # TEXT asset text, SITELINK link text, CALLOUT text
+        field :text, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('text') } }
 
         field :type, Crystalline::Nilable.new(Models::Shared::AdsAssetType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AdsAssetType, true) } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -41,18 +89,42 @@ module UnifiedRubySDK
 
         field :width, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('width') } }
 
-        sig { params(content: T.nilable(::String), created_at: T.nilable(::DateTime), file_size: T.nilable(::Float), height: T.nilable(::Float), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), mime_type: T.nilable(::String), name: T.nilable(::String), organization_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::AdsAssetType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), width: T.nilable(::Float)).void }
-        def initialize(content: nil, created_at: nil, file_size: nil, height: nil, id: nil, metadata: nil, mime_type: nil, name: nil, organization_id: nil, raw: nil, type: nil, updated_at: nil, url: nil, width: nil)
+        sig { params(campaign_ids: T.nilable(T::Array[::String]), content: T.nilable(::String), country: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), descriptions: T.nilable(T::Array[::String]), end_at: T.nilable(::DateTime), file_size: T.nilable(::Float), final_url: T.nilable(::String), group_ids: T.nilable(T::Array[::String]), height: T.nilable(::Float), id: T.nilable(::String), is_organization_level: T.nilable(T::Boolean), is_promotion_up_to: T.nilable(T::Boolean), language: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), mime_type: T.nilable(::String), name: T.nilable(::String), organization_id: T.nilable(::String), price_offerings: T.nilable(T::Array[Models::Shared::AdsAssetPriceOffering]), price_qualifier: T.nilable(Models::Shared::PriceQualifier), price_type: T.nilable(Models::Shared::PriceType), promotion_code: T.nilable(::String), promotion_discount_amount: T.nilable(::Float), promotion_min_order_amount: T.nilable(::Float), promotion_occasion: T.nilable(::String), promotion_percent_off: T.nilable(::Float), promotion_target: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), snippet_header: T.nilable(::String), snippet_values: T.nilable(T::Array[::String]), start_at: T.nilable(::DateTime), telephone: T.nilable(::String), text: T.nilable(::String), type: T.nilable(Models::Shared::AdsAssetType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), width: T.nilable(::Float)).void }
+        def initialize(campaign_ids: nil, content: nil, country: nil, created_at: nil, currency: nil, descriptions: nil, end_at: nil, file_size: nil, final_url: nil, group_ids: nil, height: nil, id: nil, is_organization_level: nil, is_promotion_up_to: nil, language: nil, metadata: nil, mime_type: nil, name: nil, organization_id: nil, price_offerings: nil, price_qualifier: nil, price_type: nil, promotion_code: nil, promotion_discount_amount: nil, promotion_min_order_amount: nil, promotion_occasion: nil, promotion_percent_off: nil, promotion_target: nil, raw: nil, snippet_header: nil, snippet_values: nil, start_at: nil, telephone: nil, text: nil, type: nil, updated_at: nil, url: nil, width: nil)
+          @campaign_ids = campaign_ids
           @content = content
+          @country = country
           @created_at = created_at
+          @currency = currency
+          @descriptions = descriptions
+          @end_at = end_at
           @file_size = file_size
+          @final_url = final_url
+          @group_ids = group_ids
           @height = height
           @id = id
+          @is_organization_level = is_organization_level
+          @is_promotion_up_to = is_promotion_up_to
+          @language = language
           @metadata = metadata
           @mime_type = mime_type
           @name = name
           @organization_id = organization_id
+          @price_offerings = price_offerings
+          @price_qualifier = price_qualifier
+          @price_type = price_type
+          @promotion_code = promotion_code
+          @promotion_discount_amount = promotion_discount_amount
+          @promotion_min_order_amount = promotion_min_order_amount
+          @promotion_occasion = promotion_occasion
+          @promotion_percent_off = promotion_percent_off
+          @promotion_target = promotion_target
           @raw = raw
+          @snippet_header = snippet_header
+          @snippet_values = snippet_values
+          @start_at = start_at
+          @telephone = telephone
+          @text = text
           @type = type
           @updated_at = updated_at
           @url = url
@@ -62,16 +134,40 @@ module UnifiedRubySDK
         sig { params(other: T.untyped).returns(T::Boolean) }
         def ==(other)
           return false unless other.is_a? self.class
+          return false unless @campaign_ids == other.campaign_ids
           return false unless @content == other.content
+          return false unless @country == other.country
           return false unless @created_at == other.created_at
+          return false unless @currency == other.currency
+          return false unless @descriptions == other.descriptions
+          return false unless @end_at == other.end_at
           return false unless @file_size == other.file_size
+          return false unless @final_url == other.final_url
+          return false unless @group_ids == other.group_ids
           return false unless @height == other.height
           return false unless @id == other.id
+          return false unless @is_organization_level == other.is_organization_level
+          return false unless @is_promotion_up_to == other.is_promotion_up_to
+          return false unless @language == other.language
           return false unless @metadata == other.metadata
           return false unless @mime_type == other.mime_type
           return false unless @name == other.name
           return false unless @organization_id == other.organization_id
+          return false unless @price_offerings == other.price_offerings
+          return false unless @price_qualifier == other.price_qualifier
+          return false unless @price_type == other.price_type
+          return false unless @promotion_code == other.promotion_code
+          return false unless @promotion_discount_amount == other.promotion_discount_amount
+          return false unless @promotion_min_order_amount == other.promotion_min_order_amount
+          return false unless @promotion_occasion == other.promotion_occasion
+          return false unless @promotion_percent_off == other.promotion_percent_off
+          return false unless @promotion_target == other.promotion_target
           return false unless @raw == other.raw
+          return false unless @snippet_header == other.snippet_header
+          return false unless @snippet_values == other.snippet_values
+          return false unless @start_at == other.start_at
+          return false unless @telephone == other.telephone
+          return false unless @text == other.text
           return false unless @type == other.type
           return false unless @updated_at == other.updated_at
           return false unless @url == other.url

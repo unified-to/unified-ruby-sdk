@@ -7,6 +7,8 @@
 * [create_ads_asset](#create_ads_asset) - Create an asset
 * [get_ads_asset](#get_ads_asset) - Retrieve an asset
 * [list_ads_assets](#list_ads_assets) - List all assets
+* [patch_ads_asset](#patch_ads_asset) - Update an asset
+* [update_ads_asset](#update_ads_asset) - Update an asset
 
 ## create_ads_asset
 
@@ -26,15 +28,18 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.asset.create_ads_asset(ads_asset: Models::Shared::AdsAsset.new(
   created_at: DateTime.iso8601('2020-03-27T20:14:38.603Z'),
-  height: 400.0,
-  id: 'dcc0dc14-824c-44f5-ad71-c25e5e5a9d71',
+  descriptions: [
+    'incidunt terga nobis',
+    'talus coma alienus',
+  ],
+  final_url: 'https://distant-rosemary.org/',
+  id: '30115d77-04de-4250-9951-9676317c1a19',
+  is_organization_level: false,
   metadata: [],
-  mime_type: 'IMAGE_PNG',
   name: 'Gibson and Sons',
-  type: Models::Shared::AdsAssetType::IMAGE,
-  updated_at: DateTime.iso8601('2022-04-09T15:32:31.355Z'),
-  url: 'https://soulful-mom.net',
-  width: 600.0
+  text: 'Shop now',
+  type: Models::Shared::AdsAssetType::SITELINK,
+  updated_at: DateTime.iso8601('2020-07-11T05:48:59.315Z')
 ), connection_id: '<id>')
 
 unless res.ads_asset.nil?
@@ -142,6 +147,126 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::ListAdsAssetsResponse)](../../models/operations/listadsassetsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_ads_asset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchAdsAsset" method="patch" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchAdsAssetRequest.new(
+  ads_asset: Models::Shared::AdsAsset.new(
+    created_at: DateTime.iso8601('2020-03-27T20:14:38.603Z'),
+    descriptions: [
+      'incidunt terga nobis',
+      'talus coma alienus',
+    ],
+    final_url: 'https://distant-rosemary.org/',
+    id: 'ae1c636f-cb30-4a37-9446-dd3f641b9048',
+    is_organization_level: false,
+    metadata: [],
+    name: 'Gibson and Sons',
+    text: 'Shop now',
+    type: Models::Shared::AdsAssetType::SITELINK,
+    updated_at: DateTime.iso8601('2020-07-11T05:48:59.315Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.asset.patch_ads_asset(request: req)
+
+unless res.ads_asset.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                   | Type                                                                                        | Required                                                                                    | Description                                                                                 |
+| ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `request`                                                                                   | [Models::Operations::PatchAdsAssetRequest](../../models/operations/patchadsassetrequest.md) | :heavy_check_mark:                                                                          | The request object to use for the request.                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchAdsAssetResponse)](../../models/operations/patchadsassetresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_ads_asset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updateAdsAsset" method="put" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdateAdsAssetRequest.new(
+  ads_asset: Models::Shared::AdsAsset.new(
+    created_at: DateTime.iso8601('2020-03-27T20:14:38.603Z'),
+    descriptions: [
+      'incidunt terga nobis',
+      'talus coma alienus',
+    ],
+    final_url: 'https://distant-rosemary.org/',
+    id: 'ae1c636f-cb30-4a37-9446-dd3f641b9048',
+    is_organization_level: false,
+    metadata: [],
+    name: 'Gibson and Sons',
+    text: 'Shop now',
+    type: Models::Shared::AdsAssetType::SITELINK,
+    updated_at: DateTime.iso8601('2020-07-11T05:48:59.315Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.asset.update_ads_asset(request: req)
+
+unless res.ads_asset.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                     | Type                                                                                          | Required                                                                                      | Description                                                                                   |
+| --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| `request`                                                                                     | [Models::Operations::UpdateAdsAssetRequest](../../models/operations/updateadsassetrequest.md) | :heavy_check_mark:                                                                            | The request object to use for the request.                                                    |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdateAdsAssetResponse)](../../models/operations/updateadsassetresponse.md)**
 
 ### Errors
 

@@ -32,10 +32,10 @@ res = s.record.create_datastore_record(datastore_record: Models::Shared::Datasto
   fields_: {
 
   },
-  id: '250fee16-596b-425c-90bf-415c81e955a2',
+  id: 'c24606c7-f5a5-47f3-afb6-ad756c7d6b48',
   metadata: [],
   row_number: 33.0,
-  updated_at: DateTime.iso8601('2025-04-05T16:52:07.566Z')
+  updated_at: DateTime.iso8601('2025-04-06T07:53:51.866Z')
 ), connection_id: '<id>')
 
 unless res.datastore_record.nil?
@@ -173,10 +173,10 @@ req = Models::Operations::PatchDatastoreRecordRequest.new(
     fields_: {
 
     },
-    id: '131afa28-c3dd-4db1-8cb7-8611f6641b4b',
+    id: '6f5118a9-c600-49d8-b00f-3d4572ba19d8',
     metadata: [],
     row_number: 33.0,
-    updated_at: DateTime.iso8601('2025-04-05T16:52:07.570Z')
+    updated_at: DateTime.iso8601('2025-04-06T07:53:51.868Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -270,10 +270,10 @@ req = Models::Operations::UpdateDatastoreRecordRequest.new(
     fields_: {
 
     },
-    id: '131afa28-c3dd-4db1-8cb7-8611f6641b4b',
+    id: '6f5118a9-c600-49d8-b00f-3d4572ba19d8',
     metadata: [],
     row_number: 33.0,
-    updated_at: DateTime.iso8601('2025-04-05T16:52:07.570Z')
+    updated_at: DateTime.iso8601('2025-04-06T07:53:51.868Z')
   ),
   connection_id: '<id>',
   id: '<id>'

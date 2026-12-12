@@ -35,11 +35,11 @@ module UnifiedRubySDK
         # Start of the usage period (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :start_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('start_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
         # Unit of quantity
-        field :unit, Crystalline::Nilable.new(Models::Shared::Unit), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('unit'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::Unit, true) } }
+        field :unit, Crystalline::Nilable.new(Models::Shared::ComputeUsageUnit), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('unit'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::ComputeUsageUnit, true) } }
         # When the usage record was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(category: T.nilable(Models::Shared::ComputeUsageCategory), cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), end_at: T.nilable(::DateTime), id: T.nilable(::String), instance_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), quantity: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), unit: T.nilable(Models::Shared::Unit), updated_at: T.nilable(::DateTime)).void }
+        sig { params(category: T.nilable(Models::Shared::ComputeUsageCategory), cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), end_at: T.nilable(::DateTime), id: T.nilable(::String), instance_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), quantity: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), unit: T.nilable(Models::Shared::ComputeUsageUnit), updated_at: T.nilable(::DateTime)).void }
         def initialize(category: nil, cost_amount: nil, created_at: nil, currency: nil, end_at: nil, id: nil, instance_id: nil, metadata: nil, quantity: nil, raw: nil, start_at: nil, unit: nil, updated_at: nil)
           @category = category
           @cost_amount = cost_amount

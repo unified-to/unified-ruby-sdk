@@ -16,6 +16,14 @@ module UnifiedRubySDK
           YOUTUBE_VIDEO = new('YOUTUBE_VIDEO')
           MEDIA_BUNDLE = new('MEDIA_BUNDLE')
           TEXT = new('TEXT')
+          SITELINK = new('SITELINK')
+          CALLOUT = new('CALLOUT')
+          STRUCTURED_SNIPPET = new('STRUCTURED_SNIPPET')
+          CALL = new('CALL')
+          PRICE = new('PRICE')
+          PROMOTION = new('PROMOTION')
+          LEAD_FORM = new('LEAD_FORM')
+          LOCATION = new('LOCATION')
         end
         open!
       end

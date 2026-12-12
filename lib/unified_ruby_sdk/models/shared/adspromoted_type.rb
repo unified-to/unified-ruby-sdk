@@ -26,6 +26,8 @@ module UnifiedRubySDK
           PRODUCT_ID = new('PRODUCT_ID')
           TWEET_ID = new('TWEET_ID')
           AD_GROUP_TYPE = new('AD_GROUP_TYPE')
+          INSTAGRAM_ACCOUNT_ID = new('INSTAGRAM_ACCOUNT_ID')
+          POST_ID = new('POST_ID')
         end
         open!
       end

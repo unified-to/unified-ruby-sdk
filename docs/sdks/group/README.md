@@ -42,21 +42,23 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.group.create_ads_group(ads_group: Models::Shared::AdsGroup.new(
+  beneficiary_name: 'Wiza, Pollich-Wiegand and Frami',
   bid_amount: 26.16_030_164_062_977,
   budget_amount: 5099.175_239_447_504,
   budget_period: Models::Shared::AdsGroupBudgetPeriod::MONTHLY,
   created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
   currency: 'USD',
   effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-  end_at: DateTime.iso8601('2026-08-12T17:10:41.729Z'),
-  id: '11926036-d617-4090-9a24-24e7e1190a55',
+  end_at: DateTime.iso8601('2026-08-13T16:20:15.904Z'),
+  final_url: 'https://extra-large-fort.info',
+  id: '6f477cd6-2500-4658-a446-fa0c1981f0d6',
   language_locale: 'fr-FR',
   metadata: [],
   name: 'Shanahan, Schumm and Emard',
-  start_at: DateTime.iso8601('2026-02-23T16:15:06.888Z'),
+  start_at: DateTime.iso8601('2026-02-24T13:51:39.561Z'),
   status: Models::Shared::AdsGroupStatus::PROCESSING,
   targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-  updated_at: DateTime.iso8601('2022-01-30T15:00:07.327Z')
+  updated_at: DateTime.iso8601('2022-01-30T23:04:13.286Z')
 ), connection_id: '<id>')
 
 unless res.ads_group.nil?
@@ -103,12 +105,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.group.create_hris_group(hris_group: Models::Shared::HrisGroup.new(
   created_at: DateTime.iso8601('2023-11-01T13:13:40.714Z'),
   description: 'Umbra comptus temporibus.',
-  id: 'ccec92e8-752a-4d63-8308-aabb68278314',
+  id: '6c1d6ab1-2fc6-41ab-8b30-94e88437cbc7',
   is_active: false,
   metadata: [],
   name: 'Computers',
   type: Models::Shared::HrisGroupType::BRANCH,
-  updated_at: DateTime.iso8601('2026-07-04T18:54:43.883Z')
+  updated_at: DateTime.iso8601('2026-07-05T15:46:05.153Z')
 ), connection_id: '<id>')
 
 unless res.hris_group.nil?
@@ -544,21 +546,23 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchAdsGroupRequest.new(
   ads_group: Models::Shared::AdsGroup.new(
+    beneficiary_name: 'Wiza, Pollich-Wiegand and Frami',
     bid_amount: 26.16_030_164_062_977,
     budget_amount: 5099.175_239_447_504,
     budget_period: Models::Shared::AdsGroupBudgetPeriod::MONTHLY,
     created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-    end_at: DateTime.iso8601('2026-08-12T17:10:41.808Z'),
-    id: 'fbbd12f0-75a8-4196-a960-e3b6178ceaff',
+    end_at: DateTime.iso8601('2026-08-13T16:20:15.958Z'),
+    final_url: 'https://extra-large-fort.info',
+    id: '999559e1-9b83-487d-9b6a-82acfddf50a5',
     language_locale: 'fr-FR',
     metadata: [],
     name: 'Shanahan, Schumm and Emard',
-    start_at: DateTime.iso8601('2026-02-23T16:15:06.963Z'),
+    start_at: DateTime.iso8601('2026-02-24T13:51:39.612Z'),
     status: Models::Shared::AdsGroupStatus::PROCESSING,
     targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-    updated_at: DateTime.iso8601('2022-01-30T15:00:07.354Z')
+    updated_at: DateTime.iso8601('2022-01-30T23:04:13.305Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -608,12 +612,12 @@ req = Models::Operations::PatchHrisGroupRequest.new(
   hris_group: Models::Shared::HrisGroup.new(
     created_at: DateTime.iso8601('2023-11-01T13:13:40.714Z'),
     description: 'Umbra comptus temporibus.',
-    id: '0958c3f5-215b-433d-ad0d-ca2e35fd0fb8',
+    id: 'da391226-6173-433c-bf2d-ba4c6a98ac85',
     is_active: false,
     metadata: [],
     name: 'Computers',
     type: Models::Shared::HrisGroupType::BRANCH,
-    updated_at: DateTime.iso8601('2026-07-04T18:54:43.889Z')
+    updated_at: DateTime.iso8601('2026-07-05T15:46:05.155Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -830,21 +834,23 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateAdsGroupRequest.new(
   ads_group: Models::Shared::AdsGroup.new(
+    beneficiary_name: 'Wiza, Pollich-Wiegand and Frami',
     bid_amount: 26.16_030_164_062_977,
     budget_amount: 5099.175_239_447_504,
     budget_period: Models::Shared::AdsGroupBudgetPeriod::MONTHLY,
     created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-    end_at: DateTime.iso8601('2026-08-12T17:10:41.808Z'),
-    id: 'fbbd12f0-75a8-4196-a960-e3b6178ceaff',
+    end_at: DateTime.iso8601('2026-08-13T16:20:15.958Z'),
+    final_url: 'https://extra-large-fort.info',
+    id: '999559e1-9b83-487d-9b6a-82acfddf50a5',
     language_locale: 'fr-FR',
     metadata: [],
     name: 'Shanahan, Schumm and Emard',
-    start_at: DateTime.iso8601('2026-02-23T16:15:06.963Z'),
+    start_at: DateTime.iso8601('2026-02-24T13:51:39.612Z'),
     status: Models::Shared::AdsGroupStatus::PROCESSING,
     targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-    updated_at: DateTime.iso8601('2022-01-30T15:00:07.354Z')
+    updated_at: DateTime.iso8601('2022-01-30T23:04:13.305Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -894,12 +900,12 @@ req = Models::Operations::UpdateHrisGroupRequest.new(
   hris_group: Models::Shared::HrisGroup.new(
     created_at: DateTime.iso8601('2023-11-01T13:13:40.714Z'),
     description: 'Umbra comptus temporibus.',
-    id: '0958c3f5-215b-433d-ad0d-ca2e35fd0fb8',
+    id: 'da391226-6173-433c-bf2d-ba4c6a98ac85',
     is_active: false,
     metadata: [],
     name: 'Computers',
     type: Models::Shared::HrisGroupType::BRANCH,
-    updated_at: DateTime.iso8601('2026-07-04T18:54:43.889Z')
+    updated_at: DateTime.iso8601('2026-07-05T15:46:05.155Z')
   ),
   connection_id: '<id>',
   id: '<id>'

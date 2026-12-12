@@ -38,7 +38,7 @@ res = s.patient.create_healthcare_patient(healthcare_patient: Models::Shared::He
     postal_code: '99263-6004',
     region: 'New Jersey'
   ),
-  birthdate: '1942-01-09',
+  birthdate: '1942-01-10',
   contacts: [
     Models::Shared::HealthcarePatientContact.new(
       emails: [],
@@ -61,7 +61,7 @@ res = s.patient.create_healthcare_patient(healthcare_patient: Models::Shared::He
   ],
   first_name: 'Monroe',
   gender: Models::Shared::HealthcarePatientGender::FEMALE,
-  id: '2014be89-6db4-41a9-9676-1da8a531605d',
+  id: 'e8d650f4-bcdf-4b15-b3fb-26c1f320dd26',
   identifiers: [
     Models::Shared::HealthcareIdentifier.new(
       type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -81,7 +81,7 @@ res = s.patient.create_healthcare_patient(healthcare_patient: Models::Shared::He
       type: Models::Shared::HealthcareTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2026-08-09T16:20:00.814Z')
+  updated_at: DateTime.iso8601('2026-08-10T15:06:16.826Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_patient.nil?
@@ -397,7 +397,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
       postal_code: '99263-6004',
       region: 'New Jersey'
     ),
-    birthdate: '1942-01-09',
+    birthdate: '1942-01-10',
     contacts: [
       Models::Shared::HealthcarePatientContact.new(
         emails: [],
@@ -420,7 +420,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: '5adb873d-1d40-4899-b84f-cd83de305576',
+    id: 'fd6ae8d5-5591-4506-802a-c3ffdcf4b205',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -440,7 +440,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-09T16:20:00.834Z')
+    updated_at: DateTime.iso8601('2026-08-10T15:06:16.837Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -495,7 +495,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
       postal_code: '99263-6004',
       region: 'New Jersey'
     ),
-    birthdate: '1942-01-09',
+    birthdate: '1942-01-10',
     contacts: [
       Models::Shared::HealthcarePatientContact.new(
         emails: [],
@@ -518,7 +518,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: '5adb873d-1d40-4899-b84f-cd83de305576',
+    id: 'fd6ae8d5-5591-4506-802a-c3ffdcf4b205',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -538,7 +538,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-09T16:20:00.834Z')
+    updated_at: DateTime.iso8601('2026-08-10T15:06:16.837Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -11,9 +11,9 @@ module UnifiedRubySDK
       class MatchType
         include ::Crystalline::Enum
         enums do
-          BROAD = new('BROAD')
-          PHRASE = new('PHRASE')
-          EXACT = new('EXACT')
+          CONTAINS = new('CONTAINS')
+          EQUALS = new('EQUALS')
+          STARTS_WITH = new('STARTS_WITH')
         end
         open!
       end

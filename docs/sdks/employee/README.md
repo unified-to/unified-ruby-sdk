@@ -40,12 +40,12 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
   bio: 'awareness supporter, grad',
   compensation: [
     Models::Shared::HrisCompensation.new(
-      amount: 160_000.0,
+      amount: 152_000.0,
       currency: 'USD',
       frequency: Models::Shared::HrisCompensationFrequency::YEAR,
       notes: 'Tergeo laborum laboriosam tutis.',
       start_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-      type: Models::Shared::HrisCompensationType::BONUS
+      type: Models::Shared::HrisCompensationType::HOURLY
     ),
   ],
   created_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
@@ -65,9 +65,10 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
   gender: Models::Shared::HrisEmployeeGender::INTERSEX,
   has_mfa: false,
   hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-  id: '9d08c9d5-cf6e-42d9-88e1-9208883cede6',
+  id: 'be6e6098-f9c0-4de6-821c-376b03342789',
   image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
   is_i9_verified: false,
+  job_level: 'Intermediate',
   language_locale: 'in',
   last_name: 'Padberg',
   locations: [],
@@ -78,7 +79,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::HrisMetadataFormat::TEXT,
-      id: 'c4c8b1ed-bfec-48a5-8c2b-6429e79f77fd',
+      id: '0f95db4a-9778-4e1e-9651-443ebcf34386',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'celo'
@@ -91,29 +92,29 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
     Models::Shared::HrisEmployeerelationship.new(
       emails: [
         Models::Shared::HrisEmail.new(
-          email: 'oscar.padberg@icloud.com'
+          email: 'oscar.padberg@gmail.com'
         ),
       ],
       name: 'Oscar Padberg',
-      type: Models::Shared::HrisEmployeerelationshipType::FRIEND
+      type: Models::Shared::HrisEmployeerelationshipType::SIBLING
     ),
     Models::Shared::HrisEmployeerelationship.new(
       emails: [
         Models::Shared::HrisEmail.new(
-          email: 'norene.padberg@hotmail.com'
+          email: 'norene.padberg@outlook.com'
         ),
       ],
       name: 'Norene Padberg',
-      type: Models::Shared::HrisEmployeerelationshipType::EMERGENCY
+      type: Models::Shared::HrisEmployeerelationshipType::OTHER
     ),
   ],
   salutation: 'Mr.',
   seniority_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
   service_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
   ssn_sin: '578-43-0805',
-  storage_quota_allocated: 7_303_427.0,
-  storage_quota_available: 9_523_555.0,
-  storage_quota_used: 159_071.0,
+  storage_quota_allocated: 1_590_710.0,
+  storage_quota_available: 7_688_906.0,
+  storage_quota_used: 952_356.0,
   telephones: [
     Models::Shared::HrisTelephone.new(
       telephone: '(980) 337-0594',
@@ -124,7 +125,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
   timeoff_days_used: 9.0,
   timezone: 'Europe/Ljubljana',
   title: 'Corporate Functionality Executive',
-  updated_at: DateTime.iso8601('2023-03-23T13:24:53.868Z'),
+  updated_at: DateTime.iso8601('2023-03-24T01:12:04.353Z'),
   visas: [
     Models::Shared::HrisVisa.new(
       country_code: 'GB',
@@ -281,12 +282,12 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     bio: 'awareness supporter, grad',
     compensation: [
       Models::Shared::HrisCompensation.new(
-        amount: 160_000.0,
+        amount: 152_000.0,
         currency: 'USD',
         frequency: Models::Shared::HrisCompensationFrequency::YEAR,
         notes: 'Tergeo laborum laboriosam tutis.',
         start_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-        type: Models::Shared::HrisCompensationType::BONUS
+        type: Models::Shared::HrisCompensationType::HOURLY
       ),
     ],
     created_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
@@ -306,9 +307,10 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     gender: Models::Shared::HrisEmployeeGender::INTERSEX,
     has_mfa: false,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: '3f1f853d-04e6-406d-9054-a3df8d4fe4ee',
+    id: 'cfe50442-0af7-4f93-a580-3ccb91301fdd',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
     is_i9_verified: false,
+    job_level: 'Intermediate',
     language_locale: 'in',
     last_name: 'Padberg',
     locations: [],
@@ -319,7 +321,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: '0fc01492-e1cc-4b9e-9021-4ddfaa89b16b',
+        id: '663b9ae0-c1f9-4b5b-8fb2-c77b2724b577',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'celo'
@@ -332,29 +334,29 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
       Models::Shared::HrisEmployeerelationship.new(
         emails: [
           Models::Shared::HrisEmail.new(
-            email: 'oscar.padberg@icloud.com'
+            email: 'oscar.padberg@gmail.com'
           ),
         ],
         name: 'Oscar Padberg',
-        type: Models::Shared::HrisEmployeerelationshipType::FRIEND
+        type: Models::Shared::HrisEmployeerelationshipType::SIBLING
       ),
       Models::Shared::HrisEmployeerelationship.new(
         emails: [
           Models::Shared::HrisEmail.new(
-            email: 'norene.padberg@hotmail.com'
+            email: 'norene.padberg@outlook.com'
           ),
         ],
         name: 'Norene Padberg',
-        type: Models::Shared::HrisEmployeerelationshipType::EMERGENCY
+        type: Models::Shared::HrisEmployeerelationshipType::OTHER
       ),
     ],
     salutation: 'Mr.',
     seniority_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
     service_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
     ssn_sin: '578-43-0805',
-    storage_quota_allocated: 7_303_427.0,
-    storage_quota_available: 9_523_555.0,
-    storage_quota_used: 159_071.0,
+    storage_quota_allocated: 1_590_710.0,
+    storage_quota_available: 7_688_906.0,
+    storage_quota_used: 952_356.0,
     telephones: [
       Models::Shared::HrisTelephone.new(
         telephone: '(980) 337-0594',
@@ -365,7 +367,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     timeoff_days_used: 9.0,
     timezone: 'Europe/Ljubljana',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2023-03-23T13:24:53.890Z'),
+    updated_at: DateTime.iso8601('2023-03-24T01:12:04.367Z'),
     visas: [
       Models::Shared::HrisVisa.new(
         country_code: 'GB',
@@ -478,12 +480,12 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     bio: 'awareness supporter, grad',
     compensation: [
       Models::Shared::HrisCompensation.new(
-        amount: 160_000.0,
+        amount: 152_000.0,
         currency: 'USD',
         frequency: Models::Shared::HrisCompensationFrequency::YEAR,
         notes: 'Tergeo laborum laboriosam tutis.',
         start_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-        type: Models::Shared::HrisCompensationType::BONUS
+        type: Models::Shared::HrisCompensationType::HOURLY
       ),
     ],
     created_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
@@ -503,9 +505,10 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     gender: Models::Shared::HrisEmployeeGender::INTERSEX,
     has_mfa: false,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: '3f1f853d-04e6-406d-9054-a3df8d4fe4ee',
+    id: 'cfe50442-0af7-4f93-a580-3ccb91301fdd',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg',
     is_i9_verified: false,
+    job_level: 'Intermediate',
     language_locale: 'in',
     last_name: 'Padberg',
     locations: [],
@@ -516,7 +519,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: '0fc01492-e1cc-4b9e-9021-4ddfaa89b16b',
+        id: '663b9ae0-c1f9-4b5b-8fb2-c77b2724b577',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'celo'
@@ -529,29 +532,29 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
       Models::Shared::HrisEmployeerelationship.new(
         emails: [
           Models::Shared::HrisEmail.new(
-            email: 'oscar.padberg@icloud.com'
+            email: 'oscar.padberg@gmail.com'
           ),
         ],
         name: 'Oscar Padberg',
-        type: Models::Shared::HrisEmployeerelationshipType::FRIEND
+        type: Models::Shared::HrisEmployeerelationshipType::SIBLING
       ),
       Models::Shared::HrisEmployeerelationship.new(
         emails: [
           Models::Shared::HrisEmail.new(
-            email: 'norene.padberg@hotmail.com'
+            email: 'norene.padberg@outlook.com'
           ),
         ],
         name: 'Norene Padberg',
-        type: Models::Shared::HrisEmployeerelationshipType::EMERGENCY
+        type: Models::Shared::HrisEmployeerelationshipType::OTHER
       ),
     ],
     salutation: 'Mr.',
     seniority_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
     service_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
     ssn_sin: '578-43-0805',
-    storage_quota_allocated: 7_303_427.0,
-    storage_quota_available: 9_523_555.0,
-    storage_quota_used: 159_071.0,
+    storage_quota_allocated: 1_590_710.0,
+    storage_quota_available: 7_688_906.0,
+    storage_quota_used: 952_356.0,
     telephones: [
       Models::Shared::HrisTelephone.new(
         telephone: '(980) 337-0594',
@@ -562,7 +565,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     timeoff_days_used: 9.0,
     timezone: 'Europe/Ljubljana',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2023-03-23T13:24:53.890Z'),
+    updated_at: DateTime.iso8601('2023-03-24T01:12:04.367Z'),
     visas: [
       Models::Shared::HrisVisa.new(
         country_code: 'GB',

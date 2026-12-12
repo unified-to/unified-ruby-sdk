@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Shared::AdsCreative
   def cta=(str_); end
   def data(); end
   def data=(str_); end
+  def descriptions(); end
+  def descriptions=(str_); end
   def external_ad_reference(); end
   def external_ad_reference=(str_); end
   def external_creative_reference(); end
@@ -32,6 +34,8 @@ class UnifiedRubySDK::Models::Shared::AdsCreative
   def external_placement_reference=(str_); end
   def group_id(); end
   def group_id=(str_); end
+  def headlines(); end
+  def headlines=(str_); end
   def height(); end
   def height=(str_); end
   def hosting_source(); end

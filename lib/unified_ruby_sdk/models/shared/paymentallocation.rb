@@ -18,7 +18,7 @@ module UnifiedRubySDK
         field :amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('amount') } }
         # ISO 4217 currency code of the applied amount
         field :currency, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('currency') } }
-        # The exchange rate at the time the payment was applied, for multi-currency
+        # The exchange rate at the time the payment was applied, for multi-currency; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)
         field :exchange_rate, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('exchange_rate') } }
         # The id of the object this payment was applied to
         field :object_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('object_id') } }

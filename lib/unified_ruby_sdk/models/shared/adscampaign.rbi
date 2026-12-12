@@ -10,6 +10,8 @@ end
 class UnifiedRubySDK::Models::Shared::AdsCampaign
   def advertising_channel_type(); end
   def advertising_channel_type=(str_); end
+  def bid_strategy(); end
+  def bid_strategy=(str_); end
   def budget_amount(); end
   def budget_amount=(str_); end
   def budget_period(); end
@@ -28,6 +30,8 @@ class UnifiedRubySDK::Models::Shared::AdsCampaign
   def effective_status=(str_); end
   def end_at(); end
   def end_at=(str_); end
+  def final_url_suffix(); end
+  def final_url_suffix=(str_); end
   def frequency_cap(); end
   def frequency_cap=(str_); end
   def goal(); end
@@ -44,6 +48,10 @@ class UnifiedRubySDK::Models::Shared::AdsCampaign
   def metadata=(str_); end
   def name(); end
   def name=(str_); end
+  def networks(); end
+  def networks=(str_); end
+  def optimization_score(); end
+  def optimization_score=(str_); end
   def organization_id(); end
   def organization_id=(str_); end
   def planned_spend_amount(); end
@@ -58,6 +66,10 @@ class UnifiedRubySDK::Models::Shared::AdsCampaign
   def targeting=(str_); end
   def total_spend_amount(); end
   def total_spend_amount=(str_); end
+  def tracking_url_template(); end
+  def tracking_url_template=(str_); end
   def updated_at(); end
   def updated_at=(str_); end
+  def url_custom_parameters(); end
+  def url_custom_parameters=(str_); end
 end

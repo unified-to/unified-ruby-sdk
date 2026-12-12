@@ -90,9 +90,9 @@ module UnifiedRubySDK
       end
       @language = 'ruby'
       @openapi_doc_version = '1.0'
-      @sdk_version = '0.69.24'
-      @gen_version = '2.970.2'
-      @user_agent = 'speakeasy-sdk/ruby 0.69.24 2.970.2 1.0 unified_ruby_sdk'
+      @sdk_version = '0.69.25'
+      @gen_version = '2.973.1'
+      @user_agent = 'speakeasy-sdk/ruby 0.69.25 2.973.1 1.0 unified_ruby_sdk'
     end
 
     sig { returns([::String, T::Hash[::Symbol, ::String]]) }

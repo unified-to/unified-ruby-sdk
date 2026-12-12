@@ -12,6 +12,8 @@ module UnifiedRubySDK
         extend T::Sig
         include Crystalline::MetadataFields
 
+        # Person or organization the ads benefit, shown in the EU ad transparency disclosure (Meta dsa_beneficiary)
+        field :beneficiary_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('beneficiary_name') } }
 
         field :bid_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('bid_amount') } }
         # YOUTUBE_AND_PARTNERS
@@ -48,10 +50,14 @@ module UnifiedRubySDK
         field :delivery_goal, Crystalline::Nilable.new(Models::Shared::PropertyAdsGroupDeliveryGoal), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('delivery_goal') } }
         # Ad server line item type / delivery class (Google Ad Manager lineItemType)
         field :delivery_type, Crystalline::Nilable.new(Models::Shared::DeliveryType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('delivery_type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::DeliveryType, true) } }
+        # Where people go when they act on the ad
+        field :destination_type, Crystalline::Nilable.new(Models::Shared::DestinationType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('destination_type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::DestinationType, true) } }
 
         field :effective_status, Crystalline::Nilable.new(Models::Shared::AdsGroupEffectiveStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('effective_status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AdsGroupEffectiveStatus, true) } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :end_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('end_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # Landing page for the group (Google Ads Performance Max asset group final_urls)
+        field :final_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('final_url') } }
 
         field :frequency_cap, Crystalline::Nilable.new(Models::Shared::PropertyAdsGroupFrequencyCap), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('frequency_cap') } }
 
@@ -74,6 +80,8 @@ module UnifiedRubySDK
         field :pacing, Crystalline::Nilable.new(Models::Shared::PropertyAdsGroupPacing), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('pacing') } }
 
         field :parent_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('parent_id') } }
+        # Person or organization paying for the ads, if different from the beneficiary (Meta dsa_payor)
+        field :payer_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('payer_name') } }
         # Ad server delivery priority, lower serves first (Google Ad Manager priority, Kevel priority)
         field :priority, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('priority') } }
 
@@ -91,8 +99,9 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(bid_amount: T.nilable(::Float), bid_strategy: T.nilable(Models::Shared::PropertyAdsGroupBidStrategy), billing_event: T.nilable(Models::Shared::BillingEvent), budget_allocation_type: T.nilable(Models::Shared::BudgetAllocationType), budget_amount: T.nilable(::Float), budget_max_amount: T.nilable(::Float), budget_period: T.nilable(Models::Shared::AdsGroupBudgetPeriod), budget_unit: T.nilable(Models::Shared::AdsGroupBudgetUnit), campaign_id: T.nilable(::String), conversion_tracking: T.nilable(T::Array[Models::Shared::AdsConversionTracking]), cost_type: T.nilable(Models::Shared::CostType), created_at: T.nilable(::DateTime), creative_ids: T.nilable(T::Array[::String]), creative_selection: T.nilable(Models::Shared::CreativeSelection), creative_sizes: T.nilable(T::Array[Models::Shared::AdsSize]), currency: T.nilable(::String), delivery_goal: T.nilable(Models::Shared::PropertyAdsGroupDeliveryGoal), delivery_type: T.nilable(Models::Shared::DeliveryType), effective_status: T.nilable(Models::Shared::AdsGroupEffectiveStatus), end_at: T.nilable(::DateTime), frequency_cap: T.nilable(Models::Shared::PropertyAdsGroupFrequencyCap), has_eu_political_ads: T.nilable(T::Boolean), id: T.nilable(::String), insertionorder_id: T.nilable(::String), language_locale: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), optimization_goal: T.nilable(Models::Shared::OptimizationGoal), organization_id: T.nilable(::String), pacing: T.nilable(Models::Shared::PropertyAdsGroupPacing), parent_id: T.nilable(::String), priority: T.nilable(::Float), promoted: T.nilable(T::Array[Models::Shared::AdsPromoted]), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::AdsGroupStatus), targeting: T.nilable(Models::Shared::PropertyAdsGroupTargeting), type: T.nilable(Models::Shared::AdsGroupType), updated_at: T.nilable(::DateTime)).void }
-        def initialize(bid_amount: nil, bid_strategy: nil, billing_event: nil, budget_allocation_type: nil, budget_amount: nil, budget_max_amount: nil, budget_period: nil, budget_unit: nil, campaign_id: nil, conversion_tracking: nil, cost_type: nil, created_at: nil, creative_ids: nil, creative_selection: nil, creative_sizes: nil, currency: nil, delivery_goal: nil, delivery_type: nil, effective_status: nil, end_at: nil, frequency_cap: nil, has_eu_political_ads: nil, id: nil, insertionorder_id: nil, language_locale: nil, metadata: nil, name: nil, optimization_goal: nil, organization_id: nil, pacing: nil, parent_id: nil, priority: nil, promoted: nil, raw: nil, start_at: nil, status: nil, targeting: nil, type: nil, updated_at: nil)
+        sig { params(beneficiary_name: T.nilable(::String), bid_amount: T.nilable(::Float), bid_strategy: T.nilable(Models::Shared::PropertyAdsGroupBidStrategy), billing_event: T.nilable(Models::Shared::BillingEvent), budget_allocation_type: T.nilable(Models::Shared::BudgetAllocationType), budget_amount: T.nilable(::Float), budget_max_amount: T.nilable(::Float), budget_period: T.nilable(Models::Shared::AdsGroupBudgetPeriod), budget_unit: T.nilable(Models::Shared::AdsGroupBudgetUnit), campaign_id: T.nilable(::String), conversion_tracking: T.nilable(T::Array[Models::Shared::AdsConversionTracking]), cost_type: T.nilable(Models::Shared::CostType), created_at: T.nilable(::DateTime), creative_ids: T.nilable(T::Array[::String]), creative_selection: T.nilable(Models::Shared::CreativeSelection), creative_sizes: T.nilable(T::Array[Models::Shared::AdsSize]), currency: T.nilable(::String), delivery_goal: T.nilable(Models::Shared::PropertyAdsGroupDeliveryGoal), delivery_type: T.nilable(Models::Shared::DeliveryType), destination_type: T.nilable(Models::Shared::DestinationType), effective_status: T.nilable(Models::Shared::AdsGroupEffectiveStatus), end_at: T.nilable(::DateTime), final_url: T.nilable(::String), frequency_cap: T.nilable(Models::Shared::PropertyAdsGroupFrequencyCap), has_eu_political_ads: T.nilable(T::Boolean), id: T.nilable(::String), insertionorder_id: T.nilable(::String), language_locale: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), optimization_goal: T.nilable(Models::Shared::OptimizationGoal), organization_id: T.nilable(::String), pacing: T.nilable(Models::Shared::PropertyAdsGroupPacing), parent_id: T.nilable(::String), payer_name: T.nilable(::String), priority: T.nilable(::Float), promoted: T.nilable(T::Array[Models::Shared::AdsPromoted]), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::AdsGroupStatus), targeting: T.nilable(Models::Shared::PropertyAdsGroupTargeting), type: T.nilable(Models::Shared::AdsGroupType), updated_at: T.nilable(::DateTime)).void }
+        def initialize(beneficiary_name: nil, bid_amount: nil, bid_strategy: nil, billing_event: nil, budget_allocation_type: nil, budget_amount: nil, budget_max_amount: nil, budget_period: nil, budget_unit: nil, campaign_id: nil, conversion_tracking: nil, cost_type: nil, created_at: nil, creative_ids: nil, creative_selection: nil, creative_sizes: nil, currency: nil, delivery_goal: nil, delivery_type: nil, destination_type: nil, effective_status: nil, end_at: nil, final_url: nil, frequency_cap: nil, has_eu_political_ads: nil, id: nil, insertionorder_id: nil, language_locale: nil, metadata: nil, name: nil, optimization_goal: nil, organization_id: nil, pacing: nil, parent_id: nil, payer_name: nil, priority: nil, promoted: nil, raw: nil, start_at: nil, status: nil, targeting: nil, type: nil, updated_at: nil)
+          @beneficiary_name = beneficiary_name
           @bid_amount = bid_amount
           @bid_strategy = bid_strategy
           @billing_event = billing_event
@@ -111,8 +120,10 @@ module UnifiedRubySDK
           @currency = currency
           @delivery_goal = delivery_goal
           @delivery_type = delivery_type
+          @destination_type = destination_type
           @effective_status = effective_status
           @end_at = end_at
+          @final_url = final_url
           @frequency_cap = frequency_cap
           @has_eu_political_ads = has_eu_political_ads
           @id = id
@@ -124,6 +135,7 @@ module UnifiedRubySDK
           @organization_id = organization_id
           @pacing = pacing
           @parent_id = parent_id
+          @payer_name = payer_name
           @priority = priority
           @promoted = promoted
           @raw = raw
@@ -137,6 +149,7 @@ module UnifiedRubySDK
         sig { params(other: T.untyped).returns(T::Boolean) }
         def ==(other)
           return false unless other.is_a? self.class
+          return false unless @beneficiary_name == other.beneficiary_name
           return false unless @bid_amount == other.bid_amount
           return false unless @bid_strategy == other.bid_strategy
           return false unless @billing_event == other.billing_event
@@ -155,8 +168,10 @@ module UnifiedRubySDK
           return false unless @currency == other.currency
           return false unless @delivery_goal == other.delivery_goal
           return false unless @delivery_type == other.delivery_type
+          return false unless @destination_type == other.destination_type
           return false unless @effective_status == other.effective_status
           return false unless @end_at == other.end_at
+          return false unless @final_url == other.final_url
           return false unless @frequency_cap == other.frequency_cap
           return false unless @has_eu_political_ads == other.has_eu_political_ads
           return false unless @id == other.id
@@ -168,6 +183,7 @@ module UnifiedRubySDK
           return false unless @organization_id == other.organization_id
           return false unless @pacing == other.pacing
           return false unless @parent_id == other.parent_id
+          return false unless @payer_name == other.payer_name
           return false unless @priority == other.priority
           return false unless @promoted == other.promoted
           return false unless @raw == other.raw

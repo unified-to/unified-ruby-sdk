@@ -7,7 +7,7 @@
 module UnifiedRubySDK
   module Models
     module Shared
-      # Content targeting (keywords, topics, placements, video)
+      # A search keyword: a targeting entry ({ text, match_type }) or an ads_keyword object
       class AdsKeyword
         extend T::Sig
         include Crystalline::MetadataFields
@@ -15,19 +15,79 @@ module UnifiedRubySDK
 
         field :text, ::String, { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('text'), required: true } }
 
-        field :match_type, Crystalline::Nilable.new(Models::Shared::MatchType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('match_type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::MatchType, true) } }
+        field :approval_status, Crystalline::Nilable.new(Models::Shared::AdsKeywordApprovalStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('approval_status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AdsKeywordApprovalStatus, true) } }
+        # Max cost-per-click bid for this keyword, overriding the ad group's bid
+        field :bid_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('bid_amount') } }
 
-        sig { params(text: ::String, match_type: T.nilable(Models::Shared::MatchType)).void }
-        def initialize(text:, match_type: nil)
+        field :campaign_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('campaign_id') } }
+        # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+        field :created_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('created_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+
+        field :effective_status, Crystalline::Nilable.new(Models::Shared::AdsKeywordEffectiveStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('effective_status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AdsKeywordEffectiveStatus, true) } }
+        # Landing page for this keyword, overriding the ad's
+        field :final_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('final_url') } }
+        # Unset for campaign-level (negative) keywords (reference to AdsGroup)
+        field :group_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('group_id') } }
+        # Set when the keyword is an ads_keyword object; targeting entries leave the fields below unset
+        field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+
+        field :is_negative, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_negative') } }
+
+        field :match_type, Crystalline::Nilable.new(Models::Shared::AdsKeywordMatchType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('match_type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AdsKeywordMatchType, true) } }
+
+        field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
+
+        field :organization_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('organization_id') } }
+        # Platform quality score (Google: 1-10)
+        field :quality_score, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('quality_score') } }
+
+        field :raw, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::Object)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('raw') } }
+
+        field :status, Crystalline::Nilable.new(Models::Shared::AdsKeywordStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AdsKeywordStatus, true) } }
+        # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+        field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+
+        sig { params(text: ::String, approval_status: T.nilable(Models::Shared::AdsKeywordApprovalStatus), bid_amount: T.nilable(::Float), campaign_id: T.nilable(::String), created_at: T.nilable(::DateTime), effective_status: T.nilable(Models::Shared::AdsKeywordEffectiveStatus), final_url: T.nilable(::String), group_id: T.nilable(::String), id: T.nilable(::String), is_negative: T.nilable(T::Boolean), match_type: T.nilable(Models::Shared::AdsKeywordMatchType), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), organization_id: T.nilable(::String), quality_score: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::AdsKeywordStatus), updated_at: T.nilable(::DateTime)).void }
+        def initialize(text:, approval_status: nil, bid_amount: nil, campaign_id: nil, created_at: nil, effective_status: nil, final_url: nil, group_id: nil, id: nil, is_negative: nil, match_type: nil, metadata: nil, organization_id: nil, quality_score: nil, raw: nil, status: nil, updated_at: nil)
           @text = text
+          @approval_status = approval_status
+          @bid_amount = bid_amount
+          @campaign_id = campaign_id
+          @created_at = created_at
+          @effective_status = effective_status
+          @final_url = final_url
+          @group_id = group_id
+          @id = id
+          @is_negative = is_negative
           @match_type = match_type
+          @metadata = metadata
+          @organization_id = organization_id
+          @quality_score = quality_score
+          @raw = raw
+          @status = status
+          @updated_at = updated_at
         end
 
         sig { params(other: T.untyped).returns(T::Boolean) }
         def ==(other)
           return false unless other.is_a? self.class
           return false unless @text == other.text
+          return false unless @approval_status == other.approval_status
+          return false unless @bid_amount == other.bid_amount
+          return false unless @campaign_id == other.campaign_id
+          return false unless @created_at == other.created_at
+          return false unless @effective_status == other.effective_status
+          return false unless @final_url == other.final_url
+          return false unless @group_id == other.group_id
+          return false unless @id == other.id
+          return false unless @is_negative == other.is_negative
           return false unless @match_type == other.match_type
+          return false unless @metadata == other.metadata
+          return false unless @organization_id == other.organization_id
+          return false unless @quality_score == other.quality_score
+          return false unless @raw == other.raw
+          return false unless @status == other.status
+          return false unless @updated_at == other.updated_at
           true
         end
       end

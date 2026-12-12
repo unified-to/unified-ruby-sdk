@@ -8,6 +8,8 @@ end
 
 
 class UnifiedRubySDK::Models::Shared::PropertyAdsReportMetricsGroup
+  def beneficiary_name(); end
+  def beneficiary_name=(str_); end
   def bid_amount(); end
   def bid_amount=(str_); end
   def bid_strategy(); end
@@ -44,10 +46,14 @@ class UnifiedRubySDK::Models::Shared::PropertyAdsReportMetricsGroup
   def delivery_goal=(str_); end
   def delivery_type(); end
   def delivery_type=(str_); end
+  def destination_type(); end
+  def destination_type=(str_); end
   def effective_status(); end
   def effective_status=(str_); end
   def end_at(); end
   def end_at=(str_); end
+  def final_url(); end
+  def final_url=(str_); end
   def frequency_cap(); end
   def frequency_cap=(str_); end
   def has_eu_political_ads(); end
@@ -70,6 +76,8 @@ class UnifiedRubySDK::Models::Shared::PropertyAdsReportMetricsGroup
   def pacing=(str_); end
   def parent_id(); end
   def parent_id=(str_); end
+  def payer_name(); end
+  def payer_name=(str_); end
   def priority(); end
   def priority=(str_); end
   def promoted(); end

@@ -7,7 +7,7 @@
 module UnifiedRubySDK
   module Models
     module Shared
-      # EffectiveStatus - read-only; controlled by the provider (whether/why the campaign can serve), unlike the user-managed status
+      # EffectiveStatus - read-only; whether / why the ad can serve, like the campaign and group effective_status
       class EffectiveStatus
         include ::Crystalline::Enum
         enums do

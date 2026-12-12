@@ -15,6 +15,15 @@ module UnifiedRubySDK
           MAXIMIZE_SPEND = new('MAXIMIZE_SPEND')
           PERFORMANCE_GOAL = new('PERFORMANCE_GOAL')
           YOUTUBE_AND_PARTNERS = new('YOUTUBE_AND_PARTNERS')
+          MANUAL_CPC = new('MANUAL_CPC')
+          MANUAL_CPM = new('MANUAL_CPM')
+          MANUAL_CPV = new('MANUAL_CPV')
+          MAXIMIZE_CLICKS = new('MAXIMIZE_CLICKS')
+          MAXIMIZE_CONVERSIONS = new('MAXIMIZE_CONVERSIONS')
+          MAXIMIZE_CONVERSION_VALUE = new('MAXIMIZE_CONVERSION_VALUE')
+          TARGET_CPA = new('TARGET_CPA')
+          TARGET_ROAS = new('TARGET_ROAS')
+          TARGET_IMPRESSION_SHARE = new('TARGET_IMPRESSION_SHARE')
         end
         open!
       end

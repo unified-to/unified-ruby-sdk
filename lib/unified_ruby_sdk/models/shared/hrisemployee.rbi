@@ -58,6 +58,8 @@ class UnifiedRubySDK::Models::Shared::HrisEmployee
   def is_i9_verified=(str_); end
   def job_id(); end
   def job_id=(str_); end
+  def job_level(); end
+  def job_level=(str_); end
   def language_locale(); end
   def language_locale=(str_); end
   def last_name(); end

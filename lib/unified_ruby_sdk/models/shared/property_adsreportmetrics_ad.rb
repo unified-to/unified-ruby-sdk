@@ -14,10 +14,18 @@ module UnifiedRubySDK
 
 
         field :ad_copy, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('ad_copy') } }
+        # read-only
+        field :ad_strength, Crystalline::Nilable.new(Models::Shared::PropertyAdsReportMetricsAdAdStrength), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('ad_strength'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::PropertyAdsReportMetricsAdAdStrength, true) } }
 
         field :ad_type, Crystalline::Nilable.new(Models::Shared::PropertyAdsReportMetricsAdAdType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('ad_type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::PropertyAdsReportMetricsAdAdType, true) } }
 
         field :advertiser_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('advertiser_name') } }
+        # read-only; provider policy review outcome
+        field :approval_status, Crystalline::Nilable.new(Models::Shared::PropertyAdsReportMetricsAdApprovalStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('approval_status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::PropertyAdsReportMetricsAdApprovalStatus, true) } }
+        # AdsAsset IDs used by the ad (images, logos, videos)
+        field :asset_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('asset_ids') } }
+
+        field :business_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('business_name') } }
 
         field :campaign_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('campaign_id') } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -30,18 +38,26 @@ module UnifiedRubySDK
         field :cta, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('cta') } }
 
         field :description, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('description') } }
+        # All descriptions of a multi-description ad
+        field :descriptions, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsAdText)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('descriptions') } }
 
         field :display_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('display_url') } }
+        # read-only; whether / why the ad can serve, like the campaign and group effective_status
+        field :effective_status, Crystalline::Nilable.new(Models::Shared::PropertyAdsReportMetricsAdEffectiveStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('effective_status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::PropertyAdsReportMetricsAdEffectiveStatus, true) } }
 
         field :final_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('final_url') } }
         # (reference to AdsGroup)
         field :group_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('group_id') } }
 
         field :headline, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('headline') } }
+        # All headlines of a multi-headline ad (e.g. Google responsive search / display ads)
+        field :headlines, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsAdText)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('headlines') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :logo_creative_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('logo_creative_id') } }
+
+        field :long_headline, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('long_headline') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The ad's name
@@ -52,6 +68,8 @@ module UnifiedRubySDK
         field :path1, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('path1') } }
 
         field :path2, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('path2') } }
+        # read-only; policy topics flagged during review
+        field :policy_issues, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('policy_issues') } }
 
         field :promoted, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsPromoted)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('promoted') } }
 
@@ -61,28 +79,37 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(ad_copy: T.nilable(::String), ad_type: T.nilable(Models::Shared::PropertyAdsReportMetricsAdAdType), advertiser_name: T.nilable(::String), campaign_id: T.nilable(::String), created_at: T.nilable(::DateTime), creative_asset_url: T.nilable(::String), creative_ids: T.nilable(T::Array[::String]), cta: T.nilable(::String), description: T.nilable(::String), display_url: T.nilable(::String), final_url: T.nilable(::String), group_id: T.nilable(::String), headline: T.nilable(::String), id: T.nilable(::String), logo_creative_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), organization_id: T.nilable(::String), path1: T.nilable(::String), path2: T.nilable(::String), promoted: T.nilable(T::Array[Models::Shared::AdsPromoted]), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::PropertyAdsReportMetricsAdStatus), updated_at: T.nilable(::DateTime)).void }
-        def initialize(ad_copy: nil, ad_type: nil, advertiser_name: nil, campaign_id: nil, created_at: nil, creative_asset_url: nil, creative_ids: nil, cta: nil, description: nil, display_url: nil, final_url: nil, group_id: nil, headline: nil, id: nil, logo_creative_id: nil, metadata: nil, name: nil, organization_id: nil, path1: nil, path2: nil, promoted: nil, raw: nil, status: nil, updated_at: nil)
+        sig { params(ad_copy: T.nilable(::String), ad_strength: T.nilable(Models::Shared::PropertyAdsReportMetricsAdAdStrength), ad_type: T.nilable(Models::Shared::PropertyAdsReportMetricsAdAdType), advertiser_name: T.nilable(::String), approval_status: T.nilable(Models::Shared::PropertyAdsReportMetricsAdApprovalStatus), asset_ids: T.nilable(T::Array[::String]), business_name: T.nilable(::String), campaign_id: T.nilable(::String), created_at: T.nilable(::DateTime), creative_asset_url: T.nilable(::String), creative_ids: T.nilable(T::Array[::String]), cta: T.nilable(::String), description: T.nilable(::String), descriptions: T.nilable(T::Array[Models::Shared::AdsAdText]), display_url: T.nilable(::String), effective_status: T.nilable(Models::Shared::PropertyAdsReportMetricsAdEffectiveStatus), final_url: T.nilable(::String), group_id: T.nilable(::String), headline: T.nilable(::String), headlines: T.nilable(T::Array[Models::Shared::AdsAdText]), id: T.nilable(::String), logo_creative_id: T.nilable(::String), long_headline: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), organization_id: T.nilable(::String), path1: T.nilable(::String), path2: T.nilable(::String), policy_issues: T.nilable(T::Array[::String]), promoted: T.nilable(T::Array[Models::Shared::AdsPromoted]), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::PropertyAdsReportMetricsAdStatus), updated_at: T.nilable(::DateTime)).void }
+        def initialize(ad_copy: nil, ad_strength: nil, ad_type: nil, advertiser_name: nil, approval_status: nil, asset_ids: nil, business_name: nil, campaign_id: nil, created_at: nil, creative_asset_url: nil, creative_ids: nil, cta: nil, description: nil, descriptions: nil, display_url: nil, effective_status: nil, final_url: nil, group_id: nil, headline: nil, headlines: nil, id: nil, logo_creative_id: nil, long_headline: nil, metadata: nil, name: nil, organization_id: nil, path1: nil, path2: nil, policy_issues: nil, promoted: nil, raw: nil, status: nil, updated_at: nil)
           @ad_copy = ad_copy
+          @ad_strength = ad_strength
           @ad_type = ad_type
           @advertiser_name = advertiser_name
+          @approval_status = approval_status
+          @asset_ids = asset_ids
+          @business_name = business_name
           @campaign_id = campaign_id
           @created_at = created_at
           @creative_asset_url = creative_asset_url
           @creative_ids = creative_ids
           @cta = cta
           @description = description
+          @descriptions = descriptions
           @display_url = display_url
+          @effective_status = effective_status
           @final_url = final_url
           @group_id = group_id
           @headline = headline
+          @headlines = headlines
           @id = id
           @logo_creative_id = logo_creative_id
+          @long_headline = long_headline
           @metadata = metadata
           @name = name
           @organization_id = organization_id
           @path1 = path1
           @path2 = path2
+          @policy_issues = policy_issues
           @promoted = promoted
           @raw = raw
           @status = status
@@ -93,25 +120,34 @@ module UnifiedRubySDK
         def ==(other)
           return false unless other.is_a? self.class
           return false unless @ad_copy == other.ad_copy
+          return false unless @ad_strength == other.ad_strength
           return false unless @ad_type == other.ad_type
           return false unless @advertiser_name == other.advertiser_name
+          return false unless @approval_status == other.approval_status
+          return false unless @asset_ids == other.asset_ids
+          return false unless @business_name == other.business_name
           return false unless @campaign_id == other.campaign_id
           return false unless @created_at == other.created_at
           return false unless @creative_asset_url == other.creative_asset_url
           return false unless @creative_ids == other.creative_ids
           return false unless @cta == other.cta
           return false unless @description == other.description
+          return false unless @descriptions == other.descriptions
           return false unless @display_url == other.display_url
+          return false unless @effective_status == other.effective_status
           return false unless @final_url == other.final_url
           return false unless @group_id == other.group_id
           return false unless @headline == other.headline
+          return false unless @headlines == other.headlines
           return false unless @id == other.id
           return false unless @logo_creative_id == other.logo_creative_id
+          return false unless @long_headline == other.long_headline
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @organization_id == other.organization_id
           return false unless @path1 == other.path1
           return false unless @path2 == other.path2
+          return false unless @policy_issues == other.policy_issues
           return false unless @promoted == other.promoted
           return false unless @raw == other.raw
           return false unless @status == other.status

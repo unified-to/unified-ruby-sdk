@@ -36,32 +36,32 @@ res = s.attendance.create_hris_attendance(hris_attendance: Models::Shared::HrisA
     region: 'Vermont',
     region_code: 'MI'
   ),
-  approved_at: DateTime.iso8601('2021-09-20T15:44:26.554Z'),
+  approved_at: DateTime.iso8601('2021-09-20T16:14:56.879Z'),
   breaks: [
     Models::Shared::HrisAttendanceBreak.new(
       duration_minutes: 51.0,
-      end_at: DateTime.iso8601('2024-03-10T04:48:44.598Z'),
-      id: '79882504-4028-45c7-8d1c-ca84a757f646',
+      end_at: DateTime.iso8601('2024-03-10T16:32:45.238Z'),
+      id: '3af5713e-4926-4fdf-b941-e2bd9c855ff3',
       is_paid: false,
       name: 'Lunch',
-      start_at: DateTime.iso8601('2023-11-20T17:14:40.002Z')
+      start_at: DateTime.iso8601('2023-11-21T03:36:08.461Z')
     ),
   ],
   created_at: DateTime.iso8601('2021-08-10T19:43:18.452Z'),
   currency: 'EUR',
   declared_tips_amount: 54.0,
   employee_user_id: '<id>',
-  end_at: DateTime.iso8601('2024-05-19T19:40:39.842Z'),
+  end_at: DateTime.iso8601('2024-05-20T08:17:25.884Z'),
   hourly_rate: 16.0,
   hours: 10.0,
-  id: '4e662d6f-15f6-465a-8383-4a3f76f85401',
+  id: '399fe3d0-9dbd-4b1c-9526-f00e91597303',
   job_name: 'Human Accountability Administrator',
   metadata: [],
   non_cash_tips_amount: 167.0,
-  start_at: DateTime.iso8601('2021-11-13T12:22:28.677Z'),
+  start_at: DateTime.iso8601('2021-11-13T13:33:13.180Z'),
   status: Models::Shared::HrisAttendanceStatus::OPEN,
   timezone: 'Africa/Ouagadougou',
-  updated_at: DateTime.iso8601('2022-01-24T05:32:01.334Z')
+  updated_at: DateTime.iso8601('2022-01-24T07:36:20.347Z')
 ), connection_id: '<id>')
 
 unless res.hris_attendance.nil?
@@ -203,32 +203,32 @@ req = Models::Operations::PatchHrisAttendanceRequest.new(
       region: 'Vermont',
       region_code: 'MI'
     ),
-    approved_at: DateTime.iso8601('2021-09-20T15:44:26.554Z'),
+    approved_at: DateTime.iso8601('2021-09-20T16:14:56.879Z'),
     breaks: [
       Models::Shared::HrisAttendanceBreak.new(
         duration_minutes: 51.0,
-        end_at: DateTime.iso8601('2024-03-10T04:48:44.604Z'),
-        id: 'bad254fe-9713-485c-9a3e-e7281dcf87a8',
+        end_at: DateTime.iso8601('2024-03-10T16:32:45.242Z'),
+        id: 'e69cb959-0fc7-4b16-a1fb-da4ba49869f6',
         is_paid: false,
         name: 'Lunch',
-        start_at: DateTime.iso8601('2023-11-20T17:14:40.007Z')
+        start_at: DateTime.iso8601('2023-11-21T03:36:08.464Z')
       ),
     ],
     created_at: DateTime.iso8601('2021-08-10T19:43:18.452Z'),
     currency: 'EUR',
     declared_tips_amount: 54.0,
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2024-05-19T19:40:39.848Z'),
+    end_at: DateTime.iso8601('2024-05-20T08:17:25.888Z'),
     hourly_rate: 16.0,
     hours: 10.0,
-    id: '7571728b-78a4-4070-8b22-feaa11b22699',
+    id: 'c51edf55-e627-42ee-a30d-833ae737f3db',
     job_name: 'Human Accountability Administrator',
     metadata: [],
     non_cash_tips_amount: 167.0,
-    start_at: DateTime.iso8601('2021-11-13T12:22:28.678Z'),
+    start_at: DateTime.iso8601('2021-11-13T13:33:13.181Z'),
     status: Models::Shared::HrisAttendanceStatus::OPEN,
     timezone: 'Africa/Ouagadougou',
-    updated_at: DateTime.iso8601('2022-01-24T05:32:01.335Z')
+    updated_at: DateTime.iso8601('2022-01-24T07:36:20.347Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -326,32 +326,32 @@ req = Models::Operations::UpdateHrisAttendanceRequest.new(
       region: 'Vermont',
       region_code: 'MI'
     ),
-    approved_at: DateTime.iso8601('2021-09-20T15:44:26.554Z'),
+    approved_at: DateTime.iso8601('2021-09-20T16:14:56.879Z'),
     breaks: [
       Models::Shared::HrisAttendanceBreak.new(
         duration_minutes: 51.0,
-        end_at: DateTime.iso8601('2024-03-10T04:48:44.604Z'),
-        id: 'bad254fe-9713-485c-9a3e-e7281dcf87a8',
+        end_at: DateTime.iso8601('2024-03-10T16:32:45.242Z'),
+        id: 'e69cb959-0fc7-4b16-a1fb-da4ba49869f6',
         is_paid: false,
         name: 'Lunch',
-        start_at: DateTime.iso8601('2023-11-20T17:14:40.007Z')
+        start_at: DateTime.iso8601('2023-11-21T03:36:08.464Z')
       ),
     ],
     created_at: DateTime.iso8601('2021-08-10T19:43:18.452Z'),
     currency: 'EUR',
     declared_tips_amount: 54.0,
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2024-05-19T19:40:39.848Z'),
+    end_at: DateTime.iso8601('2024-05-20T08:17:25.888Z'),
     hourly_rate: 16.0,
     hours: 10.0,
-    id: '7571728b-78a4-4070-8b22-feaa11b22699',
+    id: 'c51edf55-e627-42ee-a30d-833ae737f3db',
     job_name: 'Human Accountability Administrator',
     metadata: [],
     non_cash_tips_amount: 167.0,
-    start_at: DateTime.iso8601('2021-11-13T12:22:28.678Z'),
+    start_at: DateTime.iso8601('2021-11-13T13:33:13.181Z'),
     status: Models::Shared::HrisAttendanceStatus::OPEN,
     timezone: 'Africa/Ouagadougou',
-    updated_at: DateTime.iso8601('2022-01-24T05:32:01.335Z')
+    updated_at: DateTime.iso8601('2022-01-24T07:36:20.347Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -13,7 +13,7 @@ module UnifiedRubySDK
         include Crystalline::MetadataFields
 
         # ads.txt seller authorization to buy from
-        field :authorized_seller_status, Crystalline::Nilable.new(Models::Shared::AuthorizedSellerStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('authorized_seller_status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AuthorizedSellerStatus, true) } }
+        field :authorized_seller_status, Crystalline::Nilable.new(Models::Shared::PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('authorized_seller_status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus, true) } }
         # Groups of deals (ads_target type DEAL_GROUP)
         field :deal_groups, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::TargetRef)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('deal_groups') } }
         # Deals / inventory packages (ads_target type DEAL)
@@ -21,7 +21,7 @@ module UnifiedRubySDK
         # Public exchanges to buy on (ads_target type EXCHANGE)
         field :exchanges, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::TargetRef)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('exchanges') } }
 
-        sig { params(authorized_seller_status: T.nilable(Models::Shared::AuthorizedSellerStatus), deal_groups: T.nilable(T::Array[Models::Shared::TargetRef]), deals: T.nilable(T::Array[Models::Shared::TargetRef]), exchanges: T.nilable(T::Array[Models::Shared::TargetRef])).void }
+        sig { params(authorized_seller_status: T.nilable(Models::Shared::PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus), deal_groups: T.nilable(T::Array[Models::Shared::TargetRef]), deals: T.nilable(T::Array[Models::Shared::TargetRef]), exchanges: T.nilable(T::Array[Models::Shared::TargetRef])).void }
         def initialize(authorized_seller_status: nil, deal_groups: nil, deals: nil, exchanges: nil)
           @authorized_seller_status = authorized_seller_status
           @deal_groups = deal_groups

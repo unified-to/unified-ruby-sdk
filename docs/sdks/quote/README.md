@@ -76,7 +76,7 @@ res = s.quote.create_printing_quote(printing_quote: Models::Shared::PrintingQuot
   created_at: DateTime.iso8601('2019-01-02T03:42:06.944Z'),
   currency: 'USD',
   discount_amount: 0.0,
-  id: 'eff3e502-2898-4b6e-993b-42c65a927091',
+  id: '46c08996-5369-48ea-8338-15f604d0019b',
   lineitems: [
     Models::Shared::PrintingLineitem.new(
       files: [
@@ -194,9 +194,9 @@ res = s.quote.create_property_quote(property_quote: Models::Shared::PropertyQuot
   created_at: DateTime.iso8601('2020-12-18T19:14:11.415Z'),
   currency: 'USD',
   deposit_amount: 594.54,
-  end_at: DateTime.iso8601('2026-12-25'),
+  end_at: DateTime.iso8601('2026-12-26'),
   guests: 2.0,
-  id: '748a6e85-86c0-4d09-82e0-132a9411d45a',
+  id: '7b675de2-c67e-49a5-950c-22852f213576',
   line_items: [
     Models::Shared::PropertyLineitem.new(
       amount: 1665.0,
@@ -218,7 +218,7 @@ res = s.quote.create_property_quote(property_quote: Models::Shared::PropertyQuot
       type: Models::Shared::PropertyLineitemType::TAX
     ),
   ],
-  start_at: DateTime.iso8601('2026-12-16'),
+  start_at: DateTime.iso8601('2026-12-17'),
   total_amount: 1981.8
 ), connection_id: '<id>')
 

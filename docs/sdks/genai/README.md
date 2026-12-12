@@ -55,11 +55,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.genai.create_genai_agent(genai_agent: Models::Shared::GenaiAgent.new(
   created_at: DateTime.iso8601('2020-12-18T02:23:33.723Z'),
   description: 'Sperno despecto.',
-  id: '79c5d2bb-b98f-44a7-82f6-3e409cf1a199',
+  id: '987a1b03-4035-4195-86bd-65f167530a1a',
   instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
   is_active: false,
   name: 'testimonial suddenly',
-  updated_at: DateTime.iso8601('2025-11-26T13:13:02.428Z')
+  updated_at: DateTime.iso8601('2025-11-27T09:15:33.220Z')
 ), connection_id: '<id>')
 
 unless res.genai_agent.nil?
@@ -112,7 +112,7 @@ res = s.genai.create_genai_embedding(genai_embedding: Models::Shared::GenaiEmbed
   dimension: 423.0,
   embeddings: 'Venia tutis cernuus viscus officiis utilis porro utique.',
   encoding_format: Models::Shared::EncodingFormat::FLOAT,
-  id: '0a516cd5-0cd9-4612-994e-43a4d4cae6c7',
+  id: 'f42c08b3-b854-4d17-88f1-16847bed9dce',
   max_tokens: 223.0,
   tokens_used: 836.0,
   type: 'classification'
@@ -162,7 +162,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.genai.create_genai_memory(genai_memory: Models::Shared::GenaiMemory.new(
   content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
   created_at: DateTime.iso8601('2021-10-22T04:14:41.668Z'),
-  id: '16e44ef0-b7df-4ea2-904b-57095f258bd4',
+  id: '222943ce-37bd-4a3d-82ca-64d666d1c446',
   metadata: [
     Models::Shared::GenaiMetadata.new(
       extra_data: {
@@ -177,7 +177,7 @@ res = s.genai.create_genai_memory(genai_memory: Models::Shared::GenaiMemory.new(
   ],
   name: 'tabella.md',
   type: Models::Shared::GenaiMemoryType::MEMORY,
-  updated_at: DateTime.iso8601('2023-05-11T06:32:10.845Z'),
+  updated_at: DateTime.iso8601('2023-05-11T13:51:23.754Z'),
   user_identifier: '70613433-847d-4db6-a8ea-96a2d7513dad'
 ), connection_id: '<id>')
 
@@ -225,10 +225,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.genai.create_genai_organization(genai_organization: Models::Shared::GenaiOrganization.new(
   created_at: DateTime.iso8601('2020-10-27T16:03:47.122Z'),
   description: 'Subito teneo arbor.',
-  id: 'b39273a6-530f-4fe2-9ce9-92819849a98b',
+  id: '7ee1e756-4810-4ded-813f-6d4139338705',
   is_active: false,
   name: 'yum yuck',
-  updated_at: DateTime.iso8601('2023-02-14T14:08:35.494Z')
+  updated_at: DateTime.iso8601('2023-02-14T23:15:26.885Z')
 ), connection_id: '<id>')
 
 unless res.genai_organization.nil?
@@ -391,10 +391,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.genai.create_genai_task(genai_task: Models::Shared::GenaiTask.new(
-  completed_at: DateTime.iso8601('2025-11-12T06:20:26.457Z'),
+  completed_at: DateTime.iso8601('2025-11-13T02:19:40.715Z'),
   created_at: DateTime.iso8601('2020-10-25T20:19:33.247Z'),
   files_changed: 19.0,
-  id: '838fbea4-8f91-457b-923f-74e8267cb4a5',
+  id: '06d62d3c-015f-49ec-8da3-859f2f7c65e8',
   instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
   lines_added: 244.0,
   lines_deleted: 118.0,
@@ -409,12 +409,12 @@ res = s.genai.create_genai_task(genai_task: Models::Shared::GenaiTask.new(
   pullrequest_url: 'https://github.com/felicity.rowe61/eek-save/pull/383',
   repo_url: 'https://github.com/felicity.rowe61/eek-save',
   source_branch_identifier: 'main',
-  started_at: DateTime.iso8601('2024-06-20T19:41:21.174Z'),
+  started_at: DateTime.iso8601('2024-06-21T10:09:10.270Z'),
   status: Models::Shared::GenaiTaskStatus::BLOCKED,
   summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
   target_branch_identifier: 'agent/eek-save',
   tokens_used: 2165.0,
-  updated_at: DateTime.iso8601('2023-03-18T04:39:04.426Z'),
+  updated_at: DateTime.iso8601('2023-03-18T14:07:13.847Z'),
   web_url: 'https://monstrous-honesty.net'
 ), connection_id: '<id>')
 
@@ -986,11 +986,11 @@ req = Models::Operations::PatchGenaiAgentRequest.new(
   genai_agent: Models::Shared::GenaiAgent.new(
     created_at: DateTime.iso8601('2020-12-18T02:23:33.723Z'),
     description: 'Sperno despecto.',
-    id: '8f2034eb-edc1-4e48-b1e3-a8db6f846065',
+    id: '3fb464ee-a3d9-4022-8796-f49635e71d30',
     instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
     is_active: false,
     name: 'testimonial suddenly',
-    updated_at: DateTime.iso8601('2025-11-26T13:13:02.433Z')
+    updated_at: DateTime.iso8601('2025-11-27T09:15:33.221Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1040,7 +1040,7 @@ req = Models::Operations::PatchGenaiMemoryRequest.new(
   genai_memory: Models::Shared::GenaiMemory.new(
     content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
     created_at: DateTime.iso8601('2021-10-22T04:14:41.668Z'),
-    id: '8d830519-1d27-45a2-bfe8-a196e39de86a',
+    id: '338f42be-8c8e-44c7-8e7b-9fe9d550a6ec',
     metadata: [
       Models::Shared::GenaiMetadata.new(
         extra_data: {
@@ -1055,7 +1055,7 @@ req = Models::Operations::PatchGenaiMemoryRequest.new(
     ],
     name: 'tabella.md',
     type: Models::Shared::GenaiMemoryType::MEMORY,
-    updated_at: DateTime.iso8601('2023-05-11T06:32:10.846Z'),
+    updated_at: DateTime.iso8601('2023-05-11T13:51:23.754Z'),
     user_identifier: '70613433-847d-4db6-a8ea-96a2d7513dad'
   ),
   connection_id: '<id>',
@@ -1106,10 +1106,10 @@ req = Models::Operations::PatchGenaiOrganizationRequest.new(
   genai_organization: Models::Shared::GenaiOrganization.new(
     created_at: DateTime.iso8601('2020-10-27T16:03:47.122Z'),
     description: 'Subito teneo arbor.',
-    id: 'a7beff04-bd26-41c9-91e4-24bace4bf1f6',
+    id: 'fc0d5c89-83ea-435c-a41e-2bf6150e1d71',
     is_active: false,
     name: 'yum yuck',
-    updated_at: DateTime.iso8601('2023-02-14T14:08:35.495Z')
+    updated_at: DateTime.iso8601('2023-02-14T23:15:26.885Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1157,10 +1157,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchGenaiTaskRequest.new(
   genai_task: Models::Shared::GenaiTask.new(
-    completed_at: DateTime.iso8601('2025-11-12T06:20:26.464Z'),
+    completed_at: DateTime.iso8601('2025-11-13T02:19:40.719Z'),
     created_at: DateTime.iso8601('2020-10-25T20:19:33.247Z'),
     files_changed: 19.0,
-    id: '0bf6c3ec-7f0a-4cf8-ab06-88a725feca91',
+    id: '0f9ef7e1-c8db-412a-a4ae-d9a6db2fcc8d',
     instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
     lines_added: 244.0,
     lines_deleted: 118.0,
@@ -1175,12 +1175,12 @@ req = Models::Operations::PatchGenaiTaskRequest.new(
     pullrequest_url: 'https://github.com/felicity.rowe61/eek-save/pull/383',
     repo_url: 'https://github.com/felicity.rowe61/eek-save',
     source_branch_identifier: 'main',
-    started_at: DateTime.iso8601('2024-06-20T19:41:21.179Z'),
+    started_at: DateTime.iso8601('2024-06-21T10:09:10.273Z'),
     status: Models::Shared::GenaiTaskStatus::BLOCKED,
     summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
     target_branch_identifier: 'agent/eek-save',
     tokens_used: 2165.0,
-    updated_at: DateTime.iso8601('2023-03-18T04:39:04.429Z'),
+    updated_at: DateTime.iso8601('2023-03-18T14:07:13.849Z'),
     web_url: 'https://monstrous-honesty.net'
   ),
   connection_id: '<id>',
@@ -1441,11 +1441,11 @@ req = Models::Operations::UpdateGenaiAgentRequest.new(
   genai_agent: Models::Shared::GenaiAgent.new(
     created_at: DateTime.iso8601('2020-12-18T02:23:33.723Z'),
     description: 'Sperno despecto.',
-    id: '8f2034eb-edc1-4e48-b1e3-a8db6f846065',
+    id: '3fb464ee-a3d9-4022-8796-f49635e71d30',
     instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
     is_active: false,
     name: 'testimonial suddenly',
-    updated_at: DateTime.iso8601('2025-11-26T13:13:02.433Z')
+    updated_at: DateTime.iso8601('2025-11-27T09:15:33.221Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1495,7 +1495,7 @@ req = Models::Operations::UpdateGenaiMemoryRequest.new(
   genai_memory: Models::Shared::GenaiMemory.new(
     content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
     created_at: DateTime.iso8601('2021-10-22T04:14:41.668Z'),
-    id: '8d830519-1d27-45a2-bfe8-a196e39de86a',
+    id: '338f42be-8c8e-44c7-8e7b-9fe9d550a6ec',
     metadata: [
       Models::Shared::GenaiMetadata.new(
         extra_data: {
@@ -1510,7 +1510,7 @@ req = Models::Operations::UpdateGenaiMemoryRequest.new(
     ],
     name: 'tabella.md',
     type: Models::Shared::GenaiMemoryType::MEMORY,
-    updated_at: DateTime.iso8601('2023-05-11T06:32:10.846Z'),
+    updated_at: DateTime.iso8601('2023-05-11T13:51:23.754Z'),
     user_identifier: '70613433-847d-4db6-a8ea-96a2d7513dad'
   ),
   connection_id: '<id>',
@@ -1561,10 +1561,10 @@ req = Models::Operations::UpdateGenaiOrganizationRequest.new(
   genai_organization: Models::Shared::GenaiOrganization.new(
     created_at: DateTime.iso8601('2020-10-27T16:03:47.122Z'),
     description: 'Subito teneo arbor.',
-    id: 'a7beff04-bd26-41c9-91e4-24bace4bf1f6',
+    id: 'fc0d5c89-83ea-435c-a41e-2bf6150e1d71',
     is_active: false,
     name: 'yum yuck',
-    updated_at: DateTime.iso8601('2023-02-14T14:08:35.495Z')
+    updated_at: DateTime.iso8601('2023-02-14T23:15:26.885Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1612,10 +1612,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateGenaiTaskRequest.new(
   genai_task: Models::Shared::GenaiTask.new(
-    completed_at: DateTime.iso8601('2025-11-12T06:20:26.464Z'),
+    completed_at: DateTime.iso8601('2025-11-13T02:19:40.719Z'),
     created_at: DateTime.iso8601('2020-10-25T20:19:33.247Z'),
     files_changed: 19.0,
-    id: '0bf6c3ec-7f0a-4cf8-ab06-88a725feca91',
+    id: '0f9ef7e1-c8db-412a-a4ae-d9a6db2fcc8d',
     instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
     lines_added: 244.0,
     lines_deleted: 118.0,
@@ -1630,12 +1630,12 @@ req = Models::Operations::UpdateGenaiTaskRequest.new(
     pullrequest_url: 'https://github.com/felicity.rowe61/eek-save/pull/383',
     repo_url: 'https://github.com/felicity.rowe61/eek-save',
     source_branch_identifier: 'main',
-    started_at: DateTime.iso8601('2024-06-20T19:41:21.179Z'),
+    started_at: DateTime.iso8601('2024-06-21T10:09:10.273Z'),
     status: Models::Shared::GenaiTaskStatus::BLOCKED,
     summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
     target_branch_identifier: 'agent/eek-save',
     tokens_used: 2165.0,
-    updated_at: DateTime.iso8601('2023-03-18T04:39:04.429Z'),
+    updated_at: DateTime.iso8601('2023-03-18T14:07:13.849Z'),
     web_url: 'https://monstrous-honesty.net'
   ),
   connection_id: '<id>',

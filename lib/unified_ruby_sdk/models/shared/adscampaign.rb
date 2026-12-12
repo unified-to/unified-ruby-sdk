@@ -14,6 +14,8 @@ module UnifiedRubySDK
 
 
         field :advertising_channel_type, Crystalline::Nilable.new(Models::Shared::AdvertisingChannelType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('advertising_channel_type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AdvertisingChannelType, true) } }
+        # YOUTUBE_AND_PARTNERS
+        field :bid_strategy, Crystalline::Nilable.new(Models::Shared::PropertyAdsCampaignBidStrategy), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('bid_strategy') } }
 
         field :budget_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('budget_amount') } }
 
@@ -29,9 +31,11 @@ module UnifiedRubySDK
 
         field :currency, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('currency') } }
         # read-only; controlled by the provider (whether/why the campaign can serve), unlike the user-managed status
-        field :effective_status, Crystalline::Nilable.new(Models::Shared::EffectiveStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('effective_status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::EffectiveStatus, true) } }
+        field :effective_status, Crystalline::Nilable.new(Models::Shared::AdsCampaignEffectiveStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('effective_status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AdsCampaignEffectiveStatus, true) } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :end_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('end_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+
+        field :final_url_suffix, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('final_url_suffix') } }
 
         field :frequency_cap, Crystalline::Nilable.new(Models::Shared::PropertyAdsCampaignFrequencyCap), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('frequency_cap') } }
 
@@ -48,6 +52,10 @@ module UnifiedRubySDK
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The campaign's name
         field :name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('name') } }
+
+        field :networks, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PropertyAdsCampaignNetworks)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('networks') } }
+        # read-only; 0-1
+        field :optimization_score, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('optimization_score') } }
         # The ID of the ad account the campaign belongs to (an AdsOrganization ID)
         field :organization_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('organization_id') } }
 
@@ -62,12 +70,17 @@ module UnifiedRubySDK
         field :targeting, Crystalline::Nilable.new(Models::Shared::PropertyAdsCampaignTargeting), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('targeting') } }
 
         field :total_spend_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('total_spend_amount') } }
+
+        field :tracking_url_template, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('tracking_url_template') } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(advertising_channel_type: T.nilable(Models::Shared::AdvertisingChannelType), budget_amount: T.nilable(::Float), budget_period: T.nilable(Models::Shared::BudgetPeriod), budget_unit: T.nilable(Models::Shared::BudgetUnit), campaign_budget_identifier: T.nilable(::String), category: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), effective_status: T.nilable(Models::Shared::EffectiveStatus), end_at: T.nilable(::DateTime), frequency_cap: T.nilable(Models::Shared::PropertyAdsCampaignFrequencyCap), goal: T.nilable(Models::Shared::Goal), has_eu_political_ads: T.nilable(T::Boolean), id: T.nilable(::String), kpi: T.nilable(Models::Shared::PropertyAdsCampaignKpi), labels: T.nilable(T::Array[::String]), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), organization_id: T.nilable(::String), planned_spend_amount: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::AdsCampaignStatus), targeting: T.nilable(Models::Shared::PropertyAdsCampaignTargeting), total_spend_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(advertising_channel_type: nil, budget_amount: nil, budget_period: nil, budget_unit: nil, campaign_budget_identifier: nil, category: nil, created_at: nil, currency: nil, effective_status: nil, end_at: nil, frequency_cap: nil, goal: nil, has_eu_political_ads: nil, id: nil, kpi: nil, labels: nil, metadata: nil, name: nil, organization_id: nil, planned_spend_amount: nil, raw: nil, start_at: nil, status: nil, targeting: nil, total_spend_amount: nil, updated_at: nil)
+        field :url_custom_parameters, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsUrlParameter)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('url_custom_parameters') } }
+
+        sig { params(advertising_channel_type: T.nilable(Models::Shared::AdvertisingChannelType), bid_strategy: T.nilable(Models::Shared::PropertyAdsCampaignBidStrategy), budget_amount: T.nilable(::Float), budget_period: T.nilable(Models::Shared::BudgetPeriod), budget_unit: T.nilable(Models::Shared::BudgetUnit), campaign_budget_identifier: T.nilable(::String), category: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), effective_status: T.nilable(Models::Shared::AdsCampaignEffectiveStatus), end_at: T.nilable(::DateTime), final_url_suffix: T.nilable(::String), frequency_cap: T.nilable(Models::Shared::PropertyAdsCampaignFrequencyCap), goal: T.nilable(Models::Shared::Goal), has_eu_political_ads: T.nilable(T::Boolean), id: T.nilable(::String), kpi: T.nilable(Models::Shared::PropertyAdsCampaignKpi), labels: T.nilable(T::Array[::String]), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), networks: T.nilable(T::Array[Models::Shared::PropertyAdsCampaignNetworks]), optimization_score: T.nilable(::Float), organization_id: T.nilable(::String), planned_spend_amount: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::AdsCampaignStatus), targeting: T.nilable(Models::Shared::PropertyAdsCampaignTargeting), total_spend_amount: T.nilable(::Float), tracking_url_template: T.nilable(::String), updated_at: T.nilable(::DateTime), url_custom_parameters: T.nilable(T::Array[Models::Shared::AdsUrlParameter])).void }
+        def initialize(advertising_channel_type: nil, bid_strategy: nil, budget_amount: nil, budget_period: nil, budget_unit: nil, campaign_budget_identifier: nil, category: nil, created_at: nil, currency: nil, effective_status: nil, end_at: nil, final_url_suffix: nil, frequency_cap: nil, goal: nil, has_eu_political_ads: nil, id: nil, kpi: nil, labels: nil, metadata: nil, name: nil, networks: nil, optimization_score: nil, organization_id: nil, planned_spend_amount: nil, raw: nil, start_at: nil, status: nil, targeting: nil, total_spend_amount: nil, tracking_url_template: nil, updated_at: nil, url_custom_parameters: nil)
           @advertising_channel_type = advertising_channel_type
+          @bid_strategy = bid_strategy
           @budget_amount = budget_amount
           @budget_period = budget_period
           @budget_unit = budget_unit
@@ -77,6 +90,7 @@ module UnifiedRubySDK
           @currency = currency
           @effective_status = effective_status
           @end_at = end_at
+          @final_url_suffix = final_url_suffix
           @frequency_cap = frequency_cap
           @goal = goal
           @has_eu_political_ads = has_eu_political_ads
@@ -85,6 +99,8 @@ module UnifiedRubySDK
           @labels = labels
           @metadata = metadata
           @name = name
+          @networks = networks
+          @optimization_score = optimization_score
           @organization_id = organization_id
           @planned_spend_amount = planned_spend_amount
           @raw = raw
@@ -92,13 +108,16 @@ module UnifiedRubySDK
           @status = status
           @targeting = targeting
           @total_spend_amount = total_spend_amount
+          @tracking_url_template = tracking_url_template
           @updated_at = updated_at
+          @url_custom_parameters = url_custom_parameters
         end
 
         sig { params(other: T.untyped).returns(T::Boolean) }
         def ==(other)
           return false unless other.is_a? self.class
           return false unless @advertising_channel_type == other.advertising_channel_type
+          return false unless @bid_strategy == other.bid_strategy
           return false unless @budget_amount == other.budget_amount
           return false unless @budget_period == other.budget_period
           return false unless @budget_unit == other.budget_unit
@@ -108,6 +127,7 @@ module UnifiedRubySDK
           return false unless @currency == other.currency
           return false unless @effective_status == other.effective_status
           return false unless @end_at == other.end_at
+          return false unless @final_url_suffix == other.final_url_suffix
           return false unless @frequency_cap == other.frequency_cap
           return false unless @goal == other.goal
           return false unless @has_eu_political_ads == other.has_eu_political_ads
@@ -116,6 +136,8 @@ module UnifiedRubySDK
           return false unless @labels == other.labels
           return false unless @metadata == other.metadata
           return false unless @name == other.name
+          return false unless @networks == other.networks
+          return false unless @optimization_score == other.optimization_score
           return false unless @organization_id == other.organization_id
           return false unless @planned_spend_amount == other.planned_spend_amount
           return false unless @raw == other.raw
@@ -123,7 +145,9 @@ module UnifiedRubySDK
           return false unless @status == other.status
           return false unless @targeting == other.targeting
           return false unless @total_spend_amount == other.total_spend_amount
+          return false unless @tracking_url_template == other.tracking_url_template
           return false unless @updated_at == other.updated_at
+          return false unless @url_custom_parameters == other.url_custom_parameters
           true
         end
       end

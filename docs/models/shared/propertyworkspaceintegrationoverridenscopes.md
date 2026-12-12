@@ -64,8 +64,16 @@
 | `ads_ad_write`                         | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_asset_read`                       | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_asset_write`                      | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `ads_audience_read`                    | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `ads_audience_write`                   | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `ads_audiencemember_read`              | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `ads_audiencemember_write`             | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_campaign_read`                    | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_campaign_write`                   | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `ads_conversion_read`                  | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `ads_conversion_write`                 | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `ads_conversionevent_read`             | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `ads_conversionevent_write`            | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_creative_read`                    | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_creative_write`                   | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_group_read`                       | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
@@ -73,6 +81,8 @@
 | `ads_insertionorder_read`              | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_insertionorder_write`             | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_inventory_read`                   | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `ads_keyword_read`                     | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `ads_keyword_write`                    | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_organization_read`                | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_organization_write`               | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `ads_promoted_read`                    | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |

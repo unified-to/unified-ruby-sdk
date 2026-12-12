@@ -1,0 +1,23 @@
+# PropertyAdsAudienceTargetingContentVideoPositions
+
+## Example Usage
+
+```ruby
+require "unified_ruby_sdk"
+
+value = PropertyAdsAudienceTargetingContentVideoPositions::PREROLL
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = PropertyAdsAudienceTargetingContentVideoPositions.deserialize("custom_value")
+```
+
+
+## Values
+
+| Name        | Value       |
+| ----------- | ----------- |
+| `PREROLL`   | PREROLL     |
+| `MIDROLL`   | MIDROLL     |
+| `POSTROLL`  | POSTROLL    |
+| `INSTREAM`  | INSTREAM    |
+| `OUTSTREAM` | OUTSTREAM   |

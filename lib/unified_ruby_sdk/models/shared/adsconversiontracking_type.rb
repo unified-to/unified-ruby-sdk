@@ -14,6 +14,7 @@ module UnifiedRubySDK
           FLOODLIGHT_ACTIVITY = new('FLOODLIGHT_ACTIVITY')
           CONVERSION_TAG = new('CONVERSION_TAG')
           PIXEL = new('PIXEL')
+          CONVERSION_ACTION = new('CONVERSION_ACTION')
           OTHER = new('OTHER')
         end
         open!

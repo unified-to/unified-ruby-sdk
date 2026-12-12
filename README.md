@@ -55,7 +55,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '58d1258e-a1f5-4ffc-8c98-0fd7939b274e',
+  id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -68,7 +68,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-19T20:32:02.757Z')
+  updated_at: DateTime.iso8601('2023-08-20T02:41:59.834Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -105,7 +105,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '58d1258e-a1f5-4ffc-8c98-0fd7939b274e',
+  id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -118,7 +118,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-19T20:32:02.757Z')
+  updated_at: DateTime.iso8601('2023-08-20T02:41:59.834Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -331,49 +331,71 @@ end
 
 * [create_ads_ad](docs/sdks/ads/README.md#create_ads_ad) - Create an ad
 * [create_ads_asset](docs/sdks/ads/README.md#create_ads_asset) - Create an asset
+* [create_ads_audience](docs/sdks/ads/README.md#create_ads_audience) - Create an audience
+* [create_ads_audiencemember](docs/sdks/ads/README.md#create_ads_audiencemember) - Create an audiencemember
 * [create_ads_campaign](docs/sdks/ads/README.md#create_ads_campaign) - Create a campaign
+* [create_ads_conversion](docs/sdks/ads/README.md#create_ads_conversion) - Create a conversion
+* [create_ads_conversionevent](docs/sdks/ads/README.md#create_ads_conversionevent) - Create a conversionevent
 * [create_ads_creative](docs/sdks/ads/README.md#create_ads_creative) - Create a creative
 * [create_ads_group](docs/sdks/ads/README.md#create_ads_group) - Create a group
 * [create_ads_insertionorder](docs/sdks/ads/README.md#create_ads_insertionorder) - Create an insertionorder
+* [create_ads_keyword](docs/sdks/ads/README.md#create_ads_keyword) - Create a keyword
 * [create_ads_organization](docs/sdks/ads/README.md#create_ads_organization) - Create an organization
 * [get_ads_ad](docs/sdks/ads/README.md#get_ads_ad) - Retrieve an ad
 * [get_ads_asset](docs/sdks/ads/README.md#get_ads_asset) - Retrieve an asset
+* [get_ads_audience](docs/sdks/ads/README.md#get_ads_audience) - Retrieve an audience
 * [get_ads_campaign](docs/sdks/ads/README.md#get_ads_campaign) - Retrieve a campaign
+* [get_ads_conversion](docs/sdks/ads/README.md#get_ads_conversion) - Retrieve a conversion
 * [get_ads_creative](docs/sdks/ads/README.md#get_ads_creative) - Retrieve a creative
 * [get_ads_group](docs/sdks/ads/README.md#get_ads_group) - Retrieve a group
 * [get_ads_insertionorder](docs/sdks/ads/README.md#get_ads_insertionorder) - Retrieve an insertionorder
 * [get_ads_inventory](docs/sdks/ads/README.md#get_ads_inventory) - Retrieve an inventory
+* [get_ads_keyword](docs/sdks/ads/README.md#get_ads_keyword) - Retrieve a keyword
 * [get_ads_organization](docs/sdks/ads/README.md#get_ads_organization) - Retrieve an organization
 * [get_ads_promoted](docs/sdks/ads/README.md#get_ads_promoted) - Retrieve a promoted
 * [get_ads_target](docs/sdks/ads/README.md#get_ads_target) - Retrieve a target
 * [list_ads_ads](docs/sdks/ads/README.md#list_ads_ads) - List all ads
 * [list_ads_assets](docs/sdks/ads/README.md#list_ads_assets) - List all assets
+* [list_ads_audiences](docs/sdks/ads/README.md#list_ads_audiences) - List all audiences
 * [list_ads_campaigns](docs/sdks/ads/README.md#list_ads_campaigns) - List all campaigns
+* [list_ads_conversions](docs/sdks/ads/README.md#list_ads_conversions) - List all conversions
 * [list_ads_creatives](docs/sdks/ads/README.md#list_ads_creatives) - List all creatives
 * [list_ads_groups](docs/sdks/ads/README.md#list_ads_groups) - List all groups
 * [list_ads_insertionorders](docs/sdks/ads/README.md#list_ads_insertionorders) - List all insertionorders
 * [list_ads_inventories](docs/sdks/ads/README.md#list_ads_inventories) - List all inventories
+* [list_ads_keywords](docs/sdks/ads/README.md#list_ads_keywords) - List all keywords
 * [list_ads_organizations](docs/sdks/ads/README.md#list_ads_organizations) - List all organizations
 * [list_ads_promoteds](docs/sdks/ads/README.md#list_ads_promoteds) - List all promoteds
 * [list_ads_reports](docs/sdks/ads/README.md#list_ads_reports) - List all reports
 * [list_ads_targets](docs/sdks/ads/README.md#list_ads_targets) - List all targets
 * [patch_ads_ad](docs/sdks/ads/README.md#patch_ads_ad) - Update an ad
+* [patch_ads_asset](docs/sdks/ads/README.md#patch_ads_asset) - Update an asset
+* [patch_ads_audience](docs/sdks/ads/README.md#patch_ads_audience) - Update an audience
 * [patch_ads_campaign](docs/sdks/ads/README.md#patch_ads_campaign) - Update a campaign
+* [patch_ads_conversion](docs/sdks/ads/README.md#patch_ads_conversion) - Update a conversion
 * [patch_ads_creative](docs/sdks/ads/README.md#patch_ads_creative) - Update a creative
 * [patch_ads_group](docs/sdks/ads/README.md#patch_ads_group) - Update a group
 * [patch_ads_insertionorder](docs/sdks/ads/README.md#patch_ads_insertionorder) - Update an insertionorder
+* [patch_ads_keyword](docs/sdks/ads/README.md#patch_ads_keyword) - Update a keyword
 * [patch_ads_organization](docs/sdks/ads/README.md#patch_ads_organization) - Update an organization
 * [remove_ads_ad](docs/sdks/ads/README.md#remove_ads_ad) - Remove an ad
+* [remove_ads_audience](docs/sdks/ads/README.md#remove_ads_audience) - Remove an audience
 * [remove_ads_campaign](docs/sdks/ads/README.md#remove_ads_campaign) - Remove a campaign
+* [remove_ads_conversion](docs/sdks/ads/README.md#remove_ads_conversion) - Remove a conversion
 * [remove_ads_creative](docs/sdks/ads/README.md#remove_ads_creative) - Remove a creative
 * [remove_ads_group](docs/sdks/ads/README.md#remove_ads_group) - Remove a group
 * [remove_ads_insertionorder](docs/sdks/ads/README.md#remove_ads_insertionorder) - Remove an insertionorder
+* [remove_ads_keyword](docs/sdks/ads/README.md#remove_ads_keyword) - Remove a keyword
 * [remove_ads_organization](docs/sdks/ads/README.md#remove_ads_organization) - Remove an organization
 * [update_ads_ad](docs/sdks/ads/README.md#update_ads_ad) - Update an ad
+* [update_ads_asset](docs/sdks/ads/README.md#update_ads_asset) - Update an asset
+* [update_ads_audience](docs/sdks/ads/README.md#update_ads_audience) - Update an audience
 * [update_ads_campaign](docs/sdks/ads/README.md#update_ads_campaign) - Update a campaign
+* [update_ads_conversion](docs/sdks/ads/README.md#update_ads_conversion) - Update a conversion
 * [update_ads_creative](docs/sdks/ads/README.md#update_ads_creative) - Update a creative
 * [update_ads_group](docs/sdks/ads/README.md#update_ads_group) - Update a group
 * [update_ads_insertionorder](docs/sdks/ads/README.md#update_ads_insertionorder) - Update an insertionorder
+* [update_ads_keyword](docs/sdks/ads/README.md#update_ads_keyword) - Update a keyword
 * [update_ads_organization](docs/sdks/ads/README.md#update_ads_organization) - Update an organization
 
 ### [Affiliate](docs/sdks/affiliate/README.md)
@@ -499,6 +521,8 @@ end
 * [create_ads_asset](docs/sdks/asset/README.md#create_ads_asset) - Create an asset
 * [get_ads_asset](docs/sdks/asset/README.md#get_ads_asset) - Retrieve an asset
 * [list_ads_assets](docs/sdks/asset/README.md#list_ads_assets) - List all assets
+* [patch_ads_asset](docs/sdks/asset/README.md#patch_ads_asset) - Update an asset
+* [update_ads_asset](docs/sdks/asset/README.md#update_ads_asset) - Update an asset
 
 ### [Ats](docs/sdks/ats/README.md)
 
@@ -561,6 +585,19 @@ end
 * [patch_hris_attendance](docs/sdks/attendance/README.md#patch_hris_attendance) - Update an attendance
 * [remove_hris_attendance](docs/sdks/attendance/README.md#remove_hris_attendance) - Remove an attendance
 * [update_hris_attendance](docs/sdks/attendance/README.md#update_hris_attendance) - Update an attendance
+
+### [Audience](docs/sdks/audience/README.md)
+
+* [create_ads_audience](docs/sdks/audience/README.md#create_ads_audience) - Create an audience
+* [get_ads_audience](docs/sdks/audience/README.md#get_ads_audience) - Retrieve an audience
+* [list_ads_audiences](docs/sdks/audience/README.md#list_ads_audiences) - List all audiences
+* [patch_ads_audience](docs/sdks/audience/README.md#patch_ads_audience) - Update an audience
+* [remove_ads_audience](docs/sdks/audience/README.md#remove_ads_audience) - Remove an audience
+* [update_ads_audience](docs/sdks/audience/README.md#update_ads_audience) - Update an audience
+
+### [Audiencemember](docs/sdks/audiencemember/README.md)
+
+* [create_ads_audiencemember](docs/sdks/audiencemember/README.md#create_ads_audiencemember) - Create an audiencemember
 
 ### [Audit](docs/sdks/audit/README.md)
 
@@ -1112,8 +1149,18 @@ end
 
 ### [Conversion](docs/sdks/conversion/README.md)
 
+* [create_ads_conversion](docs/sdks/conversion/README.md#create_ads_conversion) - Create a conversion
+* [get_ads_conversion](docs/sdks/conversion/README.md#get_ads_conversion) - Retrieve a conversion
 * [get_affiliate_conversion](docs/sdks/conversion/README.md#get_affiliate_conversion) - Retrieve a conversion
+* [list_ads_conversions](docs/sdks/conversion/README.md#list_ads_conversions) - List all conversions
 * [list_affiliate_conversions](docs/sdks/conversion/README.md#list_affiliate_conversions) - List all conversions
+* [patch_ads_conversion](docs/sdks/conversion/README.md#patch_ads_conversion) - Update a conversion
+* [remove_ads_conversion](docs/sdks/conversion/README.md#remove_ads_conversion) - Remove a conversion
+* [update_ads_conversion](docs/sdks/conversion/README.md#update_ads_conversion) - Update a conversion
+
+### [Conversionevent](docs/sdks/conversionevent/README.md)
+
+* [create_ads_conversionevent](docs/sdks/conversionevent/README.md#create_ads_conversionevent) - Create a conversionevent
 
 ### [Course](docs/sdks/course/README.md)
 
@@ -1927,6 +1974,15 @@ end
 * [patch_compute_key](docs/sdks/key/README.md#patch_compute_key) - Update a key
 * [remove_compute_key](docs/sdks/key/README.md#remove_compute_key) - Remove a key
 * [update_compute_key](docs/sdks/key/README.md#update_compute_key) - Update a key
+
+### [Keyword](docs/sdks/keyword/README.md)
+
+* [create_ads_keyword](docs/sdks/keyword/README.md#create_ads_keyword) - Create a keyword
+* [get_ads_keyword](docs/sdks/keyword/README.md#get_ads_keyword) - Retrieve a keyword
+* [list_ads_keywords](docs/sdks/keyword/README.md#list_ads_keywords) - List all keywords
+* [patch_ads_keyword](docs/sdks/keyword/README.md#patch_ads_keyword) - Update a keyword
+* [remove_ads_keyword](docs/sdks/keyword/README.md#remove_ads_keyword) - Remove a keyword
+* [update_ads_keyword](docs/sdks/keyword/README.md#update_ads_keyword) - Update a keyword
 
 ### [Kms](docs/sdks/kms/README.md)
 
@@ -3549,7 +3605,7 @@ begin
       currency: 'CAD',
       customer_defined_code: '6170',
       description: 'Comedo vilitas harum cupiditate animus quo iste.',
-      id: '58d1258e-a1f5-4ffc-8c98-0fd7939b274e',
+      id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
       is_payable: false,
       metadata: [],
       name: 'Savings Account',
@@ -3562,7 +3618,7 @@ begin
         ),
       ],
       type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-      updated_at: DateTime.iso8601('2023-08-19T20:32:02.757Z')
+      updated_at: DateTime.iso8601('2023-08-20T02:41:59.834Z')
     ), connection_id: '<id>')
 
     unless res.accounting_account.nil?
@@ -3607,7 +3663,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '58d1258e-a1f5-4ffc-8c98-0fd7939b274e',
+  id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -3620,7 +3676,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-19T20:32:02.757Z')
+  updated_at: DateTime.iso8601('2023-08-20T02:41:59.834Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -3648,7 +3704,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '58d1258e-a1f5-4ffc-8c98-0fd7939b274e',
+  id: '8bb00474-0258-4f02-80aa-833d18d36ec6',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -3661,7 +3717,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-19T20:32:02.757Z')
+  updated_at: DateTime.iso8601('2023-08-20T02:41:59.834Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?

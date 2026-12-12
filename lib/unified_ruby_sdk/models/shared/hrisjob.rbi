@@ -26,6 +26,8 @@ class UnifiedRubySDK::Models::Shared::HrisJob
   def id=(str_); end
   def is_active(); end
   def is_active=(str_); end
+  def job_level(); end
+  def job_level=(str_); end
   def locations(); end
   def locations=(str_); end
   def metadata(); end

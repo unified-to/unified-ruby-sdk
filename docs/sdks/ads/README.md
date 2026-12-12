@@ -6,49 +6,71 @@
 
 * [create_ads_ad](#create_ads_ad) - Create an ad
 * [create_ads_asset](#create_ads_asset) - Create an asset
+* [create_ads_audience](#create_ads_audience) - Create an audience
+* [create_ads_audiencemember](#create_ads_audiencemember) - Create an audiencemember
 * [create_ads_campaign](#create_ads_campaign) - Create a campaign
+* [create_ads_conversion](#create_ads_conversion) - Create a conversion
+* [create_ads_conversionevent](#create_ads_conversionevent) - Create a conversionevent
 * [create_ads_creative](#create_ads_creative) - Create a creative
 * [create_ads_group](#create_ads_group) - Create a group
 * [create_ads_insertionorder](#create_ads_insertionorder) - Create an insertionorder
+* [create_ads_keyword](#create_ads_keyword) - Create a keyword
 * [create_ads_organization](#create_ads_organization) - Create an organization
 * [get_ads_ad](#get_ads_ad) - Retrieve an ad
 * [get_ads_asset](#get_ads_asset) - Retrieve an asset
+* [get_ads_audience](#get_ads_audience) - Retrieve an audience
 * [get_ads_campaign](#get_ads_campaign) - Retrieve a campaign
+* [get_ads_conversion](#get_ads_conversion) - Retrieve a conversion
 * [get_ads_creative](#get_ads_creative) - Retrieve a creative
 * [get_ads_group](#get_ads_group) - Retrieve a group
 * [get_ads_insertionorder](#get_ads_insertionorder) - Retrieve an insertionorder
 * [get_ads_inventory](#get_ads_inventory) - Retrieve an inventory
+* [get_ads_keyword](#get_ads_keyword) - Retrieve a keyword
 * [get_ads_organization](#get_ads_organization) - Retrieve an organization
 * [get_ads_promoted](#get_ads_promoted) - Retrieve a promoted
 * [get_ads_target](#get_ads_target) - Retrieve a target
 * [list_ads_ads](#list_ads_ads) - List all ads
 * [list_ads_assets](#list_ads_assets) - List all assets
+* [list_ads_audiences](#list_ads_audiences) - List all audiences
 * [list_ads_campaigns](#list_ads_campaigns) - List all campaigns
+* [list_ads_conversions](#list_ads_conversions) - List all conversions
 * [list_ads_creatives](#list_ads_creatives) - List all creatives
 * [list_ads_groups](#list_ads_groups) - List all groups
 * [list_ads_insertionorders](#list_ads_insertionorders) - List all insertionorders
 * [list_ads_inventories](#list_ads_inventories) - List all inventories
+* [list_ads_keywords](#list_ads_keywords) - List all keywords
 * [list_ads_organizations](#list_ads_organizations) - List all organizations
 * [list_ads_promoteds](#list_ads_promoteds) - List all promoteds
 * [list_ads_reports](#list_ads_reports) - List all reports
 * [list_ads_targets](#list_ads_targets) - List all targets
 * [patch_ads_ad](#patch_ads_ad) - Update an ad
+* [patch_ads_asset](#patch_ads_asset) - Update an asset
+* [patch_ads_audience](#patch_ads_audience) - Update an audience
 * [patch_ads_campaign](#patch_ads_campaign) - Update a campaign
+* [patch_ads_conversion](#patch_ads_conversion) - Update a conversion
 * [patch_ads_creative](#patch_ads_creative) - Update a creative
 * [patch_ads_group](#patch_ads_group) - Update a group
 * [patch_ads_insertionorder](#patch_ads_insertionorder) - Update an insertionorder
+* [patch_ads_keyword](#patch_ads_keyword) - Update a keyword
 * [patch_ads_organization](#patch_ads_organization) - Update an organization
 * [remove_ads_ad](#remove_ads_ad) - Remove an ad
+* [remove_ads_audience](#remove_ads_audience) - Remove an audience
 * [remove_ads_campaign](#remove_ads_campaign) - Remove a campaign
+* [remove_ads_conversion](#remove_ads_conversion) - Remove a conversion
 * [remove_ads_creative](#remove_ads_creative) - Remove a creative
 * [remove_ads_group](#remove_ads_group) - Remove a group
 * [remove_ads_insertionorder](#remove_ads_insertionorder) - Remove an insertionorder
+* [remove_ads_keyword](#remove_ads_keyword) - Remove a keyword
 * [remove_ads_organization](#remove_ads_organization) - Remove an organization
 * [update_ads_ad](#update_ads_ad) - Update an ad
+* [update_ads_asset](#update_ads_asset) - Update an asset
+* [update_ads_audience](#update_ads_audience) - Update an audience
 * [update_ads_campaign](#update_ads_campaign) - Update a campaign
+* [update_ads_conversion](#update_ads_conversion) - Update a conversion
 * [update_ads_creative](#update_ads_creative) - Update a creative
 * [update_ads_group](#update_ads_group) - Update a group
 * [update_ads_insertionorder](#update_ads_insertionorder) - Update an insertionorder
+* [update_ads_keyword](#update_ads_keyword) - Update a keyword
 * [update_ads_organization](#update_ads_organization) - Update an organization
 
 ## create_ads_ad
@@ -74,12 +96,13 @@ res = s.ads.create_ads_ad(ads_ad: Models::Shared::AdsAd.new(
   created_at: DateTime.iso8601('2022-11-08T03:38:20.978Z'),
   creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
   description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
+  effective_status: Models::Shared::EffectiveStatus::REMOVED,
   final_url: 'https://tight-horde.biz',
-  id: '10bf9541-6a45-44d8-b1e5-191f98a03976',
+  id: '34d1599c-bdef-4537-b224-813ad3378e72',
   metadata: [],
   name: 'Rau, Runolfsson and Leannon',
   status: Models::Shared::AdsAdStatus::ARCHIVED,
-  updated_at: DateTime.iso8601('2024-07-09T08:22:07.671Z')
+  updated_at: DateTime.iso8601('2024-07-09T18:15:38.744Z')
 ), connection_id: '<id>')
 
 unless res.ads_ad.nil?
@@ -125,15 +148,18 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.ads.create_ads_asset(ads_asset: Models::Shared::AdsAsset.new(
   created_at: DateTime.iso8601('2020-03-27T20:14:38.603Z'),
-  height: 400.0,
-  id: 'dcc0dc14-824c-44f5-ad71-c25e5e5a9d71',
+  descriptions: [
+    'incidunt terga nobis',
+    'talus coma alienus',
+  ],
+  final_url: 'https://distant-rosemary.org/',
+  id: '30115d77-04de-4250-9951-9676317c1a19',
+  is_organization_level: false,
   metadata: [],
-  mime_type: 'IMAGE_PNG',
   name: 'Gibson and Sons',
-  type: Models::Shared::AdsAssetType::IMAGE,
-  updated_at: DateTime.iso8601('2022-04-09T15:32:31.355Z'),
-  url: 'https://soulful-mom.net',
-  width: 600.0
+  text: 'Shop now',
+  type: Models::Shared::AdsAssetType::SITELINK,
+  updated_at: DateTime.iso8601('2020-07-11T05:48:59.315Z')
 ), connection_id: '<id>')
 
 unless res.ads_asset.nil?
@@ -154,6 +180,121 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::CreateAdsAssetResponse)](../../models/operations/createadsassetresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_ads_audience
+
+Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Returns the created AdsAudience.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createAdsAudience" method="post" path="/ads/{connection_id}/audience" example="ads_audience" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.ads.create_ads_audience(ads_audience: Models::Shared::AdsAudience.new(
+  created_at: DateTime.iso8601('2023-11-10T10:18:59.315Z'),
+  id: 'bf50701f-7844-44bd-9cd8-5e6ed8725517',
+  is_read_only: false,
+  match_rate_percent: 32.0,
+  membership_duration_days: 30.0,
+  metadata: [],
+  name: 'Customers',
+  size: 352_652.0,
+  status: Models::Shared::AdsAudienceStatus::ACTIVE,
+  type: Models::Shared::AdsAudienceType::LOOKALIKE,
+  updated_at: DateTime.iso8601('2024-09-18T22:45:56.516Z')
+), connection_id: '<id>')
+
+unless res.ads_audience.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `ads_audience`                                                                                                                                   | [Models::Shared::AdsAudience](../../models/shared/adsaudience.md)                                                                                | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreateAdsAudienceQueryParamFields](../../models/operations/createadsaudiencequeryparamfields.md)>                  | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreateAdsAudienceResponse)](../../models/operations/createadsaudienceresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_ads_audiencemember
+
+Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createAdsAudiencemember" method="post" path="/ads/{connection_id}/audiencemember" example="ads_audiencemember" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.ads.create_ads_audiencemember(ads_audiencemember: Models::Shared::AdsAudiencemember.new(
+  action: Models::Shared::Action::ADD,
+  ad_personalization_consent: Models::Shared::AdPersonalizationConsent::GRANTED,
+  ad_user_data_consent: Models::Shared::AdUserDataConsent::GRANTED,
+  company_name: 'Crist, Moen and Shanahan',
+  country: 'US',
+  created_at: DateTime.iso8601('2021-05-06T13:32:24.653Z'),
+  emails: [
+    'Dolly.Johnson30@gmail.com',
+  ],
+  first_name: 'Amber',
+  id: 'c3707ad2-093d-42c4-8128-74269d38841e',
+  job_title: 'Chief Assurance Administrator',
+  last_name: 'O\'Reilly',
+  metadata: [],
+  postal_code: '92677',
+  updated_at: DateTime.iso8601('2025-09-06T05:24:24.416Z')
+), connection_id: '<id>')
+
+unless res.ads_audiencemember.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `ads_audiencemember`                                                                                                                             | [Models::Shared::AdsAudiencemember](../../models/shared/adsaudiencemember.md)                                                                    | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreateAdsAudiencememberQueryParamFields](../../models/operations/createadsaudiencememberqueryparamfields.md)>      | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreateAdsAudiencememberResponse)](../../models/operations/createadsaudiencememberresponse.md)**
 
 ### Errors
 
@@ -183,19 +324,19 @@ res = s.ads.create_ads_campaign(ads_campaign: Models::Shared::AdsCampaign.new(
   category: 'CREDIT',
   created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
   currency: 'USD',
-  effective_status: Models::Shared::EffectiveStatus::NOT_ELIGIBLE,
-  end_at: DateTime.iso8601('2025-07-05T22:08:21.820Z'),
-  id: '1ba99bfa-4f79-4893-a718-41b5e8b06f8b',
+  effective_status: Models::Shared::AdsCampaignEffectiveStatus::NOT_ELIGIBLE,
+  end_at: DateTime.iso8601('2025-07-06T14:46:25.723Z'),
+  id: '8c09213e-1575-4343-88bd-86d2442d4767',
   labels: [
     'adsuesco',
   ],
   metadata: [],
   name: 'Davis-Ziemann - Gerhold',
-  start_at: DateTime.iso8601('2022-07-23T09:07:47.681Z'),
+  start_at: DateTime.iso8601('2022-07-23T10:02:53.138Z'),
   status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
   targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
   total_spend_amount: 2349.8_642_875_347_286,
-  updated_at: DateTime.iso8601('2026-02-12T07:24:09.947Z')
+  updated_at: DateTime.iso8601('2026-02-13T03:15:47.375Z')
 ), connection_id: '<id>')
 
 unless res.ads_campaign.nil?
@@ -223,6 +364,140 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## create_ads_conversion
+
+Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Returns the created AdsConversion.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createAdsConversion" method="post" path="/ads/{connection_id}/conversion" example="ads_conversion" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.ads.create_ads_conversion(ads_conversion: Models::Shared::AdsConversion.new(
+  category: Models::Shared::AdsConversionCategory::DOWNLOAD,
+  count_type: Models::Shared::CountType::ONE,
+  created_at: DateTime.iso8601('2023-01-11T01:33:27.791Z'),
+  currency: 'USD',
+  default_value_amount: 61.52_031_909_348_443,
+  id: '28366d30-bb36-4633-992d-a3cd2f813c43',
+  metadata: [],
+  name: 'Phone call',
+  post_click_window_days: 30.0,
+  post_view_window_days: 1.0,
+  status: Models::Shared::AdsConversionStatus::ACTIVE,
+  type: Models::Shared::AdsConversionType::OTHER,
+  updated_at: DateTime.iso8601('2026-10-18T01:09:56.093Z'),
+  url_rules: [
+    Models::Shared::AdsConversionUrlRule.new(
+      match_type: Models::Shared::MatchType::CONTAINS,
+      value: 'thank-you'
+    ),
+  ]
+), connection_id: '<id>')
+
+unless res.ads_conversion.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `ads_conversion`                                                                                                                                 | [Models::Shared::AdsConversion](../../models/shared/adsconversion.md)                                                                            | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreateAdsConversionQueryParamFields](../../models/operations/createadsconversionqueryparamfields.md)>              | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreateAdsConversionResponse)](../../models/operations/createadsconversionresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_ads_conversionevent
+
+Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Returns the created AdsConversionevent.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createAdsConversionevent" method="post" path="/ads/{connection_id}/conversionevent" example="ads_conversionevent" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.ads.create_ads_conversionevent(ads_conversionevent: Models::Shared::AdsConversionevent.new(
+  ad_user_data_consent: Models::Shared::AdsConversioneventAdUserDataConsent::GRANTED,
+  category: Models::Shared::AdsConversioneventCategory::PURCHASE,
+  click_identifier: 'zP0SnlEAm31SxzqDwKN64seOZNbVauqmHxJ92aed',
+  click_identifier_type: Models::Shared::ClickIdentifierType::GCLID,
+  created_at: DateTime.iso8601('2022-10-25T23:05:38.574Z'),
+  currency: 'USD',
+  emails: [
+    'Giuseppe71@gmail.com',
+  ],
+  event_identifier: '43af85e4-db0e-4351-968f-8df92f480f7e',
+  id: '6521cea2-eb41-4bef-8379-da9c8cad406a',
+  items: [
+    Models::Shared::AdsConversioneventItem.new(
+      identifier: 'uVc1e9Ay',
+      price_amount: 59.20_555_452_397_093,
+      quantity: 1.0
+    ),
+  ],
+  metadata: [],
+  occurred_at: DateTime.iso8601('2022-10-25T23:05:38.574Z'),
+  order_identifier: 'mkjGTPiZL0HX',
+  source: Models::Shared::Source::WEBSITE,
+  source_url: 'https://circular-mixture.name/',
+  type: Models::Shared::AdsConversioneventType::CONVERSION,
+  updated_at: DateTime.iso8601('2024-10-13T06:17:39.087Z'),
+  user_agent: 'Mozilla/5.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0)',
+  value_amount: 23.588_218_060_322_106
+), connection_id: '<id>')
+
+unless res.ads_conversionevent.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `ads_conversionevent`                                                                                                                            | [Models::Shared::AdsConversionevent](../../models/shared/adsconversionevent.md)                                                                  | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreateAdsConversioneventQueryParamFields](../../models/operations/createadsconversioneventqueryparamfields.md)>    | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreateAdsConversioneventResponse)](../../models/operations/createadsconversioneventresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## create_ads_creative
 
 Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Returns the created AdsCreative.
@@ -241,7 +516,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.ads.create_ads_creative(ads_creative: Models::Shared::AdsCreative.new(
   created_at: DateTime.iso8601('2020-02-17T11:24:51.093Z'),
-  id: '20088ea1-bcc1-4f0b-8f25-c95026ba1f5c',
+  id: '956f89f5-3e10-4ae6-a31d-4559b44330e2',
   labels: [
     'ventosus',
     'in',
@@ -250,7 +525,7 @@ res = s.ads.create_ads_creative(ads_creative: Models::Shared::AdsCreative.new(
   metadata: [],
   name: 'Sauer, Stiedemann and Bauch',
   status: Models::Shared::AdsCreativeStatus::PAUSED,
-  updated_at: DateTime.iso8601('2021-07-08T03:16:18.793Z')
+  updated_at: DateTime.iso8601('2021-07-08T08:12:37.563Z')
 ), connection_id: '<id>')
 
 unless res.ads_creative.nil?
@@ -295,21 +570,23 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.ads.create_ads_group(ads_group: Models::Shared::AdsGroup.new(
+  beneficiary_name: 'Wiza, Pollich-Wiegand and Frami',
   bid_amount: 26.16_030_164_062_977,
   budget_amount: 5099.175_239_447_504,
   budget_period: Models::Shared::AdsGroupBudgetPeriod::MONTHLY,
   created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
   currency: 'USD',
   effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-  end_at: DateTime.iso8601('2026-08-12T17:10:41.729Z'),
-  id: '11926036-d617-4090-9a24-24e7e1190a55',
+  end_at: DateTime.iso8601('2026-08-13T16:20:15.904Z'),
+  final_url: 'https://extra-large-fort.info',
+  id: '6f477cd6-2500-4658-a446-fa0c1981f0d6',
   language_locale: 'fr-FR',
   metadata: [],
   name: 'Shanahan, Schumm and Emard',
-  start_at: DateTime.iso8601('2026-02-23T16:15:06.888Z'),
+  start_at: DateTime.iso8601('2026-02-24T13:51:39.561Z'),
   status: Models::Shared::AdsGroupStatus::PROCESSING,
   targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-  updated_at: DateTime.iso8601('2022-01-30T15:00:07.327Z')
+  updated_at: DateTime.iso8601('2022-01-30T23:04:13.286Z')
 ), connection_id: '<id>')
 
 unless res.ads_group.nil?
@@ -355,11 +632,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.ads.create_ads_insertionorder(ads_insertionorder: Models::Shared::AdsInsertionorder.new(
   created_at: DateTime.iso8601('2021-04-10T06:57:36.611Z'),
-  id: 'dca67ad5-16d3-40e8-ad76-d40844da4c12',
+  id: '333e2a07-4164-4f49-a8c9-261ebd7caf70',
   metadata: [],
   name: 'Barton, Gorczany and Marks',
   status: Models::Shared::AdsInsertionorderStatus::UNSPECIFIED,
-  updated_at: DateTime.iso8601('2021-04-29T07:00:49.342Z')
+  updated_at: DateTime.iso8601('2021-04-29T07:14:10.677Z')
 ), connection_id: '<id>')
 
 unless res.ads_insertionorder.nil?
@@ -387,6 +664,62 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## create_ads_keyword
+
+Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Returns the created AdsKeyword.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createAdsKeyword" method="post" path="/ads/{connection_id}/keyword" example="ads_keyword" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.ads.create_ads_keyword(ads_keyword: Models::Shared::AdsKeyword.new(
+  approval_status: Models::Shared::AdsKeywordApprovalStatus::APPROVED_LIMITED,
+  bid_amount: 1.4_326_869_390_904_902,
+  created_at: DateTime.iso8601('2019-02-09T06:31:13.682Z'),
+  final_url: 'https://focused-utilization.info/',
+  id: '39d6713c-fc0a-4e0a-9b5a-521e6977326c',
+  is_negative: false,
+  match_type: Models::Shared::AdsKeywordMatchType::PHRASE,
+  metadata: [],
+  quality_score: 10.0,
+  status: Models::Shared::AdsKeywordStatus::PAUSED,
+  text: 'trail running shoes',
+  updated_at: DateTime.iso8601('2020-12-15T11:16:08.144Z')
+), connection_id: '<id>')
+
+unless res.ads_keyword.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `ads_keyword`                                                                                                                                    | [Models::Shared::AdsKeyword](../../models/shared/adskeyword.md)                                                                                  | :heavy_check_mark:                                                                                                                               | A search keyword: a targeting entry ({ text, match_type }) or an ads_keyword object                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreateAdsKeywordQueryParamFields](../../models/operations/createadskeywordqueryparamfields.md)>                    | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreateAdsKeywordResponse)](../../models/operations/createadskeywordresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## create_ads_organization
 
 Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Returns the created AdsOrganization.
@@ -407,13 +740,13 @@ res = s.ads.create_ads_organization(ads_organization: Models::Shared::AdsOrganiz
   account_number: 'TgWQyrQXzW',
   created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
   currency: 'USD',
-  id: 'f888e511-4dc4-4369-b150-7dbab96e7655',
+  id: '87ee0b82-dd09-4d67-8047-396305d56a80',
   managers: [],
   metadata: [],
   name: 'Ullrich, Collier and Metz',
   status: Models::Shared::AdsOrganizationStatus::PROCESSING,
   timezone: 'Pacific/Kanton',
-  updated_at: DateTime.iso8601('2026-05-14T11:32:08.187Z')
+  updated_at: DateTime.iso8601('2026-05-15T09:36:04.868Z')
 ), connection_id: '<id>')
 
 unless res.ads_organization.nil?
@@ -527,6 +860,49 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## get_ads_audience
+
+Retrieves a single AdsAudience by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getAdsAudience" method="get" path="/ads/{connection_id}/audience/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.ads.get_ads_audience(connection_id: '<id>', id: '<id>')
+
+unless res.ads_audience.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Audience                                                                                                                               |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetAdsAudienceQueryParamFields](../../models/operations/getadsaudiencequeryparamfields.md)>                        | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetAdsAudienceResponse)](../../models/operations/getadsaudienceresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## get_ads_campaign
 
 Retrieves a single AdsCampaign by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
@@ -563,6 +939,49 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::GetAdsCampaignResponse)](../../models/operations/getadscampaignresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_ads_conversion
+
+Retrieves a single AdsConversion by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getAdsConversion" method="get" path="/ads/{connection_id}/conversion/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.ads.get_ads_conversion(connection_id: '<id>', id: '<id>')
+
+unless res.ads_conversion.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Conversion                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetAdsConversionQueryParamFields](../../models/operations/getadsconversionqueryparamfields.md)>                    | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetAdsConversionResponse)](../../models/operations/getadsconversionresponse.md)**
 
 ### Errors
 
@@ -735,6 +1154,49 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::GetAdsInventoryResponse)](../../models/operations/getadsinventoryresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_ads_keyword
+
+Retrieves a single AdsKeyword by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getAdsKeyword" method="get" path="/ads/{connection_id}/keyword/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.ads.get_ads_keyword(connection_id: '<id>', id: '<id>')
+
+unless res.ads_keyword.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `id`                                                                                                                                             | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the Keyword                                                                                                                                |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::GetAdsKeywordQueryParamFields](../../models/operations/getadskeywordqueryparamfields.md)>                          | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::GetAdsKeywordResponse)](../../models/operations/getadskeywordresponse.md)**
 
 ### Errors
 
@@ -959,6 +1421,50 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## list_ads_audiences
+
+Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listAdsAudiences" method="get" path="/ads/{connection_id}/audience" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListAdsAudiencesRequest.new(
+  connection_id: '<id>'
+)
+res = s.ads.list_ads_audiences(request: req)
+
+unless res.ads_audiences.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                         | Type                                                                                              | Required                                                                                          | Description                                                                                       |
+| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| `request`                                                                                         | [Models::Operations::ListAdsAudiencesRequest](../../models/operations/listadsaudiencesrequest.md) | :heavy_check_mark:                                                                                | The request object to use for the request.                                                        |
+
+### Response
+
+**[T.nilable(Models::Operations::ListAdsAudiencesResponse)](../../models/operations/listadsaudiencesresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## list_ads_campaigns
 
 Returns a list of AdsCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -996,6 +1502,50 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::ListAdsCampaignsResponse)](../../models/operations/listadscampaignsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## list_ads_conversions
+
+Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listAdsConversions" method="get" path="/ads/{connection_id}/conversion" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListAdsConversionsRequest.new(
+  connection_id: '<id>'
+)
+res = s.ads.list_ads_conversions(request: req)
+
+unless res.ads_conversions.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                             | Type                                                                                                  | Required                                                                                              | Description                                                                                           |
+| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `request`                                                                                             | [Models::Operations::ListAdsConversionsRequest](../../models/operations/listadsconversionsrequest.md) | :heavy_check_mark:                                                                                    | The request object to use for the request.                                                            |
+
+### Response
+
+**[T.nilable(Models::Operations::ListAdsConversionsResponse)](../../models/operations/listadsconversionsresponse.md)**
 
 ### Errors
 
@@ -1172,6 +1722,50 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::ListAdsInventoriesResponse)](../../models/operations/listadsinventoriesresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## list_ads_keywords
+
+Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listAdsKeywords" method="get" path="/ads/{connection_id}/keyword" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListAdsKeywordsRequest.new(
+  connection_id: '<id>'
+)
+res = s.ads.list_ads_keywords(request: req)
+
+unless res.ads_keywords.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                       | Type                                                                                            | Required                                                                                        | Description                                                                                     |
+| ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| `request`                                                                                       | [Models::Operations::ListAdsKeywordsRequest](../../models/operations/listadskeywordsrequest.md) | :heavy_check_mark:                                                                              | The request object to use for the request.                                                      |
+
+### Response
+
+**[T.nilable(Models::Operations::ListAdsKeywordsResponse)](../../models/operations/listadskeywordsresponse.md)**
 
 ### Errors
 
@@ -1380,12 +1974,13 @@ req = Models::Operations::PatchAdsAdRequest.new(
     created_at: DateTime.iso8601('2022-11-08T03:38:20.978Z'),
     creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
+    effective_status: Models::Shared::EffectiveStatus::REMOVED,
     final_url: 'https://tight-horde.biz',
-    id: 'e7a0bba2-4bae-4481-971a-974eb0d87893',
+    id: 'ff224003-6ec8-40ce-82d5-a9f21fb3f77f',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-09T08:22:07.677Z')
+    updated_at: DateTime.iso8601('2024-07-09T18:15:38.749Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1407,6 +2002,124 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::PatchAdsAdResponse)](../../models/operations/patchadsadresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_ads_asset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchAdsAsset" method="patch" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchAdsAssetRequest.new(
+  ads_asset: Models::Shared::AdsAsset.new(
+    created_at: DateTime.iso8601('2020-03-27T20:14:38.603Z'),
+    descriptions: [
+      'incidunt terga nobis',
+      'talus coma alienus',
+    ],
+    final_url: 'https://distant-rosemary.org/',
+    id: 'ae1c636f-cb30-4a37-9446-dd3f641b9048',
+    is_organization_level: false,
+    metadata: [],
+    name: 'Gibson and Sons',
+    text: 'Shop now',
+    type: Models::Shared::AdsAssetType::SITELINK,
+    updated_at: DateTime.iso8601('2020-07-11T05:48:59.315Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.ads.patch_ads_asset(request: req)
+
+unless res.ads_asset.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                   | Type                                                                                        | Required                                                                                    | Description                                                                                 |
+| ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `request`                                                                                   | [Models::Operations::PatchAdsAssetRequest](../../models/operations/patchadsassetrequest.md) | :heavy_check_mark:                                                                          | The request object to use for the request.                                                  |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchAdsAssetResponse)](../../models/operations/patchadsassetresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_ads_audience
+
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchAdsAudience" method="patch" path="/ads/{connection_id}/audience/{id}" example="ads_audience" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchAdsAudienceRequest.new(
+  ads_audience: Models::Shared::AdsAudience.new(
+    created_at: DateTime.iso8601('2023-11-10T10:18:59.315Z'),
+    id: '25f085c7-182b-478c-93a1-1a8c2fa28bf7',
+    is_read_only: false,
+    match_rate_percent: 32.0,
+    membership_duration_days: 30.0,
+    metadata: [],
+    name: 'Customers',
+    size: 352_652.0,
+    status: Models::Shared::AdsAudienceStatus::ACTIVE,
+    type: Models::Shared::AdsAudienceType::LOOKALIKE,
+    updated_at: DateTime.iso8601('2024-09-18T22:45:56.528Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.ads.patch_ads_audience(request: req)
+
+unless res.ads_audience.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                         | Type                                                                                              | Required                                                                                          | Description                                                                                       |
+| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| `request`                                                                                         | [Models::Operations::PatchAdsAudienceRequest](../../models/operations/patchadsaudiencerequest.md) | :heavy_check_mark:                                                                                | The request object to use for the request.                                                        |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchAdsAudienceResponse)](../../models/operations/patchadsaudienceresponse.md)**
 
 ### Errors
 
@@ -1438,19 +2151,19 @@ req = Models::Operations::PatchAdsCampaignRequest.new(
     category: 'CREDIT',
     created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
     currency: 'USD',
-    effective_status: Models::Shared::EffectiveStatus::NOT_ELIGIBLE,
-    end_at: DateTime.iso8601('2025-07-05T22:08:21.867Z'),
-    id: '2072940f-569c-4c77-9081-7b635a10aa3a',
+    effective_status: Models::Shared::AdsCampaignEffectiveStatus::NOT_ELIGIBLE,
+    end_at: DateTime.iso8601('2025-07-06T14:46:25.758Z'),
+    id: 'c4eb01c1-af3d-44fe-8458-2c5b1a0896d7',
     labels: [
       'adsuesco',
     ],
     metadata: [],
     name: 'Davis-Ziemann - Gerhold',
-    start_at: DateTime.iso8601('2022-07-23T09:07:47.683Z'),
+    start_at: DateTime.iso8601('2022-07-23T10:02:53.140Z'),
     status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
     targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
     total_spend_amount: 2349.8_642_875_347_286,
-    updated_at: DateTime.iso8601('2026-02-12T07:24:10.004Z')
+    updated_at: DateTime.iso8601('2026-02-13T03:15:47.417Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1479,6 +2192,72 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## patch_ads_conversion
+
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchAdsConversion" method="patch" path="/ads/{connection_id}/conversion/{id}" example="ads_conversion" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchAdsConversionRequest.new(
+  ads_conversion: Models::Shared::AdsConversion.new(
+    category: Models::Shared::AdsConversionCategory::DOWNLOAD,
+    count_type: Models::Shared::CountType::ONE,
+    created_at: DateTime.iso8601('2023-01-11T01:33:27.791Z'),
+    currency: 'USD',
+    default_value_amount: 61.52_031_909_348_443,
+    id: '70f12c11-208d-4b43-92d0-9ce8ccb0996e',
+    metadata: [],
+    name: 'Phone call',
+    post_click_window_days: 30.0,
+    post_view_window_days: 1.0,
+    status: Models::Shared::AdsConversionStatus::ACTIVE,
+    type: Models::Shared::AdsConversionType::OTHER,
+    updated_at: DateTime.iso8601('2026-10-18T01:09:56.098Z'),
+    url_rules: [
+      Models::Shared::AdsConversionUrlRule.new(
+        match_type: Models::Shared::MatchType::CONTAINS,
+        value: 'thank-you'
+      ),
+    ]
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.ads.patch_ads_conversion(request: req)
+
+unless res.ads_conversion.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                             | Type                                                                                                  | Required                                                                                              | Description                                                                                           |
+| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `request`                                                                                             | [Models::Operations::PatchAdsConversionRequest](../../models/operations/patchadsconversionrequest.md) | :heavy_check_mark:                                                                                    | The request object to use for the request.                                                            |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchAdsConversionResponse)](../../models/operations/patchadsconversionresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## patch_ads_creative
 
 Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
@@ -1499,7 +2278,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAdsCreativeRequest.new(
   ads_creative: Models::Shared::AdsCreative.new(
     created_at: DateTime.iso8601('2020-02-17T11:24:51.093Z'),
-    id: '16e6424f-8d6f-4b7b-8b01-95c6a64083b0',
+    id: '6f687f12-34c1-4a75-94cb-c873efcd3f93',
     labels: [
       'ventosus',
       'in',
@@ -1508,7 +2287,7 @@ req = Models::Operations::PatchAdsCreativeRequest.new(
     metadata: [],
     name: 'Sauer, Stiedemann and Bauch',
     status: Models::Shared::AdsCreativeStatus::PAUSED,
-    updated_at: DateTime.iso8601('2021-07-08T03:16:18.796Z')
+    updated_at: DateTime.iso8601('2021-07-08T08:12:37.566Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1556,21 +2335,23 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchAdsGroupRequest.new(
   ads_group: Models::Shared::AdsGroup.new(
+    beneficiary_name: 'Wiza, Pollich-Wiegand and Frami',
     bid_amount: 26.16_030_164_062_977,
     budget_amount: 5099.175_239_447_504,
     budget_period: Models::Shared::AdsGroupBudgetPeriod::MONTHLY,
     created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-    end_at: DateTime.iso8601('2026-08-12T17:10:41.808Z'),
-    id: 'fbbd12f0-75a8-4196-a960-e3b6178ceaff',
+    end_at: DateTime.iso8601('2026-08-13T16:20:15.958Z'),
+    final_url: 'https://extra-large-fort.info',
+    id: '999559e1-9b83-487d-9b6a-82acfddf50a5',
     language_locale: 'fr-FR',
     metadata: [],
     name: 'Shanahan, Schumm and Emard',
-    start_at: DateTime.iso8601('2026-02-23T16:15:06.963Z'),
+    start_at: DateTime.iso8601('2026-02-24T13:51:39.612Z'),
     status: Models::Shared::AdsGroupStatus::PROCESSING,
     targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-    updated_at: DateTime.iso8601('2022-01-30T15:00:07.354Z')
+    updated_at: DateTime.iso8601('2022-01-30T23:04:13.305Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1619,11 +2400,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAdsInsertionorderRequest.new(
   ads_insertionorder: Models::Shared::AdsInsertionorder.new(
     created_at: DateTime.iso8601('2021-04-10T06:57:36.611Z'),
-    id: '72fc9b38-2522-4089-a763-5a979deee27a',
+    id: 'af08f3b5-0514-43e2-9a50-6b97bcbc1c92',
     metadata: [],
     name: 'Barton, Gorczany and Marks',
     status: Models::Shared::AdsInsertionorderStatus::UNSPECIFIED,
-    updated_at: DateTime.iso8601('2021-04-29T07:00:49.342Z')
+    updated_at: DateTime.iso8601('2021-04-29T07:14:10.677Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1645,6 +2426,65 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::PatchAdsInsertionorderResponse)](../../models/operations/patchadsinsertionorderresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## patch_ads_keyword
+
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchAdsKeyword" method="patch" path="/ads/{connection_id}/keyword/{id}" example="ads_keyword" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::PatchAdsKeywordRequest.new(
+  ads_keyword_patch: Models::Shared::AdsKeywordPatch.new(
+    approval_status: Models::Shared::AdsKeywordPatchApprovalStatus::APPROVED_LIMITED,
+    bid_amount: 1.4_326_869_390_904_902,
+    created_at: DateTime.iso8601('2019-02-09T06:31:13.682Z'),
+    final_url: 'https://focused-utilization.info/',
+    id: '2854cd07-be1b-4f94-8b83-bdd4d5dcebc6',
+    is_negative: false,
+    match_type: Models::Shared::AdsKeywordPatchMatchType::PHRASE,
+    metadata: [],
+    quality_score: 10.0,
+    status: Models::Shared::AdsKeywordPatchStatus::PAUSED,
+    text: 'trail running shoes',
+    updated_at: DateTime.iso8601('2020-12-15T11:16:08.146Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.ads.patch_ads_keyword(request: req)
+
+unless res.ads_keyword.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                       | Type                                                                                            | Required                                                                                        | Description                                                                                     |
+| ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| `request`                                                                                       | [Models::Operations::PatchAdsKeywordRequest](../../models/operations/patchadskeywordrequest.md) | :heavy_check_mark:                                                                              | The request object to use for the request.                                                      |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchAdsKeywordResponse)](../../models/operations/patchadskeywordresponse.md)**
 
 ### Errors
 
@@ -1674,13 +2514,13 @@ req = Models::Operations::PatchAdsOrganizationRequest.new(
     account_number: 'TgWQyrQXzW',
     created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
     currency: 'USD',
-    id: '40b4dffa-453c-4b44-bc22-bca6ab90b76d',
+    id: '9114ee76-9d92-4f27-bb53-ee36c821f8fd',
     managers: [],
     metadata: [],
     name: 'Ullrich, Collier and Metz',
     status: Models::Shared::AdsOrganizationStatus::PROCESSING,
     timezone: 'Pacific/Kanton',
-    updated_at: DateTime.iso8601('2026-05-14T11:32:08.193Z')
+    updated_at: DateTime.iso8601('2026-05-15T09:36:04.870Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1751,6 +2591,48 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## remove_ads_audience
+
+Deletes the AdsAudience identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removeAdsAudience" method="delete" path="/ads/{connection_id}/audience/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.ads.remove_ads_audience(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Audience                                                                                                                                                                                                                            |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
+
+### Response
+
+**[T.nilable(Models::Operations::RemoveAdsAudienceResponse)](../../models/operations/removeadsaudienceresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## remove_ads_campaign
 
 Deletes the AdsCampaign identified by `id`.
@@ -1786,6 +2668,48 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::RemoveAdsCampaignResponse)](../../models/operations/removeadscampaignresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## remove_ads_conversion
+
+Deletes the AdsConversion identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removeAdsConversion" method="delete" path="/ads/{connection_id}/conversion/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.ads.remove_ads_conversion(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Conversion                                                                                                                                                                                                                          |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
+
+### Response
+
+**[T.nilable(Models::Operations::RemoveAdsConversionResponse)](../../models/operations/removeadsconversionresponse.md)**
 
 ### Errors
 
@@ -1919,6 +2843,48 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## remove_ads_keyword
+
+Deletes the AdsKeyword identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removeAdsKeyword" method="delete" path="/ads/{connection_id}/keyword/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.ads.remove_ads_keyword(connection_id: '<id>', id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                                                                                                                     | Type                                                                                                                                                                                                                                          | Required                                                                                                                                                                                                                                      | Description                                                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                                                                                                                                               | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the connection                                                                                                                                                                                                                          |
+| `id`                                                                                                                                                                                                                                          | *::String*                                                                                                                                                                                                                                    | :heavy_check_mark:                                                                                                                                                                                                                            | ID of the Keyword                                                                                                                                                                                                                             |
+| `notify`                                                                                                                                                                                                                                      | *T.nilable(T::Boolean)*                                                                                                                                                                                                                       | :heavy_minus_sign:                                                                                                                                                                                                                            | Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies. |
+
+### Response
+
+**[T.nilable(Models::Operations::RemoveAdsKeywordResponse)](../../models/operations/removeadskeywordresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## remove_ads_organization
 
 Deletes the AdsOrganization identified by `id`.
@@ -1986,12 +2952,13 @@ req = Models::Operations::UpdateAdsAdRequest.new(
     created_at: DateTime.iso8601('2022-11-08T03:38:20.978Z'),
     creative_asset_url: 'https://picsum.photos/seed/RjqoANMizQ/2569/2440',
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
+    effective_status: Models::Shared::EffectiveStatus::REMOVED,
     final_url: 'https://tight-horde.biz',
-    id: 'e7a0bba2-4bae-4481-971a-974eb0d87893',
+    id: 'ff224003-6ec8-40ce-82d5-a9f21fb3f77f',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-09T08:22:07.677Z')
+    updated_at: DateTime.iso8601('2024-07-09T18:15:38.749Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2013,6 +2980,124 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::UpdateAdsAdResponse)](../../models/operations/updateadsadresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_ads_asset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updateAdsAsset" method="put" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdateAdsAssetRequest.new(
+  ads_asset: Models::Shared::AdsAsset.new(
+    created_at: DateTime.iso8601('2020-03-27T20:14:38.603Z'),
+    descriptions: [
+      'incidunt terga nobis',
+      'talus coma alienus',
+    ],
+    final_url: 'https://distant-rosemary.org/',
+    id: 'ae1c636f-cb30-4a37-9446-dd3f641b9048',
+    is_organization_level: false,
+    metadata: [],
+    name: 'Gibson and Sons',
+    text: 'Shop now',
+    type: Models::Shared::AdsAssetType::SITELINK,
+    updated_at: DateTime.iso8601('2020-07-11T05:48:59.315Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.ads.update_ads_asset(request: req)
+
+unless res.ads_asset.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                     | Type                                                                                          | Required                                                                                      | Description                                                                                   |
+| --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| `request`                                                                                     | [Models::Operations::UpdateAdsAssetRequest](../../models/operations/updateadsassetrequest.md) | :heavy_check_mark:                                                                            | The request object to use for the request.                                                    |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdateAdsAssetResponse)](../../models/operations/updateadsassetresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_ads_audience
+
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updateAdsAudience" method="put" path="/ads/{connection_id}/audience/{id}" example="ads_audience" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdateAdsAudienceRequest.new(
+  ads_audience: Models::Shared::AdsAudience.new(
+    created_at: DateTime.iso8601('2023-11-10T10:18:59.315Z'),
+    id: '25f085c7-182b-478c-93a1-1a8c2fa28bf7',
+    is_read_only: false,
+    match_rate_percent: 32.0,
+    membership_duration_days: 30.0,
+    metadata: [],
+    name: 'Customers',
+    size: 352_652.0,
+    status: Models::Shared::AdsAudienceStatus::ACTIVE,
+    type: Models::Shared::AdsAudienceType::LOOKALIKE,
+    updated_at: DateTime.iso8601('2024-09-18T22:45:56.528Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.ads.update_ads_audience(request: req)
+
+unless res.ads_audience.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                           | Type                                                                                                | Required                                                                                            | Description                                                                                         |
+| --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| `request`                                                                                           | [Models::Operations::UpdateAdsAudienceRequest](../../models/operations/updateadsaudiencerequest.md) | :heavy_check_mark:                                                                                  | The request object to use for the request.                                                          |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdateAdsAudienceResponse)](../../models/operations/updateadsaudienceresponse.md)**
 
 ### Errors
 
@@ -2044,19 +3129,19 @@ req = Models::Operations::UpdateAdsCampaignRequest.new(
     category: 'CREDIT',
     created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
     currency: 'USD',
-    effective_status: Models::Shared::EffectiveStatus::NOT_ELIGIBLE,
-    end_at: DateTime.iso8601('2025-07-05T22:08:21.867Z'),
-    id: '2072940f-569c-4c77-9081-7b635a10aa3a',
+    effective_status: Models::Shared::AdsCampaignEffectiveStatus::NOT_ELIGIBLE,
+    end_at: DateTime.iso8601('2025-07-06T14:46:25.758Z'),
+    id: 'c4eb01c1-af3d-44fe-8458-2c5b1a0896d7',
     labels: [
       'adsuesco',
     ],
     metadata: [],
     name: 'Davis-Ziemann - Gerhold',
-    start_at: DateTime.iso8601('2022-07-23T09:07:47.683Z'),
+    start_at: DateTime.iso8601('2022-07-23T10:02:53.140Z'),
     status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
     targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
     total_spend_amount: 2349.8_642_875_347_286,
-    updated_at: DateTime.iso8601('2026-02-12T07:24:10.004Z')
+    updated_at: DateTime.iso8601('2026-02-13T03:15:47.417Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2085,6 +3170,72 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## update_ads_conversion
+
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updateAdsConversion" method="put" path="/ads/{connection_id}/conversion/{id}" example="ads_conversion" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdateAdsConversionRequest.new(
+  ads_conversion: Models::Shared::AdsConversion.new(
+    category: Models::Shared::AdsConversionCategory::DOWNLOAD,
+    count_type: Models::Shared::CountType::ONE,
+    created_at: DateTime.iso8601('2023-01-11T01:33:27.791Z'),
+    currency: 'USD',
+    default_value_amount: 61.52_031_909_348_443,
+    id: '70f12c11-208d-4b43-92d0-9ce8ccb0996e',
+    metadata: [],
+    name: 'Phone call',
+    post_click_window_days: 30.0,
+    post_view_window_days: 1.0,
+    status: Models::Shared::AdsConversionStatus::ACTIVE,
+    type: Models::Shared::AdsConversionType::OTHER,
+    updated_at: DateTime.iso8601('2026-10-18T01:09:56.098Z'),
+    url_rules: [
+      Models::Shared::AdsConversionUrlRule.new(
+        match_type: Models::Shared::MatchType::CONTAINS,
+        value: 'thank-you'
+      ),
+    ]
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.ads.update_ads_conversion(request: req)
+
+unless res.ads_conversion.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                               | Type                                                                                                    | Required                                                                                                | Description                                                                                             |
+| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                               | [Models::Operations::UpdateAdsConversionRequest](../../models/operations/updateadsconversionrequest.md) | :heavy_check_mark:                                                                                      | The request object to use for the request.                                                              |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdateAdsConversionResponse)](../../models/operations/updateadsconversionresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## update_ads_creative
 
 Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
@@ -2105,7 +3256,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAdsCreativeRequest.new(
   ads_creative: Models::Shared::AdsCreative.new(
     created_at: DateTime.iso8601('2020-02-17T11:24:51.093Z'),
-    id: '16e6424f-8d6f-4b7b-8b01-95c6a64083b0',
+    id: '6f687f12-34c1-4a75-94cb-c873efcd3f93',
     labels: [
       'ventosus',
       'in',
@@ -2114,7 +3265,7 @@ req = Models::Operations::UpdateAdsCreativeRequest.new(
     metadata: [],
     name: 'Sauer, Stiedemann and Bauch',
     status: Models::Shared::AdsCreativeStatus::PAUSED,
-    updated_at: DateTime.iso8601('2021-07-08T03:16:18.796Z')
+    updated_at: DateTime.iso8601('2021-07-08T08:12:37.566Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2162,21 +3313,23 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateAdsGroupRequest.new(
   ads_group: Models::Shared::AdsGroup.new(
+    beneficiary_name: 'Wiza, Pollich-Wiegand and Frami',
     bid_amount: 26.16_030_164_062_977,
     budget_amount: 5099.175_239_447_504,
     budget_period: Models::Shared::AdsGroupBudgetPeriod::MONTHLY,
     created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-    end_at: DateTime.iso8601('2026-08-12T17:10:41.808Z'),
-    id: 'fbbd12f0-75a8-4196-a960-e3b6178ceaff',
+    end_at: DateTime.iso8601('2026-08-13T16:20:15.958Z'),
+    final_url: 'https://extra-large-fort.info',
+    id: '999559e1-9b83-487d-9b6a-82acfddf50a5',
     language_locale: 'fr-FR',
     metadata: [],
     name: 'Shanahan, Schumm and Emard',
-    start_at: DateTime.iso8601('2026-02-23T16:15:06.963Z'),
+    start_at: DateTime.iso8601('2026-02-24T13:51:39.612Z'),
     status: Models::Shared::AdsGroupStatus::PROCESSING,
     targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-    updated_at: DateTime.iso8601('2022-01-30T15:00:07.354Z')
+    updated_at: DateTime.iso8601('2022-01-30T23:04:13.305Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2225,11 +3378,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAdsInsertionorderRequest.new(
   ads_insertionorder: Models::Shared::AdsInsertionorder.new(
     created_at: DateTime.iso8601('2021-04-10T06:57:36.611Z'),
-    id: '72fc9b38-2522-4089-a763-5a979deee27a',
+    id: 'af08f3b5-0514-43e2-9a50-6b97bcbc1c92',
     metadata: [],
     name: 'Barton, Gorczany and Marks',
     status: Models::Shared::AdsInsertionorderStatus::UNSPECIFIED,
-    updated_at: DateTime.iso8601('2021-04-29T07:00:49.342Z')
+    updated_at: DateTime.iso8601('2021-04-29T07:14:10.677Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2251,6 +3404,65 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::UpdateAdsInsertionorderResponse)](../../models/operations/updateadsinsertionorderresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_ads_keyword
+
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updateAdsKeyword" method="put" path="/ads/{connection_id}/keyword/{id}" example="ads_keyword" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::UpdateAdsKeywordRequest.new(
+  ads_keyword: Models::Shared::AdsKeyword.new(
+    approval_status: Models::Shared::AdsKeywordApprovalStatus::APPROVED_LIMITED,
+    bid_amount: 1.4_326_869_390_904_902,
+    created_at: DateTime.iso8601('2019-02-09T06:31:13.682Z'),
+    final_url: 'https://focused-utilization.info/',
+    id: 'c5bfb720-d48b-4a69-b3ba-1b83cd2821be',
+    is_negative: false,
+    match_type: Models::Shared::AdsKeywordMatchType::PHRASE,
+    metadata: [],
+    quality_score: 10.0,
+    status: Models::Shared::AdsKeywordStatus::PAUSED,
+    text: 'trail running shoes',
+    updated_at: DateTime.iso8601('2020-12-15T11:16:08.145Z')
+  ),
+  connection_id: '<id>',
+  id: '<id>'
+)
+res = s.ads.update_ads_keyword(request: req)
+
+unless res.ads_keyword.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                         | Type                                                                                              | Required                                                                                          | Description                                                                                       |
+| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| `request`                                                                                         | [Models::Operations::UpdateAdsKeywordRequest](../../models/operations/updateadskeywordrequest.md) | :heavy_check_mark:                                                                                | The request object to use for the request.                                                        |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdateAdsKeywordResponse)](../../models/operations/updateadskeywordresponse.md)**
 
 ### Errors
 
@@ -2280,13 +3492,13 @@ req = Models::Operations::UpdateAdsOrganizationRequest.new(
     account_number: 'TgWQyrQXzW',
     created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
     currency: 'USD',
-    id: '40b4dffa-453c-4b44-bc22-bca6ab90b76d',
+    id: '9114ee76-9d92-4f27-bb53-ee36c821f8fd',
     managers: [],
     metadata: [],
     name: 'Ullrich, Collier and Metz',
     status: Models::Shared::AdsOrganizationStatus::PROCESSING,
     timezone: 'Pacific/Kanton',
-    updated_at: DateTime.iso8601('2026-05-14T11:32:08.193Z')
+    updated_at: DateTime.iso8601('2026-05-15T09:36:04.870Z')
   ),
   connection_id: '<id>',
   id: '<id>'

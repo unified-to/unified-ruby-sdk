@@ -32,7 +32,7 @@ module UnifiedRubySDK
         field :discount_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('discount_amount') } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :due_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('due_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
-        # Exchange rate to the base/home currency at the document date
+        # Exchange rate to the base/home currency at the document date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)
         field :exchange_rate, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('exchange_rate') } }
 
         field :extended_notes, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingExtendedNote)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('extended_notes') } }

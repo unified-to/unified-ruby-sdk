@@ -7,12 +7,18 @@
 module UnifiedRubySDK
   module Models
     module Shared
-      # Source - Whether a part is made in-house or bought
+      # Source - Where the conversion happened (Meta action_source)
       class Source
         include ::Crystalline::Enum
         enums do
-          MAKE = new('MAKE')
-          BUY = new('BUY')
+          WEBSITE = new('WEBSITE')
+          APP = new('APP')
+          EMAIL = new('EMAIL')
+          PHONE_CALL = new('PHONE_CALL')
+          CHAT = new('CHAT')
+          PHYSICAL_STORE = new('PHYSICAL_STORE')
+          BUSINESS_MESSAGING = new('BUSINESS_MESSAGING')
+          SYSTEM_GENERATED = new('SYSTEM_GENERATED')
           OTHER = new('OTHER')
         end
         open!

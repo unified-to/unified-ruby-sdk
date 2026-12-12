@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :is_active, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_active') } }
+        # the job level or seniority, as the integration names it (eg. Junior, Senior, L3)
+        field :job_level, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('job_level') } }
         # where this job is worked. May not have all of the Location fields present, but should have id and name
         field :locations, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisLocation)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('locations') } }
 
@@ -45,8 +47,8 @@ module UnifiedRubySDK
         # the employees currently holding this job. May not have all of the Employee fields present, but should have id and name
         field :users, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisEmployee)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('users') } }
 
-        sig { params(code: T.nilable(::String), company_id: T.nilable(::String), compensation: T.nilable(T::Array[Models::Shared::HrisCompensation]), created_at: T.nilable(::DateTime), description: T.nilable(::String), employment_type: T.nilable(Models::Shared::HrisJobEmploymentType), groups: T.nilable(T::Array[Models::Shared::HrisGroup]), id: T.nilable(::String), is_active: T.nilable(T::Boolean), locations: T.nilable(T::Array[Models::Shared::HrisLocation]), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), users: T.nilable(T::Array[Models::Shared::HrisEmployee])).void }
-        def initialize(code: nil, company_id: nil, compensation: nil, created_at: nil, description: nil, employment_type: nil, groups: nil, id: nil, is_active: nil, locations: nil, metadata: nil, name: nil, parent_id: nil, raw: nil, updated_at: nil, users: nil)
+        sig { params(code: T.nilable(::String), company_id: T.nilable(::String), compensation: T.nilable(T::Array[Models::Shared::HrisCompensation]), created_at: T.nilable(::DateTime), description: T.nilable(::String), employment_type: T.nilable(Models::Shared::HrisJobEmploymentType), groups: T.nilable(T::Array[Models::Shared::HrisGroup]), id: T.nilable(::String), is_active: T.nilable(T::Boolean), job_level: T.nilable(::String), locations: T.nilable(T::Array[Models::Shared::HrisLocation]), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), users: T.nilable(T::Array[Models::Shared::HrisEmployee])).void }
+        def initialize(code: nil, company_id: nil, compensation: nil, created_at: nil, description: nil, employment_type: nil, groups: nil, id: nil, is_active: nil, job_level: nil, locations: nil, metadata: nil, name: nil, parent_id: nil, raw: nil, updated_at: nil, users: nil)
           @code = code
           @company_id = company_id
           @compensation = compensation
@@ -56,6 +58,7 @@ module UnifiedRubySDK
           @groups = groups
           @id = id
           @is_active = is_active
+          @job_level = job_level
           @locations = locations
           @metadata = metadata
           @name = name
@@ -77,6 +80,7 @@ module UnifiedRubySDK
           return false unless @groups == other.groups
           return false unless @id == other.id
           return false unless @is_active == other.is_active
+          return false unless @job_level == other.job_level
           return false unless @locations == other.locations
           return false unless @metadata == other.metadata
           return false unless @name == other.name

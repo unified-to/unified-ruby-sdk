@@ -126,10 +126,26 @@ class UnifiedRubySDK::Models::Shared::PropertyWorkspaceIntegrationPatchOverriden
   def ads_asset_read=(str_); end
   def ads_asset_write(); end
   def ads_asset_write=(str_); end
+  def ads_audience_read(); end
+  def ads_audience_read=(str_); end
+  def ads_audience_write(); end
+  def ads_audience_write=(str_); end
+  def ads_audiencemember_read(); end
+  def ads_audiencemember_read=(str_); end
+  def ads_audiencemember_write(); end
+  def ads_audiencemember_write=(str_); end
   def ads_campaign_read(); end
   def ads_campaign_read=(str_); end
   def ads_campaign_write(); end
   def ads_campaign_write=(str_); end
+  def ads_conversion_read(); end
+  def ads_conversion_read=(str_); end
+  def ads_conversion_write(); end
+  def ads_conversion_write=(str_); end
+  def ads_conversionevent_read(); end
+  def ads_conversionevent_read=(str_); end
+  def ads_conversionevent_write(); end
+  def ads_conversionevent_write=(str_); end
   def ads_creative_read(); end
   def ads_creative_read=(str_); end
   def ads_creative_write(); end
@@ -144,6 +160,10 @@ class UnifiedRubySDK::Models::Shared::PropertyWorkspaceIntegrationPatchOverriden
   def ads_insertionorder_write=(str_); end
   def ads_inventory_read(); end
   def ads_inventory_read=(str_); end
+  def ads_keyword_read(); end
+  def ads_keyword_read=(str_); end
+  def ads_keyword_write(); end
+  def ads_keyword_write=(str_); end
   def ads_organization_read(); end
   def ads_organization_read=(str_); end
   def ads_organization_write(); end

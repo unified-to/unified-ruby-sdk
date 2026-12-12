@@ -27,16 +27,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.call.create_uc_call(uc_call: Models::Shared::UcCall.new(
-  answer_at: DateTime.iso8601('2025-06-12T15:12:26.726Z'),
+  answer_at: DateTime.iso8601('2025-06-13T05:29:10.312Z'),
   contacts: [],
-  conversation_identifier: '2ce524c3-afb2-4e4c-ba22-a24f143aff82',
+  conversation_identifier: '8e9149c4-322e-4ddb-8912-888ab64c6f27',
   cost_amount: 2.7016,
   created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
   currency: 'USD',
   disposition: 'CALLBACK',
   duration_seconds: 2132.0,
-  end_at: DateTime.iso8601('2024-06-15T03:41:54.855Z'),
-  id: '2ce524c3-afb2-4e4c-ba22-a24f143aff82',
+  end_at: DateTime.iso8601('2024-06-15T11:21:26.464Z'),
+  id: '8e9149c4-322e-4ddb-8912-888ab64c6f27',
   is_private: false,
   metadata: [
     Models::Shared::UcMetadata.new(
@@ -44,7 +44,7 @@ res = s.call.create_uc_call(uc_call: Models::Shared::UcCall.new(
 
       },
       format: Models::Shared::UcMetadataFormat::TEXT,
-      id: 'bb58a10e-0773-4252-970e-4494622d9d5a',
+      id: '6a5d8775-2f83-476d-87ec-88e02f515f61',
       namespace: 'custom',
       slug: 'custom_field',
       value: 'curo'
@@ -52,7 +52,7 @@ res = s.call.create_uc_call(uc_call: Models::Shared::UcCall.new(
   ],
   notes: 'Torrens est arbor audentia laboriosam.',
   queue_identifier: 'YvIYeD8s',
-  start_at: DateTime.iso8601('2023-12-26T22:29:50.199Z'),
+  start_at: DateTime.iso8601('2023-12-27T03:01:44.805Z'),
   status: Models::Shared::UcCallStatus::IN_PROGRESS,
   tags: [
     'ratione',
@@ -62,7 +62,7 @@ res = s.call.create_uc_call(uc_call: Models::Shared::UcCall.new(
     type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
   ),
   type: Models::Shared::UcCallType::INBOUND,
-  updated_at: DateTime.iso8601('2023-08-07T10:46:35.637Z'),
+  updated_at: DateTime.iso8601('2023-08-07T12:43:27.794Z'),
   user_phone: '1-894-431-7163 x39343'
 ), connection_id: '<id>')
 
@@ -197,16 +197,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchUcCallRequest.new(
   uc_call: Models::Shared::UcCall.new(
-    answer_at: DateTime.iso8601('2025-06-12T15:12:26.736Z'),
+    answer_at: DateTime.iso8601('2025-06-13T05:29:10.319Z'),
     contacts: [],
-    conversation_identifier: '5d5bb037-2a03-4bbb-85c7-a127dae3add2',
+    conversation_identifier: '8c6af78a-6b20-4835-9071-0487779f8ae0',
     cost_amount: 2.7016,
     created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
     currency: 'USD',
     disposition: 'CALLBACK',
     duration_seconds: 2132.0,
-    end_at: DateTime.iso8601('2024-06-15T03:41:54.861Z'),
-    id: '5d5bb037-2a03-4bbb-85c7-a127dae3add2',
+    end_at: DateTime.iso8601('2024-06-15T11:21:26.468Z'),
+    id: '8c6af78a-6b20-4835-9071-0487779f8ae0',
     is_private: false,
     metadata: [
       Models::Shared::UcMetadata.new(
@@ -214,7 +214,7 @@ req = Models::Operations::PatchUcCallRequest.new(
 
         },
         format: Models::Shared::UcMetadataFormat::TEXT,
-        id: 'e11549aa-9926-4368-8092-a859968bf8dd',
+        id: 'd8a96de0-05bd-4e0d-a56c-ee4032226d7e',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'curo'
@@ -222,7 +222,7 @@ req = Models::Operations::PatchUcCallRequest.new(
     ],
     notes: 'Torrens est arbor audentia laboriosam.',
     queue_identifier: 'YvIYeD8s',
-    start_at: DateTime.iso8601('2023-12-26T22:29:50.202Z'),
+    start_at: DateTime.iso8601('2023-12-27T03:01:44.807Z'),
     status: Models::Shared::UcCallStatus::IN_PROGRESS,
     tags: [
       'ratione',
@@ -232,7 +232,7 @@ req = Models::Operations::PatchUcCallRequest.new(
       type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
     ),
     type: Models::Shared::UcCallType::INBOUND,
-    updated_at: DateTime.iso8601('2023-08-07T10:46:35.638Z'),
+    updated_at: DateTime.iso8601('2023-08-07T12:43:27.795Z'),
     user_phone: '1-894-431-7163 x39343'
   ),
   connection_id: '<id>',
@@ -281,16 +281,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateUcCallRequest.new(
   uc_call: Models::Shared::UcCall.new(
-    answer_at: DateTime.iso8601('2025-06-12T15:12:26.736Z'),
+    answer_at: DateTime.iso8601('2025-06-13T05:29:10.319Z'),
     contacts: [],
-    conversation_identifier: '5d5bb037-2a03-4bbb-85c7-a127dae3add2',
+    conversation_identifier: '8c6af78a-6b20-4835-9071-0487779f8ae0',
     cost_amount: 2.7016,
     created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
     currency: 'USD',
     disposition: 'CALLBACK',
     duration_seconds: 2132.0,
-    end_at: DateTime.iso8601('2024-06-15T03:41:54.861Z'),
-    id: '5d5bb037-2a03-4bbb-85c7-a127dae3add2',
+    end_at: DateTime.iso8601('2024-06-15T11:21:26.468Z'),
+    id: '8c6af78a-6b20-4835-9071-0487779f8ae0',
     is_private: false,
     metadata: [
       Models::Shared::UcMetadata.new(
@@ -298,7 +298,7 @@ req = Models::Operations::UpdateUcCallRequest.new(
 
         },
         format: Models::Shared::UcMetadataFormat::TEXT,
-        id: 'e11549aa-9926-4368-8092-a859968bf8dd',
+        id: 'd8a96de0-05bd-4e0d-a56c-ee4032226d7e',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'curo'
@@ -306,7 +306,7 @@ req = Models::Operations::UpdateUcCallRequest.new(
     ],
     notes: 'Torrens est arbor audentia laboriosam.',
     queue_identifier: 'YvIYeD8s',
-    start_at: DateTime.iso8601('2023-12-26T22:29:50.202Z'),
+    start_at: DateTime.iso8601('2023-12-27T03:01:44.807Z'),
     status: Models::Shared::UcCallStatus::IN_PROGRESS,
     tags: [
       'ratione',
@@ -316,7 +316,7 @@ req = Models::Operations::UpdateUcCallRequest.new(
       type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
     ),
     type: Models::Shared::UcCallType::INBOUND,
-    updated_at: DateTime.iso8601('2023-08-07T10:46:35.638Z'),
+    updated_at: DateTime.iso8601('2023-08-07T12:43:27.795Z'),
     user_phone: '1-894-431-7163 x39343'
   ),
   connection_id: '<id>',

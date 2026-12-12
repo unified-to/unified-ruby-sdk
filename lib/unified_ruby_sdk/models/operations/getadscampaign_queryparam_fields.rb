@@ -34,6 +34,12 @@ module UnifiedRubySDK
           HAS_EU_POLITICAL_ADS = new('has_eu_political_ads')
           LABELS = new('labels')
           KPI = new('kpi')
+          BID_STRATEGY = new('bid_strategy')
+          TRACKING_URL_TEMPLATE = new('tracking_url_template')
+          FINAL_URL_SUFFIX = new('final_url_suffix')
+          URL_CUSTOM_PARAMETERS = new('url_custom_parameters')
+          NETWORKS = new('networks')
+          OPTIMIZATION_SCORE = new('optimization_score')
           METADATA = new('metadata')
           RAW = new('raw')
         end

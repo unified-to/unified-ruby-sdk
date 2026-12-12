@@ -39,19 +39,19 @@ res = s.campaign.create_ads_campaign(ads_campaign: Models::Shared::AdsCampaign.n
   category: 'CREDIT',
   created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
   currency: 'USD',
-  effective_status: Models::Shared::EffectiveStatus::NOT_ELIGIBLE,
-  end_at: DateTime.iso8601('2025-07-05T22:08:21.820Z'),
-  id: '1ba99bfa-4f79-4893-a718-41b5e8b06f8b',
+  effective_status: Models::Shared::AdsCampaignEffectiveStatus::NOT_ELIGIBLE,
+  end_at: DateTime.iso8601('2025-07-06T14:46:25.723Z'),
+  id: '8c09213e-1575-4343-88bd-86d2442d4767',
   labels: [
     'adsuesco',
   ],
   metadata: [],
   name: 'Davis-Ziemann - Gerhold',
-  start_at: DateTime.iso8601('2022-07-23T09:07:47.681Z'),
+  start_at: DateTime.iso8601('2022-07-23T10:02:53.138Z'),
   status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
   targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
   total_spend_amount: 2349.8_642_875_347_286,
-  updated_at: DateTime.iso8601('2026-02-12T07:24:09.947Z')
+  updated_at: DateTime.iso8601('2026-02-13T03:15:47.375Z')
 ), connection_id: '<id>')
 
 unless res.ads_campaign.nil?
@@ -99,7 +99,7 @@ res = s.campaign.create_martech_campaign(marketing_campaign: Models::Shared::Mar
   created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
   from_email: 'liana.dare@gmail.com',
   from_name: 'Liana Dare',
-  id: 'c2d85a50-4dca-4ea9-8644-66a5c220e8f2',
+  id: '42dbacd8-56bc-4666-8fdd-fec5ed847645',
   metadata: [],
   name: 'Sumo trepide utpote conculco tibi solio supplanto.',
   preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -108,7 +108,7 @@ res = s.campaign.create_martech_campaign(marketing_campaign: Models::Shared::Mar
   status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
   subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
   type: 'absplit',
-  updated_at: DateTime.iso8601('2022-07-13T08:17:53.784Z')
+  updated_at: DateTime.iso8601('2022-07-13T18:24:12.933Z')
 ), connection_id: '<id>')
 
 unless res.marketing_campaign.nil?
@@ -334,19 +334,19 @@ req = Models::Operations::PatchAdsCampaignRequest.new(
     category: 'CREDIT',
     created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
     currency: 'USD',
-    effective_status: Models::Shared::EffectiveStatus::NOT_ELIGIBLE,
-    end_at: DateTime.iso8601('2025-07-05T22:08:21.867Z'),
-    id: '2072940f-569c-4c77-9081-7b635a10aa3a',
+    effective_status: Models::Shared::AdsCampaignEffectiveStatus::NOT_ELIGIBLE,
+    end_at: DateTime.iso8601('2025-07-06T14:46:25.758Z'),
+    id: 'c4eb01c1-af3d-44fe-8458-2c5b1a0896d7',
     labels: [
       'adsuesco',
     ],
     metadata: [],
     name: 'Davis-Ziemann - Gerhold',
-    start_at: DateTime.iso8601('2022-07-23T09:07:47.683Z'),
+    start_at: DateTime.iso8601('2022-07-23T10:02:53.140Z'),
     status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
     targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
     total_spend_amount: 2349.8_642_875_347_286,
-    updated_at: DateTime.iso8601('2026-02-12T07:24:10.004Z')
+    updated_at: DateTime.iso8601('2026-02-13T03:15:47.417Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -397,7 +397,7 @@ req = Models::Operations::PatchMartechCampaignRequest.new(
     created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
     from_email: 'liana.dare@gmail.com',
     from_name: 'Liana Dare',
-    id: '593a93e0-e7ee-43bd-ab96-3adcf72b5b81',
+    id: '6bca6e80-1a06-4fb8-92c3-1ffb21656b9b',
     metadata: [],
     name: 'Sumo trepide utpote conculco tibi solio supplanto.',
     preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -406,7 +406,7 @@ req = Models::Operations::PatchMartechCampaignRequest.new(
     status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
     subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
     type: 'absplit',
-    updated_at: DateTime.iso8601('2022-07-13T08:17:53.786Z')
+    updated_at: DateTime.iso8601('2022-07-13T18:24:12.934Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -543,19 +543,19 @@ req = Models::Operations::UpdateAdsCampaignRequest.new(
     category: 'CREDIT',
     created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
     currency: 'USD',
-    effective_status: Models::Shared::EffectiveStatus::NOT_ELIGIBLE,
-    end_at: DateTime.iso8601('2025-07-05T22:08:21.867Z'),
-    id: '2072940f-569c-4c77-9081-7b635a10aa3a',
+    effective_status: Models::Shared::AdsCampaignEffectiveStatus::NOT_ELIGIBLE,
+    end_at: DateTime.iso8601('2025-07-06T14:46:25.758Z'),
+    id: 'c4eb01c1-af3d-44fe-8458-2c5b1a0896d7',
     labels: [
       'adsuesco',
     ],
     metadata: [],
     name: 'Davis-Ziemann - Gerhold',
-    start_at: DateTime.iso8601('2022-07-23T09:07:47.683Z'),
+    start_at: DateTime.iso8601('2022-07-23T10:02:53.140Z'),
     status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
     targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
     total_spend_amount: 2349.8_642_875_347_286,
-    updated_at: DateTime.iso8601('2026-02-12T07:24:10.004Z')
+    updated_at: DateTime.iso8601('2026-02-13T03:15:47.417Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -606,7 +606,7 @@ req = Models::Operations::UpdateMartechCampaignRequest.new(
     created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
     from_email: 'liana.dare@gmail.com',
     from_name: 'Liana Dare',
-    id: '593a93e0-e7ee-43bd-ab96-3adcf72b5b81',
+    id: '6bca6e80-1a06-4fb8-92c3-1ffb21656b9b',
     metadata: [],
     name: 'Sumo trepide utpote conculco tibi solio supplanto.',
     preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -615,7 +615,7 @@ req = Models::Operations::UpdateMartechCampaignRequest.new(
     status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
     subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
     type: 'absplit',
-    updated_at: DateTime.iso8601('2022-07-13T08:17:53.786Z')
+    updated_at: DateTime.iso8601('2022-07-13T18:24:12.934Z')
   ),
   connection_id: '<id>',
   id: '<id>'
