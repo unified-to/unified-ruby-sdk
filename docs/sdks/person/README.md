@@ -8,6 +8,7 @@
 * [list_enrich_people](#list_enrich_people) - Retrieve enrichment information for a person
 * [list_unified_people](#list_unified_people) - Search for persons by email addresses
 * [remove_unified_person](#remove_unified_person) - Erase email addresses from the unified persons
+* [search_enrich_people](#search_enrich_people) - Search for people
 
 ## get_unified_person
 
@@ -166,6 +167,50 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::RemoveUnifiedPersonResponse)](../../models/operations/removeunifiedpersonresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## search_enrich_people
+
+Returns the people matching the search parameters. Search results may hold fewer fields than a lookup; enrich a result by its id for the rest.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="searchEnrichPeople" method="get" path="/enrich/{connection_id}/person/search" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::SearchEnrichPeopleRequest.new(
+  connection_id: '<id>'
+)
+res = s.person.search_enrich_people(request: req)
+
+unless res.enrich_persons.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                             | Type                                                                                                  | Required                                                                                              | Description                                                                                           |
+| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `request`                                                                                             | [Models::Operations::SearchEnrichPeopleRequest](../../models/operations/searchenrichpeoplerequest.md) | :heavy_check_mark:                                                                                    | The request object to use for the request.                                                            |
+
+### Response
+
+**[T.nilable(Models::Operations::SearchEnrichPeopleResponse)](../../models/operations/searchenrichpeopleresponse.md)**
 
 ### Errors
 

@@ -19,6 +19,7 @@ module UnifiedRubySDK
           USER_ID = new('user_id')
           METADATA = new('metadata')
           RAW = new('raw')
+          IS_PRIVATE = new('is_private')
         end
       end
     end

@@ -1,9 +1,9 @@
-speakeasyVersion: 1.814.3
+speakeasyVersion: 1.814.4
 sources:
     my-source:
         sourceNamespace: my-source
-        sourceRevisionDigest: sha256:7bc5398e3e8faebfdca8260c6043bfecc1a9e871b0710192190853a5eb56d564
-        sourceBlobDigest: sha256:afba535a63a39f0ef3804396c9066c51ff73e5cc9da91676aaae017c64d361f4
+        sourceRevisionDigest: sha256:4c95e4bb3681f6dec8db6e73d2be45f91db1e229c2f5120cf000de936b7577e7
+        sourceBlobDigest: sha256:76c146aef1e1206a69c79d8dc80fb7bf47f7e8cc0c6c24e8f774f56ede46cbed
         tags:
             - latest
             - "1.0"
@@ -11,10 +11,10 @@ targets:
     ruby-target:
         source: my-source
         sourceNamespace: my-source
-        sourceRevisionDigest: sha256:7bc5398e3e8faebfdca8260c6043bfecc1a9e871b0710192190853a5eb56d564
-        sourceBlobDigest: sha256:afba535a63a39f0ef3804396c9066c51ff73e5cc9da91676aaae017c64d361f4
+        sourceRevisionDigest: sha256:4c95e4bb3681f6dec8db6e73d2be45f91db1e229c2f5120cf000de936b7577e7
+        sourceBlobDigest: sha256:76c146aef1e1206a69c79d8dc80fb7bf47f7e8cc0c6c24e8f774f56ede46cbed
         codeSamplesNamespace: my-source-ruby-code-samples
-        codeSamplesRevisionDigest: sha256:877522b2ab6b4448ccda22cf7aa663d8f49b1d3c8206e492c31c4ade06d496e6
+        codeSamplesRevisionDigest: sha256:ff3c16c09b3d8501b7bc1dcc9e16511d4e7f6821e2d170bc3cbb02c5aa54873e
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

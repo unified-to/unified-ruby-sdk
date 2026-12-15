@@ -36,6 +36,12 @@ module UnifiedRubySDK
         field :industry, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('industry') } }
         # The Crunchbase URL of the company
         field :instagram_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('instagram_url') } }
+        # The amount raised in the company's latest funding round, in USD
+        field :last_funding_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_funding_amount') } }
+        # When the company's latest funding round was announced (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
+        field :last_funding_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_funding_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # The type of the company's latest funding round
+        field :last_funding_type, Crystalline::Nilable.new(Models::Shared::LastFundingType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_funding_type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::LastFundingType, true) } }
         # The LinkedIn URL of the company
         field :linkedin_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('linkedin_url') } }
         # The URL of the logo of the company
@@ -52,8 +58,12 @@ module UnifiedRubySDK
         field :sic_code, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('sic_code') } }
         # The stock ticker of the company (eg. AMZN)
         field :stock, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('stock') } }
+        # Keyword tags or categories that the integration gives the company
+        field :tags, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('tags') } }
         # An array of telephones for this company
         field :telephones, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::EnrichTelephone)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('telephones') } }
+        # The total amount the company has raised across all funding rounds, in USD
+        field :total_funding_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('total_funding_amount') } }
         # The twitter handle of the company
         field :twitter_handle, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('twitter_handle') } }
         # The twitter URL of the company
@@ -67,8 +77,8 @@ module UnifiedRubySDK
         # The Youtube URL of the company
         field :youtube_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('youtube_url') } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyEnrichCompanyAddress), alexa_rank: T.nilable(::Float), created_at: T.nilable(::DateTime), crunchbase_url: T.nilable(::String), description: T.nilable(::String), domain: T.nilable(::String), employees: T.nilable(::String), exchange: T.nilable(::String), facebook_url: T.nilable(::String), id: T.nilable(::String), industry: T.nilable(::String), instagram_url: T.nilable(::String), linkedin_url: T.nilable(::String), logo_url: T.nilable(::String), naics_code: T.nilable(::Float), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), revenue: T.nilable(::String), sic_code: T.nilable(::Float), stock: T.nilable(::String), telephones: T.nilable(T::Array[Models::Shared::EnrichTelephone]), twitter_handle: T.nilable(::String), twitter_url: T.nilable(::String), updated_at: T.nilable(::DateTime), year_founded: T.nilable(::Float), yelp_url: T.nilable(::String), youtube_url: T.nilable(::String)).void }
-        def initialize(address: nil, alexa_rank: nil, created_at: nil, crunchbase_url: nil, description: nil, domain: nil, employees: nil, exchange: nil, facebook_url: nil, id: nil, industry: nil, instagram_url: nil, linkedin_url: nil, logo_url: nil, naics_code: nil, name: nil, raw: nil, revenue: nil, sic_code: nil, stock: nil, telephones: nil, twitter_handle: nil, twitter_url: nil, updated_at: nil, year_founded: nil, yelp_url: nil, youtube_url: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyEnrichCompanyAddress), alexa_rank: T.nilable(::Float), created_at: T.nilable(::DateTime), crunchbase_url: T.nilable(::String), description: T.nilable(::String), domain: T.nilable(::String), employees: T.nilable(::String), exchange: T.nilable(::String), facebook_url: T.nilable(::String), id: T.nilable(::String), industry: T.nilable(::String), instagram_url: T.nilable(::String), last_funding_amount: T.nilable(::Float), last_funding_at: T.nilable(::DateTime), last_funding_type: T.nilable(Models::Shared::LastFundingType), linkedin_url: T.nilable(::String), logo_url: T.nilable(::String), naics_code: T.nilable(::Float), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), revenue: T.nilable(::String), sic_code: T.nilable(::Float), stock: T.nilable(::String), tags: T.nilable(T::Array[::String]), telephones: T.nilable(T::Array[Models::Shared::EnrichTelephone]), total_funding_amount: T.nilable(::Float), twitter_handle: T.nilable(::String), twitter_url: T.nilable(::String), updated_at: T.nilable(::DateTime), year_founded: T.nilable(::Float), yelp_url: T.nilable(::String), youtube_url: T.nilable(::String)).void }
+        def initialize(address: nil, alexa_rank: nil, created_at: nil, crunchbase_url: nil, description: nil, domain: nil, employees: nil, exchange: nil, facebook_url: nil, id: nil, industry: nil, instagram_url: nil, last_funding_amount: nil, last_funding_at: nil, last_funding_type: nil, linkedin_url: nil, logo_url: nil, naics_code: nil, name: nil, raw: nil, revenue: nil, sic_code: nil, stock: nil, tags: nil, telephones: nil, total_funding_amount: nil, twitter_handle: nil, twitter_url: nil, updated_at: nil, year_founded: nil, yelp_url: nil, youtube_url: nil)
           @address = address
           @alexa_rank = alexa_rank
           @created_at = created_at
@@ -81,6 +91,9 @@ module UnifiedRubySDK
           @id = id
           @industry = industry
           @instagram_url = instagram_url
+          @last_funding_amount = last_funding_amount
+          @last_funding_at = last_funding_at
+          @last_funding_type = last_funding_type
           @linkedin_url = linkedin_url
           @logo_url = logo_url
           @naics_code = naics_code
@@ -89,7 +102,9 @@ module UnifiedRubySDK
           @revenue = revenue
           @sic_code = sic_code
           @stock = stock
+          @tags = tags
           @telephones = telephones
+          @total_funding_amount = total_funding_amount
           @twitter_handle = twitter_handle
           @twitter_url = twitter_url
           @updated_at = updated_at
@@ -113,6 +128,9 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @industry == other.industry
           return false unless @instagram_url == other.instagram_url
+          return false unless @last_funding_amount == other.last_funding_amount
+          return false unless @last_funding_at == other.last_funding_at
+          return false unless @last_funding_type == other.last_funding_type
           return false unless @linkedin_url == other.linkedin_url
           return false unless @logo_url == other.logo_url
           return false unless @naics_code == other.naics_code
@@ -121,7 +139,9 @@ module UnifiedRubySDK
           return false unless @revenue == other.revenue
           return false unless @sic_code == other.sic_code
           return false unless @stock == other.stock
+          return false unless @tags == other.tags
           return false unless @telephones == other.telephones
+          return false unless @total_funding_amount == other.total_funding_amount
           return false unless @twitter_handle == other.twitter_handle
           return false unless @twitter_url == other.twitter_url
           return false unless @updated_at == other.updated_at

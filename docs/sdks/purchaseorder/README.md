@@ -41,7 +41,7 @@ res = s.purchaseorder.create_accounting_purchaseorder(accounting_purchaseorder: 
   category_ids: [],
   created_at: DateTime.iso8601('2020-12-12T07:17:47.021Z'),
   currency: 'EUR',
-  id: '62839826-0924-4983-b821-277821dd3ea5',
+  id: '00893fd2-cd20-4a3f-8139-de3d5b2825c4',
   lineitems: [],
   metadata: [],
   posted_at: DateTime.iso8601('2020-12-12T07:17:47.021Z'),
@@ -55,7 +55,7 @@ res = s.purchaseorder.create_accounting_purchaseorder(accounting_purchaseorder: 
   ),
   status: Models::Shared::AccountingPurchaseorderStatus::SUBMITTED,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2021-08-17T03:05:29.390Z')
+  updated_at: DateTime.iso8601('2021-08-17T11:00:35.380Z')
 ), connection_id: '<id>')
 
 unless res.accounting_purchaseorder.nil?
@@ -202,7 +202,7 @@ req = Models::Operations::PatchAccountingPurchaseorderRequest.new(
     category_ids: [],
     created_at: DateTime.iso8601('2020-12-12T07:17:47.021Z'),
     currency: 'EUR',
-    id: '0a2180a5-b3a9-4211-86ec-2ec571858c90',
+    id: '4484238c-dbdd-47b4-9ba8-c70c89c30514',
     lineitems: [],
     metadata: [],
     posted_at: DateTime.iso8601('2020-12-12T07:17:47.021Z'),
@@ -216,7 +216,7 @@ req = Models::Operations::PatchAccountingPurchaseorderRequest.new(
     ),
     status: Models::Shared::AccountingPurchaseorderStatus::SUBMITTED,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2021-08-17T03:05:29.392Z')
+    updated_at: DateTime.iso8601('2021-08-17T11:00:35.382Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -319,7 +319,7 @@ req = Models::Operations::UpdateAccountingPurchaseorderRequest.new(
     category_ids: [],
     created_at: DateTime.iso8601('2020-12-12T07:17:47.021Z'),
     currency: 'EUR',
-    id: '0a2180a5-b3a9-4211-86ec-2ec571858c90',
+    id: '4484238c-dbdd-47b4-9ba8-c70c89c30514',
     lineitems: [],
     metadata: [],
     posted_at: DateTime.iso8601('2020-12-12T07:17:47.021Z'),
@@ -333,7 +333,7 @@ req = Models::Operations::UpdateAccountingPurchaseorderRequest.new(
     ),
     status: Models::Shared::AccountingPurchaseorderStatus::SUBMITTED,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2021-08-17T03:05:29.392Z')
+    updated_at: DateTime.iso8601('2021-08-17T11:00:35.382Z')
   ),
   connection_id: '<id>',
   id: '<id>'

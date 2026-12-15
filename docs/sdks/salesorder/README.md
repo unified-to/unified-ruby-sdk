@@ -39,13 +39,13 @@ res = s.salesorder.create_accounting_salesorder(accounting_salesorder: Models::S
     region_code: 'MT'
   ),
   category_ids: [],
-  closed_at: DateTime.iso8601('2023-04-07T10:58:05.217Z'),
+  closed_at: DateTime.iso8601('2023-04-08T04:22:02.627Z'),
   created_at: DateTime.iso8601('2022-01-17T16:11:50.310Z'),
   currency: 'USD',
   discount_amount: 0.0,
   fees: [],
   fulfillment_type: Models::Shared::FulfillmentType::OTHER,
-  id: 'b3b03ce3-a6d4-4721-8251-92048436c67c',
+  id: '65bdbc9c-0624-4722-a9f0-22677aaa1dd8',
   lineitems: [],
   metadata: [],
   order_number: '832663',
@@ -68,7 +68,7 @@ res = s.salesorder.create_accounting_salesorder(accounting_salesorder: Models::S
   tax_amount: 0.0,
   tip_amount: 0.0,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2023-04-07T10:58:05.217Z')
+  updated_at: DateTime.iso8601('2023-04-08T04:22:02.627Z')
 ), connection_id: '<id>')
 
 unless res.accounting_salesorder.nil?
@@ -213,13 +213,13 @@ req = Models::Operations::PatchAccountingSalesorderRequest.new(
       region_code: 'MT'
     ),
     category_ids: [],
-    closed_at: DateTime.iso8601('2023-04-07T10:58:05.221Z'),
+    closed_at: DateTime.iso8601('2023-04-08T04:22:02.633Z'),
     created_at: DateTime.iso8601('2022-01-17T16:11:50.310Z'),
     currency: 'USD',
     discount_amount: 0.0,
     fees: [],
     fulfillment_type: Models::Shared::FulfillmentType::OTHER,
-    id: 'e445ca39-b30e-4b47-98a9-eff99418ef7b',
+    id: 'd080d2f0-afc2-4017-9f77-2f2f3e4af970',
     lineitems: [],
     metadata: [],
     order_number: '832663',
@@ -242,7 +242,7 @@ req = Models::Operations::PatchAccountingSalesorderRequest.new(
     tax_amount: 0.0,
     tip_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-04-07T10:58:05.221Z')
+    updated_at: DateTime.iso8601('2023-04-08T04:22:02.633Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -343,13 +343,13 @@ req = Models::Operations::UpdateAccountingSalesorderRequest.new(
       region_code: 'MT'
     ),
     category_ids: [],
-    closed_at: DateTime.iso8601('2023-04-07T10:58:05.221Z'),
+    closed_at: DateTime.iso8601('2023-04-08T04:22:02.633Z'),
     created_at: DateTime.iso8601('2022-01-17T16:11:50.310Z'),
     currency: 'USD',
     discount_amount: 0.0,
     fees: [],
     fulfillment_type: Models::Shared::FulfillmentType::OTHER,
-    id: 'e445ca39-b30e-4b47-98a9-eff99418ef7b',
+    id: 'd080d2f0-afc2-4017-9f77-2f2f3e4af970',
     lineitems: [],
     metadata: [],
     order_number: '832663',
@@ -372,7 +372,7 @@ req = Models::Operations::UpdateAccountingSalesorderRequest.new(
     tax_amount: 0.0,
     tip_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-04-07T10:58:05.221Z')
+    updated_at: DateTime.iso8601('2023-04-08T04:22:02.633Z')
   ),
   connection_id: '<id>',
   id: '<id>'

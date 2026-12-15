@@ -54,12 +54,16 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def list_class_id=(str_); end
   def list_collection_id(); end
   def list_collection_id=(str_); end
+  def list_company_domain(); end
+  def list_company_domain=(str_); end
   def list_company_id(); end
   def list_company_id=(str_); end
   def list_contact_id(); end
   def list_contact_id=(str_); end
   def list_content_id(); end
   def list_content_id=(str_); end
+  def list_country(); end
+  def list_country=(str_); end
   def list_course_id(); end
   def list_course_id=(str_); end
   def list_customer_id(); end
@@ -80,6 +84,10 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def list_effective_status=(str_); end
   def list_email(); end
   def list_email=(str_); end
+  def list_employees_gte(); end
+  def list_employees_gte=(str_); end
+  def list_employees_lte(); end
+  def list_employees_lte=(str_); end
   def list_end_lt(); end
   def list_end_lt=(str_); end
   def list_event_id(); end
@@ -116,6 +124,16 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def list_job_id=(str_); end
   def list_label_id(); end
   def list_label_id=(str_); end
+  def list_last_funded_gte(); end
+  def list_last_funded_gte=(str_); end
+  def list_last_funded_lte(); end
+  def list_last_funded_lte=(str_); end
+  def list_last_funding_amount_gte(); end
+  def list_last_funding_amount_gte=(str_); end
+  def list_last_funding_amount_lte(); end
+  def list_last_funding_amount_lte=(str_); end
+  def list_last_funding_type(); end
+  def list_last_funding_type=(str_); end
   def list_lead_id(); end
   def list_lead_id=(str_); end
   def list_lease_id(); end
@@ -230,6 +248,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def list_student_id=(str_); end
   def list_table_id(); end
   def list_table_id=(str_); end
+  def list_tags(); end
+  def list_tags=(str_); end
   def list_task_id(); end
   def list_task_id=(str_); end
   def list_teacher_id(); end
@@ -238,6 +258,12 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def list_template_id=(str_); end
   def list_ticket_id(); end
   def list_ticket_id=(str_); end
+  def list_title(); end
+  def list_title=(str_); end
+  def list_total_funding_amount_gte(); end
+  def list_total_funding_amount_gte=(str_); end
+  def list_total_funding_amount_lte(); end
+  def list_total_funding_amount_lte=(str_); end
   def list_type(); end
   def list_type=(str_); end
   def list_unit_id(); end
@@ -312,6 +338,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def search_domain=(str_); end
   def search_email(); end
   def search_email=(str_); end
+  def search_id(); end
+  def search_id=(str_); end
   def search_linkedinurl(); end
   def search_linkedinurl=(str_); end
   def search_name(); end

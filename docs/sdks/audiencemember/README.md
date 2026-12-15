@@ -33,12 +33,12 @@ res = s.audiencemember.create_ads_audiencemember(ads_audiencemember: Models::Sha
     'Dolly.Johnson30@gmail.com',
   ],
   first_name: 'Amber',
-  id: 'c3707ad2-093d-42c4-8128-74269d38841e',
+  id: 'cd41fcb0-5b47-4bd2-a2f7-7115db70cc27',
   job_title: 'Chief Assurance Administrator',
   last_name: 'O\'Reilly',
   metadata: [],
   postal_code: '92677',
-  updated_at: DateTime.iso8601('2025-09-06T05:24:24.416Z')
+  updated_at: DateTime.iso8601('2025-09-08T11:36:01.561Z')
 ), connection_id: '<id>')
 
 unless res.ads_audiencemember.nil?

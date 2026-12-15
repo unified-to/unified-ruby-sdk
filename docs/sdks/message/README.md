@@ -30,17 +30,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.message.create_messaging_message(messaging_message: Models::Shared::MessagingMessage.new(
   attachments: [
     Models::Shared::MessagingAttachment.new(
-      content_identifier: 'b992f94a-0457-40f7-85cb-d913d4c1c664',
+      content_identifier: 'b94ec4a8-d513-4e02-87ec-acbcead623e8',
       content_type: 'coaegresco',
       download_url: 'https://rotating-advertisement.org',
       filename: 'super',
-      message_id: 'c246b74a-6de0-4bcc-87db-459972743fbe',
+      message_id: 'd53fa8bf-4f14-4a23-8689-96f0dd4fe8d2',
       size: 327.0
     ),
   ],
   buttons: [
     Models::Shared::MessagingButton.new(
-      id: '578bce08-830f-4e37-a345-30f1638162e6',
+      id: 'c54f838f-40af-4f86-8b2f-50d327505a3a',
       text: 'comparo'
     ),
   ],
@@ -48,7 +48,7 @@ res = s.message.create_messaging_message(messaging_message: Models::Shared::Mess
   destination_members: [],
   has_children: true,
   hidden_members: [],
-  id: 'c246b74a-6de0-4bcc-87db-459972743fbe',
+  id: 'd53fa8bf-4f14-4a23-8689-96f0dd4fe8d2',
   is_unread: false,
   mentioned_members: [],
   message: 'Sum utique aliquid.',
@@ -57,7 +57,7 @@ res = s.message.create_messaging_message(messaging_message: Models::Shared::Mess
   metadata: [],
   reactions: [],
   subject: 'Summisse in.',
-  updated_at: DateTime.iso8601('2023-08-03T20:44:45.251Z'),
+  updated_at: DateTime.iso8601('2023-08-04T20:08:19.548Z'),
   web_url: 'https://grumpy-kit.net'
 ), connection_id: '<id>')
 
@@ -194,17 +194,17 @@ req = Models::Operations::PatchMessagingMessageRequest.new(
   messaging_message: Models::Shared::MessagingMessage.new(
     attachments: [
       Models::Shared::MessagingAttachment.new(
-        content_identifier: 'fea550b8-c1a7-447e-a290-b91e237c7862',
+        content_identifier: 'dac8c8d1-37cd-41c0-baf9-e590f7d418f0',
         content_type: 'coaegresco',
         download_url: 'https://rotating-advertisement.org',
         filename: 'super',
-        message_id: 'f618ca45-9ab4-498d-974f-22cb5d420207',
+        message_id: 'd7fb75c1-c44d-4b34-9900-9668e1135266',
         size: 327.0
       ),
     ],
     buttons: [
       Models::Shared::MessagingButton.new(
-        id: '9bd6df11-ede3-4fc2-a098-83c341c098b1',
+        id: '18010e02-49c4-46dd-ac61-77cae19326a0',
         text: 'comparo'
       ),
     ],
@@ -212,7 +212,7 @@ req = Models::Operations::PatchMessagingMessageRequest.new(
     destination_members: [],
     has_children: true,
     hidden_members: [],
-    id: 'f618ca45-9ab4-498d-974f-22cb5d420207',
+    id: 'd7fb75c1-c44d-4b34-9900-9668e1135266',
     is_unread: false,
     mentioned_members: [],
     message: 'Sum utique aliquid.',
@@ -221,7 +221,7 @@ req = Models::Operations::PatchMessagingMessageRequest.new(
     metadata: [],
     reactions: [],
     subject: 'Summisse in.',
-    updated_at: DateTime.iso8601('2023-08-03T20:44:45.255Z'),
+    updated_at: DateTime.iso8601('2023-08-04T20:08:19.551Z'),
     web_url: 'https://grumpy-kit.net'
   ),
   connection_id: '<id>',
@@ -314,17 +314,17 @@ req = Models::Operations::UpdateMessagingMessageRequest.new(
   messaging_message: Models::Shared::MessagingMessage.new(
     attachments: [
       Models::Shared::MessagingAttachment.new(
-        content_identifier: 'fea550b8-c1a7-447e-a290-b91e237c7862',
+        content_identifier: 'dac8c8d1-37cd-41c0-baf9-e590f7d418f0',
         content_type: 'coaegresco',
         download_url: 'https://rotating-advertisement.org',
         filename: 'super',
-        message_id: 'f618ca45-9ab4-498d-974f-22cb5d420207',
+        message_id: 'd7fb75c1-c44d-4b34-9900-9668e1135266',
         size: 327.0
       ),
     ],
     buttons: [
       Models::Shared::MessagingButton.new(
-        id: '9bd6df11-ede3-4fc2-a098-83c341c098b1',
+        id: '18010e02-49c4-46dd-ac61-77cae19326a0',
         text: 'comparo'
       ),
     ],
@@ -332,7 +332,7 @@ req = Models::Operations::UpdateMessagingMessageRequest.new(
     destination_members: [],
     has_children: true,
     hidden_members: [],
-    id: 'f618ca45-9ab4-498d-974f-22cb5d420207',
+    id: 'd7fb75c1-c44d-4b34-9900-9668e1135266',
     is_unread: false,
     mentioned_members: [],
     message: 'Sum utique aliquid.',
@@ -341,7 +341,7 @@ req = Models::Operations::UpdateMessagingMessageRequest.new(
     metadata: [],
     reactions: [],
     subject: 'Summisse in.',
-    updated_at: DateTime.iso8601('2023-08-03T20:44:45.255Z'),
+    updated_at: DateTime.iso8601('2023-08-04T20:08:19.551Z'),
     web_url: 'https://grumpy-kit.net'
   ),
   connection_id: '<id>',

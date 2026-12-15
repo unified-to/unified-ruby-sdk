@@ -16,6 +16,8 @@ class UnifiedRubySDK::Models::Shared::TicketingNote
   def description=(str_); end
   def id(); end
   def id=(str_); end
+  def is_private(); end
+  def is_private=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def raw(); end

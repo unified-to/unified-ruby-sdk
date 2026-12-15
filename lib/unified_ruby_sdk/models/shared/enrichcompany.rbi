@@ -32,6 +32,12 @@ class UnifiedRubySDK::Models::Shared::EnrichCompany
   def industry=(str_); end
   def instagram_url(); end
   def instagram_url=(str_); end
+  def last_funding_amount(); end
+  def last_funding_amount=(str_); end
+  def last_funding_at(); end
+  def last_funding_at=(str_); end
+  def last_funding_type(); end
+  def last_funding_type=(str_); end
   def linkedin_url(); end
   def linkedin_url=(str_); end
   def logo_url(); end
@@ -48,8 +54,12 @@ class UnifiedRubySDK::Models::Shared::EnrichCompany
   def sic_code=(str_); end
   def stock(); end
   def stock=(str_); end
+  def tags(); end
+  def tags=(str_); end
   def telephones(); end
   def telephones=(str_); end
+  def total_funding_amount(); end
+  def total_funding_amount=(str_); end
   def twitter_handle(); end
   def twitter_handle=(str_); end
   def twitter_url(); end

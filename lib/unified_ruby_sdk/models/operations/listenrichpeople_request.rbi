@@ -14,6 +14,8 @@ class UnifiedRubySDK::Models::Operations::ListEnrichPeopleRequest
   def company_name=(str_); end
   def email(); end
   def email=(str_); end
+  def id(); end
+  def id=(str_); end
   def linkedin_url(); end
   def linkedin_url=(str_); end
   def name(); end

@@ -18,6 +18,8 @@ module UnifiedRubySDK
         field :company_name, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'company_name', 'style': 'form', 'explode': true } }
         # The email of the person to search
         field :email, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'email', 'style': 'form', 'explode': true } }
+        # The integration's id of the person (from a person search)
+        field :id, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'id', 'style': 'form', 'explode': true } }
         # The LinkedIn URL of the person to search
         field :linkedin_url, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'linkedin_url', 'style': 'form', 'explode': true } }
         # The name of the person to search
@@ -25,11 +27,12 @@ module UnifiedRubySDK
         # The twitter handle of the person to search
         field :twitter, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'twitter', 'style': 'form', 'explode': true } }
 
-        sig { params(connection_id: ::String, company_name: T.nilable(::String), email: T.nilable(::String), linkedin_url: T.nilable(::String), name: T.nilable(::String), twitter: T.nilable(::String)).void }
-        def initialize(connection_id:, company_name: nil, email: nil, linkedin_url: nil, name: nil, twitter: nil)
+        sig { params(connection_id: ::String, company_name: T.nilable(::String), email: T.nilable(::String), id: T.nilable(::String), linkedin_url: T.nilable(::String), name: T.nilable(::String), twitter: T.nilable(::String)).void }
+        def initialize(connection_id:, company_name: nil, email: nil, id: nil, linkedin_url: nil, name: nil, twitter: nil)
           @connection_id = connection_id
           @company_name = company_name
           @email = email
+          @id = id
           @linkedin_url = linkedin_url
           @name = name
           @twitter = twitter
@@ -41,6 +44,7 @@ module UnifiedRubySDK
           return false unless @connection_id == other.connection_id
           return false unless @company_name == other.company_name
           return false unless @email == other.email
+          return false unless @id == other.id
           return false unless @linkedin_url == other.linkedin_url
           return false unless @name == other.name
           return false unless @twitter == other.twitter
