@@ -45,13 +45,13 @@ res = s.organization.create_ads_organization(ads_organization: Models::Shared::A
   account_number: 'TgWQyrQXzW',
   created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
   currency: 'USD',
-  id: '53b6364f-320e-4942-9788-a8a71fd15391',
+  id: '3dee8fb9-e4d5-47b8-b1e3-b6577056e342',
   managers: [],
   metadata: [],
   name: 'Ullrich, Collier and Metz',
   status: Models::Shared::AdsOrganizationStatus::PROCESSING,
   timezone: 'Pacific/Kanton',
-  updated_at: DateTime.iso8601('2026-05-18T01:16:33.474Z')
+  updated_at: DateTime.iso8601('2026-05-19T00:01:47.825Z')
 ), connection_id: '<id>')
 
 unless res.ads_organization.nil?
@@ -98,10 +98,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.organization.create_genai_organization(genai_organization: Models::Shared::GenaiOrganization.new(
   created_at: DateTime.iso8601('2020-10-27T16:03:47.122Z'),
   description: 'Subito teneo arbor.',
-  id: 'ace35c32-cdd7-4d05-96e8-f42b72608f54',
+  id: 'be1f74ae-fdc7-40fe-8835-dc4a2fbaec23',
   is_active: false,
   name: 'yum yuck',
-  updated_at: DateTime.iso8601('2023-02-16T01:33:29.805Z')
+  updated_at: DateTime.iso8601('2023-02-16T10:57:24.533Z')
 ), connection_id: '<id>')
 
 unless res.genai_organization.nil?
@@ -149,10 +149,10 @@ res = s.organization.create_repo_organization(repo_organization: Models::Shared:
   avatar_url: 'https://picsum.photos/seed/lrhLYL/442/3048',
   created_at: DateTime.iso8601('2022-07-07T00:18:40.748Z'),
   description: 'Stella coniuratio.',
-  id: '5e864e96-de10-41c6-b1aa-83a408fe18b8',
+  id: 'fd5254dc-dd2f-48f3-a968-a356ab553e5e',
   metadata: [],
   name: 'Reilly, Schamberger and Dickens',
-  updated_at: DateTime.iso8601('2023-09-05T00:16:53.573Z'),
+  updated_at: DateTime.iso8601('2023-09-05T06:50:09.219Z'),
   web_url: 'https://authorized-convection.name/'
 ), connection_id: '<id>')
 
@@ -355,7 +355,7 @@ end
 
 ## list_accounting_organizations
 
-Returns a list of AccountingOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -399,7 +399,7 @@ end
 
 ## list_ads_organizations
 
-Returns a list of AdsOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -443,7 +443,7 @@ end
 
 ## list_genai_organizations
 
-Returns a list of GenaiOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of GenaiOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -487,7 +487,7 @@ end
 
 ## list_repo_organizations
 
-Returns a list of RepoOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of RepoOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -551,13 +551,13 @@ req = Models::Operations::PatchAdsOrganizationRequest.new(
     account_number: 'TgWQyrQXzW',
     created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
     currency: 'USD',
-    id: '28b05963-0ea6-4c44-b9dd-42fd197e3f65',
+    id: '7bec0010-1c0d-4159-a8af-a2f25ce18dac',
     managers: [],
     metadata: [],
     name: 'Ullrich, Collier and Metz',
     status: Models::Shared::AdsOrganizationStatus::PROCESSING,
     timezone: 'Pacific/Kanton',
-    updated_at: DateTime.iso8601('2026-05-18T01:16:33.478Z')
+    updated_at: DateTime.iso8601('2026-05-19T00:01:47.830Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -607,10 +607,10 @@ req = Models::Operations::PatchGenaiOrganizationRequest.new(
   genai_organization: Models::Shared::GenaiOrganization.new(
     created_at: DateTime.iso8601('2020-10-27T16:03:47.122Z'),
     description: 'Subito teneo arbor.',
-    id: 'effeebff-d927-4b77-8752-accc3d5b1e41',
+    id: 'c12da732-82bf-445e-843e-4dcf4315fe56',
     is_active: false,
     name: 'yum yuck',
-    updated_at: DateTime.iso8601('2023-02-16T01:33:29.806Z')
+    updated_at: DateTime.iso8601('2023-02-16T10:57:24.534Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -661,10 +661,10 @@ req = Models::Operations::PatchRepoOrganizationRequest.new(
     avatar_url: 'https://picsum.photos/seed/lrhLYL/442/3048',
     created_at: DateTime.iso8601('2022-07-07T00:18:40.748Z'),
     description: 'Stella coniuratio.',
-    id: '3abe1994-99ae-466b-baa4-1cdae3317c0a',
+    id: '509dc151-aa8b-4bf6-8a1f-c390cde2cb02',
     metadata: [],
     name: 'Reilly, Schamberger and Dickens',
-    updated_at: DateTime.iso8601('2023-09-05T00:16:53.574Z'),
+    updated_at: DateTime.iso8601('2023-09-05T06:50:09.220Z'),
     web_url: 'https://authorized-convection.name/'
   ),
   connection_id: '<id>',
@@ -842,13 +842,13 @@ req = Models::Operations::UpdateAdsOrganizationRequest.new(
     account_number: 'TgWQyrQXzW',
     created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
     currency: 'USD',
-    id: '28b05963-0ea6-4c44-b9dd-42fd197e3f65',
+    id: '7bec0010-1c0d-4159-a8af-a2f25ce18dac',
     managers: [],
     metadata: [],
     name: 'Ullrich, Collier and Metz',
     status: Models::Shared::AdsOrganizationStatus::PROCESSING,
     timezone: 'Pacific/Kanton',
-    updated_at: DateTime.iso8601('2026-05-18T01:16:33.478Z')
+    updated_at: DateTime.iso8601('2026-05-19T00:01:47.830Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -898,10 +898,10 @@ req = Models::Operations::UpdateGenaiOrganizationRequest.new(
   genai_organization: Models::Shared::GenaiOrganization.new(
     created_at: DateTime.iso8601('2020-10-27T16:03:47.122Z'),
     description: 'Subito teneo arbor.',
-    id: 'effeebff-d927-4b77-8752-accc3d5b1e41',
+    id: 'c12da732-82bf-445e-843e-4dcf4315fe56',
     is_active: false,
     name: 'yum yuck',
-    updated_at: DateTime.iso8601('2023-02-16T01:33:29.806Z')
+    updated_at: DateTime.iso8601('2023-02-16T10:57:24.534Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -952,10 +952,10 @@ req = Models::Operations::UpdateRepoOrganizationRequest.new(
     avatar_url: 'https://picsum.photos/seed/lrhLYL/442/3048',
     created_at: DateTime.iso8601('2022-07-07T00:18:40.748Z'),
     description: 'Stella coniuratio.',
-    id: '3abe1994-99ae-466b-baa4-1cdae3317c0a',
+    id: '509dc151-aa8b-4bf6-8a1f-c390cde2cb02',
     metadata: [],
     name: 'Reilly, Schamberger and Dickens',
-    updated_at: DateTime.iso8601('2023-09-05T00:16:53.574Z'),
+    updated_at: DateTime.iso8601('2023-09-05T06:50:09.220Z'),
     web_url: 'https://authorized-convection.name/'
   ),
   connection_id: '<id>',

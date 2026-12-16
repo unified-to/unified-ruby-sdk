@@ -31,7 +31,7 @@ res = s.pipeline.create_crm_pipeline(crm_pipeline: Models::Shared::CrmPipeline.n
   created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
   deal_probability: 99.0,
   display_order: 8.0,
-  id: 'd52654c3-98f9-4956-96ad-d51bb4d49ddb',
+  id: '2401b445-dfb3-4968-9ce9-585ebd2188be',
   is_active: true,
   metadata: [],
   name: 'Bespoke Steel Chicken',
@@ -41,13 +41,13 @@ res = s.pipeline.create_crm_pipeline(crm_pipeline: Models::Shared::CrmPipeline.n
       created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
       deal_probability: 84.0,
       display_order: 72.0,
-      id: '33029d0b-3e8d-422b-b0ae-b4b57391dfcc',
+      id: '086c5c52-d5fb-4e96-9580-3d2e9fc66171',
       is_closed: true,
       name: 'Barba.',
-      updated_at: DateTime.iso8601('2025-11-19T14:25:38.267Z')
+      updated_at: DateTime.iso8601('2025-11-20T08:41:41.407Z')
     ),
   ],
-  updated_at: DateTime.iso8601('2025-12-12T04:25:03.939Z')
+  updated_at: DateTime.iso8601('2025-12-12T23:04:32.080Z')
 ), connection_id: '<id>')
 
 unless res.crm_pipeline.nil?
@@ -120,7 +120,7 @@ end
 
 ## list_crm_pipelines
 
-Returns a list of CrmPipelines. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CrmPipelines. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -184,7 +184,7 @@ req = Models::Operations::PatchCrmPipelineRequest.new(
     created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
     deal_probability: 99.0,
     display_order: 8.0,
-    id: 'd1ccf041-2a30-473c-85b9-3e2f9910fc32',
+    id: '62f94a8a-facb-414c-ac78-402d33c0df60',
     is_active: true,
     metadata: [],
     name: 'Bespoke Steel Chicken',
@@ -194,13 +194,13 @@ req = Models::Operations::PatchCrmPipelineRequest.new(
         created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
         deal_probability: 84.0,
         display_order: 72.0,
-        id: '61b10b56-df59-4394-9f76-45181a53fb8c',
+        id: '20e76fd4-6658-4d0b-9c3c-54504764fd04',
         is_closed: true,
         name: 'Barba.',
-        updated_at: DateTime.iso8601('2025-11-19T14:25:38.270Z')
+        updated_at: DateTime.iso8601('2025-11-20T08:41:41.410Z')
       ),
     ],
-    updated_at: DateTime.iso8601('2025-12-12T04:25:03.942Z')
+    updated_at: DateTime.iso8601('2025-12-12T23:04:32.083Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -293,7 +293,7 @@ req = Models::Operations::UpdateCrmPipelineRequest.new(
     created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
     deal_probability: 99.0,
     display_order: 8.0,
-    id: 'd1ccf041-2a30-473c-85b9-3e2f9910fc32',
+    id: '62f94a8a-facb-414c-ac78-402d33c0df60',
     is_active: true,
     metadata: [],
     name: 'Bespoke Steel Chicken',
@@ -303,13 +303,13 @@ req = Models::Operations::UpdateCrmPipelineRequest.new(
         created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
         deal_probability: 84.0,
         display_order: 72.0,
-        id: '61b10b56-df59-4394-9f76-45181a53fb8c',
+        id: '20e76fd4-6658-4d0b-9c3c-54504764fd04',
         is_closed: true,
         name: 'Barba.',
-        updated_at: DateTime.iso8601('2025-11-19T14:25:38.270Z')
+        updated_at: DateTime.iso8601('2025-11-20T08:41:41.410Z')
       ),
     ],
-    updated_at: DateTime.iso8601('2025-12-12T04:25:03.942Z')
+    updated_at: DateTime.iso8601('2025-12-12T23:04:32.083Z')
   ),
   connection_id: '<id>',
   id: '<id>'

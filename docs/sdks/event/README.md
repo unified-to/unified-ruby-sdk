@@ -49,13 +49,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.event.create_analytics_event(analytics_event: Models::Shared::AnalyticsEvent.new(
   created_at: DateTime.iso8601('2023-06-21T03:13:22.954Z'),
   event_type: Models::Shared::EventType::SCREEN_VIEW,
-  id: '6045b874-0162-40e3-bb8e-98129ba41fc5',
+  id: '333b8093-ddc7-4952-b2c0-015ed8987568',
   metadata: {
     'key' => Models::Shared::PropertyAnalyticsEventMetadata.new,
   },
   name: 'page_view',
   page_url: 'https://colossal-intellect.info/',
-  updated_at: DateTime.iso8601('2023-09-28T23:43:13.268Z')
+  updated_at: DateTime.iso8601('2023-09-29T01:40:57.829Z')
 ), connection_id: '<id>')
 
 unless res.analytics_event.nil?
@@ -103,9 +103,9 @@ res = s.event.create_calendar_event(calendar_event: Models::Shared::CalendarEven
   attachments: [],
   conference: [],
   created_at: '2019-08-04T14:33:51.814Z',
-  end_at: '2020-05-30T09:51:12.284Z',
+  end_at: '2020-05-30T12:38:30.560Z',
   has_conference: false,
-  id: 'f81dc209-8892-4037-8ec5-d6cf739d4085',
+  id: 'dbf39869-8cc4-4f82-991f-7628ee3701ad',
   is_all_day: false,
   is_free: false,
   is_private: false,
@@ -115,15 +115,15 @@ res = s.event.create_calendar_event(calendar_event: Models::Shared::CalendarEven
   recurrence: [
     Models::Shared::CalendarEventRecurrence.new(
       count: 4.0,
-      end_at: DateTime.iso8601('2025-05-06T13:08:51.316Z'),
+      end_at: DateTime.iso8601('2025-05-07T08:41:50.242Z'),
       excluded_dates: [
-        '2024-03-08T00:17:58.144Z',
+        '2024-03-08T15:54:02.426Z',
       ],
       frequency: Models::Shared::CalendarEventRecurrenceFrequency::YEARLY,
       included_dates: [
-        '2023-08-05T21:39:16.270Z',
-        '2025-03-06T13:15:47.551Z',
-        '2024-05-07T10:49:37.180Z',
+        '2023-08-06T11:15:18.054Z',
+        '2025-03-07T08:14:44.186Z',
+        '2024-05-08T02:59:25.119Z',
       ],
       interval: 7.0,
       on_days: [
@@ -460,11 +460,11 @@ res = s.event.create_calendar_event(calendar_event: Models::Shared::CalendarEven
       week_start: Models::Shared::WeekStart::TU
     ),
   ],
-  start_at: '2020-05-30T00:26:03.072Z',
+  start_at: '2020-05-30T03:13:08.207Z',
   status: Models::Shared::CalendarEventStatus::CONFIRMED,
   subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
   timezone: 'Europe/Moscow',
-  updated_at: '2020-07-07T02:41:43.143Z',
+  updated_at: '2020-07-07T05:50:03.779Z',
   web_url: 'https://good-natured-numeracy.net'
 ), connection_id: '<id>')
 
@@ -556,13 +556,13 @@ res = s.event.create_crm_event(crm_event: Models::Shared::CrmEvent.new(
   call: Models::Shared::PropertyCrmEventCall.new(
     description: 'Accusantium attero deludo.',
     duration: 64.0,
-    start_at: DateTime.iso8601('2025-01-18T15:22:35.350Z')
+    start_at: DateTime.iso8601('2025-01-19T08:58:19.693Z')
   ),
   created_at: DateTime.iso8601('2020-07-14T04:53:23.784Z'),
-  id: 'f9a47f96-1e4c-4182-b0f9-808087a456ae',
+  id: '2e2ff529-2960-4a2f-901e-63782a09ca76',
   metadata: [],
   type: Models::Shared::CrmEventType::CALL,
-  updated_at: DateTime.iso8601('2026-12-05T04:36:29.251Z')
+  updated_at: DateTime.iso8601('2026-12-06T05:31:01.244Z')
 ), connection_id: '<id>')
 
 unless res.crm_event.nil?
@@ -807,7 +807,7 @@ end
 
 ## list_analytics_events
 
-Returns a list of AnalyticsEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AnalyticsEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -851,7 +851,7 @@ end
 
 ## list_calendar_events
 
-Returns a list of CalendarEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CalendarEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -895,7 +895,7 @@ end
 
 ## list_cdp_events
 
-Returns a list of CdpEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CdpEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -939,7 +939,7 @@ end
 
 ## list_clubs_events
 
-Returns a list of ClubsEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ClubsEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -983,7 +983,7 @@ end
 
 ## list_crm_events
 
-Returns a list of CrmEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CrmEvents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1047,9 +1047,9 @@ req = Models::Operations::PatchCalendarEventRequest.new(
     attachments: [],
     conference: [],
     created_at: '2019-08-04T14:33:51.814Z',
-    end_at: '2020-05-30T09:51:12.286Z',
+    end_at: '2020-05-30T12:38:30.562Z',
     has_conference: false,
-    id: 'ff0a10c8-827e-4b94-a5a2-f4ef5ce6e4e3',
+    id: 'a8428aa8-ce9a-4f15-9bd5-c62b6fe1d0ec',
     is_all_day: false,
     is_free: false,
     is_private: false,
@@ -1059,15 +1059,15 @@ req = Models::Operations::PatchCalendarEventRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 4.0,
-        end_at: DateTime.iso8601('2025-05-06T13:08:51.326Z'),
+        end_at: DateTime.iso8601('2025-05-07T08:41:50.253Z'),
         excluded_dates: [
-          '2024-03-08T00:17:58.152Z',
+          '2024-03-08T15:54:02.435Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::YEARLY,
         included_dates: [
-          '2023-08-05T21:39:16.277Z',
-          '2025-03-06T13:15:47.561Z',
-          '2024-05-07T10:49:37.188Z',
+          '2023-08-06T11:15:18.062Z',
+          '2025-03-07T08:14:44.197Z',
+          '2024-05-08T02:59:25.128Z',
         ],
         interval: 7.0,
         on_days: [
@@ -1404,11 +1404,11 @@ req = Models::Operations::PatchCalendarEventRequest.new(
         week_start: Models::Shared::WeekStart::TU
       ),
     ],
-    start_at: '2020-05-30T00:26:03.074Z',
+    start_at: '2020-05-30T03:13:08.209Z',
     status: Models::Shared::CalendarEventStatus::CONFIRMED,
     subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
     timezone: 'Europe/Moscow',
-    updated_at: '2020-07-07T02:41:43.144Z',
+    updated_at: '2020-07-07T05:50:03.781Z',
     web_url: 'https://good-natured-numeracy.net'
   ),
   connection_id: '<id>',
@@ -1506,13 +1506,13 @@ req = Models::Operations::PatchCrmEventRequest.new(
     call: Models::Shared::PropertyCrmEventCall.new(
       description: 'Accusantium attero deludo.',
       duration: 64.0,
-      start_at: DateTime.iso8601('2025-01-18T15:22:35.361Z')
+      start_at: DateTime.iso8601('2025-01-19T08:58:19.707Z')
     ),
     created_at: DateTime.iso8601('2020-07-14T04:53:23.784Z'),
-    id: '5d25ca0f-2aed-468d-bf92-212fd92eb99a',
+    id: '0a48f006-6d8d-44ee-a253-9bda575ce5ca',
     metadata: [],
     type: Models::Shared::CrmEventType::CALL,
-    updated_at: DateTime.iso8601('2026-12-05T04:36:29.266Z')
+    updated_at: DateTime.iso8601('2026-12-06T05:31:01.263Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1565,7 +1565,7 @@ req = Models::Operations::PatchMessagingEventRequest.new(
       name: ''
     ),
     created_at: DateTime.iso8601('2019-05-30T19:44:46.461Z'),
-    id: '56b40dd0-837e-4b0c-8c37-61d22c09130e',
+    id: 'eb81fee7-ef47-4689-b1d1-1a42cb720462',
     is_replacing_original: false,
     metadata: [],
     type: Models::Shared::MessagingEventType::BUTTON_CLICK
@@ -1745,9 +1745,9 @@ req = Models::Operations::UpdateCalendarEventRequest.new(
     attachments: [],
     conference: [],
     created_at: '2019-08-04T14:33:51.814Z',
-    end_at: '2020-05-30T09:51:12.286Z',
+    end_at: '2020-05-30T12:38:30.562Z',
     has_conference: false,
-    id: 'ff0a10c8-827e-4b94-a5a2-f4ef5ce6e4e3',
+    id: 'a8428aa8-ce9a-4f15-9bd5-c62b6fe1d0ec',
     is_all_day: false,
     is_free: false,
     is_private: false,
@@ -1757,15 +1757,15 @@ req = Models::Operations::UpdateCalendarEventRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 4.0,
-        end_at: DateTime.iso8601('2025-05-06T13:08:51.326Z'),
+        end_at: DateTime.iso8601('2025-05-07T08:41:50.253Z'),
         excluded_dates: [
-          '2024-03-08T00:17:58.152Z',
+          '2024-03-08T15:54:02.435Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::YEARLY,
         included_dates: [
-          '2023-08-05T21:39:16.277Z',
-          '2025-03-06T13:15:47.561Z',
-          '2024-05-07T10:49:37.188Z',
+          '2023-08-06T11:15:18.062Z',
+          '2025-03-07T08:14:44.197Z',
+          '2024-05-08T02:59:25.128Z',
         ],
         interval: 7.0,
         on_days: [
@@ -2102,11 +2102,11 @@ req = Models::Operations::UpdateCalendarEventRequest.new(
         week_start: Models::Shared::WeekStart::TU
       ),
     ],
-    start_at: '2020-05-30T00:26:03.074Z',
+    start_at: '2020-05-30T03:13:08.209Z',
     status: Models::Shared::CalendarEventStatus::CONFIRMED,
     subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
     timezone: 'Europe/Moscow',
-    updated_at: '2020-07-07T02:41:43.144Z',
+    updated_at: '2020-07-07T05:50:03.781Z',
     web_url: 'https://good-natured-numeracy.net'
   ),
   connection_id: '<id>',
@@ -2204,13 +2204,13 @@ req = Models::Operations::UpdateCrmEventRequest.new(
     call: Models::Shared::PropertyCrmEventCall.new(
       description: 'Accusantium attero deludo.',
       duration: 64.0,
-      start_at: DateTime.iso8601('2025-01-18T15:22:35.361Z')
+      start_at: DateTime.iso8601('2025-01-19T08:58:19.707Z')
     ),
     created_at: DateTime.iso8601('2020-07-14T04:53:23.784Z'),
-    id: '5d25ca0f-2aed-468d-bf92-212fd92eb99a',
+    id: '0a48f006-6d8d-44ee-a253-9bda575ce5ca',
     metadata: [],
     type: Models::Shared::CrmEventType::CALL,
-    updated_at: DateTime.iso8601('2026-12-05T04:36:29.266Z')
+    updated_at: DateTime.iso8601('2026-12-06T05:31:01.263Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2263,7 +2263,7 @@ req = Models::Operations::UpdateMessagingEventRequest.new(
       name: ''
     ),
     created_at: DateTime.iso8601('2019-05-30T19:44:46.461Z'),
-    id: '56b40dd0-837e-4b0c-8c37-61d22c09130e',
+    id: 'eb81fee7-ef47-4689-b1d1-1a42cb720462',
     is_replacing_original: false,
     metadata: [],
     type: Models::Shared::MessagingEventType::BUTTON_CLICK

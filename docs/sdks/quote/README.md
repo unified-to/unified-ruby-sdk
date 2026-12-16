@@ -76,7 +76,7 @@ res = s.quote.create_printing_quote(printing_quote: Models::Shared::PrintingQuot
   created_at: DateTime.iso8601('2019-01-02T03:42:06.944Z'),
   currency: 'USD',
   discount_amount: 0.0,
-  id: 'a55f54f1-6408-40f6-8735-a9bd8a24a2e6',
+  id: 'ef01cfd0-16c9-4561-b3e9-51f6d02199e9',
   lineitems: [
     Models::Shared::PrintingLineitem.new(
       files: [
@@ -194,9 +194,9 @@ res = s.quote.create_property_quote(property_quote: Models::Shared::PropertyQuot
   created_at: DateTime.iso8601('2020-12-18T19:14:11.415Z'),
   currency: 'USD',
   deposit_amount: 594.54,
-  end_at: DateTime.iso8601('2026-12-29'),
+  end_at: DateTime.iso8601('2026-12-30'),
   guests: 2.0,
-  id: '172c7a45-85ca-4d01-8405-af4cef4e2d81',
+  id: '0a120ebe-8374-490f-8f83-c319edf9e2bc',
   line_items: [
     Models::Shared::PropertyLineitem.new(
       amount: 1665.0,
@@ -218,7 +218,7 @@ res = s.quote.create_property_quote(property_quote: Models::Shared::PropertyQuot
       type: Models::Shared::PropertyLineitemType::TAX
     ),
   ],
-  start_at: DateTime.iso8601('2026-12-20'),
+  start_at: DateTime.iso8601('2026-12-21'),
   total_amount: 1981.8
 ), connection_id: '<id>')
 
@@ -292,7 +292,7 @@ end
 
 ## list_accounting_quotes
 
-Returns a list of AccountingQuotes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingQuotes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 

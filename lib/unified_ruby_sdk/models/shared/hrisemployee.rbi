@@ -14,6 +14,8 @@ class UnifiedRubySDK::Models::Shared::HrisEmployee
   def address=(str_); end
   def bio(); end
   def bio=(str_); end
+  def certifications(); end
+  def certifications=(str_); end
   def company_id(); end
   def company_id=(str_); end
   def compensation(); end
@@ -94,6 +96,8 @@ class UnifiedRubySDK::Models::Shared::HrisEmployee
   def seniority_started_at=(str_); end
   def service_started_at(); end
   def service_started_at=(str_); end
+  def skills(); end
+  def skills=(str_); end
   def ssn_sin(); end
   def ssn_sin=(str_); end
   def storage_quota_allocated(); end

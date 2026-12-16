@@ -28,7 +28,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.timeshift.create_hris_timeshift(hris_timeshift: Models::Shared::HrisTimeshift.new(
-  approved_at: DateTime.iso8601('2022-08-09T22:51:20.288Z'),
+  approved_at: DateTime.iso8601('2022-08-10T09:16:52.654Z'),
   compensation: [
     Models::Shared::HrisCompensation.new(
       amount: 76_761.0,
@@ -40,13 +40,13 @@ res = s.timeshift.create_hris_timeshift(hris_timeshift: Models::Shared::HrisTime
   ],
   created_at: DateTime.iso8601('2019-07-01T23:53:15.738Z'),
   employee_user_id: '<id>',
-  end_at: DateTime.iso8601('2026-11-20T10:44:52.447Z'),
+  end_at: DateTime.iso8601('2026-11-21T11:32:08.701Z'),
   hours: 6.0,
-  id: '06485a4b-2ab8-4a65-ae74-fedb58d5cc1b',
+  id: 'f6045f25-0054-40a0-9c3c-88c817896fc6',
   is_approved: false,
   metadata: [],
-  start_at: DateTime.iso8601('2023-08-12T07:12:29.876Z'),
-  updated_at: DateTime.iso8601('2021-07-16T22:43:00.362Z')
+  start_at: DateTime.iso8601('2023-08-12T21:00:30.228Z'),
+  updated_at: DateTime.iso8601('2021-07-17T05:34:08.534Z')
 ), connection_id: '<id>')
 
 unless res.hris_timeshift.nil?
@@ -119,7 +119,7 @@ end
 
 ## list_hris_timeshifts
 
-Returns a list of HrisTimeshifts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTimeshifts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -180,7 +180,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchHrisTimeshiftRequest.new(
   hris_timeshift: Models::Shared::HrisTimeshift.new(
-    approved_at: DateTime.iso8601('2022-08-09T22:51:20.289Z'),
+    approved_at: DateTime.iso8601('2022-08-10T09:16:52.657Z'),
     compensation: [
       Models::Shared::HrisCompensation.new(
         amount: 76_761.0,
@@ -192,13 +192,13 @@ req = Models::Operations::PatchHrisTimeshiftRequest.new(
     ],
     created_at: DateTime.iso8601('2019-07-01T23:53:15.738Z'),
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2026-11-20T10:44:52.452Z'),
+    end_at: DateTime.iso8601('2026-11-21T11:32:08.708Z'),
     hours: 6.0,
-    id: 'f568f395-97fd-410a-8d7e-dd8faa6aaa24',
+    id: '9cb2cc83-afc2-42ba-a069-8c2995ad12b1',
     is_approved: false,
     metadata: [],
-    start_at: DateTime.iso8601('2023-08-12T07:12:29.878Z'),
-    updated_at: DateTime.iso8601('2021-07-16T22:43:00.363Z')
+    start_at: DateTime.iso8601('2023-08-12T21:00:30.232Z'),
+    updated_at: DateTime.iso8601('2021-07-17T05:34:08.536Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -288,7 +288,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateHrisTimeshiftRequest.new(
   hris_timeshift: Models::Shared::HrisTimeshift.new(
-    approved_at: DateTime.iso8601('2022-08-09T22:51:20.289Z'),
+    approved_at: DateTime.iso8601('2022-08-10T09:16:52.657Z'),
     compensation: [
       Models::Shared::HrisCompensation.new(
         amount: 76_761.0,
@@ -300,13 +300,13 @@ req = Models::Operations::UpdateHrisTimeshiftRequest.new(
     ],
     created_at: DateTime.iso8601('2019-07-01T23:53:15.738Z'),
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2026-11-20T10:44:52.452Z'),
+    end_at: DateTime.iso8601('2026-11-21T11:32:08.708Z'),
     hours: 6.0,
-    id: 'f568f395-97fd-410a-8d7e-dd8faa6aaa24',
+    id: '9cb2cc83-afc2-42ba-a069-8c2995ad12b1',
     is_approved: false,
     metadata: [],
-    start_at: DateTime.iso8601('2023-08-12T07:12:29.878Z'),
-    updated_at: DateTime.iso8601('2021-07-16T22:43:00.363Z')
+    start_at: DateTime.iso8601('2023-08-12T21:00:30.232Z'),
+    updated_at: DateTime.iso8601('2021-07-17T05:34:08.536Z')
   ),
   connection_id: '<id>',
   id: '<id>'

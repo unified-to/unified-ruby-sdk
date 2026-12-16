@@ -32,7 +32,7 @@ res = s.lease.create_property_lease(property_lease: Models::Shared::PropertyLeas
   created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
   currency: 'USD',
   end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
-  id: '42deeeca-b38d-41f1-989c-ccf4539a18be',
+  id: '449fd695-a46c-4be9-a698-52674d44a6c7',
   is_month_to_month: true,
   metadata: [],
   move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
@@ -40,7 +40,7 @@ res = s.lease.create_property_lease(property_lease: Models::Shared::PropertyLeas
   rent_amount: 974.0,
   start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
   status: Models::Shared::PropertyLeaseStatus::ACTIVE,
-  updated_at: DateTime.iso8601('2024-01-25T22:32:47.345Z')
+  updated_at: DateTime.iso8601('2024-01-26T02:53:08.365Z')
 ), connection_id: '<id>')
 
 unless res.property_lease.nil?
@@ -113,7 +113,7 @@ end
 
 ## list_property_leases
 
-Returns a list of PropertyLeases. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PropertyLeases. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -178,7 +178,7 @@ req = Models::Operations::PatchPropertyLeaseRequest.new(
     created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
     currency: 'USD',
     end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
-    id: '59d8baf8-0a04-41a2-857d-5eb4dc652722',
+    id: '0749aaa3-db50-41da-b09b-104fd04e8d52',
     is_month_to_month: true,
     metadata: [],
     move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
@@ -186,7 +186,7 @@ req = Models::Operations::PatchPropertyLeaseRequest.new(
     rent_amount: 974.0,
     start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
     status: Models::Shared::PropertyLeaseStatus::ACTIVE,
-    updated_at: DateTime.iso8601('2024-01-25T22:32:47.346Z')
+    updated_at: DateTime.iso8601('2024-01-26T02:53:08.367Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -280,7 +280,7 @@ req = Models::Operations::UpdatePropertyLeaseRequest.new(
     created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
     currency: 'USD',
     end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
-    id: '59d8baf8-0a04-41a2-857d-5eb4dc652722',
+    id: '0749aaa3-db50-41da-b09b-104fd04e8d52',
     is_month_to_month: true,
     metadata: [],
     move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
@@ -288,7 +288,7 @@ req = Models::Operations::UpdatePropertyLeaseRequest.new(
     rent_amount: 974.0,
     start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
     status: Models::Shared::PropertyLeaseStatus::ACTIVE,
-    updated_at: DateTime.iso8601('2024-01-25T22:32:47.346Z')
+    updated_at: DateTime.iso8601('2024-01-26T02:53:08.367Z')
   ),
   connection_id: '<id>',
   id: '<id>'

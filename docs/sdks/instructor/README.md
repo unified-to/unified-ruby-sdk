@@ -33,7 +33,7 @@ res = s.instructor.create_lms_instructor(lms_instructor: Models::Shared::LmsInst
     Models::Shared::LmsEmail.new,
   ],
   first_name: 'Miranda',
-  id: '75310b62-0897-492b-b961-62957e0c11c7',
+  id: 'bc9a19d4-a82b-49db-9e9e-fb119a751c54',
   image_url: 'https://avatars.githubusercontent.com/u/96902788',
   last_name: 'Turcotte',
   metadata: [],
@@ -49,7 +49,7 @@ res = s.instructor.create_lms_instructor(lms_instructor: Models::Shared::LmsInst
     ),
   ],
   title: 'Customer Brand Planner',
-  updated_at: DateTime.iso8601('2025-09-03T17:46:02.422Z')
+  updated_at: DateTime.iso8601('2025-09-04T12:35:41.851Z')
 ), connection_id: '<id>')
 
 unless res.lms_instructor.nil?
@@ -122,7 +122,7 @@ end
 
 ## list_lms_instructors
 
-Returns a list of LmsInstructors. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LmsInstructors. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -188,7 +188,7 @@ req = Models::Operations::PatchLmsInstructorRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Miranda',
-    id: '69459b93-c843-476b-81ea-d9d047c8b4bf',
+    id: 'a909a004-efa8-41bc-b93c-33314a59d8ee',
     image_url: 'https://avatars.githubusercontent.com/u/96902788',
     last_name: 'Turcotte',
     metadata: [],
@@ -204,7 +204,7 @@ req = Models::Operations::PatchLmsInstructorRequest.new(
       ),
     ],
     title: 'Customer Brand Planner',
-    updated_at: DateTime.iso8601('2025-09-03T17:46:02.425Z')
+    updated_at: DateTime.iso8601('2025-09-04T12:35:41.857Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -299,7 +299,7 @@ req = Models::Operations::UpdateLmsInstructorRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Miranda',
-    id: '69459b93-c843-476b-81ea-d9d047c8b4bf',
+    id: 'a909a004-efa8-41bc-b93c-33314a59d8ee',
     image_url: 'https://avatars.githubusercontent.com/u/96902788',
     last_name: 'Turcotte',
     metadata: [],
@@ -315,7 +315,7 @@ req = Models::Operations::UpdateLmsInstructorRequest.new(
       ),
     ],
     title: 'Customer Brand Planner',
-    updated_at: DateTime.iso8601('2025-09-03T17:46:02.425Z')
+    updated_at: DateTime.iso8601('2025-09-04T12:35:41.857Z')
   ),
   connection_id: '<id>',
   id: '<id>'

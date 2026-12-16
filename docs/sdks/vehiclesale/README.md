@@ -46,7 +46,7 @@ res = s.vehiclesale.create_dms_vehiclesale(dms_vehiclesale: Models::Shared::DmsV
   ],
   finance: Models::Shared::PropertyDmsVehiclesaleFinance.new(
     financed_amount: 0.0,
-    first_payment_at: DateTime.iso8601('2022-08-22T20:08:58.994Z'),
+    first_payment_at: DateTime.iso8601('2022-08-23T05:02:58.033Z'),
     interest_rate: 6.68,
     lender_name: 'Mueller, Yundt and Murray Financial',
     payment_amount: 339.0,
@@ -54,7 +54,7 @@ res = s.vehiclesale.create_dms_vehiclesale(dms_vehiclesale: Models::Shared::DmsV
     term_months: 72.0
   ),
   finance_type: Models::Shared::FinanceType::FINANCE,
-  id: '442e46a4-19a4-4761-a56d-5efbacf2fc9a',
+  id: '75777af3-820f-4b77-b4de-0468c23c857e',
   metadata: [],
   number: 'D84591',
   products: [
@@ -79,7 +79,7 @@ res = s.vehiclesale.create_dms_vehiclesale(dms_vehiclesale: Models::Shared::DmsV
     ),
   ],
   rebate_amount: 500.0,
-  sold_at: DateTime.iso8601('2022-08-21T04:53:24.707Z'),
+  sold_at: DateTime.iso8601('2022-08-21T13:47:23.746Z'),
   source: 'Website',
   status: Models::Shared::DmsVehiclesaleStatus::SOLD,
   tax_amount: 0.0,
@@ -93,7 +93,7 @@ res = s.vehiclesale.create_dms_vehiclesale(dms_vehiclesale: Models::Shared::DmsV
   total_amount: 7891.0,
   trade_ins: [],
   type: Models::Shared::DmsVehiclesaleType::RETAIL,
-  updated_at: DateTime.iso8601('2025-04-30T10:37:28.098Z'),
+  updated_at: DateTime.iso8601('2025-05-01T05:34:20.607Z'),
   vehicles: []
 ), connection_id: '<id>')
 
@@ -167,7 +167,7 @@ end
 
 ## list_dms_vehiclesales
 
-Returns a list of DmsVehiclesales. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsVehiclesales. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -247,7 +247,7 @@ req = Models::Operations::PatchDmsVehiclesaleRequest.new(
     ],
     finance: Models::Shared::PropertyDmsVehiclesaleFinance.new(
       financed_amount: 0.0,
-      first_payment_at: DateTime.iso8601('2022-08-22T20:08:59.001Z'),
+      first_payment_at: DateTime.iso8601('2022-08-23T05:02:58.040Z'),
       interest_rate: 6.68,
       lender_name: 'Mueller, Yundt and Murray Financial',
       payment_amount: 339.0,
@@ -255,7 +255,7 @@ req = Models::Operations::PatchDmsVehiclesaleRequest.new(
       term_months: 72.0
     ),
     finance_type: Models::Shared::FinanceType::FINANCE,
-    id: '261b42e6-2cfd-48ce-88a2-d1634aff0aec',
+    id: '473db854-b808-4640-ab6e-5a50e69f1244',
     metadata: [],
     number: 'D84591',
     products: [
@@ -280,7 +280,7 @@ req = Models::Operations::PatchDmsVehiclesaleRequest.new(
       ),
     ],
     rebate_amount: 500.0,
-    sold_at: DateTime.iso8601('2022-08-21T04:53:24.714Z'),
+    sold_at: DateTime.iso8601('2022-08-21T13:47:23.753Z'),
     source: 'Website',
     status: Models::Shared::DmsVehiclesaleStatus::SOLD,
     tax_amount: 0.0,
@@ -294,7 +294,7 @@ req = Models::Operations::PatchDmsVehiclesaleRequest.new(
     total_amount: 7891.0,
     trade_ins: [],
     type: Models::Shared::DmsVehiclesaleType::RETAIL,
-    updated_at: DateTime.iso8601('2025-04-30T10:37:28.112Z'),
+    updated_at: DateTime.iso8601('2025-05-01T05:34:20.623Z'),
     vehicles: []
   ),
   connection_id: '<id>',
@@ -362,7 +362,7 @@ req = Models::Operations::UpdateDmsVehiclesaleRequest.new(
     ],
     finance: Models::Shared::PropertyDmsVehiclesaleFinance.new(
       financed_amount: 0.0,
-      first_payment_at: DateTime.iso8601('2022-08-22T20:08:59.001Z'),
+      first_payment_at: DateTime.iso8601('2022-08-23T05:02:58.040Z'),
       interest_rate: 6.68,
       lender_name: 'Mueller, Yundt and Murray Financial',
       payment_amount: 339.0,
@@ -370,7 +370,7 @@ req = Models::Operations::UpdateDmsVehiclesaleRequest.new(
       term_months: 72.0
     ),
     finance_type: Models::Shared::FinanceType::FINANCE,
-    id: '261b42e6-2cfd-48ce-88a2-d1634aff0aec',
+    id: '473db854-b808-4640-ab6e-5a50e69f1244',
     metadata: [],
     number: 'D84591',
     products: [
@@ -395,7 +395,7 @@ req = Models::Operations::UpdateDmsVehiclesaleRequest.new(
       ),
     ],
     rebate_amount: 500.0,
-    sold_at: DateTime.iso8601('2022-08-21T04:53:24.714Z'),
+    sold_at: DateTime.iso8601('2022-08-21T13:47:23.753Z'),
     source: 'Website',
     status: Models::Shared::DmsVehiclesaleStatus::SOLD,
     tax_amount: 0.0,
@@ -409,7 +409,7 @@ req = Models::Operations::UpdateDmsVehiclesaleRequest.new(
     total_amount: 7891.0,
     trade_ins: [],
     type: Models::Shared::DmsVehiclesaleType::RETAIL,
-    updated_at: DateTime.iso8601('2025-04-30T10:37:28.112Z'),
+    updated_at: DateTime.iso8601('2025-05-01T05:34:20.623Z'),
     vehicles: []
   ),
   connection_id: '<id>',

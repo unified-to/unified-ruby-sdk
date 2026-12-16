@@ -64,6 +64,8 @@ module UnifiedRubySDK
           I9_VERIFIED_AT = new('i9_verified_at')
           VISAS = new('visas')
           JOB_LEVEL = new('job_level')
+          SKILLS = new('skills')
+          CERTIFICATIONS = new('certifications')
           RAW = new('raw')
           UNIFIED_PERSON_IDS = new('__unified_person_ids')
         end

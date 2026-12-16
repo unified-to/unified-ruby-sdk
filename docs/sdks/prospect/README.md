@@ -38,7 +38,7 @@ res = s.prospect.create_property_prospect(property_prospect: Models::Shared::Pro
     ),
   ],
   first_name: 'Kristian',
-  id: 'dde812e8-632d-42c7-be58-dee1f0302de7',
+  id: '6f80b798-99ba-4bb2-afa6-14fabf6c521b',
   last_name: 'Howe',
   max_rent_amount: 1113.0,
   metadata: [],
@@ -51,7 +51,7 @@ res = s.prospect.create_property_prospect(property_prospect: Models::Shared::Pro
       type: Models::Shared::PropertyTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2026-11-09T18:13:10.691Z')
+  updated_at: DateTime.iso8601('2026-11-10T18:50:20.772Z')
 ), connection_id: '<id>')
 
 unless res.property_prospect.nil?
@@ -124,7 +124,7 @@ end
 
 ## list_property_prospects
 
-Returns a list of PropertyProspects. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PropertyProspects. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -195,7 +195,7 @@ req = Models::Operations::PatchPropertyProspectRequest.new(
       ),
     ],
     first_name: 'Kristian',
-    id: 'fcf2da9a-9ffa-4e34-b216-0238b22d41ae',
+    id: '4300e950-e7d1-43f0-8e46-6562d619537b',
     last_name: 'Howe',
     max_rent_amount: 1113.0,
     metadata: [],
@@ -208,7 +208,7 @@ req = Models::Operations::PatchPropertyProspectRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-11-09T18:13:10.698Z')
+    updated_at: DateTime.iso8601('2026-11-10T18:50:20.780Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -308,7 +308,7 @@ req = Models::Operations::UpdatePropertyProspectRequest.new(
       ),
     ],
     first_name: 'Kristian',
-    id: 'fcf2da9a-9ffa-4e34-b216-0238b22d41ae',
+    id: '4300e950-e7d1-43f0-8e46-6562d619537b',
     last_name: 'Howe',
     max_rent_amount: 1113.0,
     metadata: [],
@@ -321,7 +321,7 @@ req = Models::Operations::UpdatePropertyProspectRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-11-09T18:13:10.698Z')
+    updated_at: DateTime.iso8601('2026-11-10T18:50:20.780Z')
   ),
   connection_id: '<id>',
   id: '<id>'

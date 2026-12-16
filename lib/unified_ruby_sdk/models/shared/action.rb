@@ -7,7 +7,7 @@
 module UnifiedRubySDK
   module Models
     module Shared
-
+      # Action - ADD or REMOVE, for every person in this upload
       class Action
         include ::Crystalline::Enum
         enums do

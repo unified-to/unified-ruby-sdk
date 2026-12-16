@@ -37,37 +37,37 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.appointment.create_dms_appointment(dms_appointment: Models::Shared::DmsAppointment.new(
   created_at: DateTime.iso8601('2023-10-16T02:56:45.127Z'),
-  end_at: DateTime.iso8601('2026-05-22T18:49:11.356Z'),
-  id: '208cb3fd-0d55-4b07-aa25-6db044d3e08b',
+  end_at: DateTime.iso8601('2026-05-23T15:21:57.314Z'),
+  id: '4b56d08b-74e3-4917-9bea-45762bd1b3fc',
   metadata: [],
   notes: 'Soluta conitor timidus confero.',
   number: 'A541909',
   services: [
     Models::Shared::DmsAppointmentService.new(
-      id: '61899099-4a60-4098-9381-ce8f4ab4337e',
+      id: 'ee3e0e9d-9814-4e80-9984-1ba07921415d',
       name: 'Customer concern',
       pay_type: Models::Shared::PayType::WARRANTY,
       technician_user_ids: []
     ),
     Models::Shared::DmsAppointmentService.new(
       complaint: 'Check engine light on',
-      id: 'a578ee4f-7631-404c-b406-11ebdc6fdf56',
+      id: 'f8dbf5e9-0410-4cd2-bbe9-f61b34e23eea',
       name: 'Customer concern',
       pay_type: Models::Shared::PayType::CUSTOMER,
       technician_user_ids: []
     ),
     Models::Shared::DmsAppointmentService.new(
       complaint: 'Due for service',
-      id: '0df9dc7d-ffac-4fde-b860-b51f9fa03591',
+      id: 'ab668a08-3444-4201-b436-ff8ab2470dd4',
       name: 'Customer concern',
       pay_type: Models::Shared::PayType::CUSTOMER,
       technician_user_ids: []
     ),
   ],
-  start_at: DateTime.iso8601('2026-05-22T11:49:11.356Z'),
+  start_at: DateTime.iso8601('2026-05-23T08:21:57.314Z'),
   status: Models::Shared::DmsAppointmentStatus::CANCELLED,
   transport_type: Models::Shared::TransportType::LOANER,
-  updated_at: DateTime.iso8601('2025-04-15T03:24:53.973Z')
+  updated_at: DateTime.iso8601('2025-04-15T15:15:12.589Z')
 ), connection_id: '<id>')
 
 unless res.dms_appointment.nil?
@@ -115,7 +115,7 @@ res = s.appointment.create_healthcare_appointment(healthcare_appointment: Models
   created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
   description: 'cubicularis caput viriliter',
   end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-  id: '22b1917f-0b03-430a-bc82-ab569c2761d9',
+  id: '9ac2f12b-d6e3-4889-8f93-c13b65b3a0df',
   is_virtual: true,
   meeting_url: 'https://cautious-cannon.com/',
   metadata: [],
@@ -131,7 +131,7 @@ res = s.appointment.create_healthcare_appointment(healthcare_appointment: Models
   slot_ids: [],
   start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
   status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-  updated_at: DateTime.iso8601('2026-11-14T21:14:42.981Z')
+  updated_at: DateTime.iso8601('2026-11-15T21:41:58.068Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_appointment.nil?
@@ -288,7 +288,7 @@ end
 
 ## list_dms_appointments
 
-Returns a list of DmsAppointments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsAppointments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -376,7 +376,7 @@ end
 
 ## list_healthcare_appointments
 
-Returns a list of HealthcareAppointments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareAppointments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -438,37 +438,37 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchDmsAppointmentRequest.new(
   dms_appointment: Models::Shared::DmsAppointment.new(
     created_at: DateTime.iso8601('2023-10-16T02:56:45.127Z'),
-    end_at: DateTime.iso8601('2026-05-22T18:49:11.364Z'),
-    id: '8d0bc487-d107-4762-a5de-dac80ab82eed',
+    end_at: DateTime.iso8601('2026-05-23T15:21:57.323Z'),
+    id: '4358d205-4e3d-4a9d-b5b9-e5d0c417ff9f',
     metadata: [],
     notes: 'Soluta conitor timidus confero.',
     number: 'A541909',
     services: [
       Models::Shared::DmsAppointmentService.new(
-        id: '1f66ae99-a2fb-4209-83c0-640aeab5bca7',
+        id: 'b2d2e6b3-d4c9-4fa2-8ec2-826be20e1dbc',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::WARRANTY,
         technician_user_ids: []
       ),
       Models::Shared::DmsAppointmentService.new(
         complaint: 'Check engine light on',
-        id: '2cb04d30-221f-47e0-99b7-2e4d5d576be1',
+        id: '8b1a7926-af32-45e1-99df-29bb23ce259a',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::CUSTOMER,
         technician_user_ids: []
       ),
       Models::Shared::DmsAppointmentService.new(
         complaint: 'Due for service',
-        id: 'f7d0eeef-a2ad-4edb-b965-a1c0168a0976',
+        id: 'f5327ea4-0e04-4bf3-ab60-2df261e994a4',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::CUSTOMER,
         technician_user_ids: []
       ),
     ],
-    start_at: DateTime.iso8601('2026-05-22T11:49:11.364Z'),
+    start_at: DateTime.iso8601('2026-05-23T08:21:57.323Z'),
     status: Models::Shared::DmsAppointmentStatus::CANCELLED,
     transport_type: Models::Shared::TransportType::LOANER,
-    updated_at: DateTime.iso8601('2025-04-15T03:24:53.977Z')
+    updated_at: DateTime.iso8601('2025-04-15T15:15:12.594Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -519,7 +519,7 @@ req = Models::Operations::PatchHealthcareAppointmentRequest.new(
     created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
     description: 'cubicularis caput viriliter',
     end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-    id: 'fe951f7e-0602-41ad-8bd3-2135108a9618',
+    id: '8d513039-4100-48a5-9441-eb1a93fc3b88',
     is_virtual: true,
     meeting_url: 'https://cautious-cannon.com/',
     metadata: [],
@@ -535,7 +535,7 @@ req = Models::Operations::PatchHealthcareAppointmentRequest.new(
     slot_ids: [],
     start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
     status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-    updated_at: DateTime.iso8601('2026-11-14T21:14:42.989Z')
+    updated_at: DateTime.iso8601('2026-11-15T21:41:58.077Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -668,37 +668,37 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateDmsAppointmentRequest.new(
   dms_appointment: Models::Shared::DmsAppointment.new(
     created_at: DateTime.iso8601('2023-10-16T02:56:45.127Z'),
-    end_at: DateTime.iso8601('2026-05-22T18:49:11.364Z'),
-    id: '8d0bc487-d107-4762-a5de-dac80ab82eed',
+    end_at: DateTime.iso8601('2026-05-23T15:21:57.323Z'),
+    id: '4358d205-4e3d-4a9d-b5b9-e5d0c417ff9f',
     metadata: [],
     notes: 'Soluta conitor timidus confero.',
     number: 'A541909',
     services: [
       Models::Shared::DmsAppointmentService.new(
-        id: '1f66ae99-a2fb-4209-83c0-640aeab5bca7',
+        id: 'b2d2e6b3-d4c9-4fa2-8ec2-826be20e1dbc',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::WARRANTY,
         technician_user_ids: []
       ),
       Models::Shared::DmsAppointmentService.new(
         complaint: 'Check engine light on',
-        id: '2cb04d30-221f-47e0-99b7-2e4d5d576be1',
+        id: '8b1a7926-af32-45e1-99df-29bb23ce259a',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::CUSTOMER,
         technician_user_ids: []
       ),
       Models::Shared::DmsAppointmentService.new(
         complaint: 'Due for service',
-        id: 'f7d0eeef-a2ad-4edb-b965-a1c0168a0976',
+        id: 'f5327ea4-0e04-4bf3-ab60-2df261e994a4',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::CUSTOMER,
         technician_user_ids: []
       ),
     ],
-    start_at: DateTime.iso8601('2026-05-22T11:49:11.364Z'),
+    start_at: DateTime.iso8601('2026-05-23T08:21:57.323Z'),
     status: Models::Shared::DmsAppointmentStatus::CANCELLED,
     transport_type: Models::Shared::TransportType::LOANER,
-    updated_at: DateTime.iso8601('2025-04-15T03:24:53.977Z')
+    updated_at: DateTime.iso8601('2025-04-15T15:15:12.594Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -749,7 +749,7 @@ req = Models::Operations::UpdateHealthcareAppointmentRequest.new(
     created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
     description: 'cubicularis caput viriliter',
     end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-    id: 'fe951f7e-0602-41ad-8bd3-2135108a9618',
+    id: '8d513039-4100-48a5-9441-eb1a93fc3b88',
     is_virtual: true,
     meeting_url: 'https://cautious-cannon.com/',
     metadata: [],
@@ -765,7 +765,7 @@ req = Models::Operations::UpdateHealthcareAppointmentRequest.new(
     slot_ids: [],
     start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
     status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-    updated_at: DateTime.iso8601('2026-11-14T21:14:42.989Z')
+    updated_at: DateTime.iso8601('2026-11-15T21:41:58.077Z')
   ),
   connection_id: '<id>',
   id: '<id>'

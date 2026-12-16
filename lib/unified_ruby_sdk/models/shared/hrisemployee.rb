@@ -18,6 +18,8 @@ module UnifiedRubySDK
         field :address, Crystalline::Nilable.new(Models::Shared::PropertyHrisEmployeeAddress), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('address') } }
 
         field :bio, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('bio') } }
+        # the certifications and professional licenses this employee holds
+        field :certifications, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisCertification)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('certifications') } }
         # (reference to HrisCompany)
         field :company_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('company_id') } }
 
@@ -98,6 +100,8 @@ module UnifiedRubySDK
         field :seniority_started_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('seniority_started_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
         # adjusted service date used for benefits eligibility and vesting (YYYY-MM-DD) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :service_started_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('service_started_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # the skills this employee has
+        field :skills, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisSkill)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('skills') } }
 
         field :ssn_sin, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('ssn_sin') } }
 
@@ -125,11 +129,12 @@ module UnifiedRubySDK
         # the employee's visas and work permits
         field :visas, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisVisa)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('visas') } }
 
-        sig { params(unified_person_ids: T.nilable(T::Array[::String]), address: T.nilable(Models::Shared::PropertyHrisEmployeeAddress), bio: T.nilable(::String), company_id: T.nilable(::String), compensation: T.nilable(T::Array[Models::Shared::HrisCompensation]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), date_of_birth: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::HrisEmail]), employee_number: T.nilable(::String), employee_roles: T.nilable(T::Array[Models::Shared::PropertyHrisEmployeeEmployeeRoles]), employment_status: T.nilable(Models::Shared::EmploymentStatus), employment_status_reason: T.nilable(Models::Shared::EmploymentStatusReason), employment_type: T.nilable(Models::Shared::HrisEmployeeEmploymentType), first_name: T.nilable(::String), flsa_status: T.nilable(Models::Shared::FlsaStatus), gender: T.nilable(Models::Shared::HrisEmployeeGender), groups: T.nilable(T::Array[Models::Shared::HrisGroup]), has_mfa: T.nilable(T::Boolean), hired_at: T.nilable(::DateTime), i9_verified_at: T.nilable(::DateTime), id: T.nilable(::String), image_url: T.nilable(::String), is_i9_verified: T.nilable(T::Boolean), job_id: T.nilable(::String), job_level: T.nilable(::String), language_locale: T.nilable(::String), last_name: T.nilable(::String), leave_end_at: T.nilable(::DateTime), leave_start_at: T.nilable(::DateTime), locations: T.nilable(T::Array[Models::Shared::HrisLocation]), manager_id: T.nilable(::String), marital_status: T.nilable(Models::Shared::HrisEmployeeMaritalStatus), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), pay_frequency: T.nilable(Models::Shared::PayFrequency), pronouns: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), rehired_at: T.nilable(::DateTime), relationships: T.nilable(T::Array[Models::Shared::HrisEmployeerelationship]), salutation: T.nilable(::String), seniority_started_at: T.nilable(::DateTime), service_started_at: T.nilable(::DateTime), ssn_sin: T.nilable(::String), storage_quota_allocated: T.nilable(::Float), storage_quota_available: T.nilable(::Float), storage_quota_used: T.nilable(::Float), telephones: T.nilable(T::Array[Models::Shared::HrisTelephone]), terminated_at: T.nilable(::DateTime), termination_reason: T.nilable(::String), timeoff_days_total: T.nilable(::Float), timeoff_days_used: T.nilable(::Float), timezone: T.nilable(::String), title: T.nilable(::String), updated_at: T.nilable(::DateTime), visas: T.nilable(T::Array[Models::Shared::HrisVisa])).void }
-        def initialize(unified_person_ids: nil, address: nil, bio: nil, company_id: nil, compensation: nil, created_at: nil, currency: nil, date_of_birth: nil, emails: nil, employee_number: nil, employee_roles: nil, employment_status: nil, employment_status_reason: nil, employment_type: nil, first_name: nil, flsa_status: nil, gender: nil, groups: nil, has_mfa: nil, hired_at: nil, i9_verified_at: nil, id: nil, image_url: nil, is_i9_verified: nil, job_id: nil, job_level: nil, language_locale: nil, last_name: nil, leave_end_at: nil, leave_start_at: nil, locations: nil, manager_id: nil, marital_status: nil, metadata: nil, name: nil, pay_frequency: nil, pronouns: nil, raw: nil, rehired_at: nil, relationships: nil, salutation: nil, seniority_started_at: nil, service_started_at: nil, ssn_sin: nil, storage_quota_allocated: nil, storage_quota_available: nil, storage_quota_used: nil, telephones: nil, terminated_at: nil, termination_reason: nil, timeoff_days_total: nil, timeoff_days_used: nil, timezone: nil, title: nil, updated_at: nil, visas: nil)
+        sig { params(unified_person_ids: T.nilable(T::Array[::String]), address: T.nilable(Models::Shared::PropertyHrisEmployeeAddress), bio: T.nilable(::String), certifications: T.nilable(T::Array[Models::Shared::HrisCertification]), company_id: T.nilable(::String), compensation: T.nilable(T::Array[Models::Shared::HrisCompensation]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), date_of_birth: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::HrisEmail]), employee_number: T.nilable(::String), employee_roles: T.nilable(T::Array[Models::Shared::PropertyHrisEmployeeEmployeeRoles]), employment_status: T.nilable(Models::Shared::EmploymentStatus), employment_status_reason: T.nilable(Models::Shared::EmploymentStatusReason), employment_type: T.nilable(Models::Shared::HrisEmployeeEmploymentType), first_name: T.nilable(::String), flsa_status: T.nilable(Models::Shared::FlsaStatus), gender: T.nilable(Models::Shared::HrisEmployeeGender), groups: T.nilable(T::Array[Models::Shared::HrisGroup]), has_mfa: T.nilable(T::Boolean), hired_at: T.nilable(::DateTime), i9_verified_at: T.nilable(::DateTime), id: T.nilable(::String), image_url: T.nilable(::String), is_i9_verified: T.nilable(T::Boolean), job_id: T.nilable(::String), job_level: T.nilable(::String), language_locale: T.nilable(::String), last_name: T.nilable(::String), leave_end_at: T.nilable(::DateTime), leave_start_at: T.nilable(::DateTime), locations: T.nilable(T::Array[Models::Shared::HrisLocation]), manager_id: T.nilable(::String), marital_status: T.nilable(Models::Shared::HrisEmployeeMaritalStatus), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), pay_frequency: T.nilable(Models::Shared::PayFrequency), pronouns: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), rehired_at: T.nilable(::DateTime), relationships: T.nilable(T::Array[Models::Shared::HrisEmployeerelationship]), salutation: T.nilable(::String), seniority_started_at: T.nilable(::DateTime), service_started_at: T.nilable(::DateTime), skills: T.nilable(T::Array[Models::Shared::HrisSkill]), ssn_sin: T.nilable(::String), storage_quota_allocated: T.nilable(::Float), storage_quota_available: T.nilable(::Float), storage_quota_used: T.nilable(::Float), telephones: T.nilable(T::Array[Models::Shared::HrisTelephone]), terminated_at: T.nilable(::DateTime), termination_reason: T.nilable(::String), timeoff_days_total: T.nilable(::Float), timeoff_days_used: T.nilable(::Float), timezone: T.nilable(::String), title: T.nilable(::String), updated_at: T.nilable(::DateTime), visas: T.nilable(T::Array[Models::Shared::HrisVisa])).void }
+        def initialize(unified_person_ids: nil, address: nil, bio: nil, certifications: nil, company_id: nil, compensation: nil, created_at: nil, currency: nil, date_of_birth: nil, emails: nil, employee_number: nil, employee_roles: nil, employment_status: nil, employment_status_reason: nil, employment_type: nil, first_name: nil, flsa_status: nil, gender: nil, groups: nil, has_mfa: nil, hired_at: nil, i9_verified_at: nil, id: nil, image_url: nil, is_i9_verified: nil, job_id: nil, job_level: nil, language_locale: nil, last_name: nil, leave_end_at: nil, leave_start_at: nil, locations: nil, manager_id: nil, marital_status: nil, metadata: nil, name: nil, pay_frequency: nil, pronouns: nil, raw: nil, rehired_at: nil, relationships: nil, salutation: nil, seniority_started_at: nil, service_started_at: nil, skills: nil, ssn_sin: nil, storage_quota_allocated: nil, storage_quota_available: nil, storage_quota_used: nil, telephones: nil, terminated_at: nil, termination_reason: nil, timeoff_days_total: nil, timeoff_days_used: nil, timezone: nil, title: nil, updated_at: nil, visas: nil)
           @unified_person_ids = unified_person_ids
           @address = address
           @bio = bio
+          @certifications = certifications
           @company_id = company_id
           @compensation = compensation
           @created_at = created_at
@@ -170,6 +175,7 @@ module UnifiedRubySDK
           @salutation = salutation
           @seniority_started_at = seniority_started_at
           @service_started_at = service_started_at
+          @skills = skills
           @ssn_sin = ssn_sin
           @storage_quota_allocated = storage_quota_allocated
           @storage_quota_available = storage_quota_available
@@ -191,6 +197,7 @@ module UnifiedRubySDK
           return false unless @unified_person_ids == other.unified_person_ids
           return false unless @address == other.address
           return false unless @bio == other.bio
+          return false unless @certifications == other.certifications
           return false unless @company_id == other.company_id
           return false unless @compensation == other.compensation
           return false unless @created_at == other.created_at
@@ -231,6 +238,7 @@ module UnifiedRubySDK
           return false unless @salutation == other.salutation
           return false unless @seniority_started_at == other.seniority_started_at
           return false unless @service_started_at == other.service_started_at
+          return false unless @skills == other.skills
           return false unless @ssn_sin == other.ssn_sin
           return false unless @storage_quota_allocated == other.storage_quota_allocated
           return false unless @storage_quota_available == other.storage_quota_available

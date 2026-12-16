@@ -32,10 +32,16 @@ class UnifiedRubySDK::Models::Shared::AdsAudiencemember
   def first_name=(str_); end
   def id(); end
   def id=(str_); end
+  def is_hashed(); end
+  def is_hashed=(str_); end
   def job_title(); end
   def job_title=(str_); end
   def last_name(); end
   def last_name=(str_); end
+  def member_count(); end
+  def member_count=(str_); end
+  def members(); end
+  def members=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def mobile_identifiers(); end

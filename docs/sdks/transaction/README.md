@@ -29,12 +29,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.transaction.create_accounting_transaction(accounting_transaction: Models::Shared::AccountingTransaction.new(
   created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-  id: '108c3f54-fac1-466a-b8f2-b13eb2b9aee1',
+  id: 'cc7c80b1-e08c-4ad7-9d72-7f30f77aeedf',
   lineitems: [
     Models::Shared::AccountingTransactionLineItem.new(
       category_ids: [],
       description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-      id: 'f7fc7f42-e27b-4674-868c-a8d8b1385674',
+      id: 'a8128f50-3f9a-423f-83bf-7772c9d29a5b',
       name: 'Table',
       total_amount: 10_184.0,
       unit_amount: 536.0,
@@ -47,7 +47,7 @@ res = s.transaction.create_accounting_transaction(accounting_transaction: Models
   tax_amount: 0.0,
   total_amount: 10_184.0,
   transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-  updated_at: DateTime.iso8601('2019-10-14T15:42:50.823Z')
+  updated_at: DateTime.iso8601('2019-10-14T15:53:45.251Z')
 ), connection_id: '<id>')
 
 unless res.accounting_transaction.nil?
@@ -120,7 +120,7 @@ end
 
 ## list_accounting_transactions
 
-Returns a list of AccountingTransactions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingTransactions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -182,12 +182,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAccountingTransactionRequest.new(
   accounting_transaction: Models::Shared::AccountingTransaction.new(
     created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    id: '9ae77985-b55d-4b3e-ad99-b1f0de9077e2',
+    id: '7dfcffcd-98ef-47fe-9903-4338d0c8c415',
     lineitems: [
       Models::Shared::AccountingTransactionLineItem.new(
         category_ids: [],
         description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-        id: 'aa9403b0-0430-42d7-8cc7-192301fa7c0d',
+        id: '16c03ed8-afc6-40db-bf17-231eef6e34f9',
         name: 'Table',
         total_amount: 10_184.0,
         unit_amount: 536.0,
@@ -200,7 +200,7 @@ req = Models::Operations::PatchAccountingTransactionRequest.new(
     tax_amount: 0.0,
     total_amount: 10_184.0,
     transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    updated_at: DateTime.iso8601('2019-10-14T15:42:50.823Z')
+    updated_at: DateTime.iso8601('2019-10-14T15:53:45.251Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -291,12 +291,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAccountingTransactionRequest.new(
   accounting_transaction: Models::Shared::AccountingTransaction.new(
     created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    id: '9ae77985-b55d-4b3e-ad99-b1f0de9077e2',
+    id: '7dfcffcd-98ef-47fe-9903-4338d0c8c415',
     lineitems: [
       Models::Shared::AccountingTransactionLineItem.new(
         category_ids: [],
         description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-        id: 'aa9403b0-0430-42d7-8cc7-192301fa7c0d',
+        id: '16c03ed8-afc6-40db-bf17-231eef6e34f9',
         name: 'Table',
         total_amount: 10_184.0,
         unit_amount: 536.0,
@@ -309,7 +309,7 @@ req = Models::Operations::UpdateAccountingTransactionRequest.new(
     tax_amount: 0.0,
     total_amount: 10_184.0,
     transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    updated_at: DateTime.iso8601('2019-10-14T15:42:50.823Z')
+    updated_at: DateTime.iso8601('2019-10-14T15:53:45.251Z')
   ),
   connection_id: '<id>',
   id: '<id>'

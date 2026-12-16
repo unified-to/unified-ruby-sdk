@@ -31,9 +31,9 @@ res = s.program.create_affiliate_program(affiliate_program: Models::Shared::Affi
   commission_rate: 23.1,
   created_at: DateTime.iso8601('2022-01-28T02:01:16.336Z'),
   description: 'Summopere acervus triumphus est necessitatibus.',
-  end_at: DateTime.iso8601('2025-03-27T02:33:17.280Z'),
+  end_at: DateTime.iso8601('2025-03-27T18:29:24.575Z'),
   has_free_sample: true,
-  id: '213d1d9a-a2e7-44e1-9701-c99bdb8f9eaf',
+  id: '6056eae6-e967-436c-a991-d993ceb92383',
   item_ids: [],
   metadata: [],
   metrics: [
@@ -48,10 +48,10 @@ res = s.program.create_affiliate_program(affiliate_program: Models::Shared::Affi
   ],
   name: 'Handcrafted Baby collaboration',
   partner_ids: [],
-  start_at: DateTime.iso8601('2025-03-08T06:06:12.147Z'),
+  start_at: DateTime.iso8601('2025-03-08T22:02:19.442Z'),
   status: Models::Shared::AffiliateProgramStatus::ACTIVE,
   type: Models::Shared::AffiliateProgramType::OTHER,
-  updated_at: DateTime.iso8601('2026-07-26T08:29:49.223Z')
+  updated_at: DateTime.iso8601('2026-07-27T07:31:22.388Z')
 ), connection_id: '<id>')
 
 unless res.affiliate_program.nil?
@@ -124,7 +124,7 @@ end
 
 ## list_affiliate_programs
 
-Returns a list of AffiliatePrograms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AffiliatePrograms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -188,9 +188,9 @@ req = Models::Operations::PatchAffiliateProgramRequest.new(
     commission_rate: 23.1,
     created_at: DateTime.iso8601('2022-01-28T02:01:16.336Z'),
     description: 'Summopere acervus triumphus est necessitatibus.',
-    end_at: DateTime.iso8601('2025-03-27T02:33:17.283Z'),
+    end_at: DateTime.iso8601('2025-03-27T18:29:24.581Z'),
     has_free_sample: true,
-    id: '8e33a9ce-b17a-4477-a933-6e90884ba01b',
+    id: '9c45eb36-f915-48d6-9319-4473ad9df0f2',
     item_ids: [],
     metadata: [],
     metrics: [
@@ -205,10 +205,10 @@ req = Models::Operations::PatchAffiliateProgramRequest.new(
     ],
     name: 'Handcrafted Baby collaboration',
     partner_ids: [],
-    start_at: DateTime.iso8601('2025-03-08T06:06:12.150Z'),
+    start_at: DateTime.iso8601('2025-03-08T22:02:19.448Z'),
     status: Models::Shared::AffiliateProgramStatus::ACTIVE,
     type: Models::Shared::AffiliateProgramType::OTHER,
-    updated_at: DateTime.iso8601('2026-07-26T08:29:49.227Z')
+    updated_at: DateTime.iso8601('2026-07-27T07:31:22.397Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -301,9 +301,9 @@ req = Models::Operations::UpdateAffiliateProgramRequest.new(
     commission_rate: 23.1,
     created_at: DateTime.iso8601('2022-01-28T02:01:16.336Z'),
     description: 'Summopere acervus triumphus est necessitatibus.',
-    end_at: DateTime.iso8601('2025-03-27T02:33:17.283Z'),
+    end_at: DateTime.iso8601('2025-03-27T18:29:24.581Z'),
     has_free_sample: true,
-    id: '8e33a9ce-b17a-4477-a933-6e90884ba01b',
+    id: '9c45eb36-f915-48d6-9319-4473ad9df0f2',
     item_ids: [],
     metadata: [],
     metrics: [
@@ -318,10 +318,10 @@ req = Models::Operations::UpdateAffiliateProgramRequest.new(
     ],
     name: 'Handcrafted Baby collaboration',
     partner_ids: [],
-    start_at: DateTime.iso8601('2025-03-08T06:06:12.150Z'),
+    start_at: DateTime.iso8601('2025-03-08T22:02:19.448Z'),
     status: Models::Shared::AffiliateProgramStatus::ACTIVE,
     type: Models::Shared::AffiliateProgramType::OTHER,
-    updated_at: DateTime.iso8601('2026-07-26T08:29:49.227Z')
+    updated_at: DateTime.iso8601('2026-07-27T07:31:22.397Z')
   ),
   connection_id: '<id>',
   id: '<id>'

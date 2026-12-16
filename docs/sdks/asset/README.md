@@ -33,13 +33,13 @@ res = s.asset.create_ads_asset(ads_asset: Models::Shared::AdsAsset.new(
     'talus coma alienus',
   ],
   final_url: 'https://distant-rosemary.org/',
-  id: '2a8160ae-e472-4104-bcd4-cba658e04287',
+  id: '8a0ca6e0-2f92-4630-9437-8a42c7819509',
   is_organization_level: false,
   metadata: [],
   name: 'Gibson and Sons',
   text: 'Shop now',
   type: Models::Shared::AdsAssetType::SITELINK,
-  updated_at: DateTime.iso8601('2020-07-11T08:49:38.952Z')
+  updated_at: DateTime.iso8601('2020-07-11T09:54:12.475Z')
 ), connection_id: '<id>')
 
 unless res.ads_asset.nil?
@@ -112,7 +112,7 @@ end
 
 ## list_ads_assets
 
-Returns a list of AdsAssets. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsAssets. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -179,13 +179,13 @@ req = Models::Operations::PatchAdsAssetRequest.new(
       'talus coma alienus',
     ],
     final_url: 'https://distant-rosemary.org/',
-    id: '26337e18-fd9f-451c-9c26-43c4fe6fb291',
+    id: '53b59b26-7164-46ce-9b1d-ecdce64b9757',
     is_organization_level: false,
     metadata: [],
     name: 'Gibson and Sons',
     text: 'Shop now',
     type: Models::Shared::AdsAssetType::SITELINK,
-    updated_at: DateTime.iso8601('2020-07-11T08:49:38.953Z')
+    updated_at: DateTime.iso8601('2020-07-11T09:54:12.476Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -239,13 +239,13 @@ req = Models::Operations::UpdateAdsAssetRequest.new(
       'talus coma alienus',
     ],
     final_url: 'https://distant-rosemary.org/',
-    id: '26337e18-fd9f-451c-9c26-43c4fe6fb291',
+    id: '53b59b26-7164-46ce-9b1d-ecdce64b9757',
     is_organization_level: false,
     metadata: [],
     name: 'Gibson and Sons',
     text: 'Shop now',
     type: Models::Shared::AdsAssetType::SITELINK,
-    updated_at: DateTime.iso8601('2020-07-11T08:49:38.953Z')
+    updated_at: DateTime.iso8601('2020-07-11T09:54:12.476Z')
   ),
   connection_id: '<id>',
   id: '<id>'

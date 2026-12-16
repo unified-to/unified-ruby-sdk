@@ -50,7 +50,7 @@ res = s.order.create_accounting_order(accounting_order: Models::Shared::Accounti
   ),
   created_at: DateTime.iso8601('2020-11-20T03:46:49.837Z'),
   currency: 'GBP',
-  id: 'e1024906-a784-42d9-a7b9-8be15e7f4b3c',
+  id: '67a20c45-f4a1-457d-a57c-409901d8421d',
   lineitems: [],
   metadata: [],
   posted_at: DateTime.iso8601('2020-11-20T03:46:49.837Z'),
@@ -65,7 +65,7 @@ res = s.order.create_accounting_order(accounting_order: Models::Shared::Accounti
   status: Models::Shared::AccountingOrderStatus::AUTHORIZED,
   total_amount: 0.0,
   type: Models::Shared::AccountingOrderType::SALES,
-  updated_at: DateTime.iso8601('2022-02-19T14:38:59.803Z')
+  updated_at: DateTime.iso8601('2022-02-19T19:48:09.518Z')
 ), connection_id: '<id>')
 
 unless res.accounting_order.nil?
@@ -112,7 +112,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.order.create_assessment_order(assessment_order: Models::Shared::AssessmentOrder.new(
   connection_id: '',
   created_at: DateTime.iso8601('2021-09-18T10:33:57.803Z'),
-  id: 'c5d18c1a-4658-42a8-be94-9512005322ac',
+  id: 'b18fbf70-a6f5-4bc3-bc04-e1656af153d2',
   metadata: [],
   parameters: [],
   profile_addresses: [],
@@ -139,7 +139,7 @@ res = s.order.create_assessment_order(assessment_order: Models::Shared::Assessme
   response_url: 'https://nervous-daughter.info/',
   status: Models::Shared::AssessmentOrderStatus::REJECTED,
   target_url: 'https://idolized-suv.info',
-  updated_at: DateTime.iso8601('2023-02-09T10:57:45.888Z'),
+  updated_at: DateTime.iso8601('2023-02-09T17:36:59.584Z'),
   workspace_id: '<id>'
 ), connection_id: '<id>')
 
@@ -188,7 +188,7 @@ res = s.order.create_printing_order(printing_order: Models::Shared::PrintingOrde
   created_at: DateTime.iso8601('2022-03-14T11:16:15.147Z'),
   currency: 'USD',
   discount_amount: 0.0,
-  id: 'b71383a4-3526-47d1-acf9-f93d89f01bb9',
+  id: 'f3d58a11-c204-451e-86ce-9c8efe7ad811',
   lineitems: [
     Models::Shared::PrintingLineitem.new(
       files: [
@@ -238,7 +238,7 @@ res = s.order.create_printing_order(printing_order: Models::Shared::PrintingOrde
   subtotal_amount: 62.78,
   tax_amount: 5.02,
   total_amount: 72.49,
-  updated_at: DateTime.iso8601('2025-02-03T12:57:34.464Z')
+  updated_at: DateTime.iso8601('2025-02-04T04:11:11.169Z')
 ), connection_id: '<id>')
 
 unless res.printing_order.nil?
@@ -399,7 +399,7 @@ end
 
 ## ~~list_accounting_orders~~
 
-Returns a list of AccountingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -445,7 +445,7 @@ end
 
 ## list_printing_orders
 
-Returns a list of PrintingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PrintingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -518,7 +518,7 @@ req = Models::Operations::PatchAccountingOrderRequest.new(
     ),
     created_at: DateTime.iso8601('2020-11-20T03:46:49.837Z'),
     currency: 'GBP',
-    id: '26018e35-2a3d-4733-b479-8c26c56e574a',
+    id: '4473fba0-37cc-4614-8062-8b8ca8c8d1db',
     lineitems: [],
     metadata: [],
     posted_at: DateTime.iso8601('2020-11-20T03:46:49.837Z'),
@@ -533,7 +533,7 @@ req = Models::Operations::PatchAccountingOrderRequest.new(
     status: Models::Shared::AccountingOrderStatus::AUTHORIZED,
     total_amount: 0.0,
     type: Models::Shared::AccountingOrderType::SALES,
-    updated_at: DateTime.iso8601('2022-02-19T14:38:59.806Z')
+    updated_at: DateTime.iso8601('2022-02-19T19:48:09.522Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -583,7 +583,7 @@ req = Models::Operations::PatchAssessmentOrderRequest.new(
   assessment_order: Models::Shared::AssessmentOrder.new(
     connection_id: '',
     created_at: DateTime.iso8601('2021-09-18T10:33:57.803Z'),
-    id: 'e9fe0ec1-42f3-48fb-8a85-413958b31abd',
+    id: '6f8ee73d-4ecd-409d-b6fa-1d955814cadb',
     metadata: [],
     parameters: [],
     profile_addresses: [],
@@ -610,7 +610,7 @@ req = Models::Operations::PatchAssessmentOrderRequest.new(
     response_url: 'https://nervous-daughter.info/',
     status: Models::Shared::AssessmentOrderStatus::REJECTED,
     target_url: 'https://idolized-suv.info',
-    updated_at: DateTime.iso8601('2023-02-09T10:57:45.891Z'),
+    updated_at: DateTime.iso8601('2023-02-09T17:36:59.588Z'),
     workspace_id: '<id>'
   ),
   connection_id: '<id>',
@@ -662,7 +662,7 @@ req = Models::Operations::PatchPrintingOrderRequest.new(
     created_at: DateTime.iso8601('2022-03-14T11:16:15.147Z'),
     currency: 'USD',
     discount_amount: 0.0,
-    id: 'a13f7aaf-d784-422f-90d9-f2c12ebedd5e',
+    id: '4d5741af-a3e4-4b16-bc34-f5a7bfde939a',
     lineitems: [
       Models::Shared::PrintingLineitem.new(
         files: [
@@ -712,7 +712,7 @@ req = Models::Operations::PatchPrintingOrderRequest.new(
     subtotal_amount: 62.78,
     tax_amount: 5.02,
     total_amount: 72.49,
-    updated_at: DateTime.iso8601('2025-02-03T12:57:34.470Z')
+    updated_at: DateTime.iso8601('2025-02-04T04:11:11.179Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -858,7 +858,7 @@ req = Models::Operations::UpdateAccountingOrderRequest.new(
     ),
     created_at: DateTime.iso8601('2020-11-20T03:46:49.837Z'),
     currency: 'GBP',
-    id: '26018e35-2a3d-4733-b479-8c26c56e574a',
+    id: '4473fba0-37cc-4614-8062-8b8ca8c8d1db',
     lineitems: [],
     metadata: [],
     posted_at: DateTime.iso8601('2020-11-20T03:46:49.837Z'),
@@ -873,7 +873,7 @@ req = Models::Operations::UpdateAccountingOrderRequest.new(
     status: Models::Shared::AccountingOrderStatus::AUTHORIZED,
     total_amount: 0.0,
     type: Models::Shared::AccountingOrderType::SALES,
-    updated_at: DateTime.iso8601('2022-02-19T14:38:59.806Z')
+    updated_at: DateTime.iso8601('2022-02-19T19:48:09.522Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -923,7 +923,7 @@ req = Models::Operations::UpdateAssessmentOrderRequest.new(
   assessment_order: Models::Shared::AssessmentOrder.new(
     connection_id: '',
     created_at: DateTime.iso8601('2021-09-18T10:33:57.803Z'),
-    id: 'e9fe0ec1-42f3-48fb-8a85-413958b31abd',
+    id: '6f8ee73d-4ecd-409d-b6fa-1d955814cadb',
     metadata: [],
     parameters: [],
     profile_addresses: [],
@@ -950,7 +950,7 @@ req = Models::Operations::UpdateAssessmentOrderRequest.new(
     response_url: 'https://nervous-daughter.info/',
     status: Models::Shared::AssessmentOrderStatus::REJECTED,
     target_url: 'https://idolized-suv.info',
-    updated_at: DateTime.iso8601('2023-02-09T10:57:45.891Z'),
+    updated_at: DateTime.iso8601('2023-02-09T17:36:59.588Z'),
     workspace_id: '<id>'
   ),
   connection_id: '<id>',
@@ -1002,7 +1002,7 @@ req = Models::Operations::UpdatePrintingOrderRequest.new(
     created_at: DateTime.iso8601('2022-03-14T11:16:15.147Z'),
     currency: 'USD',
     discount_amount: 0.0,
-    id: 'a13f7aaf-d784-422f-90d9-f2c12ebedd5e',
+    id: '4d5741af-a3e4-4b16-bc34-f5a7bfde939a',
     lineitems: [
       Models::Shared::PrintingLineitem.new(
         files: [
@@ -1052,7 +1052,7 @@ req = Models::Operations::UpdatePrintingOrderRequest.new(
     subtotal_amount: 62.78,
     tax_amount: 5.02,
     total_amount: 72.49,
-    updated_at: DateTime.iso8601('2025-02-03T12:57:34.470Z')
+    updated_at: DateTime.iso8601('2025-02-04T04:11:11.179Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -35,7 +35,7 @@ res = s.taxwithholding.create_hris_taxwithholding(hris_taxwithholding: Models::S
   extra_withholding_amount: 10.0,
   filing_status: Models::Shared::FilingStatus::QUALIFYING_SURVIVOR,
   form: Models::Shared::Form::STATE_FORM,
-  id: 'cac0012a-bf43-42c7-a374-b150ea911356',
+  id: 'b131f9c9-7219-470b-ae6d-7b0b9560ceac',
   is_exempt: false,
   is_resident: true,
   jurisdiction: 'MI',
@@ -43,7 +43,7 @@ res = s.taxwithholding.create_hris_taxwithholding(hris_taxwithholding: Models::S
   metadata: [],
   override_amount: 19.0,
   override_type: Models::Shared::OverrideType::FIXED_AMOUNT,
-  updated_at: DateTime.iso8601('2026-10-25T08:26:11.004Z')
+  updated_at: DateTime.iso8601('2026-10-26T08:39:02.557Z')
 ), connection_id: '<id>')
 
 unless res.hris_taxwithholding.nil?
@@ -116,7 +116,7 @@ end
 
 ## list_hris_taxwithholdings
 
-Returns a list of HrisTaxwithholdings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTaxwithholdings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -184,7 +184,7 @@ req = Models::Operations::PatchHrisTaxwithholdingRequest.new(
     extra_withholding_amount: 10.0,
     filing_status: Models::Shared::FilingStatus::QUALIFYING_SURVIVOR,
     form: Models::Shared::Form::STATE_FORM,
-    id: '6b23e19d-6c83-4c88-ab4f-c2d2b1283542',
+    id: 'e7022842-e2cd-4f28-a150-497324e96df7',
     is_exempt: false,
     is_resident: true,
     jurisdiction: 'MI',
@@ -192,7 +192,7 @@ req = Models::Operations::PatchHrisTaxwithholdingRequest.new(
     metadata: [],
     override_amount: 19.0,
     override_type: Models::Shared::OverrideType::FIXED_AMOUNT,
-    updated_at: DateTime.iso8601('2026-10-25T08:26:11.010Z')
+    updated_at: DateTime.iso8601('2026-10-26T08:39:02.565Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -289,7 +289,7 @@ req = Models::Operations::UpdateHrisTaxwithholdingRequest.new(
     extra_withholding_amount: 10.0,
     filing_status: Models::Shared::FilingStatus::QUALIFYING_SURVIVOR,
     form: Models::Shared::Form::STATE_FORM,
-    id: '6b23e19d-6c83-4c88-ab4f-c2d2b1283542',
+    id: 'e7022842-e2cd-4f28-a150-497324e96df7',
     is_exempt: false,
     is_resident: true,
     jurisdiction: 'MI',
@@ -297,7 +297,7 @@ req = Models::Operations::UpdateHrisTaxwithholdingRequest.new(
     metadata: [],
     override_amount: 19.0,
     override_type: Models::Shared::OverrideType::FIXED_AMOUNT,
-    updated_at: DateTime.iso8601('2026-10-25T08:26:11.010Z')
+    updated_at: DateTime.iso8601('2026-10-26T08:39:02.565Z')
   ),
   connection_id: '<id>',
   id: '<id>'

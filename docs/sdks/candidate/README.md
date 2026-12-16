@@ -80,7 +80,7 @@ res = s.candidate.create_ats_candidate(ats_candidate: Models::Shared::AtsCandida
   ],
   first_name: 'Alyce',
   has_do_not_contact: false,
-  id: '1b24a61e-b527-4c5b-9b76-4a60c64cf668',
+  id: '855def06-371b-43b6-84ab-40b205bd86fc',
   image_url: 'https://avatars.githubusercontent.com/u/99913246',
   is_private: true,
   job_ids: [],
@@ -94,7 +94,7 @@ res = s.candidate.create_ats_candidate(ats_candidate: Models::Shared::AtsCandida
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '720a4fd8-b15a-4680-9f8e-75a897731ae7',
+      id: '7a0be305-6c95-4f5e-859c-4df8653f39a2',
       namespace: 'custom',
       slug: 'custom_field',
       value: 'chirographum'
@@ -121,7 +121,7 @@ res = s.candidate.create_ats_candidate(ats_candidate: Models::Shared::AtsCandida
     ),
   ],
   title: 'Internal Paradigm Consultant',
-  updated_at: DateTime.iso8601('2024-05-08T11:43:26.432Z'),
+  updated_at: DateTime.iso8601('2024-05-08T16:09:59.025Z'),
   web_url: 'https://light-meander.com/'
 ), connection_id: '<id>')
 
@@ -195,7 +195,7 @@ end
 
 ## list_ats_candidates
 
-Returns a list of AtsCandidates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AtsCandidates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -308,7 +308,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
     ],
     first_name: 'Alyce',
     has_do_not_contact: false,
-    id: '10ccb290-af00-420a-9b97-67f3ad0159ea',
+    id: '1c6d274d-312d-4d75-b39c-e196cb2d3678',
     image_url: 'https://avatars.githubusercontent.com/u/99913246',
     is_private: true,
     job_ids: [],
@@ -322,7 +322,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '45c0b3fb-ceeb-4933-8837-c468e29d5833',
+        id: 'dc7d2492-e2c5-4938-958e-4ae2a97a8847',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'chirographum'
@@ -349,7 +349,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
       ),
     ],
     title: 'Internal Paradigm Consultant',
-    updated_at: DateTime.iso8601('2024-05-08T11:43:26.434Z'),
+    updated_at: DateTime.iso8601('2024-05-08T16:09:59.028Z'),
     web_url: 'https://light-meander.com/'
   ),
   connection_id: '<id>',
@@ -492,7 +492,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
     ],
     first_name: 'Alyce',
     has_do_not_contact: false,
-    id: '10ccb290-af00-420a-9b97-67f3ad0159ea',
+    id: '1c6d274d-312d-4d75-b39c-e196cb2d3678',
     image_url: 'https://avatars.githubusercontent.com/u/99913246',
     is_private: true,
     job_ids: [],
@@ -506,7 +506,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '45c0b3fb-ceeb-4933-8837-c468e29d5833',
+        id: 'dc7d2492-e2c5-4938-958e-4ae2a97a8847',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'chirographum'
@@ -533,7 +533,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
       ),
     ],
     title: 'Internal Paradigm Consultant',
-    updated_at: DateTime.iso8601('2024-05-08T11:43:26.434Z'),
+    updated_at: DateTime.iso8601('2024-05-08T16:09:59.028Z'),
     web_url: 'https://light-meander.com/'
   ),
   connection_id: '<id>',

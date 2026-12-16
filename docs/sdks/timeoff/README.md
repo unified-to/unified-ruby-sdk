@@ -28,7 +28,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.timeoff.create_hris_timeoff(hris_timeoff: Models::Shared::HrisTimeoff.new(
-  approved_at: DateTime.iso8601('2022-02-27T13:04:55.494Z'),
+  approved_at: DateTime.iso8601('2022-02-27T14:58:47.702Z'),
   attachments: [
     Models::Shared::HrisAttachment.new(
       content_type: 'application/pdf',
@@ -42,16 +42,16 @@ res = s.timeoff.create_hris_timeoff(hris_timeoff: Models::Shared::HrisTimeoff.ne
   created_at: DateTime.iso8601('2021-10-06T18:00:20.615Z'),
   duration: 4.0,
   duration_type: Models::Shared::DurationType::DAY,
-  end_at: DateTime.iso8601('2025-02-01T21:07:48.476Z'),
-  id: '1b9f789c-8ace-403e-ba1c-d0529e2349d1',
+  end_at: DateTime.iso8601('2025-02-02T13:09:16.149Z'),
+  id: 'a027017f-26b0-4b8b-b083-ee621217d3f6',
   is_paid: true,
   metadata: [],
   original_type: 'blandior ventus',
   reason: 'tam',
-  start_at: DateTime.iso8601('2023-09-25T15:01:39.799Z'),
+  start_at: DateTime.iso8601('2023-09-26T00:30:56.168Z'),
   status: Models::Shared::HrisTimeoffStatus::DENIED,
   type: Models::Shared::HrisTimeoffType::IN_LIEU,
-  updated_at: DateTime.iso8601('2022-07-21T03:26:22.039Z'),
+  updated_at: DateTime.iso8601('2022-07-21T07:13:57.113Z'),
   user_id: '<id>'
 ), connection_id: '<id>')
 
@@ -125,7 +125,7 @@ end
 
 ## list_hris_timeoffs
 
-Returns a list of HrisTimeoffs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTimeoffs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -186,7 +186,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchHrisTimeoffRequest.new(
   hris_timeoff: Models::Shared::HrisTimeoff.new(
-    approved_at: DateTime.iso8601('2022-02-27T13:04:55.494Z'),
+    approved_at: DateTime.iso8601('2022-02-27T14:58:47.703Z'),
     attachments: [
       Models::Shared::HrisAttachment.new(
         content_type: 'application/pdf',
@@ -200,16 +200,16 @@ req = Models::Operations::PatchHrisTimeoffRequest.new(
     created_at: DateTime.iso8601('2021-10-06T18:00:20.615Z'),
     duration: 4.0,
     duration_type: Models::Shared::DurationType::DAY,
-    end_at: DateTime.iso8601('2025-02-01T21:07:48.480Z'),
-    id: 'e2f18875-706a-4545-85ca-5ac3face01a1',
+    end_at: DateTime.iso8601('2025-02-02T13:09:16.154Z'),
+    id: '337e0498-a332-4680-ba06-33632a951001',
     is_paid: true,
     metadata: [],
     original_type: 'blandior ventus',
     reason: 'tam',
-    start_at: DateTime.iso8601('2023-09-25T15:01:39.801Z'),
+    start_at: DateTime.iso8601('2023-09-26T00:30:56.171Z'),
     status: Models::Shared::HrisTimeoffStatus::DENIED,
     type: Models::Shared::HrisTimeoffType::IN_LIEU,
-    updated_at: DateTime.iso8601('2022-07-21T03:26:22.039Z'),
+    updated_at: DateTime.iso8601('2022-07-21T07:13:57.114Z'),
     user_id: '<id>'
   ),
   connection_id: '<id>',
@@ -300,7 +300,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateHrisTimeoffRequest.new(
   hris_timeoff: Models::Shared::HrisTimeoff.new(
-    approved_at: DateTime.iso8601('2022-02-27T13:04:55.494Z'),
+    approved_at: DateTime.iso8601('2022-02-27T14:58:47.703Z'),
     attachments: [
       Models::Shared::HrisAttachment.new(
         content_type: 'application/pdf',
@@ -314,16 +314,16 @@ req = Models::Operations::UpdateHrisTimeoffRequest.new(
     created_at: DateTime.iso8601('2021-10-06T18:00:20.615Z'),
     duration: 4.0,
     duration_type: Models::Shared::DurationType::DAY,
-    end_at: DateTime.iso8601('2025-02-01T21:07:48.480Z'),
-    id: 'e2f18875-706a-4545-85ca-5ac3face01a1',
+    end_at: DateTime.iso8601('2025-02-02T13:09:16.154Z'),
+    id: '337e0498-a332-4680-ba06-33632a951001',
     is_paid: true,
     metadata: [],
     original_type: 'blandior ventus',
     reason: 'tam',
-    start_at: DateTime.iso8601('2023-09-25T15:01:39.801Z'),
+    start_at: DateTime.iso8601('2023-09-26T00:30:56.171Z'),
     status: Models::Shared::HrisTimeoffStatus::DENIED,
     type: Models::Shared::HrisTimeoffType::IN_LIEU,
-    updated_at: DateTime.iso8601('2022-07-21T03:26:22.039Z'),
+    updated_at: DateTime.iso8601('2022-07-21T07:13:57.114Z'),
     user_id: '<id>'
   ),
   connection_id: '<id>',

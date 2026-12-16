@@ -32,14 +32,14 @@ res = s.change.create_plm_change(plm_change: Models::Shared::PlmChange.new(
   affected_items: [],
   created_at: DateTime.iso8601('2021-08-02T05:58:32.287Z'),
   description: 'Adipiscor callide caelestis vigilo.',
-  id: '656de225-5c8c-4eb1-b2d4-10bcb337e5a6',
+  id: 'a4cc2981-eb25-4a6b-9835-a80c9b4843f2',
   metadata: [],
   name: 'Update planula',
   number: 'ECO-6591',
   priority: 'Medium',
   status: Models::Shared::PlmChangeStatus::IN_REVIEW,
   type: Models::Shared::PlmChangeType::ORDER,
-  updated_at: DateTime.iso8601('2026-10-27T12:50:14.329Z'),
+  updated_at: DateTime.iso8601('2026-10-28T13:13:59.186Z'),
   url: 'https://candid-integer.org/'
 ), connection_id: '<id>')
 
@@ -156,7 +156,7 @@ end
 
 ## list_plm_changes
 
-Returns a list of PlmChanges. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PlmChanges. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -200,7 +200,7 @@ end
 
 ## list_task_changes
 
-Returns a list of TaskChanges. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of TaskChanges. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -264,14 +264,14 @@ req = Models::Operations::PatchPlmChangeRequest.new(
     affected_items: [],
     created_at: DateTime.iso8601('2021-08-02T05:58:32.287Z'),
     description: 'Adipiscor callide caelestis vigilo.',
-    id: 'ee68ecbd-fd64-4b42-84f0-05d42f7670ea',
+    id: 'd52bfa3f-907c-477b-bc4e-cdcd4c70e2f9',
     metadata: [],
     name: 'Update planula',
     number: 'ECO-6591',
     priority: 'Medium',
     status: Models::Shared::PlmChangeStatus::IN_REVIEW,
     type: Models::Shared::PlmChangeType::ORDER,
-    updated_at: DateTime.iso8601('2026-10-27T12:50:14.335Z'),
+    updated_at: DateTime.iso8601('2026-10-28T13:13:59.193Z'),
     url: 'https://candid-integer.org/'
   ),
   connection_id: '<id>',
@@ -323,14 +323,14 @@ req = Models::Operations::UpdatePlmChangeRequest.new(
     affected_items: [],
     created_at: DateTime.iso8601('2021-08-02T05:58:32.287Z'),
     description: 'Adipiscor callide caelestis vigilo.',
-    id: 'ee68ecbd-fd64-4b42-84f0-05d42f7670ea',
+    id: 'd52bfa3f-907c-477b-bc4e-cdcd4c70e2f9',
     metadata: [],
     name: 'Update planula',
     number: 'ECO-6591',
     priority: 'Medium',
     status: Models::Shared::PlmChangeStatus::IN_REVIEW,
     type: Models::Shared::PlmChangeType::ORDER,
-    updated_at: DateTime.iso8601('2026-10-27T12:50:14.335Z'),
+    updated_at: DateTime.iso8601('2026-10-28T13:13:59.193Z'),
     url: 'https://candid-integer.org/'
   ),
   connection_id: '<id>',

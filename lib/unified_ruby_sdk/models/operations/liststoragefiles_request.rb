@@ -14,11 +14,11 @@ module UnifiedRubySDK
 
         # ID of the connection
         field :connection_id, ::String, { 'path_param': { 'field_name': 'connection_id', 'style': 'simple', 'explode': false } }
-        # Whether to flatten grouped or recurring items into individual entries.
+        # With `parent_id`, also return (or, with `query` / `fulltext`, search) every level below the folder; direct children only by default. Where the integration cannot do this in one call, `expand` is ignored and named in the `X-Unified-Ignored-Filters` response header (see `list_expand` for listing and `list_fulltext_type` for search in the integration support).
         field :expand, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'query_param': { 'field_name': 'expand', 'style': 'form', 'explode': true } }
         # Fields to return
         field :fields_, Crystalline::Nilable.new(Crystalline::Array.new(Models::Operations::ListStorageFilesQueryParamFields)), { 'query_param': { 'field_name': 'fields', 'style': 'form', 'explode': true } }
-        # The fulltext to filter by
+        # Full-text search of file names and contents. With `parent_id`, searches its direct children (every level below with `expand=true`).
         field :fulltext, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'fulltext', 'style': 'form', 'explode': true } }
 
         field :limit, Crystalline::Nilable.new(::Float), { 'query_param': { 'field_name': 'limit', 'style': 'form', 'explode': true } }
@@ -26,7 +26,7 @@ module UnifiedRubySDK
         field :offset, Crystalline::Nilable.new(::Float), { 'query_param': { 'field_name': 'offset', 'style': 'form', 'explode': true } }
 
         field :order, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'order', 'style': 'form', 'explode': true } }
-        # The parent ID to filter by
+        # The folder (or drive) ID to list. Returns its direct children; add `expand=true` for every level below it.
         field :parent_id, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'parent_id', 'style': 'form', 'explode': true } }
         # Query string to search. eg. email address or name
         field :query, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'query', 'style': 'form', 'explode': true } }

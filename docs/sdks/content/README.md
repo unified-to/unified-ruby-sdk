@@ -35,7 +35,7 @@ res = s.content.create_lms_content(lms_content: Models::Shared::LmsContent.new(
   description: 'Adflicto despecto suppellex socius cresco.',
   difficulty: 'Beginner',
   duration_minutes: 19.0,
-  id: 'a2210600-61c1-46b9-b067-cf4fea21af5a',
+  id: 'c083ab6a-4332-46b7-9472-a938274dedff',
   instructors: [],
   is_active: true,
   languages: [
@@ -95,7 +95,7 @@ res = s.content.create_lms_content(lms_content: Models::Shared::LmsContent.new(
   metadata: [],
   name: 'laboriosam',
   provider_name: 'Mraz - Keeling',
-  published_at: DateTime.iso8601('2022-09-20T07:38:57.107Z'),
+  published_at: DateTime.iso8601('2022-09-20T15:25:21.548Z'),
   short_description: 'Videlicet pauci.',
   skills: [
     'soleo',
@@ -110,7 +110,7 @@ res = s.content.create_lms_content(lms_content: Models::Shared::LmsContent.new(
   tags: [
     'audio',
   ],
-  updated_at: DateTime.iso8601('2022-10-22T00:31:48.051Z')
+  updated_at: DateTime.iso8601('2022-10-22T08:39:24.682Z')
 ), connection_id: '<id>')
 
 unless res.lms_content.nil?
@@ -183,7 +183,7 @@ end
 
 ## list_lms_contents
 
-Returns a list of LmsContents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LmsContents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -251,7 +251,7 @@ req = Models::Operations::PatchLmsContentRequest.new(
     description: 'Adflicto despecto suppellex socius cresco.',
     difficulty: 'Beginner',
     duration_minutes: 19.0,
-    id: 'e3c7b2f8-af90-4923-8957-938e4b19b447',
+    id: 'ff97ed76-244d-4ff8-aa65-2180f248941d',
     instructors: [],
     is_active: true,
     languages: [
@@ -311,7 +311,7 @@ req = Models::Operations::PatchLmsContentRequest.new(
     metadata: [],
     name: 'laboriosam',
     provider_name: 'Mraz - Keeling',
-    published_at: DateTime.iso8601('2022-09-20T07:38:57.109Z'),
+    published_at: DateTime.iso8601('2022-09-20T15:25:21.551Z'),
     short_description: 'Videlicet pauci.',
     skills: [
       'soleo',
@@ -326,7 +326,7 @@ req = Models::Operations::PatchLmsContentRequest.new(
     tags: [
       'audio',
     ],
-    updated_at: DateTime.iso8601('2022-10-22T00:31:48.053Z')
+    updated_at: DateTime.iso8601('2022-10-22T08:39:24.686Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -423,7 +423,7 @@ req = Models::Operations::UpdateLmsContentRequest.new(
     description: 'Adflicto despecto suppellex socius cresco.',
     difficulty: 'Beginner',
     duration_minutes: 19.0,
-    id: 'e3c7b2f8-af90-4923-8957-938e4b19b447',
+    id: 'ff97ed76-244d-4ff8-aa65-2180f248941d',
     instructors: [],
     is_active: true,
     languages: [
@@ -483,7 +483,7 @@ req = Models::Operations::UpdateLmsContentRequest.new(
     metadata: [],
     name: 'laboriosam',
     provider_name: 'Mraz - Keeling',
-    published_at: DateTime.iso8601('2022-09-20T07:38:57.109Z'),
+    published_at: DateTime.iso8601('2022-09-20T15:25:21.551Z'),
     short_description: 'Videlicet pauci.',
     skills: [
       'soleo',
@@ -498,7 +498,7 @@ req = Models::Operations::UpdateLmsContentRequest.new(
     tags: [
       'audio',
     ],
-    updated_at: DateTime.iso8601('2022-10-22T00:31:48.053Z')
+    updated_at: DateTime.iso8601('2022-10-22T08:39:24.686Z')
   ),
   connection_id: '<id>',
   id: '<id>'

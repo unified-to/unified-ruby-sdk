@@ -31,9 +31,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.inventory.create_commerce_inventory(commerce_inventory: Models::Shared::CommerceInventory.new(
   available: 337.0,
-  id: 'a773ce98-587a-494e-a68a-9c73725fbb99',
+  id: 'dfa76ade-3955-485d-be1c-9617ad272803',
   metadata: [],
-  updated_at: DateTime.iso8601('2026-01-03T15:03:37.344Z')
+  updated_at: DateTime.iso8601('2026-01-04T11:12:49.301Z')
 ), connection_id: '<id>')
 
 unless res.commerce_inventory.nil?
@@ -149,7 +149,7 @@ end
 
 ## list_ads_inventories
 
-Returns a list of AdsInventories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsInventories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -193,7 +193,7 @@ end
 
 ## list_commerce_inventories
 
-Returns a list of CommerceInventories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CommerceInventories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -255,9 +255,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchCommerceInventoryRequest.new(
   commerce_inventory: Models::Shared::CommerceInventory.new(
     available: 337.0,
-    id: 'f99a2c21-256c-41ba-bb14-6e7b319f8eb4',
+    id: 'f918c052-36da-4365-8f61-26454b6f8359',
     metadata: [],
-    updated_at: DateTime.iso8601('2026-01-03T15:03:37.348Z')
+    updated_at: DateTime.iso8601('2026-01-04T11:12:49.309Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -348,9 +348,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateCommerceInventoryRequest.new(
   commerce_inventory: Models::Shared::CommerceInventory.new(
     available: 337.0,
-    id: 'f99a2c21-256c-41ba-bb14-6e7b319f8eb4',
+    id: 'f918c052-36da-4365-8f61-26454b6f8359',
     metadata: [],
-    updated_at: DateTime.iso8601('2026-01-03T15:03:37.348Z')
+    updated_at: DateTime.iso8601('2026-01-04T11:12:49.309Z')
   ),
   connection_id: '<id>',
   id: '<id>'

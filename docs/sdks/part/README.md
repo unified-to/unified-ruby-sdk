@@ -41,8 +41,8 @@ res = s.part.create_dms_part(dms_part: Models::Shared::DmsPart.new(
   created_at: DateTime.iso8601('2020-07-02T08:18:03.858Z'),
   currency: 'USD',
   description: 'Cabin filter',
-  id: 'ddc67a8f-ee19-4f57-8da4-464b90cb8b9c',
-  last_sold_at: DateTime.iso8601('2020-11-24T06:55:20.701Z'),
+  id: '2448f4f8-3437-4dce-baac-112f9ffbc69b',
+  last_sold_at: DateTime.iso8601('2020-11-24T08:27:39.080Z'),
   list_price_amount: 39.61,
   manufacturer_code: 'TOY',
   max_stock_quantity: 21.0,
@@ -55,7 +55,7 @@ res = s.part.create_dms_part(dms_part: Models::Shared::DmsPart.new(
   quantity_on_order: 14.0,
   source_code: '30',
   trade_price_amount: 29.05,
-  updated_at: DateTime.iso8601('2023-12-02T18:12:59.712Z')
+  updated_at: DateTime.iso8601('2023-12-03T07:28:02.640Z')
 ), connection_id: '<id>')
 
 unless res.dms_part.nil?
@@ -104,10 +104,10 @@ res = s.part.create_plm_part(plm_part: Models::Shared::PlmPart.new(
   description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
   document_ids: [],
   file_ids: [],
-  id: 'b919bb72-fa2c-4d15-9213-ac8f6126c4fd',
+  id: '16e2cf3c-4802-452d-acd4-b2c8ec53af4f',
   is_assembly: false,
   lifecycle_state: 'Design',
-  master_identifier: '3907bcbb-187e-4f74-a17c-754ab71fb607',
+  master_identifier: '681e4ba8-a7cd-438c-bcc7-eed913e26637',
   metadata: [],
   name: 'speedy PCB',
   number: 'PRT-009154',
@@ -117,7 +117,7 @@ res = s.part.create_plm_part(plm_part: Models::Shared::PlmPart.new(
   status: Models::Shared::PlmPartStatus::IN_WORK,
   type: Models::Shared::PlmPartType::SOFTWARE,
   unit_of_measure: 'EA',
-  updated_at: DateTime.iso8601('2021-04-20T13:28:50.935Z'),
+  updated_at: DateTime.iso8601('2021-04-20T20:04:11.541Z'),
   url: 'https://digital-pop.com'
 ), connection_id: '<id>')
 
@@ -234,7 +234,7 @@ end
 
 ## list_dms_parts
 
-Returns a list of DmsParts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsParts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -278,7 +278,7 @@ end
 
 ## list_plm_parts
 
-Returns a list of PlmParts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PlmParts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -347,8 +347,8 @@ req = Models::Operations::PatchDmsPartRequest.new(
     created_at: DateTime.iso8601('2020-07-02T08:18:03.858Z'),
     currency: 'USD',
     description: 'Cabin filter',
-    id: '4400b047-e1c5-4f1f-a302-c2c034f71e1f',
-    last_sold_at: DateTime.iso8601('2020-11-24T06:55:20.702Z'),
+    id: 'd712a1bf-c349-4349-a349-c086cbb7148a',
+    last_sold_at: DateTime.iso8601('2020-11-24T08:27:39.080Z'),
     list_price_amount: 39.61,
     manufacturer_code: 'TOY',
     max_stock_quantity: 21.0,
@@ -361,7 +361,7 @@ req = Models::Operations::PatchDmsPartRequest.new(
     quantity_on_order: 14.0,
     source_code: '30',
     trade_price_amount: 29.05,
-    updated_at: DateTime.iso8601('2023-12-02T18:12:59.715Z')
+    updated_at: DateTime.iso8601('2023-12-03T07:28:02.645Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -413,10 +413,10 @@ req = Models::Operations::PatchPlmPartRequest.new(
     description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
     document_ids: [],
     file_ids: [],
-    id: '04a07a7a-eee6-4e58-bda3-7cab1b5777d9',
+    id: '72a29298-45c0-46c9-913c-5317f874660e',
     is_assembly: false,
     lifecycle_state: 'Design',
-    master_identifier: '5028de07-cf86-4011-b5af-0863ea4350b7',
+    master_identifier: '01c04bef-181d-4cb3-8f07-4a45760295dd',
     metadata: [],
     name: 'speedy PCB',
     number: 'PRT-009154',
@@ -426,7 +426,7 @@ req = Models::Operations::PatchPlmPartRequest.new(
     status: Models::Shared::PlmPartStatus::IN_WORK,
     type: Models::Shared::PlmPartType::SOFTWARE,
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2021-04-20T13:28:50.936Z'),
+    updated_at: DateTime.iso8601('2021-04-20T20:04:11.543Z'),
     url: 'https://digital-pop.com'
   ),
   connection_id: '<id>',
@@ -525,8 +525,8 @@ req = Models::Operations::UpdateDmsPartRequest.new(
     created_at: DateTime.iso8601('2020-07-02T08:18:03.858Z'),
     currency: 'USD',
     description: 'Cabin filter',
-    id: '4400b047-e1c5-4f1f-a302-c2c034f71e1f',
-    last_sold_at: DateTime.iso8601('2020-11-24T06:55:20.702Z'),
+    id: 'd712a1bf-c349-4349-a349-c086cbb7148a',
+    last_sold_at: DateTime.iso8601('2020-11-24T08:27:39.080Z'),
     list_price_amount: 39.61,
     manufacturer_code: 'TOY',
     max_stock_quantity: 21.0,
@@ -539,7 +539,7 @@ req = Models::Operations::UpdateDmsPartRequest.new(
     quantity_on_order: 14.0,
     source_code: '30',
     trade_price_amount: 29.05,
-    updated_at: DateTime.iso8601('2023-12-02T18:12:59.715Z')
+    updated_at: DateTime.iso8601('2023-12-03T07:28:02.645Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -591,10 +591,10 @@ req = Models::Operations::UpdatePlmPartRequest.new(
     description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
     document_ids: [],
     file_ids: [],
-    id: '04a07a7a-eee6-4e58-bda3-7cab1b5777d9',
+    id: '72a29298-45c0-46c9-913c-5317f874660e',
     is_assembly: false,
     lifecycle_state: 'Design',
-    master_identifier: '5028de07-cf86-4011-b5af-0863ea4350b7',
+    master_identifier: '01c04bef-181d-4cb3-8f07-4a45760295dd',
     metadata: [],
     name: 'speedy PCB',
     number: 'PRT-009154',
@@ -604,7 +604,7 @@ req = Models::Operations::UpdatePlmPartRequest.new(
     status: Models::Shared::PlmPartStatus::IN_WORK,
     type: Models::Shared::PlmPartType::SOFTWARE,
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2021-04-20T13:28:50.936Z'),
+    updated_at: DateTime.iso8601('2021-04-20T20:04:11.543Z'),
     url: 'https://digital-pop.com'
   ),
   connection_id: '<id>',

@@ -30,7 +30,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.class_.create_lms_class(lms_class: Models::Shared::LmsClass.new(
   created_at: DateTime.iso8601('2020-02-20T14:48:51.845Z'),
   description: 'Animus callide corpus.',
-  id: 'cd3f1a60-b95d-4870-b07f-3c27feecdad6',
+  id: 'e1299d18-3e52-4a44-9284-d2a164ee7cb3',
   instructors: [],
   languages: [
     'in',
@@ -52,7 +52,7 @@ res = s.class_.create_lms_class(lms_class: Models::Shared::LmsClass.new(
   metadata: [],
   name: 'sperno',
   students: [],
-  updated_at: DateTime.iso8601('2025-09-17T18:53:28.765Z')
+  updated_at: DateTime.iso8601('2025-09-18T15:21:03.610Z')
 ), connection_id: '<id>')
 
 unless res.lms_class.nil?
@@ -125,7 +125,7 @@ end
 
 ## list_lms_classes
 
-Returns a list of LmsClasses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LmsClasses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -188,7 +188,7 @@ req = Models::Operations::PatchLmsClassRequest.new(
   lms_class: Models::Shared::LmsClass.new(
     created_at: DateTime.iso8601('2020-02-20T14:48:51.845Z'),
     description: 'Animus callide corpus.',
-    id: 'b82be349-7f9f-4968-9f8e-ad1c97d73aca',
+    id: 'fd83e66c-b7e3-4d42-8b2b-5213bb2243a8',
     instructors: [],
     languages: [
       'in',
@@ -210,7 +210,7 @@ req = Models::Operations::PatchLmsClassRequest.new(
     metadata: [],
     name: 'sperno',
     students: [],
-    updated_at: DateTime.iso8601('2025-09-17T18:53:28.770Z')
+    updated_at: DateTime.iso8601('2025-09-18T15:21:03.619Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -302,7 +302,7 @@ req = Models::Operations::UpdateLmsClassRequest.new(
   lms_class: Models::Shared::LmsClass.new(
     created_at: DateTime.iso8601('2020-02-20T14:48:51.845Z'),
     description: 'Animus callide corpus.',
-    id: 'b82be349-7f9f-4968-9f8e-ad1c97d73aca',
+    id: 'fd83e66c-b7e3-4d42-8b2b-5213bb2243a8',
     instructors: [],
     languages: [
       'in',
@@ -324,7 +324,7 @@ req = Models::Operations::UpdateLmsClassRequest.new(
     metadata: [],
     name: 'sperno',
     students: [],
-    updated_at: DateTime.iso8601('2025-09-17T18:53:28.770Z')
+    updated_at: DateTime.iso8601('2025-09-18T15:21:03.619Z')
   ),
   connection_id: '<id>',
   id: '<id>'

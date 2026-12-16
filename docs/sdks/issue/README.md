@@ -41,20 +41,20 @@ res = s.issue.create_qms_issue(qms_issue: Models::Shared::QmsIssue.new(
   change_ids: [],
   created_at: DateTime.iso8601('2020-06-10T05:10:42.904Z'),
   description: 'Contabesco convoco uxor avaritia volaticus dens casso.',
-  due_at: DateTime.iso8601('2024-08-07T19:48:09.172Z'),
+  due_at: DateTime.iso8601('2024-08-08T11:40:27.444Z'),
   file_ids: [],
-  id: '359378d9-0717-4988-995a-a2b9738333ed',
+  id: 'b4ae8fbe-c267-4261-9b94-d714d8a96c4e',
   lifecycle_state: 'In Progress',
   metadata: [],
   name: 'Labeling error on individual',
   number: 'CMP-5154',
-  opened_at: DateTime.iso8601('2024-07-28T14:26:19.143Z'),
+  opened_at: DateTime.iso8601('2024-07-29T06:18:37.415Z'),
   original_type: 'Customer Complaint',
   severity: Models::Shared::Severity::MEDIUM,
   source: Models::Shared::QmsIssueSource::CUSTOMER,
   status: Models::Shared::QmsIssueStatus::IN_PROGRESS,
   type: Models::Shared::QmsIssueType::COMPLAINT,
-  updated_at: DateTime.iso8601('2021-03-16T20:02:05.482Z'),
+  updated_at: DateTime.iso8601('2021-03-16T22:58:30.546Z'),
   url: 'https://edible-vicinity.com/'
 ), connection_id: '<id>')
 
@@ -168,7 +168,7 @@ end
 
 ## list_qms_issues
 
-Returns a list of QmsIssues. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of QmsIssues. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -283,20 +283,20 @@ req = Models::Operations::PatchQmsIssueRequest.new(
     change_ids: [],
     created_at: DateTime.iso8601('2020-06-10T05:10:42.904Z'),
     description: 'Contabesco convoco uxor avaritia volaticus dens casso.',
-    due_at: DateTime.iso8601('2024-08-07T19:48:09.178Z'),
+    due_at: DateTime.iso8601('2024-08-08T11:40:27.455Z'),
     file_ids: [],
-    id: '792c3eca-62e7-4112-af40-58c250f6ae88',
+    id: 'e7973219-ec17-4011-899f-15b21d7b027e',
     lifecycle_state: 'In Progress',
     metadata: [],
     name: 'Labeling error on individual',
     number: 'CMP-5154',
-    opened_at: DateTime.iso8601('2024-07-28T14:26:19.149Z'),
+    opened_at: DateTime.iso8601('2024-07-29T06:18:37.426Z'),
     original_type: 'Customer Complaint',
     severity: Models::Shared::Severity::MEDIUM,
     source: Models::Shared::QmsIssueSource::CUSTOMER,
     status: Models::Shared::QmsIssueStatus::IN_PROGRESS,
     type: Models::Shared::QmsIssueType::COMPLAINT,
-    updated_at: DateTime.iso8601('2021-03-16T20:02:05.483Z'),
+    updated_at: DateTime.iso8601('2021-03-16T22:58:30.549Z'),
     url: 'https://edible-vicinity.com/'
   ),
   connection_id: '<id>',
@@ -357,20 +357,20 @@ req = Models::Operations::UpdateQmsIssueRequest.new(
     change_ids: [],
     created_at: DateTime.iso8601('2020-06-10T05:10:42.904Z'),
     description: 'Contabesco convoco uxor avaritia volaticus dens casso.',
-    due_at: DateTime.iso8601('2024-08-07T19:48:09.178Z'),
+    due_at: DateTime.iso8601('2024-08-08T11:40:27.455Z'),
     file_ids: [],
-    id: '792c3eca-62e7-4112-af40-58c250f6ae88',
+    id: 'e7973219-ec17-4011-899f-15b21d7b027e',
     lifecycle_state: 'In Progress',
     metadata: [],
     name: 'Labeling error on individual',
     number: 'CMP-5154',
-    opened_at: DateTime.iso8601('2024-07-28T14:26:19.149Z'),
+    opened_at: DateTime.iso8601('2024-07-29T06:18:37.426Z'),
     original_type: 'Customer Complaint',
     severity: Models::Shared::Severity::MEDIUM,
     source: Models::Shared::QmsIssueSource::CUSTOMER,
     status: Models::Shared::QmsIssueStatus::IN_PROGRESS,
     type: Models::Shared::QmsIssueType::COMPLAINT,
-    updated_at: DateTime.iso8601('2021-03-16T20:02:05.483Z'),
+    updated_at: DateTime.iso8601('2021-03-16T22:58:30.549Z'),
     url: 'https://edible-vicinity.com/'
   ),
   connection_id: '<id>',

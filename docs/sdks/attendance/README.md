@@ -36,32 +36,32 @@ res = s.attendance.create_hris_attendance(hris_attendance: Models::Shared::HrisA
     region: 'Vermont',
     region_code: 'MI'
   ),
-  approved_at: DateTime.iso8601('2021-09-20T17:42:58.552Z'),
+  approved_at: DateTime.iso8601('2021-09-20T18:14:25.942Z'),
   breaks: [
     Models::Shared::HrisAttendanceBreak.new(
       duration_minutes: 51.0,
-      end_at: DateTime.iso8601('2024-03-12T02:24:16.844Z'),
-      id: 'ee9e5ee2-eaf6-43bc-bee7-41311ff9e8e7',
+      end_at: DateTime.iso8601('2024-03-12T14:30:14.452Z'),
+      id: 'f75755d3-745d-4672-925a-f91696597de4',
       is_paid: false,
       name: 'Lunch',
-      start_at: DateTime.iso8601('2023-11-22T09:29:29.817Z')
+      start_at: DateTime.iso8601('2023-11-22T20:10:20.846Z')
     ),
   ],
   created_at: DateTime.iso8601('2021-08-10T19:43:18.452Z'),
   currency: 'EUR',
   declared_tips_amount: 54.0,
   employee_user_id: '<id>',
-  end_at: DateTime.iso8601('2024-05-21T20:41:11.727Z'),
+  end_at: DateTime.iso8601('2024-05-22T09:41:33.427Z'),
   hourly_rate: 16.0,
   hours: 10.0,
-  id: 'cee702f4-12bd-4288-bd10-b606b8df34ee',
+  id: '84619be9-2833-485f-9e0b-bc807640a3ac',
   job_name: 'Human Accountability Administrator',
   metadata: [],
   non_cash_tips_amount: 167.0,
-  start_at: DateTime.iso8601('2021-11-13T16:57:21.321Z'),
+  start_at: DateTime.iso8601('2021-11-13T18:10:18.158Z'),
   status: Models::Shared::HrisAttendanceStatus::OPEN,
   timezone: 'Africa/Ouagadougou',
-  updated_at: DateTime.iso8601('2022-01-24T13:35:04.430Z')
+  updated_at: DateTime.iso8601('2022-01-24T15:43:15.998Z')
 ), connection_id: '<id>')
 
 unless res.hris_attendance.nil?
@@ -134,7 +134,7 @@ end
 
 ## list_hris_attendances
 
-Returns a list of HrisAttendances. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisAttendances. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -203,32 +203,32 @@ req = Models::Operations::PatchHrisAttendanceRequest.new(
       region: 'Vermont',
       region_code: 'MI'
     ),
-    approved_at: DateTime.iso8601('2021-09-20T17:42:58.552Z'),
+    approved_at: DateTime.iso8601('2021-09-20T18:14:25.942Z'),
     breaks: [
       Models::Shared::HrisAttendanceBreak.new(
         duration_minutes: 51.0,
-        end_at: DateTime.iso8601('2024-03-12T02:24:16.849Z'),
-        id: 'e12cd7f1-da72-4fa3-b035-c86654174a30',
+        end_at: DateTime.iso8601('2024-03-12T14:30:14.456Z'),
+        id: '3b6cc735-a17f-455e-a86e-ce4d328016a5',
         is_paid: false,
         name: 'Lunch',
-        start_at: DateTime.iso8601('2023-11-22T09:29:29.821Z')
+        start_at: DateTime.iso8601('2023-11-22T20:10:20.850Z')
       ),
     ],
     created_at: DateTime.iso8601('2021-08-10T19:43:18.452Z'),
     currency: 'EUR',
     declared_tips_amount: 54.0,
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2024-05-21T20:41:11.732Z'),
+    end_at: DateTime.iso8601('2024-05-22T09:41:33.432Z'),
     hourly_rate: 16.0,
     hours: 10.0,
-    id: '7ff02414-a10d-4bc8-ab93-1b40cfa36241',
+    id: '7a568b15-8b63-4061-b265-67d2919b2f40',
     job_name: 'Human Accountability Administrator',
     metadata: [],
     non_cash_tips_amount: 167.0,
-    start_at: DateTime.iso8601('2021-11-13T16:57:21.321Z'),
+    start_at: DateTime.iso8601('2021-11-13T18:10:18.158Z'),
     status: Models::Shared::HrisAttendanceStatus::OPEN,
     timezone: 'Africa/Ouagadougou',
-    updated_at: DateTime.iso8601('2022-01-24T13:35:04.431Z')
+    updated_at: DateTime.iso8601('2022-01-24T15:43:15.999Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -326,32 +326,32 @@ req = Models::Operations::UpdateHrisAttendanceRequest.new(
       region: 'Vermont',
       region_code: 'MI'
     ),
-    approved_at: DateTime.iso8601('2021-09-20T17:42:58.552Z'),
+    approved_at: DateTime.iso8601('2021-09-20T18:14:25.942Z'),
     breaks: [
       Models::Shared::HrisAttendanceBreak.new(
         duration_minutes: 51.0,
-        end_at: DateTime.iso8601('2024-03-12T02:24:16.849Z'),
-        id: 'e12cd7f1-da72-4fa3-b035-c86654174a30',
+        end_at: DateTime.iso8601('2024-03-12T14:30:14.456Z'),
+        id: '3b6cc735-a17f-455e-a86e-ce4d328016a5',
         is_paid: false,
         name: 'Lunch',
-        start_at: DateTime.iso8601('2023-11-22T09:29:29.821Z')
+        start_at: DateTime.iso8601('2023-11-22T20:10:20.850Z')
       ),
     ],
     created_at: DateTime.iso8601('2021-08-10T19:43:18.452Z'),
     currency: 'EUR',
     declared_tips_amount: 54.0,
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2024-05-21T20:41:11.732Z'),
+    end_at: DateTime.iso8601('2024-05-22T09:41:33.432Z'),
     hourly_rate: 16.0,
     hours: 10.0,
-    id: '7ff02414-a10d-4bc8-ab93-1b40cfa36241',
+    id: '7a568b15-8b63-4061-b265-67d2919b2f40',
     job_name: 'Human Accountability Administrator',
     metadata: [],
     non_cash_tips_amount: 167.0,
-    start_at: DateTime.iso8601('2021-11-13T16:57:21.321Z'),
+    start_at: DateTime.iso8601('2021-11-13T18:10:18.158Z'),
     status: Models::Shared::HrisAttendanceStatus::OPEN,
     timezone: 'Africa/Ouagadougou',
-    updated_at: DateTime.iso8601('2022-01-24T13:35:04.431Z')
+    updated_at: DateTime.iso8601('2022-01-24T15:43:15.999Z')
   ),
   connection_id: '<id>',
   id: '<id>'

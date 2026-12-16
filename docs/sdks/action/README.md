@@ -32,7 +32,7 @@ res = s.action.create_qms_action(qms_action: Models::Shared::QmsAction.new(
   description: 'Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.',
   due_at: DateTime.iso8601('2022-04-25T11:37:43.155Z'),
   file_ids: [],
-  id: '408cf231-3f2c-4643-a790-e13cf8fb6379',
+  id: '8f778a2f-54d4-4881-8c25-c537e83e82a0',
   issue_ids: [],
   lifecycle_state: 'Cancelled',
   metadata: [],
@@ -43,7 +43,7 @@ res = s.action.create_qms_action(qms_action: Models::Shared::QmsAction.new(
   root_cause: 'Worn tooling',
   status: Models::Shared::QmsActionStatus::CANCELLED,
   type: Models::Shared::QmsActionType::CORRECTIVE,
-  updated_at: DateTime.iso8601('2025-03-08T11:00:05.196Z'),
+  updated_at: DateTime.iso8601('2025-03-09T02:44:30.074Z'),
   url: 'https://scientific-kiss.biz'
 ), connection_id: '<id>')
 
@@ -117,7 +117,7 @@ end
 
 ## list_qms_actions
 
-Returns a list of QmsActions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of QmsActions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -183,7 +183,7 @@ req = Models::Operations::PatchQmsActionRequest.new(
     description: 'Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.',
     due_at: DateTime.iso8601('2022-04-25T11:37:43.155Z'),
     file_ids: [],
-    id: 'c1c6fd92-1462-43e5-96e7-05853751bce0',
+    id: '8985405c-dcc9-4a8e-8531-4a596452f0eb',
     issue_ids: [],
     lifecycle_state: 'Cancelled',
     metadata: [],
@@ -194,7 +194,7 @@ req = Models::Operations::PatchQmsActionRequest.new(
     root_cause: 'Worn tooling',
     status: Models::Shared::QmsActionStatus::CANCELLED,
     type: Models::Shared::QmsActionType::CORRECTIVE,
-    updated_at: DateTime.iso8601('2025-03-08T11:00:05.201Z'),
+    updated_at: DateTime.iso8601('2025-03-09T02:44:30.092Z'),
     url: 'https://scientific-kiss.biz'
   ),
   connection_id: '<id>',
@@ -248,7 +248,7 @@ req = Models::Operations::UpdateQmsActionRequest.new(
     description: 'Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.',
     due_at: DateTime.iso8601('2022-04-25T11:37:43.155Z'),
     file_ids: [],
-    id: 'c1c6fd92-1462-43e5-96e7-05853751bce0',
+    id: '8985405c-dcc9-4a8e-8531-4a596452f0eb',
     issue_ids: [],
     lifecycle_state: 'Cancelled',
     metadata: [],
@@ -259,7 +259,7 @@ req = Models::Operations::UpdateQmsActionRequest.new(
     root_cause: 'Worn tooling',
     status: Models::Shared::QmsActionStatus::CANCELLED,
     type: Models::Shared::QmsActionType::CORRECTIVE,
-    updated_at: DateTime.iso8601('2025-03-08T11:00:05.201Z'),
+    updated_at: DateTime.iso8601('2025-03-09T02:44:30.092Z'),
     url: 'https://scientific-kiss.biz'
   ),
   connection_id: '<id>',

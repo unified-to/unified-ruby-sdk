@@ -24,21 +24,62 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.audiencemember.create_ads_audiencemember(ads_audiencemember: Models::Shared::AdsAudiencemember.new(
   action: Models::Shared::Action::ADD,
-  ad_personalization_consent: Models::Shared::AdPersonalizationConsent::GRANTED,
-  ad_user_data_consent: Models::Shared::AdUserDataConsent::GRANTED,
-  company_name: 'Crist, Moen and Shanahan',
-  country: 'US',
   created_at: DateTime.iso8601('2021-05-06T13:32:24.653Z'),
-  emails: [
-    'Dolly.Johnson30@gmail.com',
+  id: '1e715a0a-a073-4639-927d-4bc70755dd59',
+  is_hashed: false,
+  member_count: 4.0,
+  members: [
+    Models::Shared::AdsAudiencememberPerson.new(
+      ad_personalization_consent: Models::Shared::AdsAudiencememberPersonAdPersonalizationConsent::GRANTED,
+      ad_user_data_consent: Models::Shared::AdsAudiencememberPersonAdUserDataConsent::GRANTED,
+      company_name: 'Crist, Moen and Shanahan',
+      country: 'US',
+      emails: [
+        'Dolly.Johnson30@gmail.com',
+      ],
+      first_name: 'Amber',
+      job_title: 'Chief Assurance Administrator',
+      last_name: 'O\'Reilly',
+      postal_code: '92677'
+    ),
+    Models::Shared::AdsAudiencememberPerson.new(
+      ad_personalization_consent: Models::Shared::AdsAudiencememberPersonAdPersonalizationConsent::GRANTED,
+      ad_user_data_consent: Models::Shared::AdsAudiencememberPersonAdUserDataConsent::GRANTED,
+      country: 'US',
+      emails: [
+        'Isabell.Rowe@gmail.com',
+      ],
+      first_name: 'Antoinette',
+      job_title: 'Senior Mobility Officer',
+      last_name: 'Grady',
+      postal_code: '59733'
+    ),
+    Models::Shared::AdsAudiencememberPerson.new(
+      ad_personalization_consent: Models::Shared::AdsAudiencememberPersonAdPersonalizationConsent::GRANTED,
+      ad_user_data_consent: Models::Shared::AdsAudiencememberPersonAdUserDataConsent::GRANTED,
+      company_name: 'Considine, Hyatt and D\'Amore',
+      country: 'US',
+      emails: [
+        'Fannie_Veum@hotmail.com',
+      ],
+      first_name: 'Nayeli',
+      last_name: 'Hoeger',
+      postal_code: '86782'
+    ),
+    Models::Shared::AdsAudiencememberPerson.new(
+      ad_personalization_consent: Models::Shared::AdsAudiencememberPersonAdPersonalizationConsent::GRANTED,
+      ad_user_data_consent: Models::Shared::AdsAudiencememberPersonAdUserDataConsent::GRANTED,
+      country: 'US',
+      emails: [
+        'Zelma_Wunsch@gmail.com',
+      ],
+      first_name: 'Gloria',
+      last_name: 'Bins',
+      postal_code: '23737'
+    ),
   ],
-  first_name: 'Amber',
-  id: 'cd41fcb0-5b47-4bd2-a2f7-7115db70cc27',
-  job_title: 'Chief Assurance Administrator',
-  last_name: 'O\'Reilly',
   metadata: [],
-  postal_code: '92677',
-  updated_at: DateTime.iso8601('2025-09-08T11:36:01.561Z')
+  updated_at: DateTime.iso8601('2025-07-04T00:40:24.902Z')
 ), connection_id: '<id>')
 
 unless res.ads_audiencemember.nil?

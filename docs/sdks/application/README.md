@@ -29,17 +29,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.application.create_ats_application(ats_application: Models::Shared::AtsApplication.new(
   answers: [],
-  applied_at: DateTime.iso8601('2025-11-04T09:14:22.238Z'),
+  applied_at: DateTime.iso8601('2025-11-05T01:28:02.612Z'),
   created_at: DateTime.iso8601('2023-10-17T07:19:48.787Z'),
-  hired_at: DateTime.iso8601('2026-06-28T14:31:55.228Z'),
-  id: 'be45b6af-779a-4a2b-84ce-07656bd7a49a',
+  hired_at: DateTime.iso8601('2026-06-29T11:52:38.333Z'),
+  id: 'e0fc406d-caca-4bfb-ab4e-2998e25eddbc',
   metadata: [
     Models::Shared::AtsMetadata.new(
       extra_data: {
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '561e8dc4-5ac3-402b-8439-fad359368a1b',
+      id: '779b334b-0cc7-4b6d-bfef-885a51807afa',
       namespace: 'application',
       slug: 'arguo',
       value: 'Defessus occaecati adflicto caecus claustrum annus addo.'
@@ -48,12 +48,12 @@ res = s.application.create_ats_application(ats_application: Models::Shared::AtsA
   offers: [],
   original_status: 'caput',
   original_substatus: 'admiratio',
-  rejected_at: DateTime.iso8601('2026-12-04T22:55:30.924Z'),
+  rejected_at: DateTime.iso8601('2026-12-05T23:43:21.640Z'),
   rejected_reason: 'Talio credo vomica allatus stella.',
   source: 'alii',
   status: Models::Shared::AtsApplicationStatus::REVIEWING,
   summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-  updated_at: DateTime.iso8601('2026-12-12T03:21:33.970Z')
+  updated_at: DateTime.iso8601('2026-12-13T04:18:45.023Z')
 ), connection_id: '<id>')
 
 unless res.ats_application.nil?
@@ -126,7 +126,7 @@ end
 
 ## list_ats_applications
 
-Returns a list of AtsApplications. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AtsApplications. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -188,17 +188,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAtsApplicationRequest.new(
   ats_application: Models::Shared::AtsApplication.new(
     answers: [],
-    applied_at: DateTime.iso8601('2025-11-04T09:14:22.244Z'),
+    applied_at: DateTime.iso8601('2025-11-05T01:28:02.621Z'),
     created_at: DateTime.iso8601('2023-10-17T07:19:48.787Z'),
-    hired_at: DateTime.iso8601('2026-06-28T14:31:55.236Z'),
-    id: '751a3a2d-6626-403e-b084-8b8b4ae1cb92',
+    hired_at: DateTime.iso8601('2026-06-29T11:52:38.345Z'),
+    id: '3bff6a4f-1bc4-4dee-a866-a40c781bea9c',
     metadata: [
       Models::Shared::AtsMetadata.new(
         extra_data: {
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '9fb72ff4-7052-4d45-9640-df833cc6c1cf',
+        id: '97b4602e-7ba6-4837-b381-80fe1e3dce38',
         namespace: 'application',
         slug: 'arguo',
         value: 'Defessus occaecati adflicto caecus claustrum annus addo.'
@@ -207,12 +207,12 @@ req = Models::Operations::PatchAtsApplicationRequest.new(
     offers: [],
     original_status: 'caput',
     original_substatus: 'admiratio',
-    rejected_at: DateTime.iso8601('2026-12-04T22:55:30.933Z'),
+    rejected_at: DateTime.iso8601('2026-12-05T23:43:21.654Z'),
     rejected_reason: 'Talio credo vomica allatus stella.',
     source: 'alii',
     status: Models::Shared::AtsApplicationStatus::REVIEWING,
     summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-    updated_at: DateTime.iso8601('2026-12-12T03:21:33.979Z')
+    updated_at: DateTime.iso8601('2026-12-13T04:18:45.037Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -303,17 +303,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAtsApplicationRequest.new(
   ats_application: Models::Shared::AtsApplication.new(
     answers: [],
-    applied_at: DateTime.iso8601('2025-11-04T09:14:22.244Z'),
+    applied_at: DateTime.iso8601('2025-11-05T01:28:02.621Z'),
     created_at: DateTime.iso8601('2023-10-17T07:19:48.787Z'),
-    hired_at: DateTime.iso8601('2026-06-28T14:31:55.236Z'),
-    id: '751a3a2d-6626-403e-b084-8b8b4ae1cb92',
+    hired_at: DateTime.iso8601('2026-06-29T11:52:38.345Z'),
+    id: '3bff6a4f-1bc4-4dee-a866-a40c781bea9c',
     metadata: [
       Models::Shared::AtsMetadata.new(
         extra_data: {
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '9fb72ff4-7052-4d45-9640-df833cc6c1cf',
+        id: '97b4602e-7ba6-4837-b381-80fe1e3dce38',
         namespace: 'application',
         slug: 'arguo',
         value: 'Defessus occaecati adflicto caecus claustrum annus addo.'
@@ -322,12 +322,12 @@ req = Models::Operations::UpdateAtsApplicationRequest.new(
     offers: [],
     original_status: 'caput',
     original_substatus: 'admiratio',
-    rejected_at: DateTime.iso8601('2026-12-04T22:55:30.933Z'),
+    rejected_at: DateTime.iso8601('2026-12-05T23:43:21.654Z'),
     rejected_reason: 'Talio credo vomica allatus stella.',
     source: 'alii',
     status: Models::Shared::AtsApplicationStatus::REVIEWING,
     summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-    updated_at: DateTime.iso8601('2026-12-12T03:21:33.979Z')
+    updated_at: DateTime.iso8601('2026-12-13T04:18:45.037Z')
   ),
   connection_id: '<id>',
   id: '<id>'

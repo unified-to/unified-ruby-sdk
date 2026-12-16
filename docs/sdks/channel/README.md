@@ -31,13 +31,13 @@ res = s.channel.create_messaging_channel(messaging_channel: Models::Shared::Mess
   created_at: DateTime.iso8601('2023-10-05T02:09:22.795Z'),
   description: 'Triduana tenuis.',
   has_subchannels: true,
-  id: '056ccee4-17ca-4e38-a799-0b5c2aadb78e',
+  id: '8a317773-8d4a-4379-accf-e450c143228c',
   is_active: false,
   is_private: true,
   members: [],
   metadata: [],
   name: 'tutis',
-  updated_at: DateTime.iso8601('2026-07-07T22:28:13.587Z'),
+  updated_at: DateTime.iso8601('2026-07-08T20:03:14.838Z'),
   web_url: 'https://blue-intent.biz'
 ), connection_id: '<id>')
 
@@ -111,7 +111,7 @@ end
 
 ## list_messaging_channels
 
-Returns a list of MessagingChannels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of MessagingChannels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -175,13 +175,13 @@ req = Models::Operations::PatchMessagingChannelRequest.new(
     created_at: DateTime.iso8601('2023-10-05T02:09:22.795Z'),
     description: 'Triduana tenuis.',
     has_subchannels: true,
-    id: 'b37c55e3-d1e3-4f64-a551-585b879fd4f2',
+    id: '6bb993e1-95c4-4ecf-bf53-c361288a7e9b',
     is_active: false,
     is_private: true,
     members: [],
     metadata: [],
     name: 'tutis',
-    updated_at: DateTime.iso8601('2026-07-07T22:28:13.592Z'),
+    updated_at: DateTime.iso8601('2026-07-08T20:03:14.842Z'),
     web_url: 'https://blue-intent.biz'
   ),
   connection_id: '<id>',
@@ -275,13 +275,13 @@ req = Models::Operations::UpdateMessagingChannelRequest.new(
     created_at: DateTime.iso8601('2023-10-05T02:09:22.795Z'),
     description: 'Triduana tenuis.',
     has_subchannels: true,
-    id: 'b37c55e3-d1e3-4f64-a551-585b879fd4f2',
+    id: '6bb993e1-95c4-4ecf-bf53-c361288a7e9b',
     is_active: false,
     is_private: true,
     members: [],
     metadata: [],
     name: 'tutis',
-    updated_at: DateTime.iso8601('2026-07-07T22:28:13.592Z'),
+    updated_at: DateTime.iso8601('2026-07-08T20:03:14.842Z'),
     web_url: 'https://blue-intent.biz'
   ),
   connection_id: '<id>',

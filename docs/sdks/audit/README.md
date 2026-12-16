@@ -28,9 +28,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.audit.create_qms_audit(qms_audit: Models::Shared::QmsAudit.new(
   created_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
-  end_at: DateTime.iso8601('2026-04-23T22:54:37.962Z'),
+  end_at: DateTime.iso8601('2026-04-24T21:09:18.629Z'),
   file_ids: [],
-  id: 'bfe40d21-0b5d-46f2-a6bc-a084b4642d77',
+  id: 'f2c525c3-a360-44c0-8ea0-4872e1238f4c',
   issue_ids: [],
   lifecycle_state: 'In Review',
   metadata: [],
@@ -39,10 +39,10 @@ res = s.audit.create_qms_audit(qms_audit: Models::Shared::QmsAudit.new(
   scheduled_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
   scope: 'Calibration',
   standard: 'ISO 9001:2015',
-  start_at: DateTime.iso8601('2023-02-04T10:40:02.722Z'),
+  start_at: DateTime.iso8601('2023-02-04T19:04:25.681Z'),
   status: Models::Shared::QmsAuditStatus::IN_REVIEW,
   type: Models::Shared::QmsAuditType::CERTIFICATION,
-  updated_at: DateTime.iso8601('2024-02-24T14:18:33.996Z'),
+  updated_at: DateTime.iso8601('2024-02-25T03:15:13.449Z'),
   url: 'https://mushy-obesity.name/'
 ), connection_id: '<id>')
 
@@ -116,7 +116,7 @@ end
 
 ## list_qms_audits
 
-Returns a list of QmsAudits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of QmsAudits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -178,9 +178,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchQmsAuditRequest.new(
   qms_audit: Models::Shared::QmsAudit.new(
     created_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
-    end_at: DateTime.iso8601('2026-04-23T22:54:37.967Z'),
+    end_at: DateTime.iso8601('2026-04-24T21:09:18.636Z'),
     file_ids: [],
-    id: 'e6aa88e6-95c9-4f14-8498-1ddc576c3a93',
+    id: 'b93289a0-991b-4b21-85bf-34a8330e1efa',
     issue_ids: [],
     lifecycle_state: 'In Review',
     metadata: [],
@@ -189,10 +189,10 @@ req = Models::Operations::PatchQmsAuditRequest.new(
     scheduled_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
     scope: 'Calibration',
     standard: 'ISO 9001:2015',
-    start_at: DateTime.iso8601('2023-02-04T10:40:02.723Z'),
+    start_at: DateTime.iso8601('2023-02-04T19:04:25.684Z'),
     status: Models::Shared::QmsAuditStatus::IN_REVIEW,
     type: Models::Shared::QmsAuditType::CERTIFICATION,
-    updated_at: DateTime.iso8601('2024-02-24T14:18:33.999Z'),
+    updated_at: DateTime.iso8601('2024-02-25T03:15:13.453Z'),
     url: 'https://mushy-obesity.name/'
   ),
   connection_id: '<id>',
@@ -242,9 +242,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateQmsAuditRequest.new(
   qms_audit: Models::Shared::QmsAudit.new(
     created_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
-    end_at: DateTime.iso8601('2026-04-23T22:54:37.967Z'),
+    end_at: DateTime.iso8601('2026-04-24T21:09:18.636Z'),
     file_ids: [],
-    id: 'e6aa88e6-95c9-4f14-8498-1ddc576c3a93',
+    id: 'b93289a0-991b-4b21-85bf-34a8330e1efa',
     issue_ids: [],
     lifecycle_state: 'In Review',
     metadata: [],
@@ -253,10 +253,10 @@ req = Models::Operations::UpdateQmsAuditRequest.new(
     scheduled_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
     scope: 'Calibration',
     standard: 'ISO 9001:2015',
-    start_at: DateTime.iso8601('2023-02-04T10:40:02.723Z'),
+    start_at: DateTime.iso8601('2023-02-04T19:04:25.684Z'),
     status: Models::Shared::QmsAuditStatus::IN_REVIEW,
     type: Models::Shared::QmsAuditType::CERTIFICATION,
-    updated_at: DateTime.iso8601('2024-02-24T14:18:33.999Z'),
+    updated_at: DateTime.iso8601('2024-02-25T03:15:13.453Z'),
     url: 'https://mushy-obesity.name/'
   ),
   connection_id: '<id>',
