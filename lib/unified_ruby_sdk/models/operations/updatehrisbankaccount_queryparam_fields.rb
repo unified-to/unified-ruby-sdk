@@ -29,6 +29,7 @@ module UnifiedRubySDK
           SPLIT_TYPE = new('split_type')
           SPLIT_AMOUNT = new('split_amount')
           PRIORITY = new('priority')
+          HOLDER_NAME = new('holder_name')
           METADATA = new('metadata')
           RAW = new('raw')
         end

@@ -49,10 +49,10 @@ res = s.company.create_ats_company(ats_company: Models::Shared::AtsCompany.new(
       type: Models::Shared::AtsFeeType::CONTINGENCY
     ),
   ],
-  id: '718830e5-b31c-43e9-94dc-420bfbac42f4',
+  id: '06233273-57d9-4e45-a859-642f5181a287',
   name: 'Streich, Mohr and Barton',
   phone: '245-586-5728 x0090',
-  updated_at: DateTime.iso8601('2020-10-11T22:57:12.596Z'),
+  updated_at: DateTime.iso8601('2020-10-12T03:46:09.266Z'),
   website_url: 'https://www.streichmohr.com'
 ), connection_id: '<id>')
 
@@ -127,19 +127,20 @@ res = s.company.create_crm_company(crm_company: Models::Shared::CrmCompany.new(
     ),
   ],
   employees: 4177.0,
-  id: '25a010ca-5fc5-4f1d-8ca9-7d1ecd04a3d3',
+  id: 'fcbe514d-ed64-47aa-891c-49bb249c93b3',
   industry: 'Accounts',
   is_active: true,
   link_urls: [
     'https://www.linkedin.com/company/mueller-group',
   ],
+  logo_url: 'https://www.muellergroup.com/logo.png',
   metadata: [
     Models::Shared::CrmMetadata.new(
       extra_data: {
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CrmMetadataFormat::TEXT,
-      id: '5915d594-104b-4dae-af96-746c1ad66238',
+      id: '78a97f20-3294-46d7-a078-9b4396a2a9fa',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'crur'
@@ -158,7 +159,7 @@ res = s.company.create_crm_company(crm_company: Models::Shared::CrmCompany.new(
     ),
   ],
   timezone: 'Australia/Hobart',
-  updated_at: DateTime.iso8601('2025-04-13T21:28:18.848Z'),
+  updated_at: DateTime.iso8601('2025-04-14T16:06:57.323Z'),
   websites: [
     'https://www.muellergroup.com',
   ]
@@ -215,11 +216,11 @@ res = s.company.create_hris_company(hris_company: Models::Shared::HrisCompany.ne
     region_code: 'DE'
   ),
   created_at: DateTime.iso8601('2021-05-02T22:27:38.970Z'),
-  id: '611ad369-6519-4c5b-a9eb-a803fa00ae4d',
+  id: 'e98586b5-0045-416b-9e5f-4c2bb66b3c13',
   legal_name: 'Robel LLC LLC',
   metadata: [],
   name: 'Robel LLC',
-  updated_at: DateTime.iso8601('2026-12-03T06:14:19.375Z')
+  updated_at: DateTime.iso8601('2026-12-04T07:03:50.996Z')
 ), connection_id: '<id>')
 
 unless res.hris_company.nil?
@@ -576,10 +577,10 @@ req = Models::Operations::PatchAtsCompanyRequest.new(
         type: Models::Shared::AtsFeeType::CONTINGENCY
       ),
     ],
-    id: 'a57e0b1b-ce39-4bc2-8796-31afe7acd188',
+    id: '753fa530-310a-42e9-ac17-3d92bfcedffb',
     name: 'Streich, Mohr and Barton',
     phone: '245-586-5728 x0090',
-    updated_at: DateTime.iso8601('2020-10-11T22:57:12.597Z'),
+    updated_at: DateTime.iso8601('2020-10-12T03:46:09.268Z'),
     website_url: 'https://www.streichmohr.com'
   ),
   connection_id: '<id>',
@@ -657,19 +658,20 @@ req = Models::Operations::PatchCrmCompanyRequest.new(
       ),
     ],
     employees: 4177.0,
-    id: 'b5991585-7a4c-4609-b4ec-9328546288d8',
+    id: '251b1864-66be-47c7-b76d-581108a2cefb',
     industry: 'Accounts',
     is_active: true,
     link_urls: [
       'https://www.linkedin.com/company/mueller-group',
     ],
+    logo_url: 'https://www.muellergroup.com/logo.png',
     metadata: [
       Models::Shared::CrmMetadata.new(
         extra_data: {
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '1502965b-29b3-4511-8012-bd68f81158a6',
+        id: '2de631d3-f8d8-4f5e-81fd-13b6d403b450',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'crur'
@@ -688,7 +690,7 @@ req = Models::Operations::PatchCrmCompanyRequest.new(
       ),
     ],
     timezone: 'Australia/Hobart',
-    updated_at: DateTime.iso8601('2025-04-13T21:28:18.856Z'),
+    updated_at: DateTime.iso8601('2025-04-14T16:06:57.330Z'),
     websites: [
       'https://www.muellergroup.com',
     ]
@@ -748,11 +750,11 @@ req = Models::Operations::PatchHrisCompanyRequest.new(
       region_code: 'DE'
     ),
     created_at: DateTime.iso8601('2021-05-02T22:27:38.970Z'),
-    id: 'aef5c933-2228-4b5b-91c9-4affff95cbb5',
+    id: 'afebea7d-dbc3-4f0b-930b-da2ad4dd24da',
     legal_name: 'Robel LLC LLC',
     metadata: [],
     name: 'Robel LLC',
-    updated_at: DateTime.iso8601('2026-12-03T06:14:19.382Z')
+    updated_at: DateTime.iso8601('2026-12-04T07:03:51.002Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -977,10 +979,10 @@ req = Models::Operations::UpdateAtsCompanyRequest.new(
         type: Models::Shared::AtsFeeType::CONTINGENCY
       ),
     ],
-    id: 'a57e0b1b-ce39-4bc2-8796-31afe7acd188',
+    id: '753fa530-310a-42e9-ac17-3d92bfcedffb',
     name: 'Streich, Mohr and Barton',
     phone: '245-586-5728 x0090',
-    updated_at: DateTime.iso8601('2020-10-11T22:57:12.597Z'),
+    updated_at: DateTime.iso8601('2020-10-12T03:46:09.268Z'),
     website_url: 'https://www.streichmohr.com'
   ),
   connection_id: '<id>',
@@ -1058,19 +1060,20 @@ req = Models::Operations::UpdateCrmCompanyRequest.new(
       ),
     ],
     employees: 4177.0,
-    id: 'b5991585-7a4c-4609-b4ec-9328546288d8',
+    id: '251b1864-66be-47c7-b76d-581108a2cefb',
     industry: 'Accounts',
     is_active: true,
     link_urls: [
       'https://www.linkedin.com/company/mueller-group',
     ],
+    logo_url: 'https://www.muellergroup.com/logo.png',
     metadata: [
       Models::Shared::CrmMetadata.new(
         extra_data: {
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '1502965b-29b3-4511-8012-bd68f81158a6',
+        id: '2de631d3-f8d8-4f5e-81fd-13b6d403b450',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'crur'
@@ -1089,7 +1092,7 @@ req = Models::Operations::UpdateCrmCompanyRequest.new(
       ),
     ],
     timezone: 'Australia/Hobart',
-    updated_at: DateTime.iso8601('2025-04-13T21:28:18.856Z'),
+    updated_at: DateTime.iso8601('2025-04-14T16:06:57.330Z'),
     websites: [
       'https://www.muellergroup.com',
     ]
@@ -1149,11 +1152,11 @@ req = Models::Operations::UpdateHrisCompanyRequest.new(
       region_code: 'DE'
     ),
     created_at: DateTime.iso8601('2021-05-02T22:27:38.970Z'),
-    id: 'aef5c933-2228-4b5b-91c9-4affff95cbb5',
+    id: 'afebea7d-dbc3-4f0b-930b-da2ad4dd24da',
     legal_name: 'Robel LLC LLC',
     metadata: [],
     name: 'Robel LLC',
-    updated_at: DateTime.iso8601('2026-12-03T06:14:19.382Z')
+    updated_at: DateTime.iso8601('2026-12-04T07:03:51.002Z')
   ),
   connection_id: '<id>',
   id: '<id>'

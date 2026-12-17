@@ -32,7 +32,7 @@ res = s.storage.create_storage_file(storage_file: Models::Shared::StorageFile.ne
   description: 'Debilito cimentarius virgo acidus thymbra.',
   download_url: 'https://messy-clamp.net/',
   hash: '9d88dda7bc0acaa8472fdef2307f94a1fc355cef',
-  id: '30712fd7-3ad7-4813-ac69-587a24ba51ac',
+  id: 'cbceeb4c-f568-4df7-9aee-b3ee0c2565b1',
   metadata: [],
   mime_type: 'application/pdf',
   name: 'joshingly.pdf',
@@ -41,7 +41,7 @@ res = s.storage.create_storage_file(storage_file: Models::Shared::StorageFile.ne
     'derelinquo',
   ],
   type: Models::Shared::StorageFileType::FOLDER,
-  updated_at: DateTime.iso8601('2023-02-20T20:46:01.324Z'),
+  updated_at: DateTime.iso8601('2023-02-21T03:36:42.244Z'),
   version: '1',
   web_url: 'https://likable-widow.org/'
 ), connection_id: '<id>')
@@ -181,7 +181,7 @@ req = Models::Operations::PatchStorageFileRequest.new(
     description: 'Debilito cimentarius virgo acidus thymbra.',
     download_url: 'https://messy-clamp.net/',
     hash: '9d88dda7bc0acaa8472fdef2307f94a1fc355cef',
-    id: '45004da9-213e-4486-aeb0-d504a9b2c84c',
+    id: '59964aae-75d7-4687-aa98-47f0ce4500c1',
     metadata: [],
     mime_type: 'application/pdf',
     name: 'joshingly.pdf',
@@ -190,7 +190,7 @@ req = Models::Operations::PatchStorageFileRequest.new(
       'derelinquo',
     ],
     type: Models::Shared::StorageFileType::FOLDER,
-    updated_at: DateTime.iso8601('2023-02-20T20:46:01.327Z'),
+    updated_at: DateTime.iso8601('2023-02-21T03:36:42.246Z'),
     version: '1',
     web_url: 'https://likable-widow.org/'
   ),
@@ -286,7 +286,7 @@ req = Models::Operations::UpdateStorageFileRequest.new(
     description: 'Debilito cimentarius virgo acidus thymbra.',
     download_url: 'https://messy-clamp.net/',
     hash: '9d88dda7bc0acaa8472fdef2307f94a1fc355cef',
-    id: '45004da9-213e-4486-aeb0-d504a9b2c84c',
+    id: '59964aae-75d7-4687-aa98-47f0ce4500c1',
     metadata: [],
     mime_type: 'application/pdf',
     name: 'joshingly.pdf',
@@ -295,7 +295,7 @@ req = Models::Operations::UpdateStorageFileRequest.new(
       'derelinquo',
     ],
     type: Models::Shared::StorageFileType::FOLDER,
-    updated_at: DateTime.iso8601('2023-02-20T20:46:01.327Z'),
+    updated_at: DateTime.iso8601('2023-02-21T03:36:42.246Z'),
     version: '1',
     web_url: 'https://likable-widow.org/'
   ),

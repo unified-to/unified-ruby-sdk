@@ -69,7 +69,7 @@ res = s.healthcare.create_healthcare_appointment(healthcare_appointment: Models:
   created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
   description: 'cubicularis caput viriliter',
   end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-  id: '9ac2f12b-d6e3-4889-8f93-c13b65b3a0df',
+  id: '00160d0b-cd02-4400-a6c9-4cfc22b57fb4',
   is_virtual: true,
   meeting_url: 'https://cautious-cannon.com/',
   metadata: [],
@@ -85,7 +85,7 @@ res = s.healthcare.create_healthcare_appointment(healthcare_appointment: Models:
   slot_ids: [],
   start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
   status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-  updated_at: DateTime.iso8601('2026-11-15T21:41:58.068Z')
+  updated_at: DateTime.iso8601('2026-11-16T22:07:16.775Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_appointment.nil?
@@ -141,7 +141,7 @@ res = s.healthcare.create_healthcare_document(healthcare_document: Models::Share
   created_at: DateTime.iso8601('2023-07-16T04:00:25.853Z'),
   document_url: 'https://noxious-abacus.biz/',
   filename: 'quip.eot',
-  id: '9270534d-b959-4717-a8c5-0c716dbd7086',
+  id: 'b9036308-98fa-411b-afaa-faebfe668a9c',
   is_ai_generated: false,
   is_draft: false,
   metadata: [],
@@ -149,7 +149,7 @@ res = s.healthcare.create_healthcare_document(healthcare_document: Models::Share
   name: 'History and physical',
   status: Models::Shared::HealthcareDocumentStatus::SUPERSEDED,
   type: Models::Shared::HealthcareDocumentType::CONSULTATION_NOTE,
-  updated_at: DateTime.iso8601('2025-01-20T14:24:37.918Z')
+  updated_at: DateTime.iso8601('2025-01-21T01:30:04.244Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_document.nil?
@@ -226,15 +226,15 @@ res = s.healthcare.create_healthcare_observation(healthcare_observation: Models:
     ),
   ],
   created_at: DateTime.iso8601('2022-12-06T21:34:04.293Z'),
-  id: 'cc3b86c7-f605-4f7f-b0f0-59603a266c0b',
+  id: 'd0d7ad4a-f7fb-474a-bd13-2e4e9d97c5dc',
   interpretation: Models::Shared::Interpretation::CRITICAL_HIGH,
-  issued_at: DateTime.iso8601('2025-06-15T11:54:51.959Z'),
+  issued_at: DateTime.iso8601('2025-06-16T03:34:29.175Z'),
   metadata: [],
   name: 'Blood pressure panel',
-  observed_at: DateTime.iso8601('2025-02-19T19:49:11.961Z'),
+  observed_at: DateTime.iso8601('2025-02-20T09:30:53.220Z'),
   status: Models::Shared::HealthcareObservationStatus::CORRECTED,
   type: Models::Shared::HealthcareObservationType::VITAL_SIGNS,
-  updated_at: DateTime.iso8601('2026-05-10T20:32:25.618Z')
+  updated_at: DateTime.iso8601('2026-05-11T17:47:50.851Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_observation.nil?
@@ -286,7 +286,7 @@ res = s.healthcare.create_healthcare_patient(healthcare_patient: Models::Shared:
     postal_code: '99263-6004',
     region: 'New Jersey'
   ),
-  birthdate: '1942-01-14',
+  birthdate: '1942-01-15',
   contacts: [
     Models::Shared::HealthcarePatientContact.new(
       emails: [],
@@ -309,7 +309,7 @@ res = s.healthcare.create_healthcare_patient(healthcare_patient: Models::Shared:
   ],
   first_name: 'Monroe',
   gender: Models::Shared::HealthcarePatientGender::FEMALE,
-  id: '76c19e13-d6ed-4814-a930-12e7e794fda2',
+  id: '9ed82582-0d97-46d8-8720-8bc004c0f77d',
   identifiers: [
     Models::Shared::HealthcareIdentifier.new(
       type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -329,7 +329,7 @@ res = s.healthcare.create_healthcare_patient(healthcare_patient: Models::Shared:
       type: Models::Shared::HealthcareTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2026-08-14T08:17:48.593Z')
+  updated_at: DateTime.iso8601('2026-08-15T07:44:50.648Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_patient.nil?
@@ -1903,7 +1903,7 @@ req = Models::Operations::PatchHealthcareAppointmentRequest.new(
     created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
     description: 'cubicularis caput viriliter',
     end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-    id: '8d513039-4100-48a5-9441-eb1a93fc3b88',
+    id: 'f2d82a74-8fab-45a5-83ae-e4f24430e07f',
     is_virtual: true,
     meeting_url: 'https://cautious-cannon.com/',
     metadata: [],
@@ -1919,7 +1919,7 @@ req = Models::Operations::PatchHealthcareAppointmentRequest.new(
     slot_ids: [],
     start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
     status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-    updated_at: DateTime.iso8601('2026-11-15T21:41:58.077Z')
+    updated_at: DateTime.iso8601('2026-11-16T22:07:16.783Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1974,7 +1974,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
       postal_code: '99263-6004',
       region: 'New Jersey'
     ),
-    birthdate: '1942-01-14',
+    birthdate: '1942-01-15',
     contacts: [
       Models::Shared::HealthcarePatientContact.new(
         emails: [],
@@ -1997,7 +1997,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: 'a2775b0e-c525-4db5-8324-5938a6e40a6d',
+    id: 'b5fbd3ed-f384-4bdb-b9e6-67e606661c13',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -2017,7 +2017,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-14T08:17:48.608Z')
+    updated_at: DateTime.iso8601('2026-08-15T07:44:50.663Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2110,7 +2110,7 @@ req = Models::Operations::UpdateHealthcareAppointmentRequest.new(
     created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
     description: 'cubicularis caput viriliter',
     end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-    id: '8d513039-4100-48a5-9441-eb1a93fc3b88',
+    id: 'f2d82a74-8fab-45a5-83ae-e4f24430e07f',
     is_virtual: true,
     meeting_url: 'https://cautious-cannon.com/',
     metadata: [],
@@ -2126,7 +2126,7 @@ req = Models::Operations::UpdateHealthcareAppointmentRequest.new(
     slot_ids: [],
     start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
     status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-    updated_at: DateTime.iso8601('2026-11-15T21:41:58.077Z')
+    updated_at: DateTime.iso8601('2026-11-16T22:07:16.783Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2181,7 +2181,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
       postal_code: '99263-6004',
       region: 'New Jersey'
     ),
-    birthdate: '1942-01-14',
+    birthdate: '1942-01-15',
     contacts: [
       Models::Shared::HealthcarePatientContact.new(
         emails: [],
@@ -2204,7 +2204,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: 'a2775b0e-c525-4db5-8324-5938a6e40a6d',
+    id: 'b5fbd3ed-f384-4bdb-b9e6-67e606661c13',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -2224,7 +2224,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-14T08:17:48.608Z')
+    updated_at: DateTime.iso8601('2026-08-15T07:44:50.663Z')
   ),
   connection_id: '<id>',
   id: '<id>'

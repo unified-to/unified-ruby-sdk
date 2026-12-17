@@ -59,37 +59,37 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.dms.create_dms_appointment(dms_appointment: Models::Shared::DmsAppointment.new(
   created_at: DateTime.iso8601('2023-10-16T02:56:45.127Z'),
-  end_at: DateTime.iso8601('2026-05-23T15:21:57.314Z'),
-  id: '4b56d08b-74e3-4917-9bea-45762bd1b3fc',
+  end_at: DateTime.iso8601('2026-05-24T11:53:05.286Z'),
+  id: '11af471e-5c41-466e-b4d1-d999fa31dce7',
   metadata: [],
   notes: 'Soluta conitor timidus confero.',
   number: 'A541909',
   services: [
     Models::Shared::DmsAppointmentService.new(
-      id: 'ee3e0e9d-9814-4e80-9984-1ba07921415d',
+      id: 'c5bb7847-bcef-4f3a-8ee0-0040560ff8b8',
       name: 'Customer concern',
       pay_type: Models::Shared::PayType::WARRANTY,
       technician_user_ids: []
     ),
     Models::Shared::DmsAppointmentService.new(
       complaint: 'Check engine light on',
-      id: 'f8dbf5e9-0410-4cd2-bbe9-f61b34e23eea',
+      id: '55f28049-7999-4075-84f8-fb2284f16064',
       name: 'Customer concern',
       pay_type: Models::Shared::PayType::CUSTOMER,
       technician_user_ids: []
     ),
     Models::Shared::DmsAppointmentService.new(
       complaint: 'Due for service',
-      id: 'ab668a08-3444-4201-b436-ff8ab2470dd4',
+      id: '848fb0bc-5dc5-400b-9576-c663b3764c99',
       name: 'Customer concern',
       pay_type: Models::Shared::PayType::CUSTOMER,
       technician_user_ids: []
     ),
   ],
-  start_at: DateTime.iso8601('2026-05-23T08:21:57.314Z'),
+  start_at: DateTime.iso8601('2026-05-24T04:53:05.286Z'),
   status: Models::Shared::DmsAppointmentStatus::CANCELLED,
   transport_type: Models::Shared::TransportType::LOANER,
-  updated_at: DateTime.iso8601('2025-04-15T15:15:12.589Z')
+  updated_at: DateTime.iso8601('2025-04-16T03:04:34.746Z')
 ), connection_id: '<id>')
 
 unless res.dms_appointment.nil?
@@ -141,7 +141,7 @@ res = s.dms.create_dms_opcode(dms_opcode: Models::Shared::DmsOpcode.new(
   description: 'Oil and filter change',
   estimated_hours: 3.2,
   flat_rate_hours: 3.5,
-  id: 'c96e067d-2e66-4167-9bcc-410f53cc24f4',
+  id: '29363da6-e770-4ba7-bb50-c8f41b639187',
   is_active: true,
   labor_rate_amount: 216.0,
   metadata: [],
@@ -150,7 +150,7 @@ res = s.dms.create_dms_opcode(dms_opcode: Models::Shared::DmsOpcode.new(
   pay_type: Models::Shared::DmsOpcodePayType::CUSTOMER,
   skill_code: 'A',
   type: Models::Shared::DmsOpcodeType::LABOR,
-  updated_at: DateTime.iso8601('2021-11-06T06:12:38.325Z')
+  updated_at: DateTime.iso8601('2021-11-06T09:38:44.582Z')
 ), connection_id: '<id>')
 
 unless res.dms_opcode.nil?
@@ -203,8 +203,8 @@ res = s.dms.create_dms_part(dms_part: Models::Shared::DmsPart.new(
   created_at: DateTime.iso8601('2020-07-02T08:18:03.858Z'),
   currency: 'USD',
   description: 'Cabin filter',
-  id: '2448f4f8-3437-4dce-baac-112f9ffbc69b',
-  last_sold_at: DateTime.iso8601('2020-11-24T08:27:39.080Z'),
+  id: '6865e0b3-ae34-4053-8886-d82f2580559f',
+  last_sold_at: DateTime.iso8601('2020-11-24T09:59:50.121Z'),
   list_price_amount: 39.61,
   manufacturer_code: 'TOY',
   max_stock_quantity: 21.0,
@@ -217,7 +217,7 @@ res = s.dms.create_dms_part(dms_part: Models::Shared::DmsPart.new(
   quantity_on_order: 14.0,
   source_code: '30',
   trade_price_amount: 29.05,
-  updated_at: DateTime.iso8601('2023-12-03T07:28:02.640Z')
+  updated_at: DateTime.iso8601('2023-12-03T20:42:02.373Z')
 ), connection_id: '<id>')
 
 unless res.dms_part.nil?
@@ -267,10 +267,10 @@ res = s.dms.create_dms_partsale(dms_partsale: Models::Shared::DmsPartsale.new(
   currency: 'USD',
   discount_amount: 0.0,
   freight_amount: 0.0,
-  id: '48276993-d8e1-45a2-867d-0a9054ecaf7f',
+  id: '7384ba17-8c44-4d09-914c-f920dc2d0372',
   lines: [
     Models::Shared::DmsPartline.new(
-      id: 'f3c461a3-e434-4555-a835-ea389840cdb5',
+      id: '1f50fa05-192b-47a1-8200-d70d067dfdce',
       pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
       quantity: 5.0,
       quantity_ordered: 5.0,
@@ -278,7 +278,7 @@ res = s.dms.create_dms_partsale(dms_partsale: Models::Shared::DmsPartsale.new(
       unit_price_amount: 98.29
     ),
     Models::Shared::DmsPartline.new(
-      id: '7f1ddbfc-241f-41b8-b289-0b46b54ae7ee',
+      id: '5702027f-0645-4982-a3c7-cb666e930ba2',
       pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
       quantity: 2.0,
       quantity_ordered: 2.0,
@@ -286,7 +286,7 @@ res = s.dms.create_dms_partsale(dms_partsale: Models::Shared::DmsPartsale.new(
       unit_price_amount: 120.45
     ),
     Models::Shared::DmsPartline.new(
-      id: '77bec7bb-22f2-48e1-b722-6cf7011c6860',
+      id: '5b5cc1ee-c327-4f14-a3c1-f86c5504506c',
       pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
       quantity: 3.0,
       quantity_ordered: 3.0,
@@ -302,7 +302,7 @@ res = s.dms.create_dms_partsale(dms_partsale: Models::Shared::DmsPartsale.new(
   tax_amount: 68.73,
   total_amount: 1050.62,
   type: Models::Shared::DmsPartsaleType::SALE,
-  updated_at: DateTime.iso8601('2026-05-04T04:26:36.871Z')
+  updated_at: DateTime.iso8601('2026-05-05T01:05:53.186Z')
 ), connection_id: '<id>')
 
 unless res.dms_partsale.nil?
@@ -348,23 +348,23 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.dms.create_dms_repairorder(dms_repairorder: Models::Shared::DmsRepairorder.new(
   balance_amount: 3193.86,
-  completed_at: DateTime.iso8601('2026-12-02T14:27:47.530Z'),
+  completed_at: DateTime.iso8601('2026-12-03T15:13:21.674Z'),
   created_at: DateTime.iso8601('2022-10-25T15:50:48.007Z'),
   currency: 'USD',
   discount_amount: 0.0,
   estimate_amount: 3264.0,
-  id: '202f0e48-5bb8-45fe-a5c0-803a77eefdd4',
+  id: '6eebd28d-541e-4252-bc43-ba39ca081640',
   jobs: [
     Models::Shared::DmsRepairorderJob.new(
       actual_hours: 3.6,
       cause: 'Scheduled maintenance',
       complaint: 'Due for service',
       correction: 'Aufero cumque vicinus aptus assumenda quis aptus.',
-      id: '2d28f317-2ec8-4169-88b2-1c84edd975e8',
+      id: 'f16cd48c-cc17-4066-8a70-dab822812be6',
       labor_amount: 681.6,
       labors: [
         Models::Shared::DmsRepairorderLabor.new(
-          id: '58580f1d-1499-431a-96e8-5409a996b4a9',
+          id: '860b03ad-8671-4283-bb0b-651566b834dc',
           pay_type: Models::Shared::DmsRepairorderLaborPayType::WARRANTY,
           rate_amount: 213.0,
           sold_hours: 3.2,
@@ -387,11 +387,11 @@ res = s.dms.create_dms_repairorder(dms_repairorder: Models::Shared::DmsRepairord
       cause: 'Worn brake pads',
       complaint: 'Vibration at highway speed',
       correction: 'Somnus avaritia utroque vulnero ullam ancilla.',
-      id: 'd63856aa-9704-4895-9891-a033d7eb71b2',
+      id: '9ee3f6d8-8319-4656-88e2-6076e262dbb5',
       labor_amount: 446.4,
       labors: [
         Models::Shared::DmsRepairorderLabor.new(
-          id: 'f0e8cd82-9c81-4868-840d-074ce5972f0f',
+          id: 'bb9f9003-6f9c-4ea2-b81e-1c621d35e970',
           pay_type: Models::Shared::DmsRepairorderLaborPayType::WARRANTY,
           rate_amount: 144.0,
           sold_hours: 3.1,
@@ -403,7 +403,7 @@ res = s.dms.create_dms_repairorder(dms_repairorder: Models::Shared::DmsRepairord
       number: 'B',
       parts: [
         Models::Shared::DmsPartline.new(
-          id: '08ac3e5a-6389-4efc-937c-f3961f12c00f',
+          id: 'bbf2d0e1-05ba-4bd5-a241-426982b30447',
           pay_type: Models::Shared::DmsPartlinePayType::WARRANTY,
           quantity: 4.0,
           quantity_ordered: 4.0,
@@ -411,7 +411,7 @@ res = s.dms.create_dms_repairorder(dms_repairorder: Models::Shared::DmsRepairord
           unit_price_amount: 222.61
         ),
         Models::Shared::DmsPartline.new(
-          id: '5c2f4b0d-028c-477c-b2a2-09a18bd6e938',
+          id: '948c6a34-1a54-4a9e-a301-ebde36feb138',
           pay_type: Models::Shared::DmsPartlinePayType::WARRANTY,
           quantity: 2.0,
           quantity_ordered: 2.0,
@@ -431,11 +431,11 @@ res = s.dms.create_dms_repairorder(dms_repairorder: Models::Shared::DmsRepairord
       cause: 'Scheduled maintenance',
       complaint: 'Noise when braking',
       correction: 'Degero theca natus.',
-      id: 'd476b00d-2a13-4f70-8bf0-82249c9d36d6',
+      id: 'd6e4bb8d-d4a7-48ca-abba-9d413ee5138b',
       labor_amount: 232.4,
       labors: [
         Models::Shared::DmsRepairorderLabor.new(
-          id: '8a165548-c765-4280-9112-f55d066ce4c2',
+          id: 'a63ad174-78ba-4a87-af98-7f27805cf90e',
           pay_type: Models::Shared::DmsRepairorderLaborPayType::CUSTOMER,
           rate_amount: 166.0,
           sold_hours: 1.4,
@@ -447,7 +447,7 @@ res = s.dms.create_dms_repairorder(dms_repairorder: Models::Shared::DmsRepairord
       number: 'C',
       parts: [
         Models::Shared::DmsPartline.new(
-          id: 'e469a074-2993-4885-946c-dd755aa6a29f',
+          id: '2753ac4c-64d6-4a00-984f-9d968882f41a',
           pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
           quantity: 1.0,
           quantity_ordered: 1.0,
@@ -455,7 +455,7 @@ res = s.dms.create_dms_repairorder(dms_repairorder: Models::Shared::DmsRepairord
           unit_price_amount: 216.02
         ),
         Models::Shared::DmsPartline.new(
-          id: '9af9d556-2f41-4818-8600-e4ea96c5d6f2',
+          id: 'd3d1172b-4cdd-46b1-bc2b-b7a983d241d3',
           pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
           quantity: 2.0,
           quantity_ordered: 2.0,
@@ -478,10 +478,10 @@ res = s.dms.create_dms_repairorder(dms_repairorder: Models::Shared::DmsRepairord
   odometer_in: 7776.0,
   odometer_out: 7776.0,
   odometer_unit: Models::Shared::DmsRepairorderOdometerUnit::MILES,
-  opened_at: DateTime.iso8601('2025-02-18T23:49:39.145Z'),
+  opened_at: DateTime.iso8601('2025-02-19T13:49:25.512Z'),
   parts_amount: 1680.8_000_000_000_002,
   pay_type: Models::Shared::DmsRepairorderPayType::WARRANTY,
-  promised_at: DateTime.iso8601('2025-02-20T07:49:39.145Z'),
+  promised_at: DateTime.iso8601('2025-02-20T21:49:25.512Z'),
   purchase_order_number: '182743',
   status: Models::Shared::DmsRepairorderStatus::COMPLETED,
   sublet_amount: 0.0,
@@ -508,7 +508,7 @@ res = s.dms.create_dms_repairorder(dms_repairorder: Models::Shared::DmsRepairord
     ),
   ],
   transport_type: Models::Shared::DmsRepairorderTransportType::LOANER,
-  updated_at: DateTime.iso8601('2025-12-13T00:51:52.717Z')
+  updated_at: DateTime.iso8601('2025-12-13T19:46:02.668Z')
 ), connection_id: '<id>')
 
 unless res.dms_repairorder.nil?
@@ -561,7 +561,7 @@ res = s.dms.create_dms_vehicle(dms_vehicle: Models::Shared::DmsVehicle.new(
   description: '2023 Citroën Silverado',
   exterior_color: 'lavender',
   fuel_type: Models::Shared::FuelType::ELECTRIC,
-  id: '55b0171a-3529-4817-9084-f3671daf4b4a',
+  id: '8334aa3f-694c-4b50-970a-8878065a369b',
   image_urls: [
     'https://picsum.photos/seed/tOUr5K/1358/1877',
   ],
@@ -601,7 +601,7 @@ res = s.dms.create_dms_vehicle(dms_vehicle: Models::Shared::DmsVehicle.new(
   transmission: 'Manual',
   trim: 'Base',
   type: Models::Shared::DmsVehicleType::SUV,
-  updated_at: DateTime.iso8601('2023-11-12T12:17:08.021Z'),
+  updated_at: DateTime.iso8601('2023-11-13T00:05:29.665Z'),
   vin: 'C29ZDU474DDR70955',
   warranty_expires_at: DateTime.iso8601('2022-03-28T09:10:09.889Z'),
   year: 2023.0
@@ -668,7 +668,7 @@ res = s.dms.create_dms_vehiclesale(dms_vehiclesale: Models::Shared::DmsVehiclesa
   ],
   finance: Models::Shared::PropertyDmsVehiclesaleFinance.new(
     financed_amount: 0.0,
-    first_payment_at: DateTime.iso8601('2022-08-23T05:02:58.033Z'),
+    first_payment_at: DateTime.iso8601('2022-08-23T13:56:14.636Z'),
     interest_rate: 6.68,
     lender_name: 'Mueller, Yundt and Murray Financial',
     payment_amount: 339.0,
@@ -676,7 +676,7 @@ res = s.dms.create_dms_vehiclesale(dms_vehiclesale: Models::Shared::DmsVehiclesa
     term_months: 72.0
   ),
   finance_type: Models::Shared::FinanceType::FINANCE,
-  id: '75777af3-820f-4b77-b4de-0468c23c857e',
+  id: 'afb262c3-22f1-45fe-b7b8-6a35100e81e9',
   metadata: [],
   number: 'D84591',
   products: [
@@ -701,7 +701,7 @@ res = s.dms.create_dms_vehiclesale(dms_vehiclesale: Models::Shared::DmsVehiclesa
     ),
   ],
   rebate_amount: 500.0,
-  sold_at: DateTime.iso8601('2022-08-21T13:47:23.746Z'),
+  sold_at: DateTime.iso8601('2022-08-21T22:40:40.349Z'),
   source: 'Website',
   status: Models::Shared::DmsVehiclesaleStatus::SOLD,
   tax_amount: 0.0,
@@ -715,7 +715,7 @@ res = s.dms.create_dms_vehiclesale(dms_vehiclesale: Models::Shared::DmsVehiclesa
   total_amount: 7891.0,
   trade_ins: [],
   type: Models::Shared::DmsVehiclesaleType::RETAIL,
-  updated_at: DateTime.iso8601('2025-05-01T05:34:20.607Z'),
+  updated_at: DateTime.iso8601('2025-05-02T00:29:42.769Z'),
   vehicles: []
 ), connection_id: '<id>')
 
@@ -1373,37 +1373,37 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchDmsAppointmentRequest.new(
   dms_appointment: Models::Shared::DmsAppointment.new(
     created_at: DateTime.iso8601('2023-10-16T02:56:45.127Z'),
-    end_at: DateTime.iso8601('2026-05-23T15:21:57.323Z'),
-    id: '4358d205-4e3d-4a9d-b5b9-e5d0c417ff9f',
+    end_at: DateTime.iso8601('2026-05-24T11:53:05.296Z'),
+    id: 'f9611524-8c38-419a-a155-3e0817d6353e',
     metadata: [],
     notes: 'Soluta conitor timidus confero.',
     number: 'A541909',
     services: [
       Models::Shared::DmsAppointmentService.new(
-        id: 'b2d2e6b3-d4c9-4fa2-8ec2-826be20e1dbc',
+        id: 'ac25065e-084c-4ac1-b879-067cd99625de',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::WARRANTY,
         technician_user_ids: []
       ),
       Models::Shared::DmsAppointmentService.new(
         complaint: 'Check engine light on',
-        id: '8b1a7926-af32-45e1-99df-29bb23ce259a',
+        id: '1a55f393-2dd8-4663-93d8-3ca8cb32b251',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::CUSTOMER,
         technician_user_ids: []
       ),
       Models::Shared::DmsAppointmentService.new(
         complaint: 'Due for service',
-        id: 'f5327ea4-0e04-4bf3-ab60-2df261e994a4',
+        id: '8f82a898-bf7d-45ae-86ef-cf84f2665049',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::CUSTOMER,
         technician_user_ids: []
       ),
     ],
-    start_at: DateTime.iso8601('2026-05-23T08:21:57.323Z'),
+    start_at: DateTime.iso8601('2026-05-24T04:53:05.296Z'),
     status: Models::Shared::DmsAppointmentStatus::CANCELLED,
     transport_type: Models::Shared::TransportType::LOANER,
-    updated_at: DateTime.iso8601('2025-04-15T15:15:12.594Z')
+    updated_at: DateTime.iso8601('2025-04-16T03:04:34.752Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1458,7 +1458,7 @@ req = Models::Operations::PatchDmsOpcodeRequest.new(
     description: 'Oil and filter change',
     estimated_hours: 3.2,
     flat_rate_hours: 3.5,
-    id: '6a9c33a2-5f94-4dc8-babf-cce1f13ca0a0',
+    id: '07737c45-2ce2-4368-8224-a27193af2ca9',
     is_active: true,
     labor_rate_amount: 216.0,
     metadata: [],
@@ -1467,7 +1467,7 @@ req = Models::Operations::PatchDmsOpcodeRequest.new(
     pay_type: Models::Shared::DmsOpcodePayType::CUSTOMER,
     skill_code: 'A',
     type: Models::Shared::DmsOpcodeType::LABOR,
-    updated_at: DateTime.iso8601('2021-11-06T06:12:38.326Z')
+    updated_at: DateTime.iso8601('2021-11-06T09:38:44.583Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1523,8 +1523,8 @@ req = Models::Operations::PatchDmsPartRequest.new(
     created_at: DateTime.iso8601('2020-07-02T08:18:03.858Z'),
     currency: 'USD',
     description: 'Cabin filter',
-    id: 'd712a1bf-c349-4349-a349-c086cbb7148a',
-    last_sold_at: DateTime.iso8601('2020-11-24T08:27:39.080Z'),
+    id: '394de525-e2dc-4575-880b-2a6237276a95',
+    last_sold_at: DateTime.iso8601('2020-11-24T09:59:50.121Z'),
     list_price_amount: 39.61,
     manufacturer_code: 'TOY',
     max_stock_quantity: 21.0,
@@ -1537,7 +1537,7 @@ req = Models::Operations::PatchDmsPartRequest.new(
     quantity_on_order: 14.0,
     source_code: '30',
     trade_price_amount: 29.05,
-    updated_at: DateTime.iso8601('2023-12-03T07:28:02.645Z')
+    updated_at: DateTime.iso8601('2023-12-03T20:42:02.376Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1590,10 +1590,10 @@ req = Models::Operations::PatchDmsPartsaleRequest.new(
     currency: 'USD',
     discount_amount: 0.0,
     freight_amount: 0.0,
-    id: '96362d01-fc28-4e14-94bf-a884b934633b',
+    id: '9d6edf85-a489-4aca-94c2-0cb6a863f251',
     lines: [
       Models::Shared::DmsPartline.new(
-        id: 'ff42dfe6-2a2a-4817-9bee-29848ad1d62b',
+        id: '140e6ac3-4119-4b31-ae62-b2c6dd6dc2d3',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 5.0,
         quantity_ordered: 5.0,
@@ -1601,7 +1601,7 @@ req = Models::Operations::PatchDmsPartsaleRequest.new(
         unit_price_amount: 98.29
       ),
       Models::Shared::DmsPartline.new(
-        id: '342fb75e-ee6f-4f24-876d-133c968581b3',
+        id: '8d086b9f-48b0-42c8-add9-aa8cd7f711fa',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 2.0,
         quantity_ordered: 2.0,
@@ -1609,7 +1609,7 @@ req = Models::Operations::PatchDmsPartsaleRequest.new(
         unit_price_amount: 120.45
       ),
       Models::Shared::DmsPartline.new(
-        id: '1f725999-dba9-45b7-8532-ed0efc266112',
+        id: '65b2c59a-c9c2-42a7-8251-3827596a47ba',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 3.0,
         quantity_ordered: 3.0,
@@ -1625,7 +1625,7 @@ req = Models::Operations::PatchDmsPartsaleRequest.new(
     tax_amount: 68.73,
     total_amount: 1050.62,
     type: Models::Shared::DmsPartsaleType::SALE,
-    updated_at: DateTime.iso8601('2026-05-04T04:26:36.883Z')
+    updated_at: DateTime.iso8601('2026-05-05T01:05:53.196Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1674,23 +1674,23 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchDmsRepairorderRequest.new(
   dms_repairorder: Models::Shared::DmsRepairorder.new(
     balance_amount: 3193.86,
-    completed_at: DateTime.iso8601('2026-12-02T14:27:47.551Z'),
+    completed_at: DateTime.iso8601('2026-12-03T15:13:21.696Z'),
     created_at: DateTime.iso8601('2022-10-25T15:50:48.007Z'),
     currency: 'USD',
     discount_amount: 0.0,
     estimate_amount: 3264.0,
-    id: 'dfd515b5-e553-4fdf-af64-a81be82554ce',
+    id: '03459a15-6b12-46e5-8e60-b99117769aa3',
     jobs: [
       Models::Shared::DmsRepairorderJob.new(
         actual_hours: 3.6,
         cause: 'Scheduled maintenance',
         complaint: 'Due for service',
         correction: 'Aufero cumque vicinus aptus assumenda quis aptus.',
-        id: '78ccb298-7c87-42c3-b919-efad8346f7a2',
+        id: '69ecab7c-4864-4b86-bcfc-b94b8929bf24',
         labor_amount: 681.6,
         labors: [
           Models::Shared::DmsRepairorderLabor.new(
-            id: '42bf4006-43e2-4415-a0f3-3c1165814746',
+            id: '7b295e11-753d-4438-8501-f794cdf04091',
             pay_type: Models::Shared::DmsRepairorderLaborPayType::WARRANTY,
             rate_amount: 213.0,
             sold_hours: 3.2,
@@ -1713,11 +1713,11 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
         cause: 'Worn brake pads',
         complaint: 'Vibration at highway speed',
         correction: 'Somnus avaritia utroque vulnero ullam ancilla.',
-        id: 'c76ee73b-dfd1-4e1a-af15-5168e068ca87',
+        id: '2fd902c0-0bab-45da-9d7d-fbb597170dc0',
         labor_amount: 446.4,
         labors: [
           Models::Shared::DmsRepairorderLabor.new(
-            id: 'd491266b-5751-4b0a-9b9b-93947763ef85',
+            id: '155e3cc2-7c34-4f6f-a838-43ad8efaa974',
             pay_type: Models::Shared::DmsRepairorderLaborPayType::WARRANTY,
             rate_amount: 144.0,
             sold_hours: 3.1,
@@ -1729,7 +1729,7 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
         number: 'B',
         parts: [
           Models::Shared::DmsPartline.new(
-            id: '2daadc2f-6f2b-4c91-89e3-aa141418fa3e',
+            id: '237ebae5-49b1-483c-8775-84e9e853816e',
             pay_type: Models::Shared::DmsPartlinePayType::WARRANTY,
             quantity: 4.0,
             quantity_ordered: 4.0,
@@ -1737,7 +1737,7 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
             unit_price_amount: 222.61
           ),
           Models::Shared::DmsPartline.new(
-            id: '07a4d6e4-5a8d-4719-9c07-3625bc811b3f',
+            id: 'ae7e6d45-dc06-4633-9c70-c2c78d68b06f',
             pay_type: Models::Shared::DmsPartlinePayType::WARRANTY,
             quantity: 2.0,
             quantity_ordered: 2.0,
@@ -1757,11 +1757,11 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
         cause: 'Scheduled maintenance',
         complaint: 'Noise when braking',
         correction: 'Degero theca natus.',
-        id: '5eaef381-d4b8-4bad-b748-f75554ca67e5',
+        id: '98df4ee6-8e43-421a-9607-504f019ca8fa',
         labor_amount: 232.4,
         labors: [
           Models::Shared::DmsRepairorderLabor.new(
-            id: '74aaf5ed-d19f-46ba-a97c-046928dc6957',
+            id: '457c84ee-92af-49a5-8109-47d7e066209c',
             pay_type: Models::Shared::DmsRepairorderLaborPayType::CUSTOMER,
             rate_amount: 166.0,
             sold_hours: 1.4,
@@ -1773,7 +1773,7 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
         number: 'C',
         parts: [
           Models::Shared::DmsPartline.new(
-            id: '73ac4bd0-2687-41e3-b3d4-0add7a5dc9b0',
+            id: 'ec03331e-2dea-40b3-bf84-a6e0f939b293',
             pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
             quantity: 1.0,
             quantity_ordered: 1.0,
@@ -1781,7 +1781,7 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
             unit_price_amount: 216.02
           ),
           Models::Shared::DmsPartline.new(
-            id: 'c97a04b6-8c0a-4c05-84ec-059b1f3010cb',
+            id: 'be6cde29-b19d-4f7b-85cb-63953de32d79',
             pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
             quantity: 2.0,
             quantity_ordered: 2.0,
@@ -1804,10 +1804,10 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
     odometer_in: 7776.0,
     odometer_out: 7776.0,
     odometer_unit: Models::Shared::DmsRepairorderOdometerUnit::MILES,
-    opened_at: DateTime.iso8601('2025-02-18T23:49:39.156Z'),
+    opened_at: DateTime.iso8601('2025-02-19T13:49:25.525Z'),
     parts_amount: 1680.8_000_000_000_002,
     pay_type: Models::Shared::DmsRepairorderPayType::WARRANTY,
-    promised_at: DateTime.iso8601('2025-02-20T07:49:39.156Z'),
+    promised_at: DateTime.iso8601('2025-02-20T21:49:25.525Z'),
     purchase_order_number: '182743',
     status: Models::Shared::DmsRepairorderStatus::COMPLETED,
     sublet_amount: 0.0,
@@ -1834,7 +1834,7 @@ req = Models::Operations::PatchDmsRepairorderRequest.new(
       ),
     ],
     transport_type: Models::Shared::DmsRepairorderTransportType::LOANER,
-    updated_at: DateTime.iso8601('2025-12-13T00:51:52.733Z')
+    updated_at: DateTime.iso8601('2025-12-13T19:46:02.685Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1890,7 +1890,7 @@ req = Models::Operations::PatchDmsVehicleRequest.new(
     description: '2023 Citroën Silverado',
     exterior_color: 'lavender',
     fuel_type: Models::Shared::FuelType::ELECTRIC,
-    id: '6ccdaa62-6b0d-4c18-b49e-b146b3d4fd8b',
+    id: 'e4eab5f1-6c72-42c1-b007-7480ddc353db',
     image_urls: [
       'https://picsum.photos/seed/tOUr5K/1358/1877',
     ],
@@ -1930,7 +1930,7 @@ req = Models::Operations::PatchDmsVehicleRequest.new(
     transmission: 'Manual',
     trim: 'Base',
     type: Models::Shared::DmsVehicleType::SUV,
-    updated_at: DateTime.iso8601('2023-11-12T12:17:08.028Z'),
+    updated_at: DateTime.iso8601('2023-11-13T00:05:29.675Z'),
     vin: 'C29ZDU474DDR70955',
     warranty_expires_at: DateTime.iso8601('2022-03-28T09:10:09.889Z'),
     year: 2023.0
@@ -2000,7 +2000,7 @@ req = Models::Operations::PatchDmsVehiclesaleRequest.new(
     ],
     finance: Models::Shared::PropertyDmsVehiclesaleFinance.new(
       financed_amount: 0.0,
-      first_payment_at: DateTime.iso8601('2022-08-23T05:02:58.040Z'),
+      first_payment_at: DateTime.iso8601('2022-08-23T13:56:14.644Z'),
       interest_rate: 6.68,
       lender_name: 'Mueller, Yundt and Murray Financial',
       payment_amount: 339.0,
@@ -2008,7 +2008,7 @@ req = Models::Operations::PatchDmsVehiclesaleRequest.new(
       term_months: 72.0
     ),
     finance_type: Models::Shared::FinanceType::FINANCE,
-    id: '473db854-b808-4640-ab6e-5a50e69f1244',
+    id: 'b3ef23da-58ba-4c35-b5ac-83aff2d3281f',
     metadata: [],
     number: 'D84591',
     products: [
@@ -2033,7 +2033,7 @@ req = Models::Operations::PatchDmsVehiclesaleRequest.new(
       ),
     ],
     rebate_amount: 500.0,
-    sold_at: DateTime.iso8601('2022-08-21T13:47:23.753Z'),
+    sold_at: DateTime.iso8601('2022-08-21T22:40:40.357Z'),
     source: 'Website',
     status: Models::Shared::DmsVehiclesaleStatus::SOLD,
     tax_amount: 0.0,
@@ -2047,7 +2047,7 @@ req = Models::Operations::PatchDmsVehiclesaleRequest.new(
     total_amount: 7891.0,
     trade_ins: [],
     type: Models::Shared::DmsVehiclesaleType::RETAIL,
-    updated_at: DateTime.iso8601('2025-05-01T05:34:20.623Z'),
+    updated_at: DateTime.iso8601('2025-05-02T00:29:42.785Z'),
     vehicles: []
   ),
   connection_id: '<id>',
@@ -2139,37 +2139,37 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateDmsAppointmentRequest.new(
   dms_appointment: Models::Shared::DmsAppointment.new(
     created_at: DateTime.iso8601('2023-10-16T02:56:45.127Z'),
-    end_at: DateTime.iso8601('2026-05-23T15:21:57.323Z'),
-    id: '4358d205-4e3d-4a9d-b5b9-e5d0c417ff9f',
+    end_at: DateTime.iso8601('2026-05-24T11:53:05.296Z'),
+    id: 'f9611524-8c38-419a-a155-3e0817d6353e',
     metadata: [],
     notes: 'Soluta conitor timidus confero.',
     number: 'A541909',
     services: [
       Models::Shared::DmsAppointmentService.new(
-        id: 'b2d2e6b3-d4c9-4fa2-8ec2-826be20e1dbc',
+        id: 'ac25065e-084c-4ac1-b879-067cd99625de',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::WARRANTY,
         technician_user_ids: []
       ),
       Models::Shared::DmsAppointmentService.new(
         complaint: 'Check engine light on',
-        id: '8b1a7926-af32-45e1-99df-29bb23ce259a',
+        id: '1a55f393-2dd8-4663-93d8-3ca8cb32b251',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::CUSTOMER,
         technician_user_ids: []
       ),
       Models::Shared::DmsAppointmentService.new(
         complaint: 'Due for service',
-        id: 'f5327ea4-0e04-4bf3-ab60-2df261e994a4',
+        id: '8f82a898-bf7d-45ae-86ef-cf84f2665049',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::CUSTOMER,
         technician_user_ids: []
       ),
     ],
-    start_at: DateTime.iso8601('2026-05-23T08:21:57.323Z'),
+    start_at: DateTime.iso8601('2026-05-24T04:53:05.296Z'),
     status: Models::Shared::DmsAppointmentStatus::CANCELLED,
     transport_type: Models::Shared::TransportType::LOANER,
-    updated_at: DateTime.iso8601('2025-04-15T15:15:12.594Z')
+    updated_at: DateTime.iso8601('2025-04-16T03:04:34.752Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2224,7 +2224,7 @@ req = Models::Operations::UpdateDmsOpcodeRequest.new(
     description: 'Oil and filter change',
     estimated_hours: 3.2,
     flat_rate_hours: 3.5,
-    id: '6a9c33a2-5f94-4dc8-babf-cce1f13ca0a0',
+    id: '07737c45-2ce2-4368-8224-a27193af2ca9',
     is_active: true,
     labor_rate_amount: 216.0,
     metadata: [],
@@ -2233,7 +2233,7 @@ req = Models::Operations::UpdateDmsOpcodeRequest.new(
     pay_type: Models::Shared::DmsOpcodePayType::CUSTOMER,
     skill_code: 'A',
     type: Models::Shared::DmsOpcodeType::LABOR,
-    updated_at: DateTime.iso8601('2021-11-06T06:12:38.326Z')
+    updated_at: DateTime.iso8601('2021-11-06T09:38:44.583Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2289,8 +2289,8 @@ req = Models::Operations::UpdateDmsPartRequest.new(
     created_at: DateTime.iso8601('2020-07-02T08:18:03.858Z'),
     currency: 'USD',
     description: 'Cabin filter',
-    id: 'd712a1bf-c349-4349-a349-c086cbb7148a',
-    last_sold_at: DateTime.iso8601('2020-11-24T08:27:39.080Z'),
+    id: '394de525-e2dc-4575-880b-2a6237276a95',
+    last_sold_at: DateTime.iso8601('2020-11-24T09:59:50.121Z'),
     list_price_amount: 39.61,
     manufacturer_code: 'TOY',
     max_stock_quantity: 21.0,
@@ -2303,7 +2303,7 @@ req = Models::Operations::UpdateDmsPartRequest.new(
     quantity_on_order: 14.0,
     source_code: '30',
     trade_price_amount: 29.05,
-    updated_at: DateTime.iso8601('2023-12-03T07:28:02.645Z')
+    updated_at: DateTime.iso8601('2023-12-03T20:42:02.376Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2356,10 +2356,10 @@ req = Models::Operations::UpdateDmsPartsaleRequest.new(
     currency: 'USD',
     discount_amount: 0.0,
     freight_amount: 0.0,
-    id: '96362d01-fc28-4e14-94bf-a884b934633b',
+    id: '9d6edf85-a489-4aca-94c2-0cb6a863f251',
     lines: [
       Models::Shared::DmsPartline.new(
-        id: 'ff42dfe6-2a2a-4817-9bee-29848ad1d62b',
+        id: '140e6ac3-4119-4b31-ae62-b2c6dd6dc2d3',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 5.0,
         quantity_ordered: 5.0,
@@ -2367,7 +2367,7 @@ req = Models::Operations::UpdateDmsPartsaleRequest.new(
         unit_price_amount: 98.29
       ),
       Models::Shared::DmsPartline.new(
-        id: '342fb75e-ee6f-4f24-876d-133c968581b3',
+        id: '8d086b9f-48b0-42c8-add9-aa8cd7f711fa',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 2.0,
         quantity_ordered: 2.0,
@@ -2375,7 +2375,7 @@ req = Models::Operations::UpdateDmsPartsaleRequest.new(
         unit_price_amount: 120.45
       ),
       Models::Shared::DmsPartline.new(
-        id: '1f725999-dba9-45b7-8532-ed0efc266112',
+        id: '65b2c59a-c9c2-42a7-8251-3827596a47ba',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 3.0,
         quantity_ordered: 3.0,
@@ -2391,7 +2391,7 @@ req = Models::Operations::UpdateDmsPartsaleRequest.new(
     tax_amount: 68.73,
     total_amount: 1050.62,
     type: Models::Shared::DmsPartsaleType::SALE,
-    updated_at: DateTime.iso8601('2026-05-04T04:26:36.883Z')
+    updated_at: DateTime.iso8601('2026-05-05T01:05:53.196Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2440,23 +2440,23 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateDmsRepairorderRequest.new(
   dms_repairorder: Models::Shared::DmsRepairorder.new(
     balance_amount: 3193.86,
-    completed_at: DateTime.iso8601('2026-12-02T14:27:47.551Z'),
+    completed_at: DateTime.iso8601('2026-12-03T15:13:21.696Z'),
     created_at: DateTime.iso8601('2022-10-25T15:50:48.007Z'),
     currency: 'USD',
     discount_amount: 0.0,
     estimate_amount: 3264.0,
-    id: 'dfd515b5-e553-4fdf-af64-a81be82554ce',
+    id: '03459a15-6b12-46e5-8e60-b99117769aa3',
     jobs: [
       Models::Shared::DmsRepairorderJob.new(
         actual_hours: 3.6,
         cause: 'Scheduled maintenance',
         complaint: 'Due for service',
         correction: 'Aufero cumque vicinus aptus assumenda quis aptus.',
-        id: '78ccb298-7c87-42c3-b919-efad8346f7a2',
+        id: '69ecab7c-4864-4b86-bcfc-b94b8929bf24',
         labor_amount: 681.6,
         labors: [
           Models::Shared::DmsRepairorderLabor.new(
-            id: '42bf4006-43e2-4415-a0f3-3c1165814746',
+            id: '7b295e11-753d-4438-8501-f794cdf04091',
             pay_type: Models::Shared::DmsRepairorderLaborPayType::WARRANTY,
             rate_amount: 213.0,
             sold_hours: 3.2,
@@ -2479,11 +2479,11 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
         cause: 'Worn brake pads',
         complaint: 'Vibration at highway speed',
         correction: 'Somnus avaritia utroque vulnero ullam ancilla.',
-        id: 'c76ee73b-dfd1-4e1a-af15-5168e068ca87',
+        id: '2fd902c0-0bab-45da-9d7d-fbb597170dc0',
         labor_amount: 446.4,
         labors: [
           Models::Shared::DmsRepairorderLabor.new(
-            id: 'd491266b-5751-4b0a-9b9b-93947763ef85',
+            id: '155e3cc2-7c34-4f6f-a838-43ad8efaa974',
             pay_type: Models::Shared::DmsRepairorderLaborPayType::WARRANTY,
             rate_amount: 144.0,
             sold_hours: 3.1,
@@ -2495,7 +2495,7 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
         number: 'B',
         parts: [
           Models::Shared::DmsPartline.new(
-            id: '2daadc2f-6f2b-4c91-89e3-aa141418fa3e',
+            id: '237ebae5-49b1-483c-8775-84e9e853816e',
             pay_type: Models::Shared::DmsPartlinePayType::WARRANTY,
             quantity: 4.0,
             quantity_ordered: 4.0,
@@ -2503,7 +2503,7 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
             unit_price_amount: 222.61
           ),
           Models::Shared::DmsPartline.new(
-            id: '07a4d6e4-5a8d-4719-9c07-3625bc811b3f',
+            id: 'ae7e6d45-dc06-4633-9c70-c2c78d68b06f',
             pay_type: Models::Shared::DmsPartlinePayType::WARRANTY,
             quantity: 2.0,
             quantity_ordered: 2.0,
@@ -2523,11 +2523,11 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
         cause: 'Scheduled maintenance',
         complaint: 'Noise when braking',
         correction: 'Degero theca natus.',
-        id: '5eaef381-d4b8-4bad-b748-f75554ca67e5',
+        id: '98df4ee6-8e43-421a-9607-504f019ca8fa',
         labor_amount: 232.4,
         labors: [
           Models::Shared::DmsRepairorderLabor.new(
-            id: '74aaf5ed-d19f-46ba-a97c-046928dc6957',
+            id: '457c84ee-92af-49a5-8109-47d7e066209c',
             pay_type: Models::Shared::DmsRepairorderLaborPayType::CUSTOMER,
             rate_amount: 166.0,
             sold_hours: 1.4,
@@ -2539,7 +2539,7 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
         number: 'C',
         parts: [
           Models::Shared::DmsPartline.new(
-            id: '73ac4bd0-2687-41e3-b3d4-0add7a5dc9b0',
+            id: 'ec03331e-2dea-40b3-bf84-a6e0f939b293',
             pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
             quantity: 1.0,
             quantity_ordered: 1.0,
@@ -2547,7 +2547,7 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
             unit_price_amount: 216.02
           ),
           Models::Shared::DmsPartline.new(
-            id: 'c97a04b6-8c0a-4c05-84ec-059b1f3010cb',
+            id: 'be6cde29-b19d-4f7b-85cb-63953de32d79',
             pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
             quantity: 2.0,
             quantity_ordered: 2.0,
@@ -2570,10 +2570,10 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
     odometer_in: 7776.0,
     odometer_out: 7776.0,
     odometer_unit: Models::Shared::DmsRepairorderOdometerUnit::MILES,
-    opened_at: DateTime.iso8601('2025-02-18T23:49:39.156Z'),
+    opened_at: DateTime.iso8601('2025-02-19T13:49:25.525Z'),
     parts_amount: 1680.8_000_000_000_002,
     pay_type: Models::Shared::DmsRepairorderPayType::WARRANTY,
-    promised_at: DateTime.iso8601('2025-02-20T07:49:39.156Z'),
+    promised_at: DateTime.iso8601('2025-02-20T21:49:25.525Z'),
     purchase_order_number: '182743',
     status: Models::Shared::DmsRepairorderStatus::COMPLETED,
     sublet_amount: 0.0,
@@ -2600,7 +2600,7 @@ req = Models::Operations::UpdateDmsRepairorderRequest.new(
       ),
     ],
     transport_type: Models::Shared::DmsRepairorderTransportType::LOANER,
-    updated_at: DateTime.iso8601('2025-12-13T00:51:52.733Z')
+    updated_at: DateTime.iso8601('2025-12-13T19:46:02.685Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2656,7 +2656,7 @@ req = Models::Operations::UpdateDmsVehicleRequest.new(
     description: '2023 Citroën Silverado',
     exterior_color: 'lavender',
     fuel_type: Models::Shared::FuelType::ELECTRIC,
-    id: '6ccdaa62-6b0d-4c18-b49e-b146b3d4fd8b',
+    id: 'e4eab5f1-6c72-42c1-b007-7480ddc353db',
     image_urls: [
       'https://picsum.photos/seed/tOUr5K/1358/1877',
     ],
@@ -2696,7 +2696,7 @@ req = Models::Operations::UpdateDmsVehicleRequest.new(
     transmission: 'Manual',
     trim: 'Base',
     type: Models::Shared::DmsVehicleType::SUV,
-    updated_at: DateTime.iso8601('2023-11-12T12:17:08.028Z'),
+    updated_at: DateTime.iso8601('2023-11-13T00:05:29.675Z'),
     vin: 'C29ZDU474DDR70955',
     warranty_expires_at: DateTime.iso8601('2022-03-28T09:10:09.889Z'),
     year: 2023.0
@@ -2766,7 +2766,7 @@ req = Models::Operations::UpdateDmsVehiclesaleRequest.new(
     ],
     finance: Models::Shared::PropertyDmsVehiclesaleFinance.new(
       financed_amount: 0.0,
-      first_payment_at: DateTime.iso8601('2022-08-23T05:02:58.040Z'),
+      first_payment_at: DateTime.iso8601('2022-08-23T13:56:14.644Z'),
       interest_rate: 6.68,
       lender_name: 'Mueller, Yundt and Murray Financial',
       payment_amount: 339.0,
@@ -2774,7 +2774,7 @@ req = Models::Operations::UpdateDmsVehiclesaleRequest.new(
       term_months: 72.0
     ),
     finance_type: Models::Shared::FinanceType::FINANCE,
-    id: '473db854-b808-4640-ab6e-5a50e69f1244',
+    id: 'b3ef23da-58ba-4c35-b5ac-83aff2d3281f',
     metadata: [],
     number: 'D84591',
     products: [
@@ -2799,7 +2799,7 @@ req = Models::Operations::UpdateDmsVehiclesaleRequest.new(
       ),
     ],
     rebate_amount: 500.0,
-    sold_at: DateTime.iso8601('2022-08-21T13:47:23.753Z'),
+    sold_at: DateTime.iso8601('2022-08-21T22:40:40.357Z'),
     source: 'Website',
     status: Models::Shared::DmsVehiclesaleStatus::SOLD,
     tax_amount: 0.0,
@@ -2813,7 +2813,7 @@ req = Models::Operations::UpdateDmsVehiclesaleRequest.new(
     total_amount: 7891.0,
     trade_ins: [],
     type: Models::Shared::DmsVehiclesaleType::RETAIL,
-    updated_at: DateTime.iso8601('2025-05-01T05:34:20.623Z'),
+    updated_at: DateTime.iso8601('2025-05-02T00:29:42.785Z'),
     vehicles: []
   ),
   connection_id: '<id>',

@@ -21,6 +21,7 @@ module UnifiedRubySDK
           RECRUITER_IDS = new('recruiter_ids')
           METADATA = new('metadata')
           FEES = new('fees')
+          LOGO_URL = new('logo_url')
           RAW = new('raw')
         end
       end

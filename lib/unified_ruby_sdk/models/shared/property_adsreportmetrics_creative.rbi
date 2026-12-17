@@ -34,6 +34,8 @@ class UnifiedRubySDK::Models::Shared::PropertyAdsReportMetricsCreative
   def external_placement_reference=(str_); end
   def group_id(); end
   def group_id=(str_); end
+  def has_end_card(); end
+  def has_end_card=(str_); end
   def headlines(); end
   def headlines=(str_); end
   def height(); end
@@ -42,6 +44,8 @@ class UnifiedRubySDK::Models::Shared::PropertyAdsReportMetricsCreative
   def hosting_source=(str_); end
   def id(); end
   def id=(str_); end
+  def is_card_order_optimized(); end
+  def is_card_order_optimized=(str_); end
   def item_id(); end
   def item_id=(str_); end
   def labels(); end

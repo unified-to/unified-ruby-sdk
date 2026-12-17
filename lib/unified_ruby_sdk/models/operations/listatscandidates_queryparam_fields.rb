@@ -41,6 +41,7 @@ module UnifiedRubySDK
           IS_PRIVATE = new('is_private')
           HAS_DO_NOT_CONTACT = new('has_do_not_contact')
           RAW = new('raw')
+          UNIFIED_PERSON_IDS = new('__unified_person_ids')
         end
       end
     end

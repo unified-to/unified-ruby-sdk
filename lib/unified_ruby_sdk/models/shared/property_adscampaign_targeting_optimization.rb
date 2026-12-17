@@ -16,15 +16,21 @@ module UnifiedRubySDK
         field :advantage_audience, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('advantage_audience') } }
 
         field :advantage_placements, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('advantage_placements') } }
+        # Platform may deliver beyond the custom audiences (Meta targeting_relaxation_types.custom_audience)
+        field :has_custom_audience_expansion, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('has_custom_audience_expansion') } }
+        # Platform may deliver beyond the lookalike audiences (Meta targeting_relaxation_types.lookalike)
+        field :has_lookalike_expansion, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('has_lookalike_expansion') } }
         # Google: bid_only falsetrue
         field :mode, Crystalline::Nilable.new(Models::Shared::PropertyAdsCampaignTargetingOptimizationMode), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mode'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::PropertyAdsCampaignTargetingOptimizationMode, true) } }
 
         field :targeting_optimization_expansion_all, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('targeting_optimization_expansion_all') } }
 
-        sig { params(advantage_audience: T.nilable(T::Boolean), advantage_placements: T.nilable(T::Boolean), mode: T.nilable(Models::Shared::PropertyAdsCampaignTargetingOptimizationMode), targeting_optimization_expansion_all: T.nilable(T::Boolean)).void }
-        def initialize(advantage_audience: nil, advantage_placements: nil, mode: nil, targeting_optimization_expansion_all: nil)
+        sig { params(advantage_audience: T.nilable(T::Boolean), advantage_placements: T.nilable(T::Boolean), has_custom_audience_expansion: T.nilable(T::Boolean), has_lookalike_expansion: T.nilable(T::Boolean), mode: T.nilable(Models::Shared::PropertyAdsCampaignTargetingOptimizationMode), targeting_optimization_expansion_all: T.nilable(T::Boolean)).void }
+        def initialize(advantage_audience: nil, advantage_placements: nil, has_custom_audience_expansion: nil, has_lookalike_expansion: nil, mode: nil, targeting_optimization_expansion_all: nil)
           @advantage_audience = advantage_audience
           @advantage_placements = advantage_placements
+          @has_custom_audience_expansion = has_custom_audience_expansion
+          @has_lookalike_expansion = has_lookalike_expansion
           @mode = mode
           @targeting_optimization_expansion_all = targeting_optimization_expansion_all
         end
@@ -34,6 +40,8 @@ module UnifiedRubySDK
           return false unless other.is_a? self.class
           return false unless @advantage_audience == other.advantage_audience
           return false unless @advantage_placements == other.advantage_placements
+          return false unless @has_custom_audience_expansion == other.has_custom_audience_expansion
+          return false unless @has_lookalike_expansion == other.has_lookalike_expansion
           return false unless @mode == other.mode
           return false unless @targeting_optimization_expansion_all == other.targeting_optimization_expansion_all
           true

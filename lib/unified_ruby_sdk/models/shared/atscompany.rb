@@ -20,6 +20,8 @@ module UnifiedRubySDK
         field :fees, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AtsFee)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('fees') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # The URL of the company's logo
+        field :logo_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('logo_url') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AtsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The company's name
@@ -37,12 +39,13 @@ module UnifiedRubySDK
 
         field :website_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('website_url') } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyAtsCompanyAddress), created_at: T.nilable(::DateTime), fees: T.nilable(T::Array[Models::Shared::AtsFee]), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AtsMetadata]), name: T.nilable(::String), parent_id: T.nilable(::String), phone: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), recruiter_ids: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), website_url: T.nilable(::String)).void }
-        def initialize(address: nil, created_at: nil, fees: nil, id: nil, metadata: nil, name: nil, parent_id: nil, phone: nil, raw: nil, recruiter_ids: nil, updated_at: nil, website_url: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyAtsCompanyAddress), created_at: T.nilable(::DateTime), fees: T.nilable(T::Array[Models::Shared::AtsFee]), id: T.nilable(::String), logo_url: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AtsMetadata]), name: T.nilable(::String), parent_id: T.nilable(::String), phone: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), recruiter_ids: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), website_url: T.nilable(::String)).void }
+        def initialize(address: nil, created_at: nil, fees: nil, id: nil, logo_url: nil, metadata: nil, name: nil, parent_id: nil, phone: nil, raw: nil, recruiter_ids: nil, updated_at: nil, website_url: nil)
           @address = address
           @created_at = created_at
           @fees = fees
           @id = id
+          @logo_url = logo_url
           @metadata = metadata
           @name = name
           @parent_id = parent_id
@@ -60,6 +63,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @fees == other.fees
           return false unless @id == other.id
+          return false unless @logo_url == other.logo_url
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @parent_id == other.parent_id

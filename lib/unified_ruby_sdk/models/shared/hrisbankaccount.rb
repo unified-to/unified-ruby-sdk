@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :created_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('created_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :currency, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('currency') } }
+        # name of the person or entity the bank account belongs to, as registered with the bank
+        field :holder_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('holder_name') } }
         # International Bank Account Number (non-US accounts)
         field :iban, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('iban') } }
 
@@ -55,8 +57,8 @@ module UnifiedRubySDK
         # employee ID (required for list and create) (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(account_number: T.nilable(::String), account_number_last4: T.nilable(::String), account_type: T.nilable(Models::Shared::HrisBankaccountAccountType), bank_name: T.nilable(::String), bic: T.nilable(::String), company_id: T.nilable(::String), country_code: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), iban: T.nilable(::String), id: T.nilable(::String), is_primary: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), priority: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), routing_number: T.nilable(::String), split_amount: T.nilable(::Float), split_type: T.nilable(Models::Shared::SplitType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
-        def initialize(account_number: nil, account_number_last4: nil, account_type: nil, bank_name: nil, bic: nil, company_id: nil, country_code: nil, created_at: nil, currency: nil, iban: nil, id: nil, is_primary: nil, metadata: nil, name: nil, priority: nil, raw: nil, routing_number: nil, split_amount: nil, split_type: nil, updated_at: nil, user_id: nil)
+        sig { params(account_number: T.nilable(::String), account_number_last4: T.nilable(::String), account_type: T.nilable(Models::Shared::HrisBankaccountAccountType), bank_name: T.nilable(::String), bic: T.nilable(::String), company_id: T.nilable(::String), country_code: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), holder_name: T.nilable(::String), iban: T.nilable(::String), id: T.nilable(::String), is_primary: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), priority: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), routing_number: T.nilable(::String), split_amount: T.nilable(::Float), split_type: T.nilable(Models::Shared::SplitType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
+        def initialize(account_number: nil, account_number_last4: nil, account_type: nil, bank_name: nil, bic: nil, company_id: nil, country_code: nil, created_at: nil, currency: nil, holder_name: nil, iban: nil, id: nil, is_primary: nil, metadata: nil, name: nil, priority: nil, raw: nil, routing_number: nil, split_amount: nil, split_type: nil, updated_at: nil, user_id: nil)
           @account_number = account_number
           @account_number_last4 = account_number_last4
           @account_type = account_type
@@ -66,6 +68,7 @@ module UnifiedRubySDK
           @country_code = country_code
           @created_at = created_at
           @currency = currency
+          @holder_name = holder_name
           @iban = iban
           @id = id
           @is_primary = is_primary
@@ -92,6 +95,7 @@ module UnifiedRubySDK
           return false unless @country_code == other.country_code
           return false unless @created_at == other.created_at
           return false unless @currency == other.currency
+          return false unless @holder_name == other.holder_name
           return false unless @iban == other.iban
           return false unless @id == other.id
           return false unless @is_primary == other.is_primary

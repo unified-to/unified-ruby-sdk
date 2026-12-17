@@ -44,6 +44,8 @@ module UnifiedRubySDK
           RAW = new('raw')
           HEADLINES = new('headlines')
           DESCRIPTIONS = new('descriptions')
+          HAS_END_CARD = new('has_end_card')
+          IS_CARD_ORDER_OPTIMIZED = new('is_card_order_optimized')
         end
       end
     end

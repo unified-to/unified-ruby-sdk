@@ -32,6 +32,8 @@ class UnifiedRubySDK::Models::Shared::CrmCompany
   def is_active=(str_); end
   def link_urls(); end
   def link_urls=(str_); end
+  def logo_url(); end
+  def logo_url=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

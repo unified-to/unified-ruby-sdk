@@ -14,7 +14,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '6476382c-7701-47f0-bb3d-da13f79eaae1',
+  id: 'da0e21ad-8aad-4d11-bbe0-914c084e848d',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -27,7 +27,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-21T02:51:02.071Z')
+  updated_at: DateTime.iso8601('2023-08-21T09:12:01.217Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?

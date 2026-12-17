@@ -31,13 +31,13 @@ res = s.bill.create_accounting_bill(accounting_bill: Models::Shared::AccountingB
   attachments: [
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://mixed-flame.biz',
-      id: '1d674047-e9a6-4029-ae99-c4b2442e9e1f',
+      id: 'b994126a-d66c-4d22-9d6b-be1dfb63c3cf',
       mime_type: 'application/pdf',
       name: 'BILL-2466.pdf'
     ),
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://minor-testimonial.biz',
-      id: 'edecf695-e548-4f16-b10b-176dfeef1103',
+      id: '51b7446a-fb92-4d50-9040-c809ab9e2bd3',
       mime_type: 'application/pdf',
       name: 'BILL-2466-1.pdf'
     ),
@@ -50,7 +50,7 @@ res = s.bill.create_accounting_bill(accounting_bill: Models::Shared::AccountingB
   discount_amount: 0.0,
   due_at: DateTime.iso8601('2019-09-07T23:03:14.104Z'),
   extended_notes: [],
-  id: '968d0232-7e3a-4b53-98e3-5da862f253a7',
+  id: '27ab034f-3424-492c-9c8d-5afc627b8750',
   issued_at: DateTime.iso8601('2019-08-08T23:03:14.104Z'),
   lineitems: [],
   metadata: [],
@@ -67,7 +67,7 @@ res = s.bill.create_accounting_bill(accounting_bill: Models::Shared::AccountingB
   tax_amount: 0.0,
   term: Models::Shared::Term::NET_90,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2020-06-07T10:26:17.966Z'),
+  updated_at: DateTime.iso8601('2020-06-07T13:12:16.898Z'),
   url: 'https://utilized-partridge.info/bills/BILL-2466'
 ), connection_id: '<id>')
 
@@ -205,13 +205,13 @@ req = Models::Operations::PatchAccountingBillRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://mixed-flame.biz',
-        id: '2336104b-e7cb-44d4-85cf-71792b40f4c4',
+        id: 'b9a8ea4d-cd6b-4738-875f-f26ccc878038',
         mime_type: 'application/pdf',
         name: 'BILL-2466.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://minor-testimonial.biz',
-        id: 'f2128fbd-f831-4fee-a67f-42c728105581',
+        id: '3a61a6fa-c6dd-41c7-aa68-e13705b4d123',
         mime_type: 'application/pdf',
         name: 'BILL-2466-1.pdf'
       ),
@@ -224,7 +224,7 @@ req = Models::Operations::PatchAccountingBillRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2019-09-07T23:03:14.104Z'),
     extended_notes: [],
-    id: 'd14151ea-aba7-44bd-aa89-81bebcd3d8a6',
+    id: '719069ac-2441-4dcf-868b-cae292b95603',
     issued_at: DateTime.iso8601('2019-08-08T23:03:14.104Z'),
     lineitems: [],
     metadata: [],
@@ -241,7 +241,7 @@ req = Models::Operations::PatchAccountingBillRequest.new(
     tax_amount: 0.0,
     term: Models::Shared::Term::NET_90,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2020-06-07T10:26:17.968Z'),
+    updated_at: DateTime.iso8601('2020-06-07T13:12:16.900Z'),
     url: 'https://utilized-partridge.info/bills/BILL-2466'
   ),
   connection_id: '<id>',
@@ -335,13 +335,13 @@ req = Models::Operations::UpdateAccountingBillRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://mixed-flame.biz',
-        id: '2336104b-e7cb-44d4-85cf-71792b40f4c4',
+        id: 'b9a8ea4d-cd6b-4738-875f-f26ccc878038',
         mime_type: 'application/pdf',
         name: 'BILL-2466.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://minor-testimonial.biz',
-        id: 'f2128fbd-f831-4fee-a67f-42c728105581',
+        id: '3a61a6fa-c6dd-41c7-aa68-e13705b4d123',
         mime_type: 'application/pdf',
         name: 'BILL-2466-1.pdf'
       ),
@@ -354,7 +354,7 @@ req = Models::Operations::UpdateAccountingBillRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2019-09-07T23:03:14.104Z'),
     extended_notes: [],
-    id: 'd14151ea-aba7-44bd-aa89-81bebcd3d8a6',
+    id: '719069ac-2441-4dcf-868b-cae292b95603',
     issued_at: DateTime.iso8601('2019-08-08T23:03:14.104Z'),
     lineitems: [],
     metadata: [],
@@ -371,7 +371,7 @@ req = Models::Operations::UpdateAccountingBillRequest.new(
     tax_amount: 0.0,
     term: Models::Shared::Term::NET_90,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2020-06-07T10:26:17.968Z'),
+    updated_at: DateTime.iso8601('2020-06-07T13:12:16.900Z'),
     url: 'https://utilized-partridge.info/bills/BILL-2466'
   ),
   connection_id: '<id>',

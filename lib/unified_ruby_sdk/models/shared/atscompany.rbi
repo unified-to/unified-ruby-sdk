@@ -16,6 +16,8 @@ class UnifiedRubySDK::Models::Shared::AtsCompany
   def fees=(str_); end
   def id(); end
   def id=(str_); end
+  def logo_url(); end
+  def logo_url=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

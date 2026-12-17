@@ -38,6 +38,8 @@ module UnifiedRubySDK
         field :external_placement_reference, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('external_placement_reference') } }
         # (reference to AdsGroup)
         field :group_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('group_id') } }
+        # Carousel: the platform adds a closing card after the last one (Meta multi_share_end_card)
+        field :has_end_card, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('has_end_card') } }
         # Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines
         field :headlines, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsAdText)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('headlines') } }
 
@@ -46,6 +48,8 @@ module UnifiedRubySDK
         field :hosting_source, Crystalline::Nilable.new(Models::Shared::HostingSource), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('hosting_source'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::HostingSource, true) } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Carousel: the platform picks and orders the cards by performance instead of the order given (Meta multi_share_optimized)
+        field :is_card_order_optimized, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_card_order_optimized') } }
         # references Commerce Item ID (reference to CommerceItem)
         field :item_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('item_id') } }
 
@@ -81,8 +85,8 @@ module UnifiedRubySDK
 
         field :width, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('width') } }
 
-        sig { params(asset_urls: T.nilable(T::Array[::String]), body: T.nilable(::String), campaign_id: T.nilable(::String), cards: T.nilable(T::Array[Models::Shared::AdsCreativeCard]), created_at: T.nilable(::DateTime), creative_type: T.nilable(Models::Shared::CreativeType), cta: T.nilable(::String), data: T.nilable(::String), descriptions: T.nilable(T::Array[Models::Shared::AdsAdText]), external_ad_reference: T.nilable(::String), external_creative_reference: T.nilable(::String), external_placement_reference: T.nilable(::String), group_id: T.nilable(::String), headlines: T.nilable(T::Array[Models::Shared::AdsAdText]), height: T.nilable(::Float), hosting_source: T.nilable(Models::Shared::HostingSource), id: T.nilable(::String), item_id: T.nilable(::String), labels: T.nilable(T::Array[::String]), link_url: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), organization_id: T.nilable(::String), path1: T.nilable(::String), path2: T.nilable(::String), promoted: T.nilable(T::Array[Models::Shared::AdsPromoted]), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::AdsCreativeStatus), third_party_tag: T.nilable(::String), title: T.nilable(::String), updated_at: T.nilable(::DateTime), url_tags: T.nilable(::String), vast_tag_url: T.nilable(::String), width: T.nilable(::Float)).void }
-        def initialize(asset_urls: nil, body: nil, campaign_id: nil, cards: nil, created_at: nil, creative_type: nil, cta: nil, data: nil, descriptions: nil, external_ad_reference: nil, external_creative_reference: nil, external_placement_reference: nil, group_id: nil, headlines: nil, height: nil, hosting_source: nil, id: nil, item_id: nil, labels: nil, link_url: nil, metadata: nil, name: nil, organization_id: nil, path1: nil, path2: nil, promoted: nil, raw: nil, status: nil, third_party_tag: nil, title: nil, updated_at: nil, url_tags: nil, vast_tag_url: nil, width: nil)
+        sig { params(asset_urls: T.nilable(T::Array[::String]), body: T.nilable(::String), campaign_id: T.nilable(::String), cards: T.nilable(T::Array[Models::Shared::AdsCreativeCard]), created_at: T.nilable(::DateTime), creative_type: T.nilable(Models::Shared::CreativeType), cta: T.nilable(::String), data: T.nilable(::String), descriptions: T.nilable(T::Array[Models::Shared::AdsAdText]), external_ad_reference: T.nilable(::String), external_creative_reference: T.nilable(::String), external_placement_reference: T.nilable(::String), group_id: T.nilable(::String), has_end_card: T.nilable(T::Boolean), headlines: T.nilable(T::Array[Models::Shared::AdsAdText]), height: T.nilable(::Float), hosting_source: T.nilable(Models::Shared::HostingSource), id: T.nilable(::String), is_card_order_optimized: T.nilable(T::Boolean), item_id: T.nilable(::String), labels: T.nilable(T::Array[::String]), link_url: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), organization_id: T.nilable(::String), path1: T.nilable(::String), path2: T.nilable(::String), promoted: T.nilable(T::Array[Models::Shared::AdsPromoted]), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::AdsCreativeStatus), third_party_tag: T.nilable(::String), title: T.nilable(::String), updated_at: T.nilable(::DateTime), url_tags: T.nilable(::String), vast_tag_url: T.nilable(::String), width: T.nilable(::Float)).void }
+        def initialize(asset_urls: nil, body: nil, campaign_id: nil, cards: nil, created_at: nil, creative_type: nil, cta: nil, data: nil, descriptions: nil, external_ad_reference: nil, external_creative_reference: nil, external_placement_reference: nil, group_id: nil, has_end_card: nil, headlines: nil, height: nil, hosting_source: nil, id: nil, is_card_order_optimized: nil, item_id: nil, labels: nil, link_url: nil, metadata: nil, name: nil, organization_id: nil, path1: nil, path2: nil, promoted: nil, raw: nil, status: nil, third_party_tag: nil, title: nil, updated_at: nil, url_tags: nil, vast_tag_url: nil, width: nil)
           @asset_urls = asset_urls
           @body = body
           @campaign_id = campaign_id
@@ -96,10 +100,12 @@ module UnifiedRubySDK
           @external_creative_reference = external_creative_reference
           @external_placement_reference = external_placement_reference
           @group_id = group_id
+          @has_end_card = has_end_card
           @headlines = headlines
           @height = height
           @hosting_source = hosting_source
           @id = id
+          @is_card_order_optimized = is_card_order_optimized
           @item_id = item_id
           @labels = labels
           @link_url = link_url
@@ -135,10 +141,12 @@ module UnifiedRubySDK
           return false unless @external_creative_reference == other.external_creative_reference
           return false unless @external_placement_reference == other.external_placement_reference
           return false unless @group_id == other.group_id
+          return false unless @has_end_card == other.has_end_card
           return false unless @headlines == other.headlines
           return false unless @height == other.height
           return false unless @hosting_source == other.hosting_source
           return false unless @id == other.id
+          return false unless @is_card_order_optimized == other.is_card_order_optimized
           return false unless @item_id == other.item_id
           return false unless @labels == other.labels
           return false unless @link_url == other.link_url

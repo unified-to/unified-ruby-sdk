@@ -12,6 +12,10 @@ class UnifiedRubySDK::Models::Shared::PropertyAdsReportMetricsGroupTargetingOpti
   def advantage_audience=(str_); end
   def advantage_placements(); end
   def advantage_placements=(str_); end
+  def has_custom_audience_expansion(); end
+  def has_custom_audience_expansion=(str_); end
+  def has_lookalike_expansion(); end
+  def has_lookalike_expansion=(str_); end
   def mode(); end
   def mode=(str_); end
   def targeting_optimization_expansion_all(); end

@@ -12,10 +12,18 @@ module UnifiedRubySDK
         extend T::Sig
         include Crystalline::MetadataFields
 
+        # The member's home address
+        field :address, Crystalline::Nilable.new(Models::Shared::PropertyClubsMemberAddress), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('address') } }
         # The date that this member was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :created_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('created_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # YYYY-MM-DD
+        field :date_of_birth, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('date_of_birth'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # The member's email addresses
+        field :emails, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::ClubsEmail)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('emails') } }
         # The member's first name
         field :first_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('first_name') } }
+        # The member's gender
+        field :gender, Crystalline::Nilable.new(Models::Shared::ClubsMemberGender), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('gender'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::ClubsMemberGender, true) } }
         # The group this member belongs to (reference to HrisGroup)
         field :group_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('group_id') } }
         # Unique identifier for this member (not provided by Strava)
@@ -34,13 +42,19 @@ module UnifiedRubySDK
         field :name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('name') } }
         # The raw data returned by the integration for this member
         field :raw, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::Object)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('raw') } }
+        # The member's telephone numbers
+        field :telephones, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::ClubsTelephone)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('telephones') } }
         # The last date that this member was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(created_at: T.nilable(::DateTime), first_name: T.nilable(::String), group_id: T.nilable(::String), id: T.nilable(::String), is_admin: T.nilable(T::Boolean), is_owner: T.nilable(T::Boolean), last_name: T.nilable(::String), membership_status: T.nilable(Models::Shared::ClubsMemberMembershipStatus), metadata: T.nilable(T::Array[Models::Shared::ClubsMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime)).void }
-        def initialize(created_at: nil, first_name: nil, group_id: nil, id: nil, is_admin: nil, is_owner: nil, last_name: nil, membership_status: nil, metadata: nil, name: nil, raw: nil, updated_at: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyClubsMemberAddress), created_at: T.nilable(::DateTime), date_of_birth: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::ClubsEmail]), first_name: T.nilable(::String), gender: T.nilable(Models::Shared::ClubsMemberGender), group_id: T.nilable(::String), id: T.nilable(::String), is_admin: T.nilable(T::Boolean), is_owner: T.nilable(T::Boolean), last_name: T.nilable(::String), membership_status: T.nilable(Models::Shared::ClubsMemberMembershipStatus), metadata: T.nilable(T::Array[Models::Shared::ClubsMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[Models::Shared::ClubsTelephone]), updated_at: T.nilable(::DateTime)).void }
+        def initialize(address: nil, created_at: nil, date_of_birth: nil, emails: nil, first_name: nil, gender: nil, group_id: nil, id: nil, is_admin: nil, is_owner: nil, last_name: nil, membership_status: nil, metadata: nil, name: nil, raw: nil, telephones: nil, updated_at: nil)
+          @address = address
           @created_at = created_at
+          @date_of_birth = date_of_birth
+          @emails = emails
           @first_name = first_name
+          @gender = gender
           @group_id = group_id
           @id = id
           @is_admin = is_admin
@@ -50,14 +64,19 @@ module UnifiedRubySDK
           @metadata = metadata
           @name = name
           @raw = raw
+          @telephones = telephones
           @updated_at = updated_at
         end
 
         sig { params(other: T.untyped).returns(T::Boolean) }
         def ==(other)
           return false unless other.is_a? self.class
+          return false unless @address == other.address
           return false unless @created_at == other.created_at
+          return false unless @date_of_birth == other.date_of_birth
+          return false unless @emails == other.emails
           return false unless @first_name == other.first_name
+          return false unless @gender == other.gender
           return false unless @group_id == other.group_id
           return false unless @id == other.id
           return false unless @is_admin == other.is_admin
@@ -67,6 +86,7 @@ module UnifiedRubySDK
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw
+          return false unless @telephones == other.telephones
           return false unless @updated_at == other.updated_at
           true
         end

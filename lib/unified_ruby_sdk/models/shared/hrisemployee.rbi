@@ -38,6 +38,8 @@ class UnifiedRubySDK::Models::Shared::HrisEmployee
   def employment_status_reason=(str_); end
   def employment_type(); end
   def employment_type=(str_); end
+  def ethnicity(); end
+  def ethnicity=(str_); end
   def first_name(); end
   def first_name=(str_); end
   def flsa_status(); end

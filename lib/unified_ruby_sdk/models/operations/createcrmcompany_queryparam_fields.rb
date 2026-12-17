@@ -30,6 +30,7 @@ module UnifiedRubySDK
           USER_ID = new('user_id')
           METADATA = new('metadata')
           DOMAINS = new('domains')
+          LOGO_URL = new('logo_url')
           RAW = new('raw')
         end
       end

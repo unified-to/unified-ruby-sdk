@@ -132,32 +132,32 @@ res = s.hris.create_hris_attendance(hris_attendance: Models::Shared::HrisAttenda
     region: 'Vermont',
     region_code: 'MI'
   ),
-  approved_at: DateTime.iso8601('2021-09-20T18:14:25.942Z'),
+  approved_at: DateTime.iso8601('2021-09-20T18:45:50.857Z'),
   breaks: [
     Models::Shared::HrisAttendanceBreak.new(
       duration_minutes: 51.0,
-      end_at: DateTime.iso8601('2024-03-12T14:30:14.452Z'),
-      id: 'f75755d3-745d-4672-925a-f91696597de4',
+      end_at: DateTime.iso8601('2024-03-13T02:35:14.914Z'),
+      id: 'd63d8e54-9a23-4238-b4b6-54ef68203d23',
       is_paid: false,
       name: 'Lunch',
-      start_at: DateTime.iso8601('2023-11-22T20:10:20.846Z')
+      start_at: DateTime.iso8601('2023-11-23T06:50:21.429Z')
     ),
   ],
   created_at: DateTime.iso8601('2021-08-10T19:43:18.452Z'),
   currency: 'EUR',
   declared_tips_amount: 54.0,
   employee_user_id: '<id>',
-  end_at: DateTime.iso8601('2024-05-22T09:41:33.427Z'),
+  end_at: DateTime.iso8601('2024-05-22T22:40:53.700Z'),
   hourly_rate: 16.0,
   hours: 10.0,
-  id: '84619be9-2833-485f-9e0b-bc807640a3ac',
+  id: '72b821f1-3b19-4ff4-90ce-ad01549630af',
   job_name: 'Human Accountability Administrator',
   metadata: [],
   non_cash_tips_amount: 167.0,
-  start_at: DateTime.iso8601('2021-11-13T18:10:18.158Z'),
+  start_at: DateTime.iso8601('2021-11-13T19:23:09.253Z'),
   status: Models::Shared::HrisAttendanceStatus::OPEN,
   timezone: 'Africa/Ouagadougou',
-  updated_at: DateTime.iso8601('2022-01-24T15:43:15.998Z')
+  updated_at: DateTime.iso8601('2022-01-24T17:51:17.476Z')
 ), connection_id: '<id>')
 
 unless res.hris_attendance.nil?
@@ -209,7 +209,8 @@ res = s.hris.create_hris_bankaccount(hris_bankaccount: Models::Shared::HrisBanka
   country_code: 'US',
   created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
   currency: 'USD',
-  id: '024f3015-6ea3-4b42-94ef-9905cdf2a114',
+  holder_name: 'Rafaela Romaguera',
+  id: 'c52af7a1-7b42-44e5-9f94-b12e608250ee',
   is_primary: true,
   metadata: [],
   name: 'Rafaela Romaguera - Checking',
@@ -217,7 +218,7 @@ res = s.hris.create_hris_bankaccount(hris_bankaccount: Models::Shared::HrisBanka
   routing_number: '021172195',
   split_amount: 98.0,
   split_type: Models::Shared::SplitType::PERCENTAGE,
-  updated_at: DateTime.iso8601('2025-08-15T15:36:58.870Z')
+  updated_at: DateTime.iso8601('2025-08-16T11:53:21.977Z')
 ), connection_id: '<id>')
 
 unless res.hris_bankaccount.nil?
@@ -271,13 +272,13 @@ res = s.hris.create_hris_benefit(hris_benefit: Models::Shared::HrisBenefit.new(
   employer_contribution_max_amount: 179_093.0,
   employer_contribution_type: Models::Shared::EmployerContributionType::PERCENTAGE,
   frequency: Models::Shared::HrisBenefitFrequency::MONTH,
-  id: 'c738a689-e106-4b88-a201-e6f081185f76',
+  id: 'be2e4272-5291-4171-b21d-fd7f9c62eb02',
   is_active: false,
   metadata: [],
   name: 'Unbranded Wooden Keyboard',
   tax: Models::Shared::Tax::PRE_TAX,
   type: Models::Shared::HrisBenefitType::EMPLOYER_TAX_CONTRIBUTION,
-  updated_at: DateTime.iso8601('2025-08-07T20:48:01.000Z')
+  updated_at: DateTime.iso8601('2025-08-08T16:34:52.992Z')
 ), connection_id: '<id>')
 
 unless res.hris_benefit.nil?
@@ -331,11 +332,11 @@ res = s.hris.create_hris_company(hris_company: Models::Shared::HrisCompany.new(
     region_code: 'DE'
   ),
   created_at: DateTime.iso8601('2021-05-02T22:27:38.970Z'),
-  id: '611ad369-6519-4c5b-a9eb-a803fa00ae4d',
+  id: 'e98586b5-0045-416b-9e5f-4c2bb66b3c13',
   legal_name: 'Robel LLC LLC',
   metadata: [],
   name: 'Robel LLC',
-  updated_at: DateTime.iso8601('2026-12-03T06:14:19.375Z')
+  updated_at: DateTime.iso8601('2026-12-04T07:03:50.996Z')
 ), connection_id: '<id>')
 
 unless res.hris_company.nil?
@@ -387,15 +388,15 @@ res = s.hris.create_hris_deduction(hris_deduction: Models::Shared::HrisDeduction
   employer_type: Models::Shared::EmployerType::PERCENTAGE,
   frequency: Models::Shared::HrisDeductionFrequency::ONE_TIME,
   garnishment_type: Models::Shared::GarnishmentType::CHILD_SUPPORT,
-  id: 'fde45c83-0b5b-49f2-94fb-76ecbfe62c24',
+  id: 'd7cf7d7c-26ff-4101-b904-1ad97c4152ab',
   is_active: true,
   loan_identifier: '9M6VMN15',
   max_amount: 21_794.0,
   metadata: [],
   notes: 'Tepidus colligo.',
-  start_at: DateTime.iso8601('2025-04-26T21:30:34.582Z'),
+  start_at: DateTime.iso8601('2025-04-27T16:31:39.640Z'),
   type: Models::Shared::HrisDeductionType::FIXED,
-  updated_at: DateTime.iso8601('2024-04-25T16:41:05.942Z')
+  updated_at: DateTime.iso8601('2024-04-26T08:03:09.328Z')
 ), connection_id: '<id>')
 
 unless res.hris_deduction.nil?
@@ -448,7 +449,7 @@ res = s.hris.create_hris_device(hris_device: Models::Shared::HrisDevice.new(
   has_hd_encrypted: true,
   has_password_manager: true,
   has_screenlock: false,
-  id: '82fba468-4ec3-47da-af7b-77f8aa970cea',
+  id: 'f28c7cfe-3780-4d6c-b428-8d2de4808f6b',
   is_missing: false,
   manufacturer: 'Erdman - Huels',
   metadata: [],
@@ -456,7 +457,7 @@ res = s.hris.create_hris_device(hris_device: Models::Shared::HrisDevice.new(
   name: 'nedra-laptop',
   os: 'program',
   os_version: '4.14.16',
-  updated_at: DateTime.iso8601('2023-07-09T06:12:46.346Z'),
+  updated_at: DateTime.iso8601('2023-07-09T20:02:19.995Z'),
   version: '2.15.16'
 ), connection_id: '<id>')
 
@@ -505,10 +506,10 @@ res = s.hris.create_hris_document(hris_document: Models::Shared::HrisDocument.ne
   created_at: DateTime.iso8601('2022-10-27T11:47:26.086Z'),
   document_url: 'https://important-puppet.biz/',
   filename: 'soupy_traditionalism.map',
-  id: 'c3d1b0c9-923f-4b11-8fb7-4f8f599687e4',
+  id: '928d4c84-8495-4529-85e2-845ebea3c0d2',
   metadata: [],
   type: Models::Shared::HrisDocumentType::POLICY,
-  updated_at: DateTime.iso8601('2025-11-22T02:45:10.042Z')
+  updated_at: DateTime.iso8601('2025-11-22T21:18:08.105Z')
 ), connection_id: '<id>')
 
 unless res.hris_document.nil?
@@ -557,12 +558,12 @@ res = s.hris.create_hris_earning(hris_earning: Models::Shared::HrisEarning.new(
   created_at: DateTime.iso8601('2019-01-26T12:44:52.326Z'),
   currency: 'USD',
   frequency: Models::Shared::HrisEarningFrequency::SEMIMONTHLY,
-  id: 'e20d60dd-7ab9-48d7-a4e0-a4bc42170aaa',
+  id: '7b99b1be-2eac-4da1-b733-e330dc48369b',
   metadata: [],
   notes: 'Beatae degusto decipio volo sum.',
-  start_at: DateTime.iso8601('2022-08-19T18:07:29.335Z'),
+  start_at: DateTime.iso8601('2022-08-20T05:24:33.665Z'),
   status: Models::Shared::HrisEarningStatus::ENDED,
-  updated_at: DateTime.iso8601('2020-02-16T08:19:13.452Z')
+  updated_at: DateTime.iso8601('2020-02-16T11:39:58.647Z')
 ), connection_id: '<id>')
 
 unless res.hris_earning.nil?
@@ -619,12 +620,12 @@ res = s.hris.create_hris_employee(hris_employee: Models::Shared::HrisEmployee.ne
   bio: 'sushi devotee, singer',
   compensation: [
     Models::Shared::HrisCompensation.new(
-      amount: 159_000.0,
+      amount: 139_000.0,
       currency: 'USD',
       frequency: Models::Shared::HrisCompensationFrequency::YEAR,
       notes: 'Soleo.',
       start_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-      type: Models::Shared::HrisCompensationType::COMMISSION
+      type: Models::Shared::HrisCompensationType::HOURLY
     ),
   ],
   created_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
@@ -639,12 +640,13 @@ res = s.hris.create_hris_employee(hris_employee: Models::Shared::HrisEmployee.ne
   employee_number: '3qaL1eiPnL',
   employment_status: Models::Shared::EmploymentStatus::ACTIVE,
   employment_type: Models::Shared::HrisEmployeeEmploymentType::INTERN,
+  ethnicity: 'Two or More Races',
   first_name: 'Milo',
   flsa_status: Models::Shared::FlsaStatus::NON_EXEMPT,
   gender: Models::Shared::HrisEmployeeGender::TRANS,
-  has_mfa: true,
+  has_mfa: false,
   hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-  id: '4fd04585-4c8e-4b2e-a9ee-2a4b66be279e',
+  id: '59aea28f-c439-4c11-8039-6df28e44c52c',
   image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
   is_i9_verified: false,
   job_level: 'Intermediate',
@@ -658,35 +660,16 @@ res = s.hris.create_hris_employee(hris_employee: Models::Shared::HrisEmployee.ne
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::HrisMetadataFormat::TEXT,
-      id: 'a848a1bf-ac65-4f1a-a25f-a8014b59d171',
+      id: 'b8e0e38d-06b8-4328-a4c9-e76d8b0cbaab',
       namespace: 'custom',
       slug: 'custom_property',
-      value: 'teneo'
+      value: 'abundans'
     ),
   ],
   name: 'Milo Padberg',
   pay_frequency: Models::Shared::PayFrequency::BIWEEKLY,
   pronouns: 'he/him',
-  relationships: [
-    Models::Shared::HrisEmployeerelationship.new(
-      emails: [
-        Models::Shared::HrisEmail.new(
-          email: 'amanda.padberg@outlook.com'
-        ),
-      ],
-      name: 'Amanda Padberg',
-      type: Models::Shared::HrisEmployeerelationshipType::CHILD
-    ),
-    Models::Shared::HrisEmployeerelationship.new(
-      emails: [
-        Models::Shared::HrisEmail.new(
-          email: 'alex.padberg@hotmail.com'
-        ),
-      ],
-      name: 'Alex Padberg',
-      type: Models::Shared::HrisEmployeerelationshipType::EMERGENCY
-    ),
-  ],
+  relationships: [],
   salutation: 'Miss',
   seniority_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
   service_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
@@ -697,9 +680,9 @@ res = s.hris.create_hris_employee(hris_employee: Models::Shared::HrisEmployee.ne
     ),
   ],
   ssn_sin: '755-85-7843',
-  storage_quota_allocated: 8_366_932.0,
-  storage_quota_available: 1_546_194.0,
-  storage_quota_used: 657_657.0,
+  storage_quota_allocated: 1_546_194.0,
+  storage_quota_available: 4_136_055.0,
+  storage_quota_used: 993_805.0,
   telephones: [
     Models::Shared::HrisTelephone.new(
       telephone: '(980) 337-0594',
@@ -714,7 +697,7 @@ res = s.hris.create_hris_employee(hris_employee: Models::Shared::HrisEmployee.ne
   timeoff_days_used: 11.0,
   timezone: 'America/Nome',
   title: 'Corporate Functionality Executive',
-  updated_at: DateTime.iso8601('2023-11-30T00:38:56.602Z')
+  updated_at: DateTime.iso8601('2023-11-30T15:08:12.628Z')
 ), connection_id: '<id>')
 
 unless res.hris_employee.nil?
@@ -761,12 +744,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.hris.create_hris_group(hris_group: Models::Shared::HrisGroup.new(
   created_at: DateTime.iso8601('2023-11-01T13:13:40.714Z'),
   description: 'Umbra comptus temporibus.',
-  id: '8f2cff51-a021-41ef-aaec-ea43c3a90555',
+  id: '3f5e2545-e3c1-4cb1-9df7-a24ad13c8bf5',
   is_active: false,
   metadata: [],
   name: 'Computers',
   type: Models::Shared::HrisGroupType::BRANCH,
-  updated_at: DateTime.iso8601('2026-07-09T01:27:24.951Z')
+  updated_at: DateTime.iso8601('2026-07-09T22:56:05.439Z')
 ), connection_id: '<id>')
 
 unless res.hris_group.nil?
@@ -815,11 +798,11 @@ res = s.hris.create_hris_job(hris_job: Models::Shared::HrisJob.new(
   created_at: DateTime.iso8601('2020-10-28T01:13:19.491Z'),
   description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
   employment_type: Models::Shared::HrisJobEmploymentType::FREELANCE,
-  id: 'ebe7e55a-4ed8-4997-8b21-5d0f3c840669',
+  id: '3c882125-3d5f-4a68-83c8-032e4078551e',
   is_active: false,
   metadata: [],
   name: 'Customer Security Assistant',
-  updated_at: DateTime.iso8601('2023-02-20T07:48:01.978Z')
+  updated_at: DateTime.iso8601('2023-02-20T17:13:37.986Z')
 ), connection_id: '<id>')
 
 unless res.hris_job.nil?
@@ -876,7 +859,7 @@ res = s.hris.create_hris_location(hris_location: Models::Shared::HrisLocation.ne
   created_at: DateTime.iso8601('2021-07-18T10:32:01.414Z'),
   currency: 'ALL',
   description: 'Accendo sophismata verus.',
-  id: 'af342a15-a2ab-402e-9b59-c0249d7d28c0',
+  id: '57cd12e9-f047-4d91-86da-095b67e32d13',
   is_active: false,
   is_hq: true,
   language_locale: 'it',
@@ -897,7 +880,7 @@ res = s.hris.create_hris_location(hris_location: Models::Shared::HrisLocation.ne
     ),
   ],
   timezone: 'America/Toronto',
-  updated_at: DateTime.iso8601('2023-07-11T13:29:53.131Z')
+  updated_at: DateTime.iso8601('2023-07-11T22:38:13.895Z')
 ), connection_id: '<id>')
 
 unless res.hris_location.nil?
@@ -949,13 +932,13 @@ res = s.hris.create_hris_taxonomy(hris_taxonomy: Models::Shared::HrisTaxonomy.ne
   created_at: DateTime.iso8601('2022-06-23T02:10:00.789Z'),
   description: 'Ea commodo turbo.',
   domain: 'Music',
-  id: 'db705136-9476-4df9-a3c2-4662f5cf5236',
+  id: '67cc73b4-892e-4d12-bd04-ea894b8d7abf',
   is_active: false,
   metadata: [],
   name: 'Chief Accountability Representative',
   subcategory: 'Granite',
   type: Models::Shared::HrisTaxonomyType::KNOWLEDGE,
-  updated_at: DateTime.iso8601('2023-06-10T08:15:05.082Z'),
+  updated_at: DateTime.iso8601('2023-06-10T13:37:37.648Z'),
   url: 'https://happy-go-lucky-devastation.com'
 ), connection_id: '<id>')
 
@@ -1008,7 +991,7 @@ res = s.hris.create_hris_taxwithholding(hris_taxwithholding: Models::Shared::Hri
   extra_withholding_amount: 10.0,
   filing_status: Models::Shared::FilingStatus::QUALIFYING_SURVIVOR,
   form: Models::Shared::Form::STATE_FORM,
-  id: 'b131f9c9-7219-470b-ae6d-7b0b9560ceac',
+  id: '01eb08fe-1a98-49ae-afcd-d686e37909a9',
   is_exempt: false,
   is_resident: true,
   jurisdiction: 'MI',
@@ -1016,7 +999,7 @@ res = s.hris.create_hris_taxwithholding(hris_taxwithholding: Models::Shared::Hri
   metadata: [],
   override_amount: 19.0,
   override_type: Models::Shared::OverrideType::FIXED_AMOUNT,
-  updated_at: DateTime.iso8601('2026-10-26T08:39:02.557Z')
+  updated_at: DateTime.iso8601('2026-10-27T08:49:59.740Z')
 ), connection_id: '<id>')
 
 unless res.hris_taxwithholding.nil?
@@ -1061,7 +1044,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.hris.create_hris_timeoff(hris_timeoff: Models::Shared::HrisTimeoff.new(
-  approved_at: DateTime.iso8601('2022-02-27T14:58:47.702Z'),
+  approved_at: DateTime.iso8601('2022-02-27T16:52:30.949Z'),
   attachments: [
     Models::Shared::HrisAttachment.new(
       content_type: 'application/pdf',
@@ -1075,16 +1058,16 @@ res = s.hris.create_hris_timeoff(hris_timeoff: Models::Shared::HrisTimeoff.new(
   created_at: DateTime.iso8601('2021-10-06T18:00:20.615Z'),
   duration: 4.0,
   duration_type: Models::Shared::DurationType::DAY,
-  end_at: DateTime.iso8601('2025-02-02T13:09:16.149Z'),
-  id: 'a027017f-26b0-4b8b-b083-ee621217d3f6',
+  end_at: DateTime.iso8601('2025-02-03T05:09:28.156Z'),
+  id: 'a9e75706-08bb-49dd-a590-612eca74d97e',
   is_paid: true,
   metadata: [],
   original_type: 'blandior ventus',
   reason: 'tam',
-  start_at: DateTime.iso8601('2023-09-26T00:30:56.168Z'),
+  start_at: DateTime.iso8601('2023-09-26T09:59:27.736Z'),
   status: Models::Shared::HrisTimeoffStatus::DENIED,
   type: Models::Shared::HrisTimeoffType::IN_LIEU,
-  updated_at: DateTime.iso8601('2022-07-21T07:13:57.113Z'),
+  updated_at: DateTime.iso8601('2022-07-21T11:01:14.276Z'),
   user_id: '<id>'
 ), connection_id: '<id>')
 
@@ -1130,7 +1113,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.hris.create_hris_timeshift(hris_timeshift: Models::Shared::HrisTimeshift.new(
-  approved_at: DateTime.iso8601('2022-08-10T09:16:52.654Z'),
+  approved_at: DateTime.iso8601('2022-08-10T19:41:35.784Z'),
   compensation: [
     Models::Shared::HrisCompensation.new(
       amount: 76_761.0,
@@ -1142,13 +1125,13 @@ res = s.hris.create_hris_timeshift(hris_timeshift: Models::Shared::HrisTimeshift
   ],
   created_at: DateTime.iso8601('2019-07-01T23:53:15.738Z'),
   employee_user_id: '<id>',
-  end_at: DateTime.iso8601('2026-11-21T11:32:08.701Z'),
+  end_at: DateTime.iso8601('2026-11-22T12:17:27.887Z'),
   hours: 6.0,
-  id: 'f6045f25-0054-40a0-9c3c-88c817896fc6',
+  id: '4fbb0e2a-7473-4cd2-93bf-08cc92c215ab',
   is_approved: false,
   metadata: [],
-  start_at: DateTime.iso8601('2023-08-12T21:00:30.228Z'),
-  updated_at: DateTime.iso8601('2021-07-17T05:34:08.534Z')
+  start_at: DateTime.iso8601('2023-08-13T10:47:25.406Z'),
+  updated_at: DateTime.iso8601('2021-07-17T12:24:44.345Z')
 ), connection_id: '<id>')
 
 unless res.hris_timeshift.nil?
@@ -2856,32 +2839,32 @@ req = Models::Operations::PatchHrisAttendanceRequest.new(
       region: 'Vermont',
       region_code: 'MI'
     ),
-    approved_at: DateTime.iso8601('2021-09-20T18:14:25.942Z'),
+    approved_at: DateTime.iso8601('2021-09-20T18:45:50.857Z'),
     breaks: [
       Models::Shared::HrisAttendanceBreak.new(
         duration_minutes: 51.0,
-        end_at: DateTime.iso8601('2024-03-12T14:30:14.456Z'),
-        id: '3b6cc735-a17f-455e-a86e-ce4d328016a5',
+        end_at: DateTime.iso8601('2024-03-13T02:35:14.918Z'),
+        id: 'aacded06-bb11-4d71-96b9-e5cf0c8e8a6b',
         is_paid: false,
         name: 'Lunch',
-        start_at: DateTime.iso8601('2023-11-22T20:10:20.850Z')
+        start_at: DateTime.iso8601('2023-11-23T06:50:21.432Z')
       ),
     ],
     created_at: DateTime.iso8601('2021-08-10T19:43:18.452Z'),
     currency: 'EUR',
     declared_tips_amount: 54.0,
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2024-05-22T09:41:33.432Z'),
+    end_at: DateTime.iso8601('2024-05-22T22:40:53.704Z'),
     hourly_rate: 16.0,
     hours: 10.0,
-    id: '7a568b15-8b63-4061-b265-67d2919b2f40',
+    id: '10d6f681-745d-419c-a7b5-bec88178935b',
     job_name: 'Human Accountability Administrator',
     metadata: [],
     non_cash_tips_amount: 167.0,
-    start_at: DateTime.iso8601('2021-11-13T18:10:18.158Z'),
+    start_at: DateTime.iso8601('2021-11-13T19:23:09.253Z'),
     status: Models::Shared::HrisAttendanceStatus::OPEN,
     timezone: 'Africa/Ouagadougou',
-    updated_at: DateTime.iso8601('2022-01-24T15:43:15.999Z')
+    updated_at: DateTime.iso8601('2022-01-24T17:51:17.476Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2936,7 +2919,8 @@ req = Models::Operations::PatchHrisBankaccountRequest.new(
     country_code: 'US',
     created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
     currency: 'USD',
-    id: 'e1dde661-82e6-4583-9565-47b311a5fdd2',
+    holder_name: 'Rafaela Romaguera',
+    id: '89d5158c-2fa8-4023-b22b-c8b55317b1af',
     is_primary: true,
     metadata: [],
     name: 'Rafaela Romaguera - Checking',
@@ -2944,7 +2928,7 @@ req = Models::Operations::PatchHrisBankaccountRequest.new(
     routing_number: '021172195',
     split_amount: 98.0,
     split_type: Models::Shared::SplitType::PERCENTAGE,
-    updated_at: DateTime.iso8601('2025-08-15T15:36:58.877Z')
+    updated_at: DateTime.iso8601('2025-08-16T11:53:21.984Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3001,13 +2985,13 @@ req = Models::Operations::PatchHrisBenefitRequest.new(
     employer_contribution_max_amount: 179_093.0,
     employer_contribution_type: Models::Shared::EmployerContributionType::PERCENTAGE,
     frequency: Models::Shared::HrisBenefitFrequency::MONTH,
-    id: 'c3f091e2-c949-4c16-a808-d370a852b1e1',
+    id: '4bb86a17-c92f-4568-9598-e6ea6ef97697',
     is_active: false,
     metadata: [],
     name: 'Unbranded Wooden Keyboard',
     tax: Models::Shared::Tax::PRE_TAX,
     type: Models::Shared::HrisBenefitType::EMPLOYER_TAX_CONTRIBUTION,
-    updated_at: DateTime.iso8601('2025-08-07T20:48:01.012Z')
+    updated_at: DateTime.iso8601('2025-08-08T16:34:52.998Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3064,11 +3048,11 @@ req = Models::Operations::PatchHrisCompanyRequest.new(
       region_code: 'DE'
     ),
     created_at: DateTime.iso8601('2021-05-02T22:27:38.970Z'),
-    id: 'aef5c933-2228-4b5b-91c9-4affff95cbb5',
+    id: 'afebea7d-dbc3-4f0b-930b-da2ad4dd24da',
     legal_name: 'Robel LLC LLC',
     metadata: [],
     name: 'Robel LLC',
-    updated_at: DateTime.iso8601('2026-12-03T06:14:19.382Z')
+    updated_at: DateTime.iso8601('2026-12-04T07:03:51.002Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3123,15 +3107,15 @@ req = Models::Operations::PatchHrisDeductionRequest.new(
     employer_type: Models::Shared::EmployerType::PERCENTAGE,
     frequency: Models::Shared::HrisDeductionFrequency::ONE_TIME,
     garnishment_type: Models::Shared::GarnishmentType::CHILD_SUPPORT,
-    id: '712e8fd9-8775-4632-952e-9118ba1c9010',
+    id: 'ec79b7ee-9a1b-4b62-b7f0-bbe3a7ce3149',
     is_active: true,
     loan_identifier: '9M6VMN15',
     max_amount: 21_794.0,
     metadata: [],
     notes: 'Tepidus colligo.',
-    start_at: DateTime.iso8601('2025-04-26T21:30:34.587Z'),
+    start_at: DateTime.iso8601('2025-04-27T16:31:39.645Z'),
     type: Models::Shared::HrisDeductionType::FIXED,
-    updated_at: DateTime.iso8601('2024-04-25T16:41:05.946Z')
+    updated_at: DateTime.iso8601('2024-04-26T08:03:09.332Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3187,7 +3171,7 @@ req = Models::Operations::PatchHrisDeviceRequest.new(
     has_hd_encrypted: true,
     has_password_manager: true,
     has_screenlock: false,
-    id: '48a646fe-42ba-4fee-ae9b-16193213f93e',
+    id: '92f844f5-eda5-457f-8636-e9cc83f29083',
     is_missing: false,
     manufacturer: 'Erdman - Huels',
     metadata: [],
@@ -3195,7 +3179,7 @@ req = Models::Operations::PatchHrisDeviceRequest.new(
     name: 'nedra-laptop',
     os: 'program',
     os_version: '4.14.16',
-    updated_at: DateTime.iso8601('2023-07-09T06:12:46.349Z'),
+    updated_at: DateTime.iso8601('2023-07-09T20:02:19.999Z'),
     version: '2.15.16'
   ),
   connection_id: '<id>',
@@ -3247,10 +3231,10 @@ req = Models::Operations::PatchHrisDocumentRequest.new(
     created_at: DateTime.iso8601('2022-10-27T11:47:26.086Z'),
     document_url: 'https://important-puppet.biz/',
     filename: 'soupy_traditionalism.map',
-    id: '5f8783aa-2d0a-49e3-bede-bf77d3ed250b',
+    id: '91d370d6-cceb-4d2a-8c78-13633542b6a7',
     metadata: [],
     type: Models::Shared::HrisDocumentType::POLICY,
-    updated_at: DateTime.iso8601('2025-11-22T02:45:10.046Z')
+    updated_at: DateTime.iso8601('2025-11-22T21:18:08.109Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3302,12 +3286,12 @@ req = Models::Operations::PatchHrisEarningRequest.new(
     created_at: DateTime.iso8601('2019-01-26T12:44:52.326Z'),
     currency: 'USD',
     frequency: Models::Shared::HrisEarningFrequency::SEMIMONTHLY,
-    id: 'ab15a943-6a09-4f32-89ea-cb74cd6b9a22',
+    id: '5db7149f-fb58-404b-a4ec-54bf3706c423',
     metadata: [],
     notes: 'Beatae degusto decipio volo sum.',
-    start_at: DateTime.iso8601('2022-08-19T18:07:29.339Z'),
+    start_at: DateTime.iso8601('2022-08-20T05:24:33.668Z'),
     status: Models::Shared::HrisEarningStatus::ENDED,
-    updated_at: DateTime.iso8601('2020-02-16T08:19:13.454Z')
+    updated_at: DateTime.iso8601('2020-02-16T11:39:58.648Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3367,12 +3351,12 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     bio: 'sushi devotee, singer',
     compensation: [
       Models::Shared::HrisCompensation.new(
-        amount: 159_000.0,
+        amount: 139_000.0,
         currency: 'USD',
         frequency: Models::Shared::HrisCompensationFrequency::YEAR,
         notes: 'Soleo.',
         start_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-        type: Models::Shared::HrisCompensationType::COMMISSION
+        type: Models::Shared::HrisCompensationType::HOURLY
       ),
     ],
     created_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
@@ -3387,12 +3371,13 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     employee_number: '3qaL1eiPnL',
     employment_status: Models::Shared::EmploymentStatus::ACTIVE,
     employment_type: Models::Shared::HrisEmployeeEmploymentType::INTERN,
+    ethnicity: 'Two or More Races',
     first_name: 'Milo',
     flsa_status: Models::Shared::FlsaStatus::NON_EXEMPT,
     gender: Models::Shared::HrisEmployeeGender::TRANS,
-    has_mfa: true,
+    has_mfa: false,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: '893cc2fc-66dd-49ea-9343-5dfcf9679921',
+    id: 'a63a5985-8cfe-4c87-9624-d105dced1c9d',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
     is_i9_verified: false,
     job_level: 'Intermediate',
@@ -3406,35 +3391,16 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: 'dc06fbd7-5e42-42f7-94a0-9f16d3571817',
+        id: '4965b8fe-bd93-4999-884d-b52ff78fe343',
         namespace: 'custom',
         slug: 'custom_property',
-        value: 'teneo'
+        value: 'abundans'
       ),
     ],
     name: 'Milo Padberg',
     pay_frequency: Models::Shared::PayFrequency::BIWEEKLY,
     pronouns: 'he/him',
-    relationships: [
-      Models::Shared::HrisEmployeerelationship.new(
-        emails: [
-          Models::Shared::HrisEmail.new(
-            email: 'amanda.padberg@outlook.com'
-          ),
-        ],
-        name: 'Amanda Padberg',
-        type: Models::Shared::HrisEmployeerelationshipType::CHILD
-      ),
-      Models::Shared::HrisEmployeerelationship.new(
-        emails: [
-          Models::Shared::HrisEmail.new(
-            email: 'alex.padberg@hotmail.com'
-          ),
-        ],
-        name: 'Alex Padberg',
-        type: Models::Shared::HrisEmployeerelationshipType::EMERGENCY
-      ),
-    ],
+    relationships: [],
     salutation: 'Miss',
     seniority_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
     service_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
@@ -3445,9 +3411,9 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
       ),
     ],
     ssn_sin: '755-85-7843',
-    storage_quota_allocated: 8_366_932.0,
-    storage_quota_available: 1_546_194.0,
-    storage_quota_used: 657_657.0,
+    storage_quota_allocated: 1_546_194.0,
+    storage_quota_available: 4_136_055.0,
+    storage_quota_used: 993_805.0,
     telephones: [
       Models::Shared::HrisTelephone.new(
         telephone: '(980) 337-0594',
@@ -3462,7 +3428,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     timeoff_days_used: 11.0,
     timezone: 'America/Nome',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2023-11-30T00:38:56.629Z')
+    updated_at: DateTime.iso8601('2023-11-30T15:08:12.663Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3512,12 +3478,12 @@ req = Models::Operations::PatchHrisGroupRequest.new(
   hris_group: Models::Shared::HrisGroup.new(
     created_at: DateTime.iso8601('2023-11-01T13:13:40.714Z'),
     description: 'Umbra comptus temporibus.',
-    id: '60b753a5-dcb7-45fe-aa8a-83a8d63158fe',
+    id: '0fb3a024-3286-4365-93f0-2cf24663f9bf',
     is_active: false,
     metadata: [],
     name: 'Computers',
     type: Models::Shared::HrisGroupType::BRANCH,
-    updated_at: DateTime.iso8601('2026-07-09T01:27:24.959Z')
+    updated_at: DateTime.iso8601('2026-07-09T22:56:05.443Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3569,11 +3535,11 @@ req = Models::Operations::PatchHrisJobRequest.new(
     created_at: DateTime.iso8601('2020-10-28T01:13:19.491Z'),
     description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
     employment_type: Models::Shared::HrisJobEmploymentType::FREELANCE,
-    id: '13fc5606-64ac-48d9-81fa-5479a86394bc',
+    id: '59c463e8-ed90-4505-9af4-c98ed225dee9',
     is_active: false,
     metadata: [],
     name: 'Customer Security Assistant',
-    updated_at: DateTime.iso8601('2023-02-20T07:48:02.001Z')
+    updated_at: DateTime.iso8601('2023-02-20T17:13:38.008Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3633,7 +3599,7 @@ req = Models::Operations::PatchHrisLocationRequest.new(
     created_at: DateTime.iso8601('2021-07-18T10:32:01.414Z'),
     currency: 'ALL',
     description: 'Accendo sophismata verus.',
-    id: 'afa30a6b-0367-41c3-b3ff-d17b2fce8a2f',
+    id: '4957e0b8-7bbe-4983-9ed4-16085ff3b63f',
     is_active: false,
     is_hq: true,
     language_locale: 'it',
@@ -3654,7 +3620,7 @@ req = Models::Operations::PatchHrisLocationRequest.new(
       ),
     ],
     timezone: 'America/Toronto',
-    updated_at: DateTime.iso8601('2023-07-11T13:29:53.133Z')
+    updated_at: DateTime.iso8601('2023-07-11T22:38:13.897Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3709,13 +3675,13 @@ req = Models::Operations::PatchHrisTaxonomyRequest.new(
     created_at: DateTime.iso8601('2022-06-23T02:10:00.789Z'),
     description: 'Ea commodo turbo.',
     domain: 'Music',
-    id: '6796dd06-85ce-403b-8f65-fddc9d5e5bed',
+    id: '9a403a8e-c4df-4f84-81a5-4fe1b415e791',
     is_active: false,
     metadata: [],
     name: 'Chief Accountability Representative',
     subcategory: 'Granite',
     type: Models::Shared::HrisTaxonomyType::KNOWLEDGE,
-    updated_at: DateTime.iso8601('2023-06-10T08:15:05.083Z'),
+    updated_at: DateTime.iso8601('2023-06-10T13:37:37.650Z'),
     url: 'https://happy-go-lucky-devastation.com'
   ),
   connection_id: '<id>',
@@ -3771,7 +3737,7 @@ req = Models::Operations::PatchHrisTaxwithholdingRequest.new(
     extra_withholding_amount: 10.0,
     filing_status: Models::Shared::FilingStatus::QUALIFYING_SURVIVOR,
     form: Models::Shared::Form::STATE_FORM,
-    id: 'e7022842-e2cd-4f28-a150-497324e96df7',
+    id: '0347da96-688b-4026-91d9-d646b3de5614',
     is_exempt: false,
     is_resident: true,
     jurisdiction: 'MI',
@@ -3779,7 +3745,7 @@ req = Models::Operations::PatchHrisTaxwithholdingRequest.new(
     metadata: [],
     override_amount: 19.0,
     override_type: Models::Shared::OverrideType::FIXED_AMOUNT,
-    updated_at: DateTime.iso8601('2026-10-26T08:39:02.565Z')
+    updated_at: DateTime.iso8601('2026-10-27T08:49:59.749Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3827,7 +3793,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchHrisTimeoffRequest.new(
   hris_timeoff: Models::Shared::HrisTimeoff.new(
-    approved_at: DateTime.iso8601('2022-02-27T14:58:47.703Z'),
+    approved_at: DateTime.iso8601('2022-02-27T16:52:30.949Z'),
     attachments: [
       Models::Shared::HrisAttachment.new(
         content_type: 'application/pdf',
@@ -3841,16 +3807,16 @@ req = Models::Operations::PatchHrisTimeoffRequest.new(
     created_at: DateTime.iso8601('2021-10-06T18:00:20.615Z'),
     duration: 4.0,
     duration_type: Models::Shared::DurationType::DAY,
-    end_at: DateTime.iso8601('2025-02-02T13:09:16.154Z'),
-    id: '337e0498-a332-4680-ba06-33632a951001',
+    end_at: DateTime.iso8601('2025-02-03T05:09:28.160Z'),
+    id: '92648245-0e61-4b9d-ab29-1c1121c15bb6',
     is_paid: true,
     metadata: [],
     original_type: 'blandior ventus',
     reason: 'tam',
-    start_at: DateTime.iso8601('2023-09-26T00:30:56.171Z'),
+    start_at: DateTime.iso8601('2023-09-26T09:59:27.739Z'),
     status: Models::Shared::HrisTimeoffStatus::DENIED,
     type: Models::Shared::HrisTimeoffType::IN_LIEU,
-    updated_at: DateTime.iso8601('2022-07-21T07:13:57.114Z'),
+    updated_at: DateTime.iso8601('2022-07-21T11:01:14.277Z'),
     user_id: '<id>'
   ),
   connection_id: '<id>',
@@ -3899,7 +3865,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchHrisTimeshiftRequest.new(
   hris_timeshift: Models::Shared::HrisTimeshift.new(
-    approved_at: DateTime.iso8601('2022-08-10T09:16:52.657Z'),
+    approved_at: DateTime.iso8601('2022-08-10T19:41:35.787Z'),
     compensation: [
       Models::Shared::HrisCompensation.new(
         amount: 76_761.0,
@@ -3911,13 +3877,13 @@ req = Models::Operations::PatchHrisTimeshiftRequest.new(
     ],
     created_at: DateTime.iso8601('2019-07-01T23:53:15.738Z'),
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2026-11-21T11:32:08.708Z'),
+    end_at: DateTime.iso8601('2026-11-22T12:17:27.896Z'),
     hours: 6.0,
-    id: '9cb2cc83-afc2-42ba-a069-8c2995ad12b1',
+    id: '158fa083-8241-4670-8f15-2e0788abeff1',
     is_approved: false,
     metadata: [],
-    start_at: DateTime.iso8601('2023-08-12T21:00:30.232Z'),
-    updated_at: DateTime.iso8601('2021-07-17T05:34:08.536Z')
+    start_at: DateTime.iso8601('2023-08-13T10:47:25.411Z'),
+    updated_at: DateTime.iso8601('2021-07-17T12:24:44.347Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4645,32 +4611,32 @@ req = Models::Operations::UpdateHrisAttendanceRequest.new(
       region: 'Vermont',
       region_code: 'MI'
     ),
-    approved_at: DateTime.iso8601('2021-09-20T18:14:25.942Z'),
+    approved_at: DateTime.iso8601('2021-09-20T18:45:50.857Z'),
     breaks: [
       Models::Shared::HrisAttendanceBreak.new(
         duration_minutes: 51.0,
-        end_at: DateTime.iso8601('2024-03-12T14:30:14.456Z'),
-        id: '3b6cc735-a17f-455e-a86e-ce4d328016a5',
+        end_at: DateTime.iso8601('2024-03-13T02:35:14.918Z'),
+        id: 'aacded06-bb11-4d71-96b9-e5cf0c8e8a6b',
         is_paid: false,
         name: 'Lunch',
-        start_at: DateTime.iso8601('2023-11-22T20:10:20.850Z')
+        start_at: DateTime.iso8601('2023-11-23T06:50:21.432Z')
       ),
     ],
     created_at: DateTime.iso8601('2021-08-10T19:43:18.452Z'),
     currency: 'EUR',
     declared_tips_amount: 54.0,
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2024-05-22T09:41:33.432Z'),
+    end_at: DateTime.iso8601('2024-05-22T22:40:53.704Z'),
     hourly_rate: 16.0,
     hours: 10.0,
-    id: '7a568b15-8b63-4061-b265-67d2919b2f40',
+    id: '10d6f681-745d-419c-a7b5-bec88178935b',
     job_name: 'Human Accountability Administrator',
     metadata: [],
     non_cash_tips_amount: 167.0,
-    start_at: DateTime.iso8601('2021-11-13T18:10:18.158Z'),
+    start_at: DateTime.iso8601('2021-11-13T19:23:09.253Z'),
     status: Models::Shared::HrisAttendanceStatus::OPEN,
     timezone: 'Africa/Ouagadougou',
-    updated_at: DateTime.iso8601('2022-01-24T15:43:15.999Z')
+    updated_at: DateTime.iso8601('2022-01-24T17:51:17.476Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4725,7 +4691,8 @@ req = Models::Operations::UpdateHrisBankaccountRequest.new(
     country_code: 'US',
     created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
     currency: 'USD',
-    id: 'e1dde661-82e6-4583-9565-47b311a5fdd2',
+    holder_name: 'Rafaela Romaguera',
+    id: '89d5158c-2fa8-4023-b22b-c8b55317b1af',
     is_primary: true,
     metadata: [],
     name: 'Rafaela Romaguera - Checking',
@@ -4733,7 +4700,7 @@ req = Models::Operations::UpdateHrisBankaccountRequest.new(
     routing_number: '021172195',
     split_amount: 98.0,
     split_type: Models::Shared::SplitType::PERCENTAGE,
-    updated_at: DateTime.iso8601('2025-08-15T15:36:58.877Z')
+    updated_at: DateTime.iso8601('2025-08-16T11:53:21.984Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4790,13 +4757,13 @@ req = Models::Operations::UpdateHrisBenefitRequest.new(
     employer_contribution_max_amount: 179_093.0,
     employer_contribution_type: Models::Shared::EmployerContributionType::PERCENTAGE,
     frequency: Models::Shared::HrisBenefitFrequency::MONTH,
-    id: 'c3f091e2-c949-4c16-a808-d370a852b1e1',
+    id: '4bb86a17-c92f-4568-9598-e6ea6ef97697',
     is_active: false,
     metadata: [],
     name: 'Unbranded Wooden Keyboard',
     tax: Models::Shared::Tax::PRE_TAX,
     type: Models::Shared::HrisBenefitType::EMPLOYER_TAX_CONTRIBUTION,
-    updated_at: DateTime.iso8601('2025-08-07T20:48:01.012Z')
+    updated_at: DateTime.iso8601('2025-08-08T16:34:52.998Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4853,11 +4820,11 @@ req = Models::Operations::UpdateHrisCompanyRequest.new(
       region_code: 'DE'
     ),
     created_at: DateTime.iso8601('2021-05-02T22:27:38.970Z'),
-    id: 'aef5c933-2228-4b5b-91c9-4affff95cbb5',
+    id: 'afebea7d-dbc3-4f0b-930b-da2ad4dd24da',
     legal_name: 'Robel LLC LLC',
     metadata: [],
     name: 'Robel LLC',
-    updated_at: DateTime.iso8601('2026-12-03T06:14:19.382Z')
+    updated_at: DateTime.iso8601('2026-12-04T07:03:51.002Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4912,15 +4879,15 @@ req = Models::Operations::UpdateHrisDeductionRequest.new(
     employer_type: Models::Shared::EmployerType::PERCENTAGE,
     frequency: Models::Shared::HrisDeductionFrequency::ONE_TIME,
     garnishment_type: Models::Shared::GarnishmentType::CHILD_SUPPORT,
-    id: '712e8fd9-8775-4632-952e-9118ba1c9010',
+    id: 'ec79b7ee-9a1b-4b62-b7f0-bbe3a7ce3149',
     is_active: true,
     loan_identifier: '9M6VMN15',
     max_amount: 21_794.0,
     metadata: [],
     notes: 'Tepidus colligo.',
-    start_at: DateTime.iso8601('2025-04-26T21:30:34.587Z'),
+    start_at: DateTime.iso8601('2025-04-27T16:31:39.645Z'),
     type: Models::Shared::HrisDeductionType::FIXED,
-    updated_at: DateTime.iso8601('2024-04-25T16:41:05.946Z')
+    updated_at: DateTime.iso8601('2024-04-26T08:03:09.332Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4976,7 +4943,7 @@ req = Models::Operations::UpdateHrisDeviceRequest.new(
     has_hd_encrypted: true,
     has_password_manager: true,
     has_screenlock: false,
-    id: '48a646fe-42ba-4fee-ae9b-16193213f93e',
+    id: '92f844f5-eda5-457f-8636-e9cc83f29083',
     is_missing: false,
     manufacturer: 'Erdman - Huels',
     metadata: [],
@@ -4984,7 +4951,7 @@ req = Models::Operations::UpdateHrisDeviceRequest.new(
     name: 'nedra-laptop',
     os: 'program',
     os_version: '4.14.16',
-    updated_at: DateTime.iso8601('2023-07-09T06:12:46.349Z'),
+    updated_at: DateTime.iso8601('2023-07-09T20:02:19.999Z'),
     version: '2.15.16'
   ),
   connection_id: '<id>',
@@ -5036,10 +5003,10 @@ req = Models::Operations::UpdateHrisDocumentRequest.new(
     created_at: DateTime.iso8601('2022-10-27T11:47:26.086Z'),
     document_url: 'https://important-puppet.biz/',
     filename: 'soupy_traditionalism.map',
-    id: '5f8783aa-2d0a-49e3-bede-bf77d3ed250b',
+    id: '91d370d6-cceb-4d2a-8c78-13633542b6a7',
     metadata: [],
     type: Models::Shared::HrisDocumentType::POLICY,
-    updated_at: DateTime.iso8601('2025-11-22T02:45:10.046Z')
+    updated_at: DateTime.iso8601('2025-11-22T21:18:08.109Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -5091,12 +5058,12 @@ req = Models::Operations::UpdateHrisEarningRequest.new(
     created_at: DateTime.iso8601('2019-01-26T12:44:52.326Z'),
     currency: 'USD',
     frequency: Models::Shared::HrisEarningFrequency::SEMIMONTHLY,
-    id: 'ab15a943-6a09-4f32-89ea-cb74cd6b9a22',
+    id: '5db7149f-fb58-404b-a4ec-54bf3706c423',
     metadata: [],
     notes: 'Beatae degusto decipio volo sum.',
-    start_at: DateTime.iso8601('2022-08-19T18:07:29.339Z'),
+    start_at: DateTime.iso8601('2022-08-20T05:24:33.668Z'),
     status: Models::Shared::HrisEarningStatus::ENDED,
-    updated_at: DateTime.iso8601('2020-02-16T08:19:13.454Z')
+    updated_at: DateTime.iso8601('2020-02-16T11:39:58.648Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -5156,12 +5123,12 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     bio: 'sushi devotee, singer',
     compensation: [
       Models::Shared::HrisCompensation.new(
-        amount: 159_000.0,
+        amount: 139_000.0,
         currency: 'USD',
         frequency: Models::Shared::HrisCompensationFrequency::YEAR,
         notes: 'Soleo.',
         start_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-        type: Models::Shared::HrisCompensationType::COMMISSION
+        type: Models::Shared::HrisCompensationType::HOURLY
       ),
     ],
     created_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
@@ -5176,12 +5143,13 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     employee_number: '3qaL1eiPnL',
     employment_status: Models::Shared::EmploymentStatus::ACTIVE,
     employment_type: Models::Shared::HrisEmployeeEmploymentType::INTERN,
+    ethnicity: 'Two or More Races',
     first_name: 'Milo',
     flsa_status: Models::Shared::FlsaStatus::NON_EXEMPT,
     gender: Models::Shared::HrisEmployeeGender::TRANS,
-    has_mfa: true,
+    has_mfa: false,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: '893cc2fc-66dd-49ea-9343-5dfcf9679921',
+    id: 'a63a5985-8cfe-4c87-9624-d105dced1c9d',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
     is_i9_verified: false,
     job_level: 'Intermediate',
@@ -5195,35 +5163,16 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: 'dc06fbd7-5e42-42f7-94a0-9f16d3571817',
+        id: '4965b8fe-bd93-4999-884d-b52ff78fe343',
         namespace: 'custom',
         slug: 'custom_property',
-        value: 'teneo'
+        value: 'abundans'
       ),
     ],
     name: 'Milo Padberg',
     pay_frequency: Models::Shared::PayFrequency::BIWEEKLY,
     pronouns: 'he/him',
-    relationships: [
-      Models::Shared::HrisEmployeerelationship.new(
-        emails: [
-          Models::Shared::HrisEmail.new(
-            email: 'amanda.padberg@outlook.com'
-          ),
-        ],
-        name: 'Amanda Padberg',
-        type: Models::Shared::HrisEmployeerelationshipType::CHILD
-      ),
-      Models::Shared::HrisEmployeerelationship.new(
-        emails: [
-          Models::Shared::HrisEmail.new(
-            email: 'alex.padberg@hotmail.com'
-          ),
-        ],
-        name: 'Alex Padberg',
-        type: Models::Shared::HrisEmployeerelationshipType::EMERGENCY
-      ),
-    ],
+    relationships: [],
     salutation: 'Miss',
     seniority_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
     service_started_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
@@ -5234,9 +5183,9 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
       ),
     ],
     ssn_sin: '755-85-7843',
-    storage_quota_allocated: 8_366_932.0,
-    storage_quota_available: 1_546_194.0,
-    storage_quota_used: 657_657.0,
+    storage_quota_allocated: 1_546_194.0,
+    storage_quota_available: 4_136_055.0,
+    storage_quota_used: 993_805.0,
     telephones: [
       Models::Shared::HrisTelephone.new(
         telephone: '(980) 337-0594',
@@ -5251,7 +5200,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     timeoff_days_used: 11.0,
     timezone: 'America/Nome',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2023-11-30T00:38:56.629Z')
+    updated_at: DateTime.iso8601('2023-11-30T15:08:12.663Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -5301,12 +5250,12 @@ req = Models::Operations::UpdateHrisGroupRequest.new(
   hris_group: Models::Shared::HrisGroup.new(
     created_at: DateTime.iso8601('2023-11-01T13:13:40.714Z'),
     description: 'Umbra comptus temporibus.',
-    id: '60b753a5-dcb7-45fe-aa8a-83a8d63158fe',
+    id: '0fb3a024-3286-4365-93f0-2cf24663f9bf',
     is_active: false,
     metadata: [],
     name: 'Computers',
     type: Models::Shared::HrisGroupType::BRANCH,
-    updated_at: DateTime.iso8601('2026-07-09T01:27:24.959Z')
+    updated_at: DateTime.iso8601('2026-07-09T22:56:05.443Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -5358,11 +5307,11 @@ req = Models::Operations::UpdateHrisJobRequest.new(
     created_at: DateTime.iso8601('2020-10-28T01:13:19.491Z'),
     description: 'Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.',
     employment_type: Models::Shared::HrisJobEmploymentType::FREELANCE,
-    id: '13fc5606-64ac-48d9-81fa-5479a86394bc',
+    id: '59c463e8-ed90-4505-9af4-c98ed225dee9',
     is_active: false,
     metadata: [],
     name: 'Customer Security Assistant',
-    updated_at: DateTime.iso8601('2023-02-20T07:48:02.001Z')
+    updated_at: DateTime.iso8601('2023-02-20T17:13:38.008Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -5422,7 +5371,7 @@ req = Models::Operations::UpdateHrisLocationRequest.new(
     created_at: DateTime.iso8601('2021-07-18T10:32:01.414Z'),
     currency: 'ALL',
     description: 'Accendo sophismata verus.',
-    id: 'afa30a6b-0367-41c3-b3ff-d17b2fce8a2f',
+    id: '4957e0b8-7bbe-4983-9ed4-16085ff3b63f',
     is_active: false,
     is_hq: true,
     language_locale: 'it',
@@ -5443,7 +5392,7 @@ req = Models::Operations::UpdateHrisLocationRequest.new(
       ),
     ],
     timezone: 'America/Toronto',
-    updated_at: DateTime.iso8601('2023-07-11T13:29:53.133Z')
+    updated_at: DateTime.iso8601('2023-07-11T22:38:13.897Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -5498,13 +5447,13 @@ req = Models::Operations::UpdateHrisTaxonomyRequest.new(
     created_at: DateTime.iso8601('2022-06-23T02:10:00.789Z'),
     description: 'Ea commodo turbo.',
     domain: 'Music',
-    id: '6796dd06-85ce-403b-8f65-fddc9d5e5bed',
+    id: '9a403a8e-c4df-4f84-81a5-4fe1b415e791',
     is_active: false,
     metadata: [],
     name: 'Chief Accountability Representative',
     subcategory: 'Granite',
     type: Models::Shared::HrisTaxonomyType::KNOWLEDGE,
-    updated_at: DateTime.iso8601('2023-06-10T08:15:05.083Z'),
+    updated_at: DateTime.iso8601('2023-06-10T13:37:37.650Z'),
     url: 'https://happy-go-lucky-devastation.com'
   ),
   connection_id: '<id>',
@@ -5560,7 +5509,7 @@ req = Models::Operations::UpdateHrisTaxwithholdingRequest.new(
     extra_withholding_amount: 10.0,
     filing_status: Models::Shared::FilingStatus::QUALIFYING_SURVIVOR,
     form: Models::Shared::Form::STATE_FORM,
-    id: 'e7022842-e2cd-4f28-a150-497324e96df7',
+    id: '0347da96-688b-4026-91d9-d646b3de5614',
     is_exempt: false,
     is_resident: true,
     jurisdiction: 'MI',
@@ -5568,7 +5517,7 @@ req = Models::Operations::UpdateHrisTaxwithholdingRequest.new(
     metadata: [],
     override_amount: 19.0,
     override_type: Models::Shared::OverrideType::FIXED_AMOUNT,
-    updated_at: DateTime.iso8601('2026-10-26T08:39:02.565Z')
+    updated_at: DateTime.iso8601('2026-10-27T08:49:59.749Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -5616,7 +5565,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateHrisTimeoffRequest.new(
   hris_timeoff: Models::Shared::HrisTimeoff.new(
-    approved_at: DateTime.iso8601('2022-02-27T14:58:47.703Z'),
+    approved_at: DateTime.iso8601('2022-02-27T16:52:30.949Z'),
     attachments: [
       Models::Shared::HrisAttachment.new(
         content_type: 'application/pdf',
@@ -5630,16 +5579,16 @@ req = Models::Operations::UpdateHrisTimeoffRequest.new(
     created_at: DateTime.iso8601('2021-10-06T18:00:20.615Z'),
     duration: 4.0,
     duration_type: Models::Shared::DurationType::DAY,
-    end_at: DateTime.iso8601('2025-02-02T13:09:16.154Z'),
-    id: '337e0498-a332-4680-ba06-33632a951001',
+    end_at: DateTime.iso8601('2025-02-03T05:09:28.160Z'),
+    id: '92648245-0e61-4b9d-ab29-1c1121c15bb6',
     is_paid: true,
     metadata: [],
     original_type: 'blandior ventus',
     reason: 'tam',
-    start_at: DateTime.iso8601('2023-09-26T00:30:56.171Z'),
+    start_at: DateTime.iso8601('2023-09-26T09:59:27.739Z'),
     status: Models::Shared::HrisTimeoffStatus::DENIED,
     type: Models::Shared::HrisTimeoffType::IN_LIEU,
-    updated_at: DateTime.iso8601('2022-07-21T07:13:57.114Z'),
+    updated_at: DateTime.iso8601('2022-07-21T11:01:14.277Z'),
     user_id: '<id>'
   ),
   connection_id: '<id>',
@@ -5688,7 +5637,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateHrisTimeshiftRequest.new(
   hris_timeshift: Models::Shared::HrisTimeshift.new(
-    approved_at: DateTime.iso8601('2022-08-10T09:16:52.657Z'),
+    approved_at: DateTime.iso8601('2022-08-10T19:41:35.787Z'),
     compensation: [
       Models::Shared::HrisCompensation.new(
         amount: 76_761.0,
@@ -5700,13 +5649,13 @@ req = Models::Operations::UpdateHrisTimeshiftRequest.new(
     ],
     created_at: DateTime.iso8601('2019-07-01T23:53:15.738Z'),
     employee_user_id: '<id>',
-    end_at: DateTime.iso8601('2026-11-21T11:32:08.708Z'),
+    end_at: DateTime.iso8601('2026-11-22T12:17:27.896Z'),
     hours: 6.0,
-    id: '9cb2cc83-afc2-42ba-a069-8c2995ad12b1',
+    id: '158fa083-8241-4670-8f15-2e0788abeff1',
     is_approved: false,
     metadata: [],
-    start_at: DateTime.iso8601('2023-08-12T21:00:30.232Z'),
-    updated_at: DateTime.iso8601('2021-07-17T05:34:08.536Z')
+    start_at: DateTime.iso8601('2023-08-13T10:47:25.411Z'),
+    updated_at: DateTime.iso8601('2021-07-17T12:24:44.347Z')
   ),
   connection_id: '<id>',
   id: '<id>'

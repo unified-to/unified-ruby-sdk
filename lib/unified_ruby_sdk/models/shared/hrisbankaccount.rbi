@@ -26,6 +26,8 @@ class UnifiedRubySDK::Models::Shared::HrisBankaccount
   def created_at=(str_); end
   def currency(); end
   def currency=(str_); end
+  def holder_name(); end
+  def holder_name=(str_); end
   def iban(); end
   def iban=(str_); end
   def id(); end

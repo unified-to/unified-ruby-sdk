@@ -35,7 +35,8 @@ res = s.bankaccount.create_hris_bankaccount(hris_bankaccount: Models::Shared::Hr
   country_code: 'US',
   created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
   currency: 'USD',
-  id: '024f3015-6ea3-4b42-94ef-9905cdf2a114',
+  holder_name: 'Rafaela Romaguera',
+  id: 'c52af7a1-7b42-44e5-9f94-b12e608250ee',
   is_primary: true,
   metadata: [],
   name: 'Rafaela Romaguera - Checking',
@@ -43,7 +44,7 @@ res = s.bankaccount.create_hris_bankaccount(hris_bankaccount: Models::Shared::Hr
   routing_number: '021172195',
   split_amount: 98.0,
   split_type: Models::Shared::SplitType::PERCENTAGE,
-  updated_at: DateTime.iso8601('2025-08-15T15:36:58.870Z')
+  updated_at: DateTime.iso8601('2025-08-16T11:53:21.977Z')
 ), connection_id: '<id>')
 
 unless res.hris_bankaccount.nil?
@@ -184,7 +185,8 @@ req = Models::Operations::PatchHrisBankaccountRequest.new(
     country_code: 'US',
     created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
     currency: 'USD',
-    id: 'e1dde661-82e6-4583-9565-47b311a5fdd2',
+    holder_name: 'Rafaela Romaguera',
+    id: '89d5158c-2fa8-4023-b22b-c8b55317b1af',
     is_primary: true,
     metadata: [],
     name: 'Rafaela Romaguera - Checking',
@@ -192,7 +194,7 @@ req = Models::Operations::PatchHrisBankaccountRequest.new(
     routing_number: '021172195',
     split_amount: 98.0,
     split_type: Models::Shared::SplitType::PERCENTAGE,
-    updated_at: DateTime.iso8601('2025-08-15T15:36:58.877Z')
+    updated_at: DateTime.iso8601('2025-08-16T11:53:21.984Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -289,7 +291,8 @@ req = Models::Operations::UpdateHrisBankaccountRequest.new(
     country_code: 'US',
     created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
     currency: 'USD',
-    id: 'e1dde661-82e6-4583-9565-47b311a5fdd2',
+    holder_name: 'Rafaela Romaguera',
+    id: '89d5158c-2fa8-4023-b22b-c8b55317b1af',
     is_primary: true,
     metadata: [],
     name: 'Rafaela Romaguera - Checking',
@@ -297,7 +300,7 @@ req = Models::Operations::UpdateHrisBankaccountRequest.new(
     routing_number: '021172195',
     split_amount: 98.0,
     split_type: Models::Shared::SplitType::PERCENTAGE,
-    updated_at: DateTime.iso8601('2025-08-15T15:36:58.877Z')
+    updated_at: DateTime.iso8601('2025-08-16T11:53:21.984Z')
   ),
   connection_id: '<id>',
   id: '<id>'

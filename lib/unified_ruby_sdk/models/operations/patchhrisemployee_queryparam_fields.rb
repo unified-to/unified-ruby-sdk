@@ -66,6 +66,7 @@ module UnifiedRubySDK
           JOB_LEVEL = new('job_level')
           SKILLS = new('skills')
           CERTIFICATIONS = new('certifications')
+          ETHNICITY = new('ethnicity')
           RAW = new('raw')
           UNIFIED_PERSON_IDS = new('__unified_person_ids')
         end
