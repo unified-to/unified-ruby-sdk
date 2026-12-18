@@ -30,11 +30,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.repository.create_repo_repository(repo_repository: Models::Shared::RepoRepository.new(
   created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
   description: 'Armarium suus depono apostolus.',
-  id: '2d08f838-7cd4-43f2-9220-6507e2928d26',
+  id: '75bf7507-cf34-424b-9240-1bf9cc941d43',
   is_private: false,
   metadata: [],
   name: 'intently-book',
-  updated_at: DateTime.iso8601('2024-03-13T06:51:41.541Z'),
+  updated_at: DateTime.iso8601('2024-03-13T12:00:14.226Z'),
   web_url: 'https://evil-pantyhose.name'
 ), connection_id: '<id>')
 
@@ -171,11 +171,11 @@ req = Models::Operations::PatchRepoRepositoryRequest.new(
   repo_repository: Models::Shared::RepoRepository.new(
     created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
     description: 'Armarium suus depono apostolus.',
-    id: '4841593e-2f3a-4042-873e-52ac74355ec1',
+    id: 'eff52e9a-1242-42f0-a2fe-27f44a174a8e',
     is_private: false,
     metadata: [],
     name: 'intently-book',
-    updated_at: DateTime.iso8601('2024-03-13T06:51:41.542Z'),
+    updated_at: DateTime.iso8601('2024-03-13T12:00:14.227Z'),
     web_url: 'https://evil-pantyhose.name'
   ),
   connection_id: '<id>',
@@ -268,11 +268,11 @@ req = Models::Operations::UpdateRepoRepositoryRequest.new(
   repo_repository: Models::Shared::RepoRepository.new(
     created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
     description: 'Armarium suus depono apostolus.',
-    id: '4841593e-2f3a-4042-873e-52ac74355ec1',
+    id: 'eff52e9a-1242-42f0-a2fe-27f44a174a8e',
     is_private: false,
     metadata: [],
     name: 'intently-book',
-    updated_at: DateTime.iso8601('2024-03-13T06:51:41.542Z'),
+    updated_at: DateTime.iso8601('2024-03-13T12:00:14.227Z'),
     web_url: 'https://evil-pantyhose.name'
   ),
   connection_id: '<id>',

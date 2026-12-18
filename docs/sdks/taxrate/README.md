@@ -39,7 +39,7 @@ res = s.taxrate.create_accounting_taxrate(accounting_taxrate: Models::Shared::Ac
   created_at: DateTime.iso8601('2020-01-04T10:37:56.894Z'),
   description: 'Exempt (0%)',
   effective_rate: 0.0,
-  id: '73c13dbb-8927-4613-9350-a019d4cf583b',
+  id: '3a763830-b824-417a-a3a8-e024258d498e',
   is_active: false,
   is_compound: false,
   metadata: [],
@@ -48,7 +48,7 @@ res = s.taxrate.create_accounting_taxrate(accounting_taxrate: Models::Shared::Ac
   region: 'FL',
   total_rate: 0.0,
   type: Models::Shared::AccountingTaxrateType::SALES,
-  updated_at: DateTime.iso8601('2020-02-14T03:04:30.172Z')
+  updated_at: DateTime.iso8601('2020-02-14T03:27:35.616Z')
 ), connection_id: '<id>')
 
 unless res.accounting_taxrate.nil?
@@ -193,7 +193,7 @@ req = Models::Operations::PatchAccountingTaxrateRequest.new(
     created_at: DateTime.iso8601('2020-01-04T10:37:56.894Z'),
     description: 'Exempt (0%)',
     effective_rate: 0.0,
-    id: '91c001be-f742-4df8-86ba-8b59d14c9c22',
+    id: '61a31d7f-402f-40ac-b560-21fd67a51dc4',
     is_active: false,
     is_compound: false,
     metadata: [],
@@ -202,7 +202,7 @@ req = Models::Operations::PatchAccountingTaxrateRequest.new(
     region: 'FL',
     total_rate: 0.0,
     type: Models::Shared::AccountingTaxrateType::SALES,
-    updated_at: DateTime.iso8601('2020-02-14T03:04:30.173Z')
+    updated_at: DateTime.iso8601('2020-02-14T03:27:35.616Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -303,7 +303,7 @@ req = Models::Operations::UpdateAccountingTaxrateRequest.new(
     created_at: DateTime.iso8601('2020-01-04T10:37:56.894Z'),
     description: 'Exempt (0%)',
     effective_rate: 0.0,
-    id: '91c001be-f742-4df8-86ba-8b59d14c9c22',
+    id: '61a31d7f-402f-40ac-b560-21fd67a51dc4',
     is_active: false,
     is_compound: false,
     metadata: [],
@@ -312,7 +312,7 @@ req = Models::Operations::UpdateAccountingTaxrateRequest.new(
     region: 'FL',
     total_rate: 0.0,
     type: Models::Shared::AccountingTaxrateType::SALES,
-    updated_at: DateTime.iso8601('2020-02-14T03:04:30.173Z')
+    updated_at: DateTime.iso8601('2020-02-14T03:27:35.616Z')
   ),
   connection_id: '<id>',
   id: '<id>'

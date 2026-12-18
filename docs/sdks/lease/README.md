@@ -32,7 +32,7 @@ res = s.lease.create_property_lease(property_lease: Models::Shared::PropertyLeas
   created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
   currency: 'USD',
   end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
-  id: '28ce83f3-1714-49b5-bfec-b5cb3245bbfb',
+  id: 'b363925d-72a5-4258-9e64-1912716369c1',
   is_month_to_month: true,
   metadata: [],
   move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
@@ -40,7 +40,7 @@ res = s.lease.create_property_lease(property_lease: Models::Shared::PropertyLeas
   rent_amount: 974.0,
   start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
   status: Models::Shared::PropertyLeaseStatus::ACTIVE,
-  updated_at: DateTime.iso8601('2024-01-26T07:13:08.719Z')
+  updated_at: DateTime.iso8601('2024-01-26T11:23:05.181Z')
 ), connection_id: '<id>')
 
 unless res.property_lease.nil?
@@ -178,7 +178,7 @@ req = Models::Operations::PatchPropertyLeaseRequest.new(
     created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
     currency: 'USD',
     end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
-    id: '4534bbf9-8156-414d-b4a1-b672cfe9c557',
+    id: '31401b09-d7bb-444d-aa58-ae4e776e8f73',
     is_month_to_month: true,
     metadata: [],
     move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
@@ -186,7 +186,7 @@ req = Models::Operations::PatchPropertyLeaseRequest.new(
     rent_amount: 974.0,
     start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
     status: Models::Shared::PropertyLeaseStatus::ACTIVE,
-    updated_at: DateTime.iso8601('2024-01-26T07:13:08.720Z')
+    updated_at: DateTime.iso8601('2024-01-26T11:23:05.183Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -280,7 +280,7 @@ req = Models::Operations::UpdatePropertyLeaseRequest.new(
     created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
     currency: 'USD',
     end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
-    id: '4534bbf9-8156-414d-b4a1-b672cfe9c557',
+    id: '31401b09-d7bb-444d-aa58-ae4e776e8f73',
     is_month_to_month: true,
     metadata: [],
     move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
@@ -288,7 +288,7 @@ req = Models::Operations::UpdatePropertyLeaseRequest.new(
     rent_amount: 974.0,
     start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
     status: Models::Shared::PropertyLeaseStatus::ACTIVE,
-    updated_at: DateTime.iso8601('2024-01-26T07:13:08.720Z')
+    updated_at: DateTime.iso8601('2024-01-26T11:23:05.183Z')
   ),
   connection_id: '<id>',
   id: '<id>'

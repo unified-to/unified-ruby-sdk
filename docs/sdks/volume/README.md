@@ -29,14 +29,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.volume.create_compute_volume(compute_volume: Models::Shared::ComputeVolume.new(
   created_at: DateTime.iso8601('2022-11-15T15:12:48.055Z'),
-  id: '2efd1eeb-1d6d-43ac-a7c9-24128e6cc9d1',
+  id: 'e3005657-21c6-4a59-8d7d-11b11b5d7942',
   instance_ids: [],
   metadata: [],
   name: 'vol-accommodo',
   size_mb: 1_024_000.0,
   status: Models::Shared::ComputeVolumeStatus::OTHER,
   type: Models::Shared::ComputeVolumeType::HIGH_PERFORMANCE,
-  updated_at: DateTime.iso8601('2024-02-27T19:40:21.687Z'),
+  updated_at: DateTime.iso8601('2024-02-28T03:13:19.845Z'),
   used_mb: 524_986.0
 ), connection_id: '<id>')
 
@@ -172,14 +172,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchComputeVolumeRequest.new(
   compute_volume: Models::Shared::ComputeVolume.new(
     created_at: DateTime.iso8601('2022-11-15T15:12:48.055Z'),
-    id: 'b05c1f7a-f683-45a0-86ac-ecd91ac55635',
+    id: 'b162d139-133f-4f84-a6b2-a76e0b8adc88',
     instance_ids: [],
     metadata: [],
     name: 'vol-accommodo',
     size_mb: 1_024_000.0,
     status: Models::Shared::ComputeVolumeStatus::OTHER,
     type: Models::Shared::ComputeVolumeType::HIGH_PERFORMANCE,
-    updated_at: DateTime.iso8601('2024-02-27T19:40:21.688Z'),
+    updated_at: DateTime.iso8601('2024-02-28T03:13:19.847Z'),
     used_mb: 524_986.0
   ),
   connection_id: '<id>',
@@ -271,14 +271,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateComputeVolumeRequest.new(
   compute_volume: Models::Shared::ComputeVolume.new(
     created_at: DateTime.iso8601('2022-11-15T15:12:48.055Z'),
-    id: 'b05c1f7a-f683-45a0-86ac-ecd91ac55635',
+    id: 'b162d139-133f-4f84-a6b2-a76e0b8adc88',
     instance_ids: [],
     metadata: [],
     name: 'vol-accommodo',
     size_mb: 1_024_000.0,
     status: Models::Shared::ComputeVolumeStatus::OTHER,
     type: Models::Shared::ComputeVolumeType::HIGH_PERFORMANCE,
-    updated_at: DateTime.iso8601('2024-02-27T19:40:21.688Z'),
+    updated_at: DateTime.iso8601('2024-02-28T03:13:19.847Z'),
     used_mb: 524_986.0
   ),
   connection_id: '<id>',

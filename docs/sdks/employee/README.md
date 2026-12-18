@@ -66,7 +66,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
   gender: Models::Shared::HrisEmployeeGender::TRANS,
   has_mfa: false,
   hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-  id: '59aea28f-c439-4c11-8039-6df28e44c52c',
+  id: '8b7e6e30-47cb-49b5-af19-d4fc740082b3',
   image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
   is_i9_verified: false,
   job_level: 'Intermediate',
@@ -80,7 +80,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::HrisMetadataFormat::TEXT,
-      id: 'b8e0e38d-06b8-4328-a4c9-e76d8b0cbaab',
+      id: '03f038d2-64bb-4302-939e-8b3689e7ce49',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'abundans'
@@ -117,7 +117,7 @@ res = s.employee.create_hris_employee(hris_employee: Models::Shared::HrisEmploye
   timeoff_days_used: 11.0,
   timezone: 'America/Nome',
   title: 'Corporate Functionality Executive',
-  updated_at: DateTime.iso8601('2023-11-30T15:08:12.628Z')
+  updated_at: DateTime.iso8601('2023-12-01T05:03:48.846Z')
 ), connection_id: '<id>')
 
 unless res.hris_employee.nil?
@@ -289,7 +289,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     gender: Models::Shared::HrisEmployeeGender::TRANS,
     has_mfa: false,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: 'a63a5985-8cfe-4c87-9624-d105dced1c9d',
+    id: 'ec82d50d-4fed-483e-a8e4-419a042bd980',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
     is_i9_verified: false,
     job_level: 'Intermediate',
@@ -303,7 +303,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: '4965b8fe-bd93-4999-884d-b52ff78fe343',
+        id: 'cb18a81d-4e0b-4f7d-b3f0-c039f1fc1d84',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'abundans'
@@ -340,7 +340,7 @@ req = Models::Operations::PatchHrisEmployeeRequest.new(
     timeoff_days_used: 11.0,
     timezone: 'America/Nome',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2023-11-30T15:08:12.663Z')
+    updated_at: DateTime.iso8601('2023-12-01T05:03:48.875Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -468,7 +468,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     gender: Models::Shared::HrisEmployeeGender::TRANS,
     has_mfa: false,
     hired_at: DateTime.iso8601('2019-09-16T15:08:53.262Z'),
-    id: 'a63a5985-8cfe-4c87-9624-d105dced1c9d',
+    id: 'ec82d50d-4fed-483e-a8e4-419a042bd980',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg',
     is_i9_verified: false,
     job_level: 'Intermediate',
@@ -482,7 +482,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::HrisMetadataFormat::TEXT,
-        id: '4965b8fe-bd93-4999-884d-b52ff78fe343',
+        id: 'cb18a81d-4e0b-4f7d-b3f0-c039f1fc1d84',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'abundans'
@@ -519,7 +519,7 @@ req = Models::Operations::UpdateHrisEmployeeRequest.new(
     timeoff_days_used: 11.0,
     timezone: 'America/Nome',
     title: 'Corporate Functionality Executive',
-    updated_at: DateTime.iso8601('2023-11-30T15:08:12.663Z')
+    updated_at: DateTime.iso8601('2023-12-01T05:03:48.875Z')
   ),
   connection_id: '<id>',
   id: '<id>'

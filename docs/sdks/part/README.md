@@ -41,8 +41,8 @@ res = s.part.create_dms_part(dms_part: Models::Shared::DmsPart.new(
   created_at: DateTime.iso8601('2020-07-02T08:18:03.858Z'),
   currency: 'USD',
   description: 'Cabin filter',
-  id: '6865e0b3-ae34-4053-8886-d82f2580559f',
-  last_sold_at: DateTime.iso8601('2020-11-24T09:59:50.121Z'),
+  id: '995dd8f2-4f7c-4b11-bb53-50fafb640d9c',
+  last_sold_at: DateTime.iso8601('2020-11-24T11:28:27.061Z'),
   list_price_amount: 39.61,
   manufacturer_code: 'TOY',
   max_stock_quantity: 21.0,
@@ -55,7 +55,7 @@ res = s.part.create_dms_part(dms_part: Models::Shared::DmsPart.new(
   quantity_on_order: 14.0,
   source_code: '30',
   trade_price_amount: 29.05,
-  updated_at: DateTime.iso8601('2023-12-03T20:42:02.373Z')
+  updated_at: DateTime.iso8601('2023-12-04T09:25:18.017Z')
 ), connection_id: '<id>')
 
 unless res.dms_part.nil?
@@ -104,10 +104,10 @@ res = s.part.create_plm_part(plm_part: Models::Shared::PlmPart.new(
   description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
   document_ids: [],
   file_ids: [],
-  id: 'e7424bbd-1a61-47b8-a246-4865b7d88bad',
+  id: '43539c14-c7e2-4485-bd1d-1d0aa15addb6',
   is_assembly: false,
   lifecycle_state: 'Design',
-  master_identifier: '0cc43e9d-6e0e-4261-84a5-c9c237bdd1d4',
+  master_identifier: '4f3eaef8-3a75-4271-96e7-716e8bbf485d',
   metadata: [],
   name: 'speedy PCB',
   number: 'PRT-009154',
@@ -117,7 +117,7 @@ res = s.part.create_plm_part(plm_part: Models::Shared::PlmPart.new(
   status: Models::Shared::PlmPartStatus::IN_WORK,
   type: Models::Shared::PlmPartType::SOFTWARE,
   unit_of_measure: 'EA',
-  updated_at: DateTime.iso8601('2021-04-21T02:39:00.765Z'),
+  updated_at: DateTime.iso8601('2021-04-21T08:58:32.969Z'),
   url: 'https://digital-pop.com'
 ), connection_id: '<id>')
 
@@ -347,8 +347,8 @@ req = Models::Operations::PatchDmsPartRequest.new(
     created_at: DateTime.iso8601('2020-07-02T08:18:03.858Z'),
     currency: 'USD',
     description: 'Cabin filter',
-    id: '394de525-e2dc-4575-880b-2a6237276a95',
-    last_sold_at: DateTime.iso8601('2020-11-24T09:59:50.121Z'),
+    id: '2d274fad-c028-419e-aeab-cccc42994dca',
+    last_sold_at: DateTime.iso8601('2020-11-24T11:28:27.062Z'),
     list_price_amount: 39.61,
     manufacturer_code: 'TOY',
     max_stock_quantity: 21.0,
@@ -361,7 +361,7 @@ req = Models::Operations::PatchDmsPartRequest.new(
     quantity_on_order: 14.0,
     source_code: '30',
     trade_price_amount: 29.05,
-    updated_at: DateTime.iso8601('2023-12-03T20:42:02.376Z')
+    updated_at: DateTime.iso8601('2023-12-04T09:25:18.023Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -413,10 +413,10 @@ req = Models::Operations::PatchPlmPartRequest.new(
     description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
     document_ids: [],
     file_ids: [],
-    id: '5e4102a7-22e1-4faf-a5ab-eecccbca2c9d',
+    id: 'cb971ace-84a5-46c1-9bdb-c489500099bf',
     is_assembly: false,
     lifecycle_state: 'Design',
-    master_identifier: '1f7dffcd-4bd2-438b-b31e-9d2758a78532',
+    master_identifier: '6bacdee2-0b5e-4822-9881-eb311fbabf55',
     metadata: [],
     name: 'speedy PCB',
     number: 'PRT-009154',
@@ -426,7 +426,7 @@ req = Models::Operations::PatchPlmPartRequest.new(
     status: Models::Shared::PlmPartStatus::IN_WORK,
     type: Models::Shared::PlmPartType::SOFTWARE,
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2021-04-21T02:39:00.766Z'),
+    updated_at: DateTime.iso8601('2021-04-21T08:58:32.972Z'),
     url: 'https://digital-pop.com'
   ),
   connection_id: '<id>',
@@ -525,8 +525,8 @@ req = Models::Operations::UpdateDmsPartRequest.new(
     created_at: DateTime.iso8601('2020-07-02T08:18:03.858Z'),
     currency: 'USD',
     description: 'Cabin filter',
-    id: '394de525-e2dc-4575-880b-2a6237276a95',
-    last_sold_at: DateTime.iso8601('2020-11-24T09:59:50.121Z'),
+    id: '2d274fad-c028-419e-aeab-cccc42994dca',
+    last_sold_at: DateTime.iso8601('2020-11-24T11:28:27.062Z'),
     list_price_amount: 39.61,
     manufacturer_code: 'TOY',
     max_stock_quantity: 21.0,
@@ -539,7 +539,7 @@ req = Models::Operations::UpdateDmsPartRequest.new(
     quantity_on_order: 14.0,
     source_code: '30',
     trade_price_amount: 29.05,
-    updated_at: DateTime.iso8601('2023-12-03T20:42:02.376Z')
+    updated_at: DateTime.iso8601('2023-12-04T09:25:18.023Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -591,10 +591,10 @@ req = Models::Operations::UpdatePlmPartRequest.new(
     description: 'Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.',
     document_ids: [],
     file_ids: [],
-    id: '5e4102a7-22e1-4faf-a5ab-eecccbca2c9d',
+    id: 'cb971ace-84a5-46c1-9bdb-c489500099bf',
     is_assembly: false,
     lifecycle_state: 'Design',
-    master_identifier: '1f7dffcd-4bd2-438b-b31e-9d2758a78532',
+    master_identifier: '6bacdee2-0b5e-4822-9881-eb311fbabf55',
     metadata: [],
     name: 'speedy PCB',
     number: 'PRT-009154',
@@ -604,7 +604,7 @@ req = Models::Operations::UpdatePlmPartRequest.new(
     status: Models::Shared::PlmPartStatus::IN_WORK,
     type: Models::Shared::PlmPartType::SOFTWARE,
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2021-04-21T02:39:00.766Z'),
+    updated_at: DateTime.iso8601('2021-04-21T08:58:32.972Z'),
     url: 'https://digital-pop.com'
   ),
   connection_id: '<id>',

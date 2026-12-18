@@ -5,6 +5,7 @@
 ### Available Operations
 
 * [create_genai_agent](#create_genai_agent) - Create an agent
+* [create_genai_decision](#create_genai_decision) - Create a decision
 * [create_genai_embedding](#create_genai_embedding) - Create an embedding
 * [create_genai_memory](#create_genai_memory) - Create a memory
 * [create_genai_organization](#create_genai_organization) - Create an organization
@@ -55,11 +56,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.genai.create_genai_agent(genai_agent: Models::Shared::GenaiAgent.new(
   created_at: DateTime.iso8601('2020-12-18T02:23:33.723Z'),
   description: 'Sperno despecto.',
-  id: 'ea4a17a4-1e6e-43ab-acba-b19e37c3fd86',
+  id: '0adb5e44-fec4-43e8-82a1-8961fa0e72ce',
   instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
   is_active: false,
   name: 'testimonial suddenly',
-  updated_at: DateTime.iso8601('2025-12-01T12:24:01.012Z')
+  updated_at: DateTime.iso8601('2025-12-02T08:14:27.168Z')
 ), connection_id: '<id>')
 
 unless res.genai_agent.nil?
@@ -80,6 +81,115 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::CreateGenaiAgentResponse)](../../models/operations/creategenaiagentresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_genai_decision
+
+Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Returns the created GenaiDecision.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createGenaiDecision" method="post" path="/genai/{connection_id}/decision" example="genai_decision" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.genai.create_genai_decision(genai_decision: Models::Shared::GenaiDecision.new(
+  answers: [
+    Models::Shared::GenaiAnswer.new(
+      confidence: 0.7_631_093_072_704_971,
+      id: 'o0ysSc4S',
+      probabilities: [
+        Models::Shared::GenaiAnswerProbability.new(
+          option: 'qui',
+          probability: 0.1_041_784_395_929_426
+        ),
+        Models::Shared::GenaiAnswerProbability.new(
+          option: 'advenio',
+          probability: 0.020_018_219_016_492_367
+        ),
+      ],
+      score: 0.19_052_154_896_780_849,
+      type: Models::Shared::GenaiAnswerType::SCORE,
+      value: 'conor'
+    ),
+    Models::Shared::GenaiAnswer.new(
+      confidence: 0.8_946_057_627_908_885,
+      id: 'clBft6dQ',
+      probabilities: [
+        Models::Shared::GenaiAnswerProbability.new(
+          option: 'comitatus',
+          probability: 0.7_115_685_022_436_082
+        ),
+      ],
+      score: 0.9_313_188_439_700_752,
+      type: Models::Shared::GenaiAnswerType::CHOICE,
+      value: 'spoliatio'
+    ),
+  ],
+  messages: [
+    Models::Shared::GenaiContent.new(
+      content: 'Aequitas voluptas carpo perferendis voluptates tamisium expedita urbanus.',
+      images: [],
+      role: Models::Shared::Role::USER
+    ),
+    Models::Shared::GenaiContent.new(
+      content: 'Summisse temptatio vicissitudo alius patria tot perspiciatis triduana agnitio.',
+      images: [],
+      role: Models::Shared::Role::SYSTEM
+    ),
+  ],
+  questions: [
+    Models::Shared::GenaiQuestion.new(
+      id: 'x3Rd3fyG',
+      instructions: 'Suggero dedico sumo theatrum conitor tres aestivus defendo damnatio terminatio.',
+      options: [
+        'vulgo',
+        'caterva',
+      ],
+      type: Models::Shared::GenaiQuestionType::BOOLEAN
+    ),
+    Models::Shared::GenaiQuestion.new(
+      id: 'MXDj653v',
+      instructions: 'Voluptatem centum unde cervus defessus allatus amitto summisse.',
+      options: [
+        'vita',
+        'sursum',
+      ],
+      type: Models::Shared::GenaiQuestionType::BOOLEAN
+    ),
+  ],
+  tokens_used: 325.0
+), connection_id: '<id>')
+
+unless res.genai_decision.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                        | Type                                                                                                                                             | Required                                                                                                                                         | Description                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `genai_decision`                                                                                                                                 | [Models::Shared::GenaiDecision](../../models/shared/genaidecision.md)                                                                            | :heavy_check_mark:                                                                                                                               | N/A                                                                                                                                              |
+| `connection_id`                                                                                                                                  | *::String*                                                                                                                                       | :heavy_check_mark:                                                                                                                               | ID of the connection                                                                                                                             |
+| `fields_`                                                                                                                                        | T::Array<[Models::Operations::CreateGenaiDecisionQueryParamFields](../../models/operations/creategenaidecisionqueryparamfields.md)>              | :heavy_minus_sign:                                                                                                                               | Fields to return                                                                                                                                 |
+| `raw`                                                                                                                                            | *T.nilable(::String)*                                                                                                                            | :heavy_minus_sign:                                                                                                                               | Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar |
+
+### Response
+
+**[T.nilable(Models::Operations::CreateGenaiDecisionResponse)](../../models/operations/creategenaidecisionresponse.md)**
 
 ### Errors
 
@@ -112,7 +222,7 @@ res = s.genai.create_genai_embedding(genai_embedding: Models::Shared::GenaiEmbed
   dimension: 423.0,
   embeddings: 'Venia tutis cernuus viscus officiis utilis porro utique.',
   encoding_format: Models::Shared::EncodingFormat::FLOAT,
-  id: 'd59a1702-5193-4028-a920-83d62cd30c42',
+  id: '86cef2b5-2e3a-4378-8ecb-98826f13ae96',
   max_tokens: 223.0,
   tokens_used: 836.0,
   type: 'classification'
@@ -162,7 +272,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.genai.create_genai_memory(genai_memory: Models::Shared::GenaiMemory.new(
   content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
   created_at: DateTime.iso8601('2021-10-22T04:14:41.668Z'),
-  id: '729fb0fc-0ca9-4dfc-8efc-9766246f8cfe',
+  id: '6d285740-559c-40e8-a243-4497c88de2c4',
   metadata: [
     Models::Shared::GenaiMetadata.new(
       extra_data: {
@@ -177,7 +287,7 @@ res = s.genai.create_genai_memory(genai_memory: Models::Shared::GenaiMemory.new(
   ],
   name: 'tabella.md',
   type: Models::Shared::GenaiMemoryType::MEMORY,
-  updated_at: DateTime.iso8601('2023-05-13T02:04:03.509Z'),
+  updated_at: DateTime.iso8601('2023-05-13T09:18:51.751Z'),
   user_identifier: '70613433-847d-4db6-a8ea-96a2d7513dad'
 ), connection_id: '<id>')
 
@@ -225,10 +335,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.genai.create_genai_organization(genai_organization: Models::Shared::GenaiOrganization.new(
   created_at: DateTime.iso8601('2020-10-27T16:03:47.122Z'),
   description: 'Subito teneo arbor.',
-  id: '2e0fd099-570f-4b4d-9e7a-19061210cd76',
+  id: '3564de78-9262-4832-9f70-7d2799917f0e',
   is_active: false,
   name: 'yum yuck',
-  updated_at: DateTime.iso8601('2023-02-16T20:20:34.763Z')
+  updated_at: DateTime.iso8601('2023-02-17T05:21:56.621Z')
 ), connection_id: '<id>')
 
 unless res.genai_organization.nil?
@@ -273,27 +383,8 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.genai.create_genai_prompt(genai_prompt: Models::Shared::GenaiPrompt.new(
-  answers: [
-    Models::Shared::GenaiAnswer.new(
-      confidence: 0.5_384_309_098_590_165,
-      id: 'DiYHdUlr',
-      probabilities: [
-        Models::Shared::GenaiAnswerProbability.new(
-          option: 'ulterius',
-          probability: 0.05_683_182_482_607_663
-        ),
-        Models::Shared::GenaiAnswerProbability.new(
-          option: 'spiculum',
-          probability: 0.1_404_057_613_108_307
-        ),
-      ],
-      score: 0.05_974_147_981_032_729,
-      type: Models::Shared::GenaiAnswerType::CHOICE,
-      value: 'vilicus'
-    ),
-  ],
-  has_thread: false,
-  id: 'lGiOgAB6MLc1sMVUZnBJtXQG',
+  has_thread: true,
+  id: '9SIZCOoV6IURtvsgsUyLAAaM',
   max_tokens: 0.4_677_782_787_475_735,
   mcp_authorization_token: '45c837a2-ed2d-458f-b4bc-782f4a6b065b',
   mcp_deferred_tools: [],
@@ -308,38 +399,6 @@ res = s.genai.create_genai_prompt(genai_prompt: Models::Shared::GenaiPrompt.new(
       content: 'Circumvenio una demitto ventito chirographum culpo vos cohibeo complectus speciosus.',
       images: [],
       role: Models::Shared::Role::SYSTEM
-    ),
-  ],
-  questions: [
-    Models::Shared::GenaiQuestion.new(
-      id: '9SIZCOoV',
-      instructions: 'Supellex verbera universe.',
-      options: [
-        'dens',
-        'doloribus',
-        'degusto',
-      ],
-      type: Models::Shared::GenaiQuestionType::BOOLEAN
-    ),
-    Models::Shared::GenaiQuestion.new(
-      id: 'gsUyLAAa',
-      instructions: 'Amplexus abundans caelestis patrocinor vulgivagus condico adduco tego apostolus.',
-      options: [
-        'decretum',
-        'vesica',
-        'amet',
-      ],
-      type: Models::Shared::GenaiQuestionType::CHOICE
-    ),
-    Models::Shared::GenaiQuestion.new(
-      id: 'Dwh6TeZp',
-      instructions: 'Capio somnus pauper summisse veniam comes.',
-      options: [
-        'depulso',
-        'deficio',
-        'sustineo',
-      ],
-      type: Models::Shared::GenaiQuestionType::BOOLEAN
     ),
   ],
   responses: [
@@ -391,10 +450,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.genai.create_genai_task(genai_task: Models::Shared::GenaiTask.new(
-  completed_at: DateTime.iso8601('2025-11-17T05:11:56.289Z'),
+  completed_at: DateTime.iso8601('2025-11-18T00:59:07.880Z'),
   created_at: DateTime.iso8601('2020-10-25T20:19:33.247Z'),
   files_changed: 19.0,
-  id: '30d4f260-b460-46f7-a8d8-9a80f8a03ee9',
+  id: '85e63283-899b-44ef-baa5-592bf622f79a',
   instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
   lines_added: 244.0,
   lines_deleted: 118.0,
@@ -409,12 +468,12 @@ res = s.genai.create_genai_task(genai_task: Models::Shared::GenaiTask.new(
   pullrequest_url: 'https://github.com/felicity.rowe61/eek-save/pull/383',
   repo_url: 'https://github.com/felicity.rowe61/eek-save',
   source_branch_identifier: 'main',
-  started_at: DateTime.iso8601('2024-06-24T09:42:00.066Z'),
+  started_at: DateTime.iso8601('2024-06-25T00:01:06.210Z'),
   status: Models::Shared::GenaiTaskStatus::BLOCKED,
   summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
   target_branch_identifier: 'agent/eek-save',
   tokens_used: 2165.0,
-  updated_at: DateTime.iso8601('2023-03-20T12:57:43.722Z'),
+  updated_at: DateTime.iso8601('2023-03-20T22:20:10.768Z'),
   web_url: 'https://monstrous-honesty.net'
 ), connection_id: '<id>')
 
@@ -986,11 +1045,11 @@ req = Models::Operations::PatchGenaiAgentRequest.new(
   genai_agent: Models::Shared::GenaiAgent.new(
     created_at: DateTime.iso8601('2020-12-18T02:23:33.723Z'),
     description: 'Sperno despecto.',
-    id: '1cf03614-8c50-4d0d-825e-baa2f7511be0',
+    id: '566bd4b4-da82-4f99-be89-ed64e4d36e60',
     instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
     is_active: false,
     name: 'testimonial suddenly',
-    updated_at: DateTime.iso8601('2025-12-01T12:24:01.014Z')
+    updated_at: DateTime.iso8601('2025-12-02T08:14:27.170Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1040,7 +1099,7 @@ req = Models::Operations::PatchGenaiMemoryRequest.new(
   genai_memory: Models::Shared::GenaiMemory.new(
     content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
     created_at: DateTime.iso8601('2021-10-22T04:14:41.668Z'),
-    id: '990aebc5-9be1-4947-9ab2-a4979f5c65b4',
+    id: 'a1689c0b-149f-4b07-a44c-e8106d17124a',
     metadata: [
       Models::Shared::GenaiMetadata.new(
         extra_data: {
@@ -1055,7 +1114,7 @@ req = Models::Operations::PatchGenaiMemoryRequest.new(
     ],
     name: 'tabella.md',
     type: Models::Shared::GenaiMemoryType::MEMORY,
-    updated_at: DateTime.iso8601('2023-05-13T02:04:03.511Z'),
+    updated_at: DateTime.iso8601('2023-05-13T09:18:51.754Z'),
     user_identifier: '70613433-847d-4db6-a8ea-96a2d7513dad'
   ),
   connection_id: '<id>',
@@ -1106,10 +1165,10 @@ req = Models::Operations::PatchGenaiOrganizationRequest.new(
   genai_organization: Models::Shared::GenaiOrganization.new(
     created_at: DateTime.iso8601('2020-10-27T16:03:47.122Z'),
     description: 'Subito teneo arbor.',
-    id: '375498e0-49c0-4d1c-a49e-e40310c5f458',
+    id: '0da13eed-d92f-41e5-99ac-cfca644ea201',
     is_active: false,
     name: 'yum yuck',
-    updated_at: DateTime.iso8601('2023-02-16T20:20:34.764Z')
+    updated_at: DateTime.iso8601('2023-02-17T05:21:56.622Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1157,10 +1216,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchGenaiTaskRequest.new(
   genai_task: Models::Shared::GenaiTask.new(
-    completed_at: DateTime.iso8601('2025-11-17T05:11:56.296Z'),
+    completed_at: DateTime.iso8601('2025-11-18T00:59:07.887Z'),
     created_at: DateTime.iso8601('2020-10-25T20:19:33.247Z'),
     files_changed: 19.0,
-    id: '8a4c185a-c72b-46d7-b162-3dae24b88ab1',
+    id: '9f713339-88bf-46a0-b3dc-a1548bbaa72e',
     instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
     lines_added: 244.0,
     lines_deleted: 118.0,
@@ -1175,12 +1234,12 @@ req = Models::Operations::PatchGenaiTaskRequest.new(
     pullrequest_url: 'https://github.com/felicity.rowe61/eek-save/pull/383',
     repo_url: 'https://github.com/felicity.rowe61/eek-save',
     source_branch_identifier: 'main',
-    started_at: DateTime.iso8601('2024-06-24T09:42:00.071Z'),
+    started_at: DateTime.iso8601('2024-06-25T00:01:06.215Z'),
     status: Models::Shared::GenaiTaskStatus::BLOCKED,
     summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
     target_branch_identifier: 'agent/eek-save',
     tokens_used: 2165.0,
-    updated_at: DateTime.iso8601('2023-03-20T12:57:43.725Z'),
+    updated_at: DateTime.iso8601('2023-03-20T22:20:10.771Z'),
     web_url: 'https://monstrous-honesty.net'
   ),
   connection_id: '<id>',
@@ -1441,11 +1500,11 @@ req = Models::Operations::UpdateGenaiAgentRequest.new(
   genai_agent: Models::Shared::GenaiAgent.new(
     created_at: DateTime.iso8601('2020-12-18T02:23:33.723Z'),
     description: 'Sperno despecto.',
-    id: '1cf03614-8c50-4d0d-825e-baa2f7511be0',
+    id: '566bd4b4-da82-4f99-be89-ed64e4d36e60',
     instructions: 'Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.',
     is_active: false,
     name: 'testimonial suddenly',
-    updated_at: DateTime.iso8601('2025-12-01T12:24:01.014Z')
+    updated_at: DateTime.iso8601('2025-12-02T08:14:27.170Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1495,7 +1554,7 @@ req = Models::Operations::UpdateGenaiMemoryRequest.new(
   genai_memory: Models::Shared::GenaiMemory.new(
     content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
     created_at: DateTime.iso8601('2021-10-22T04:14:41.668Z'),
-    id: '990aebc5-9be1-4947-9ab2-a4979f5c65b4',
+    id: 'a1689c0b-149f-4b07-a44c-e8106d17124a',
     metadata: [
       Models::Shared::GenaiMetadata.new(
         extra_data: {
@@ -1510,7 +1569,7 @@ req = Models::Operations::UpdateGenaiMemoryRequest.new(
     ],
     name: 'tabella.md',
     type: Models::Shared::GenaiMemoryType::MEMORY,
-    updated_at: DateTime.iso8601('2023-05-13T02:04:03.511Z'),
+    updated_at: DateTime.iso8601('2023-05-13T09:18:51.754Z'),
     user_identifier: '70613433-847d-4db6-a8ea-96a2d7513dad'
   ),
   connection_id: '<id>',
@@ -1561,10 +1620,10 @@ req = Models::Operations::UpdateGenaiOrganizationRequest.new(
   genai_organization: Models::Shared::GenaiOrganization.new(
     created_at: DateTime.iso8601('2020-10-27T16:03:47.122Z'),
     description: 'Subito teneo arbor.',
-    id: '375498e0-49c0-4d1c-a49e-e40310c5f458',
+    id: '0da13eed-d92f-41e5-99ac-cfca644ea201',
     is_active: false,
     name: 'yum yuck',
-    updated_at: DateTime.iso8601('2023-02-16T20:20:34.764Z')
+    updated_at: DateTime.iso8601('2023-02-17T05:21:56.622Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1612,10 +1671,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateGenaiTaskRequest.new(
   genai_task: Models::Shared::GenaiTask.new(
-    completed_at: DateTime.iso8601('2025-11-17T05:11:56.296Z'),
+    completed_at: DateTime.iso8601('2025-11-18T00:59:07.887Z'),
     created_at: DateTime.iso8601('2020-10-25T20:19:33.247Z'),
     files_changed: 19.0,
-    id: '8a4c185a-c72b-46d7-b162-3dae24b88ab1',
+    id: '9f713339-88bf-46a0-b3dc-a1548bbaa72e',
     instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
     lines_added: 244.0,
     lines_deleted: 118.0,
@@ -1630,12 +1689,12 @@ req = Models::Operations::UpdateGenaiTaskRequest.new(
     pullrequest_url: 'https://github.com/felicity.rowe61/eek-save/pull/383',
     repo_url: 'https://github.com/felicity.rowe61/eek-save',
     source_branch_identifier: 'main',
-    started_at: DateTime.iso8601('2024-06-24T09:42:00.071Z'),
+    started_at: DateTime.iso8601('2024-06-25T00:01:06.215Z'),
     status: Models::Shared::GenaiTaskStatus::BLOCKED,
     summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
     target_branch_identifier: 'agent/eek-save',
     tokens_used: 2165.0,
-    updated_at: DateTime.iso8601('2023-03-20T12:57:43.725Z'),
+    updated_at: DateTime.iso8601('2023-03-20T22:20:10.771Z'),
     web_url: 'https://monstrous-honesty.net'
   ),
   connection_id: '<id>',

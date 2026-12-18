@@ -124,9 +124,11 @@ custom = WebhookObjectType.deserialize("custom_value")
 | `UC_SCORECARDTEMPLATE`           | uc_scorecardtemplate             |
 | `ENRICH_PERSON`                  | enrich_person                    |
 | `ENRICH_COMPANY`                 | enrich_company                   |
+| `ENRICH_LOCATION`                | enrich_location                  |
 | `STORAGE_FILE`                   | storage_file                     |
 | `GENAI_MODEL`                    | genai_model                      |
 | `GENAI_PROMPT`                   | genai_prompt                     |
+| `GENAI_DECISION`                 | genai_decision                   |
 | `GENAI_EMBEDDING`                | genai_embedding                  |
 | `GENAI_TASK`                     | genai_task                       |
 | `GENAI_AGENT`                    | genai_agent                      |

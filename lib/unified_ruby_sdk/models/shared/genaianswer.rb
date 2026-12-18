@@ -12,7 +12,7 @@ module UnifiedRubySDK
         extend T::Sig
         include Crystalline::MetadataFields
 
-        # The id of the genai_prompt question that this answers.
+        # The id of the genai_decision question that this answers.
         field :id, ::String, { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id'), required: true } }
 
         field :type, Models::Shared::GenaiAnswerType, { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('type'), required: true, 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::GenaiAnswerType, false) } }

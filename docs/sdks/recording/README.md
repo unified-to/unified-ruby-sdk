@@ -31,36 +31,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.recording.create_uc_recording(uc_recording: Models::Shared::UcRecording.new(
   contacts: [],
-  conversation_identifier: 'e0e1880a-68b1-4bef-b057-db3f9a2e950f',
+  conversation_identifier: 'ae8b6091-6a76-4131-b9ae-63460132499e',
   created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-  end_at: DateTime.iso8601('2024-05-27T16:29:36.549Z'),
-  expires_at: DateTime.iso8601('2026-06-15T23:26:21.604Z'),
-  id: 'e0e1880a-68b1-4bef-b057-db3f9a2e950f',
+  end_at: DateTime.iso8601('2024-05-28T02:03:29.736Z'),
+  expires_at: DateTime.iso8601('2026-06-16T20:36:12.064Z'),
+  id: 'ae8b6091-6a76-4131-b9ae-63460132499e',
   media: [
     Models::Shared::UcRecordingMedia.new(
-      end_at: DateTime.iso8601('2024-04-23T05:48:10.400Z'),
+      end_at: DateTime.iso8601('2024-04-23T14:50:03.971Z'),
       language: 'en',
       recording_download_url: 'https://parched-wasabi.com/',
-      start_at: DateTime.iso8601('2026-07-05T08:35:10.240Z'),
+      start_at: DateTime.iso8601('2026-07-06T06:03:00.793Z'),
       transcript_download_url: 'https://colossal-cuckoo.name',
       transcripts: [
         Models::Shared::UcRecordingTranscript.new(
-          end_at: DateTime.iso8601('2026-04-13T09:12:48.421Z'),
-          start_at: DateTime.iso8601('2024-06-26T00:29:20.995Z'),
+          end_at: DateTime.iso8601('2026-04-14T05:23:34.910Z'),
+          start_at: DateTime.iso8601('2024-06-26T10:30:28.894Z'),
           text: 'Turpis maiores ducimus tero speculum.'
         ),
         Models::Shared::UcRecordingTranscript.new(
-          end_at: DateTime.iso8601('2024-11-10T08:40:24.151Z'),
-          start_at: DateTime.iso8601('2026-09-25T19:51:02.474Z'),
+          end_at: DateTime.iso8601('2024-11-10T20:49:05.950Z'),
+          start_at: DateTime.iso8601('2026-09-26T18:35:28.976Z'),
           text: 'Magnam consuasor uxor tergiversatio subseco.'
         ),
       ]
     ),
   ],
   metadata: [],
-  start_at: DateTime.iso8601('2023-05-06T05:07:52.852Z'),
+  start_at: DateTime.iso8601('2023-05-06T08:41:52.468Z'),
   type: Models::Shared::UcRecordingType::OUTBOUND,
-  updated_at: DateTime.iso8601('2025-04-20T04:20:34.542Z'),
+  updated_at: DateTime.iso8601('2025-04-20T18:58:38.681Z'),
   user_phone: '(327) 242-9509',
   web_url: 'https://ignorant-tuba.biz'
 ), connection_id: '<id>')
@@ -284,36 +284,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchUcRecordingRequest.new(
   uc_recording: Models::Shared::UcRecording.new(
     contacts: [],
-    conversation_identifier: 'ad904a11-341a-42c2-a2bc-e7fa3ab4c65f',
+    conversation_identifier: '08337e5c-e750-4852-8d18-ef115a078af9',
     created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-    end_at: DateTime.iso8601('2024-05-27T16:29:36.555Z'),
-    expires_at: DateTime.iso8601('2026-06-15T23:26:21.616Z'),
-    id: 'ad904a11-341a-42c2-a2bc-e7fa3ab4c65f',
+    end_at: DateTime.iso8601('2024-05-28T02:03:29.741Z'),
+    expires_at: DateTime.iso8601('2026-06-16T20:36:12.076Z'),
+    id: '08337e5c-e750-4852-8d18-ef115a078af9',
     media: [
       Models::Shared::UcRecordingMedia.new(
-        end_at: DateTime.iso8601('2024-04-23T05:48:10.405Z'),
+        end_at: DateTime.iso8601('2024-04-23T14:50:03.976Z'),
         language: 'en',
         recording_download_url: 'https://parched-wasabi.com/',
-        start_at: DateTime.iso8601('2026-07-05T08:35:10.252Z'),
+        start_at: DateTime.iso8601('2026-07-06T06:03:00.806Z'),
         transcript_download_url: 'https://colossal-cuckoo.name',
         transcripts: [
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2026-04-13T09:12:48.433Z'),
-            start_at: DateTime.iso8601('2024-06-26T00:29:21.001Z'),
+            end_at: DateTime.iso8601('2026-04-14T05:23:34.922Z'),
+            start_at: DateTime.iso8601('2024-06-26T10:30:28.900Z'),
             text: 'Turpis maiores ducimus tero speculum.'
           ),
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2024-11-10T08:40:24.159Z'),
-            start_at: DateTime.iso8601('2026-09-25T19:51:02.487Z'),
+            end_at: DateTime.iso8601('2024-11-10T20:49:05.958Z'),
+            start_at: DateTime.iso8601('2026-09-26T18:35:28.990Z'),
             text: 'Magnam consuasor uxor tergiversatio subseco.'
           ),
         ]
       ),
     ],
     metadata: [],
-    start_at: DateTime.iso8601('2023-05-06T05:07:52.854Z'),
+    start_at: DateTime.iso8601('2023-05-06T08:41:52.471Z'),
     type: Models::Shared::UcRecordingType::OUTBOUND,
-    updated_at: DateTime.iso8601('2025-04-20T04:20:34.551Z'),
+    updated_at: DateTime.iso8601('2025-04-20T18:58:38.689Z'),
     user_phone: '(327) 242-9509',
     web_url: 'https://ignorant-tuba.biz'
   ),
@@ -406,36 +406,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateUcRecordingRequest.new(
   uc_recording: Models::Shared::UcRecording.new(
     contacts: [],
-    conversation_identifier: 'ad904a11-341a-42c2-a2bc-e7fa3ab4c65f',
+    conversation_identifier: '08337e5c-e750-4852-8d18-ef115a078af9',
     created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-    end_at: DateTime.iso8601('2024-05-27T16:29:36.555Z'),
-    expires_at: DateTime.iso8601('2026-06-15T23:26:21.616Z'),
-    id: 'ad904a11-341a-42c2-a2bc-e7fa3ab4c65f',
+    end_at: DateTime.iso8601('2024-05-28T02:03:29.741Z'),
+    expires_at: DateTime.iso8601('2026-06-16T20:36:12.076Z'),
+    id: '08337e5c-e750-4852-8d18-ef115a078af9',
     media: [
       Models::Shared::UcRecordingMedia.new(
-        end_at: DateTime.iso8601('2024-04-23T05:48:10.405Z'),
+        end_at: DateTime.iso8601('2024-04-23T14:50:03.976Z'),
         language: 'en',
         recording_download_url: 'https://parched-wasabi.com/',
-        start_at: DateTime.iso8601('2026-07-05T08:35:10.252Z'),
+        start_at: DateTime.iso8601('2026-07-06T06:03:00.806Z'),
         transcript_download_url: 'https://colossal-cuckoo.name',
         transcripts: [
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2026-04-13T09:12:48.433Z'),
-            start_at: DateTime.iso8601('2024-06-26T00:29:21.001Z'),
+            end_at: DateTime.iso8601('2026-04-14T05:23:34.922Z'),
+            start_at: DateTime.iso8601('2024-06-26T10:30:28.900Z'),
             text: 'Turpis maiores ducimus tero speculum.'
           ),
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2024-11-10T08:40:24.159Z'),
-            start_at: DateTime.iso8601('2026-09-25T19:51:02.487Z'),
+            end_at: DateTime.iso8601('2024-11-10T20:49:05.958Z'),
+            start_at: DateTime.iso8601('2026-09-26T18:35:28.990Z'),
             text: 'Magnam consuasor uxor tergiversatio subseco.'
           ),
         ]
       ),
     ],
     metadata: [],
-    start_at: DateTime.iso8601('2023-05-06T05:07:52.854Z'),
+    start_at: DateTime.iso8601('2023-05-06T08:41:52.471Z'),
     type: Models::Shared::UcRecordingType::OUTBOUND,
-    updated_at: DateTime.iso8601('2025-04-20T04:20:34.551Z'),
+    updated_at: DateTime.iso8601('2025-04-20T18:58:38.689Z'),
     user_phone: '(327) 242-9509',
     web_url: 'https://ignorant-tuba.biz'
   ),

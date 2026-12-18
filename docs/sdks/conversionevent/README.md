@@ -33,7 +33,7 @@ res = s.conversionevent.create_ads_conversionevent(ads_conversionevent: Models::
     'Giuseppe71@gmail.com',
   ],
   event_identifier: '43af85e4-db0e-4351-968f-8df92f480f7e',
-  id: '5d9599ac-b00d-4699-b0b8-321e0152e7f3',
+  id: '7cc21ac3-02f7-4b38-8e7e-1a40dd7df936',
   items: [
     Models::Shared::AdsConversioneventItem.new(
       identifier: 'uVc1e9Ay',
@@ -47,7 +47,7 @@ res = s.conversionevent.create_ads_conversionevent(ads_conversionevent: Models::
   source: Models::Shared::Source::WEBSITE,
   source_url: 'https://circular-mixture.name/',
   type: Models::Shared::AdsConversioneventType::CONVERSION,
-  updated_at: DateTime.iso8601('2024-10-15T15:26:49.141Z'),
+  updated_at: DateTime.iso8601('2024-10-16T02:53:04.894Z'),
   user_agent: 'Mozilla/5.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0)',
   value_amount: 23.588_218_060_322_106
 ), connection_id: '<id>')

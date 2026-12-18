@@ -241,6 +241,7 @@
 | `dms_vehiclesale_read`                 | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `dms_vehiclesale_write`                | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `enrich_company_read`                  | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `enrich_location_read`                 | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `enrich_person_read`                   | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `forms_form_read`                      | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `forms_form_write`                     | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
@@ -248,6 +249,8 @@
 | `forms_submission_write`               | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `genai_agent_read`                     | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `genai_agent_write`                    | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `genai_decision_read`                  | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `genai_decision_write`                 | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `genai_embedding_read`                 | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `genai_embedding_write`                | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `genai_memory_read`                    | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |

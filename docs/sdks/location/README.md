@@ -15,6 +15,7 @@
 * [list_calendar_locations](#list_calendar_locations) - List all locations
 * [list_clubs_locations](#list_clubs_locations) - List all locations
 * [list_commerce_locations](#list_commerce_locations) - List all locations
+* [list_enrich_locations](#list_enrich_locations) - Retrieve geocoding information for a location
 * [list_fhir_locations](#list_fhir_locations) - Search Location resources
 * [list_healthcare_locations](#list_healthcare_locations) - List all locations
 * [list_hris_locations](#list_hris_locations) - List all locations
@@ -54,7 +55,7 @@ res = s.location.create_commerce_location(commerce_location: Models::Shared::Com
   created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
   currency: 'WST',
   description: 'Vulgaris cruciamentum hic numquam tutamen.',
-  id: '59be2f88-4549-4479-ae52-4d47a7a775a5',
+  id: '3a177dff-36fa-4216-a821-47c0dde50aba',
   image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
   is_active: false,
   language_locale: 'cibus',
@@ -65,10 +66,10 @@ res = s.location.create_commerce_location(commerce_location: Models::Shared::Com
     Models::Shared::CommerceItemMedia.new(
       alt: 'Amoveo cinis demulceo tutamen.',
       height: 283.0,
-      id: 'ff944cd4-90a0-48b9-88d8-aa12267b4c3b',
+      id: 'cb67d9cb-4154-465c-a118-851b6ade2393',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '05ab96a1-7016-4175-9d5f-d8ba382c9e97',
+          id: '2a10ca21-13e3-446a-a51f-65e582f10667',
           slug: 'taedium',
           value: 'censura'
         ),
@@ -94,7 +95,7 @@ res = s.location.create_commerce_location(commerce_location: Models::Shared::Com
       type: Models::Shared::CommerceTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2024-05-10T08:01:23.362Z'),
+  updated_at: DateTime.iso8601('2024-05-10T16:16:46.785Z'),
   web_url: 'https://formal-declaration.info/'
 ), connection_id: '<id>')
 
@@ -152,7 +153,7 @@ res = s.location.create_hris_location(hris_location: Models::Shared::HrisLocatio
   created_at: DateTime.iso8601('2021-07-18T10:32:01.414Z'),
   currency: 'ALL',
   description: 'Accendo sophismata verus.',
-  id: '57cd12e9-f047-4d91-86da-095b67e32d13',
+  id: '152a1955-c77c-43d7-9c18-fea7317eb3c5',
   is_active: false,
   is_hq: true,
   language_locale: 'it',
@@ -173,7 +174,7 @@ res = s.location.create_hris_location(hris_location: Models::Shared::HrisLocatio
     ),
   ],
   timezone: 'America/Toronto',
-  updated_at: DateTime.iso8601('2023-07-11T22:38:13.895Z')
+  updated_at: DateTime.iso8601('2023-07-12T07:25:20.533Z')
 ), connection_id: '<id>')
 
 unless res.hris_location.nil?
@@ -589,6 +590,50 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## list_enrich_locations
+
+Forward geocoding: give an address as one line of text, or its parts. Reverse geocoding: give a latitude and longitude. Returns the best match.
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listEnrichLocations" method="get" path="/enrich/{connection_id}/location" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListEnrichLocationsRequest.new(
+  connection_id: '<id>'
+)
+res = s.location.list_enrich_locations(request: req)
+
+unless res.enrich_location.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                               | Type                                                                                                    | Required                                                                                                | Description                                                                                             |
+| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                               | [Models::Operations::ListEnrichLocationsRequest](../../models/operations/listenrichlocationsrequest.md) | :heavy_check_mark:                                                                                      | The request object to use for the request.                                                              |
+
+### Response
+
+**[T.nilable(Models::Operations::ListEnrichLocationsResponse)](../../models/operations/listenrichlocationsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## list_fhir_locations
 
 Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
@@ -752,7 +797,7 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
     created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
     currency: 'WST',
     description: 'Vulgaris cruciamentum hic numquam tutamen.',
-    id: '925b8a55-2bdc-4847-a26d-cd853daef8e4',
+    id: '5fafb233-1043-4e28-ae63-a02ab9a79b6c',
     image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
     is_active: false,
     language_locale: 'cibus',
@@ -763,10 +808,10 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Amoveo cinis demulceo tutamen.',
         height: 283.0,
-        id: 'b7b7b6d0-0a50-4ecf-b6cf-4346443c8472',
+        id: 'd6eddc1b-56a4-475d-9fa0-d9a83a759c69',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '41f0cf8a-14c3-44ce-9431-99640bb2c078',
+            id: '8dcff103-41fb-4d8e-8db1-ef1c38f4b2dd',
             slug: 'taedium',
             value: 'censura'
           ),
@@ -792,7 +837,7 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
         type: Models::Shared::CommerceTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2024-05-10T08:01:23.367Z'),
+    updated_at: DateTime.iso8601('2024-05-10T16:16:46.791Z'),
     web_url: 'https://formal-declaration.info/'
   ),
   connection_id: '<id>',
@@ -853,7 +898,7 @@ req = Models::Operations::PatchHrisLocationRequest.new(
     created_at: DateTime.iso8601('2021-07-18T10:32:01.414Z'),
     currency: 'ALL',
     description: 'Accendo sophismata verus.',
-    id: '4957e0b8-7bbe-4983-9ed4-16085ff3b63f',
+    id: 'd21656a5-4a4c-4112-87cf-f959a4fece9e',
     is_active: false,
     is_hq: true,
     language_locale: 'it',
@@ -874,7 +919,7 @@ req = Models::Operations::PatchHrisLocationRequest.new(
       ),
     ],
     timezone: 'America/Toronto',
-    updated_at: DateTime.iso8601('2023-07-11T22:38:13.897Z')
+    updated_at: DateTime.iso8601('2023-07-12T07:25:20.537Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1018,7 +1063,7 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
     created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
     currency: 'WST',
     description: 'Vulgaris cruciamentum hic numquam tutamen.',
-    id: '925b8a55-2bdc-4847-a26d-cd853daef8e4',
+    id: '5fafb233-1043-4e28-ae63-a02ab9a79b6c',
     image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
     is_active: false,
     language_locale: 'cibus',
@@ -1029,10 +1074,10 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Amoveo cinis demulceo tutamen.',
         height: 283.0,
-        id: 'b7b7b6d0-0a50-4ecf-b6cf-4346443c8472',
+        id: 'd6eddc1b-56a4-475d-9fa0-d9a83a759c69',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '41f0cf8a-14c3-44ce-9431-99640bb2c078',
+            id: '8dcff103-41fb-4d8e-8db1-ef1c38f4b2dd',
             slug: 'taedium',
             value: 'censura'
           ),
@@ -1058,7 +1103,7 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
         type: Models::Shared::CommerceTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2024-05-10T08:01:23.367Z'),
+    updated_at: DateTime.iso8601('2024-05-10T16:16:46.791Z'),
     web_url: 'https://formal-declaration.info/'
   ),
   connection_id: '<id>',
@@ -1119,7 +1164,7 @@ req = Models::Operations::UpdateHrisLocationRequest.new(
     created_at: DateTime.iso8601('2021-07-18T10:32:01.414Z'),
     currency: 'ALL',
     description: 'Accendo sophismata verus.',
-    id: '4957e0b8-7bbe-4983-9ed4-16085ff3b63f',
+    id: 'd21656a5-4a4c-4112-87cf-f959a4fece9e',
     is_active: false,
     is_hq: true,
     language_locale: 'it',
@@ -1140,7 +1185,7 @@ req = Models::Operations::UpdateHrisLocationRequest.new(
       ),
     ],
     timezone: 'America/Toronto',
-    updated_at: DateTime.iso8601('2023-07-11T22:38:13.897Z')
+    updated_at: DateTime.iso8601('2023-07-12T07:25:20.537Z')
   ),
   connection_id: '<id>',
   id: '<id>'

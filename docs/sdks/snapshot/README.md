@@ -29,13 +29,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.snapshot.create_compute_snapshot(compute_snapshot: Models::Shared::ComputeSnapshot.new(
   created_at: DateTime.iso8601('2021-09-24T14:40:06.110Z'),
-  id: '13e3b0e6-c690-437e-baf6-52532b20388a',
+  id: 'fe4e40ab-c5f6-4abb-89a2-b4a9bda14997',
   metadata: [],
   name: 'snap-cito',
   size_mb: 169_984.0,
   status: Models::Shared::ComputeSnapshotStatus::DELETING,
   type: Models::Shared::ComputeSnapshotType::DISK,
-  updated_at: DateTime.iso8601('2026-05-20T13:53:00.556Z')
+  updated_at: DateTime.iso8601('2026-05-21T11:15:00.322Z')
 ), connection_id: '<id>')
 
 unless res.compute_snapshot.nil?
@@ -170,13 +170,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchComputeSnapshotRequest.new(
   compute_snapshot: Models::Shared::ComputeSnapshot.new(
     created_at: DateTime.iso8601('2021-09-24T14:40:06.110Z'),
-    id: 'b0333737-b12a-4e0a-9a60-ffd487f65036',
+    id: '6bb8a6fd-5111-4d68-8bc2-2ad6fbec253f',
     metadata: [],
     name: 'snap-cito',
     size_mb: 169_984.0,
     status: Models::Shared::ComputeSnapshotStatus::DELETING,
     type: Models::Shared::ComputeSnapshotType::DISK,
-    updated_at: DateTime.iso8601('2026-05-20T13:53:00.560Z')
+    updated_at: DateTime.iso8601('2026-05-21T11:15:00.333Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -267,13 +267,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateComputeSnapshotRequest.new(
   compute_snapshot: Models::Shared::ComputeSnapshot.new(
     created_at: DateTime.iso8601('2021-09-24T14:40:06.110Z'),
-    id: 'b0333737-b12a-4e0a-9a60-ffd487f65036',
+    id: '6bb8a6fd-5111-4d68-8bc2-2ad6fbec253f',
     metadata: [],
     name: 'snap-cito',
     size_mb: 169_984.0,
     status: Models::Shared::ComputeSnapshotStatus::DELETING,
     type: Models::Shared::ComputeSnapshotType::DISK,
-    updated_at: DateTime.iso8601('2026-05-20T13:53:00.560Z')
+    updated_at: DateTime.iso8601('2026-05-21T11:15:00.333Z')
   ),
   connection_id: '<id>',
   id: '<id>'

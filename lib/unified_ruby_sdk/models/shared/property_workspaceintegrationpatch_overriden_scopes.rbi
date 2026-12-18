@@ -480,6 +480,8 @@ class UnifiedRubySDK::Models::Shared::PropertyWorkspaceIntegrationPatchOverriden
   def dms_vehiclesale_write=(str_); end
   def enrich_company_read(); end
   def enrich_company_read=(str_); end
+  def enrich_location_read(); end
+  def enrich_location_read=(str_); end
   def enrich_person_read(); end
   def enrich_person_read=(str_); end
   def forms_form_read(); end
@@ -494,6 +496,10 @@ class UnifiedRubySDK::Models::Shared::PropertyWorkspaceIntegrationPatchOverriden
   def genai_agent_read=(str_); end
   def genai_agent_write(); end
   def genai_agent_write=(str_); end
+  def genai_decision_read(); end
+  def genai_decision_read=(str_); end
+  def genai_decision_write(); end
+  def genai_decision_write=(str_); end
   def genai_embedding_read(); end
   def genai_embedding_read=(str_); end
   def genai_embedding_write(); end

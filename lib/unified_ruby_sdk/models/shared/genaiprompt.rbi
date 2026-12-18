@@ -8,8 +8,6 @@ end
 
 
 class UnifiedRubySDK::Models::Shared::GenaiPrompt
-  def answers(); end
-  def answers=(str_); end
   def has_thread(); end
   def has_thread=(str_); end
   def id(); end
@@ -28,8 +26,6 @@ class UnifiedRubySDK::Models::Shared::GenaiPrompt
   def model_id=(str_); end
   def parent_id(); end
   def parent_id=(str_); end
-  def questions(); end
-  def questions=(str_); end
   def raw(); end
   def raw=(str_); end
   def responses(); end

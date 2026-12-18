@@ -29,17 +29,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.application.create_ats_application(ats_application: Models::Shared::AtsApplication.new(
   answers: [],
-  applied_at: DateTime.iso8601('2025-11-05T17:40:26.422Z'),
+  applied_at: DateTime.iso8601('2025-11-06T09:15:10.777Z'),
   created_at: DateTime.iso8601('2023-10-17T07:19:48.787Z'),
-  hired_at: DateTime.iso8601('2026-06-30T09:11:40.730Z'),
-  id: '13a29828-f587-4a61-a808-35b36d1c0839',
+  hired_at: DateTime.iso8601('2026-07-01T05:41:11.158Z'),
+  id: 'ec847cf2-dba4-4d82-bdaa-3be2e634d032',
   metadata: [
     Models::Shared::AtsMetadata.new(
       extra_data: {
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '2fe4b1ea-b4a7-4b1d-8450-42dad58416d3',
+      id: 'cdbf7ffc-ade7-43b1-b007-87ba3de8fe1b',
       namespace: 'application',
       slug: 'arguo',
       value: 'Defessus occaecati adflicto caecus claustrum annus addo.'
@@ -48,12 +48,12 @@ res = s.application.create_ats_application(ats_application: Models::Shared::AtsA
   offers: [],
   original_status: 'caput',
   original_substatus: 'admiratio',
-  rejected_at: DateTime.iso8601('2026-12-07T00:29:15.363Z'),
+  rejected_at: DateTime.iso8601('2026-12-08T00:17:36.467Z'),
   rejected_reason: 'Talio credo vomica allatus stella.',
   source: 'alii',
   status: Models::Shared::AtsApplicationStatus::REVIEWING,
   summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-  updated_at: DateTime.iso8601('2026-12-14T05:13:58.347Z')
+  updated_at: DateTime.iso8601('2026-12-15T05:11:17.381Z')
 ), connection_id: '<id>')
 
 unless res.ats_application.nil?
@@ -188,17 +188,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAtsApplicationRequest.new(
   ats_application: Models::Shared::AtsApplication.new(
     answers: [],
-    applied_at: DateTime.iso8601('2025-11-05T17:40:26.430Z'),
+    applied_at: DateTime.iso8601('2025-11-06T09:15:10.785Z'),
     created_at: DateTime.iso8601('2023-10-17T07:19:48.787Z'),
-    hired_at: DateTime.iso8601('2026-06-30T09:11:40.741Z'),
-    id: '3604bf27-74b8-4c87-89ac-061756378df8',
+    hired_at: DateTime.iso8601('2026-07-01T05:41:11.169Z'),
+    id: '6340f219-1ff1-417b-b04c-138921f6fd3e',
     metadata: [
       Models::Shared::AtsMetadata.new(
         extra_data: {
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '0cceff92-8e96-442f-8171-6d2a49a0e860',
+        id: '994eb94e-1888-4c89-a716-86e00ffb27af',
         namespace: 'application',
         slug: 'arguo',
         value: 'Defessus occaecati adflicto caecus claustrum annus addo.'
@@ -207,12 +207,12 @@ req = Models::Operations::PatchAtsApplicationRequest.new(
     offers: [],
     original_status: 'caput',
     original_substatus: 'admiratio',
-    rejected_at: DateTime.iso8601('2026-12-07T00:29:15.375Z'),
+    rejected_at: DateTime.iso8601('2026-12-08T00:17:36.480Z'),
     rejected_reason: 'Talio credo vomica allatus stella.',
     source: 'alii',
     status: Models::Shared::AtsApplicationStatus::REVIEWING,
     summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-    updated_at: DateTime.iso8601('2026-12-14T05:13:58.359Z')
+    updated_at: DateTime.iso8601('2026-12-15T05:11:17.394Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -303,17 +303,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAtsApplicationRequest.new(
   ats_application: Models::Shared::AtsApplication.new(
     answers: [],
-    applied_at: DateTime.iso8601('2025-11-05T17:40:26.430Z'),
+    applied_at: DateTime.iso8601('2025-11-06T09:15:10.785Z'),
     created_at: DateTime.iso8601('2023-10-17T07:19:48.787Z'),
-    hired_at: DateTime.iso8601('2026-06-30T09:11:40.741Z'),
-    id: '3604bf27-74b8-4c87-89ac-061756378df8',
+    hired_at: DateTime.iso8601('2026-07-01T05:41:11.169Z'),
+    id: '6340f219-1ff1-417b-b04c-138921f6fd3e',
     metadata: [
       Models::Shared::AtsMetadata.new(
         extra_data: {
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '0cceff92-8e96-442f-8171-6d2a49a0e860',
+        id: '994eb94e-1888-4c89-a716-86e00ffb27af',
         namespace: 'application',
         slug: 'arguo',
         value: 'Defessus occaecati adflicto caecus claustrum annus addo.'
@@ -322,12 +322,12 @@ req = Models::Operations::UpdateAtsApplicationRequest.new(
     offers: [],
     original_status: 'caput',
     original_substatus: 'admiratio',
-    rejected_at: DateTime.iso8601('2026-12-07T00:29:15.375Z'),
+    rejected_at: DateTime.iso8601('2026-12-08T00:17:36.480Z'),
     rejected_reason: 'Talio credo vomica allatus stella.',
     source: 'alii',
     status: Models::Shared::AtsApplicationStatus::REVIEWING,
     summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-    updated_at: DateTime.iso8601('2026-12-14T05:13:58.359Z')
+    updated_at: DateTime.iso8601('2026-12-15T05:11:17.394Z')
   ),
   connection_id: '<id>',
   id: '<id>'

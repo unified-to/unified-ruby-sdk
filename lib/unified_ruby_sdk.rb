@@ -150,6 +150,7 @@ module UnifiedRubySDK
   autoload :Submission, 'unified_ruby_sdk/submission'
   autoload :Genai, 'unified_ruby_sdk/genai'
   autoload :Agent, 'unified_ruby_sdk/agent'
+  autoload :Decision, 'unified_ruby_sdk/decision'
   autoload :Embedding, 'unified_ruby_sdk/embedding'
   autoload :Memory, 'unified_ruby_sdk/memory'
   autoload :Model, 'unified_ruby_sdk/model'

@@ -23,27 +23,8 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.prompt.create_genai_prompt(genai_prompt: Models::Shared::GenaiPrompt.new(
-  answers: [
-    Models::Shared::GenaiAnswer.new(
-      confidence: 0.5_384_309_098_590_165,
-      id: 'DiYHdUlr',
-      probabilities: [
-        Models::Shared::GenaiAnswerProbability.new(
-          option: 'ulterius',
-          probability: 0.05_683_182_482_607_663
-        ),
-        Models::Shared::GenaiAnswerProbability.new(
-          option: 'spiculum',
-          probability: 0.1_404_057_613_108_307
-        ),
-      ],
-      score: 0.05_974_147_981_032_729,
-      type: Models::Shared::GenaiAnswerType::CHOICE,
-      value: 'vilicus'
-    ),
-  ],
-  has_thread: false,
-  id: 'lGiOgAB6MLc1sMVUZnBJtXQG',
+  has_thread: true,
+  id: '9SIZCOoV6IURtvsgsUyLAAaM',
   max_tokens: 0.4_677_782_787_475_735,
   mcp_authorization_token: '45c837a2-ed2d-458f-b4bc-782f4a6b065b',
   mcp_deferred_tools: [],
@@ -58,38 +39,6 @@ res = s.prompt.create_genai_prompt(genai_prompt: Models::Shared::GenaiPrompt.new
       content: 'Circumvenio una demitto ventito chirographum culpo vos cohibeo complectus speciosus.',
       images: [],
       role: Models::Shared::Role::SYSTEM
-    ),
-  ],
-  questions: [
-    Models::Shared::GenaiQuestion.new(
-      id: '9SIZCOoV',
-      instructions: 'Supellex verbera universe.',
-      options: [
-        'dens',
-        'doloribus',
-        'degusto',
-      ],
-      type: Models::Shared::GenaiQuestionType::BOOLEAN
-    ),
-    Models::Shared::GenaiQuestion.new(
-      id: 'gsUyLAAa',
-      instructions: 'Amplexus abundans caelestis patrocinor vulgivagus condico adduco tego apostolus.',
-      options: [
-        'decretum',
-        'vesica',
-        'amet',
-      ],
-      type: Models::Shared::GenaiQuestionType::CHOICE
-    ),
-    Models::Shared::GenaiQuestion.new(
-      id: 'Dwh6TeZp',
-      instructions: 'Capio somnus pauper summisse veniam comes.',
-      options: [
-        'depulso',
-        'deficio',
-        'sustineo',
-      ],
-      type: Models::Shared::GenaiQuestionType::BOOLEAN
     ),
   ],
   responses: [

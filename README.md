@@ -55,7 +55,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: 'da0e21ad-8aad-4d11-bbe0-914c084e848d',
+  id: '6a4c8653-1782-4abb-9cc4-b9d8ff3556db',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -68,7 +68,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-21T09:12:01.217Z')
+  updated_at: DateTime.iso8601('2023-08-21T15:18:15.146Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -105,7 +105,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: 'da0e21ad-8aad-4d11-bbe0-914c084e848d',
+  id: '6a4c8653-1782-4abb-9cc4-b9d8ff3556db',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -118,7 +118,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-21T09:12:01.217Z')
+  updated_at: DateTime.iso8601('2023-08-21T15:18:15.146Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -1291,6 +1291,10 @@ end
 * [remove_crm_deal](docs/sdks/deal/README.md#remove_crm_deal) - Remove a deal
 * [update_crm_deal](docs/sdks/deal/README.md#update_crm_deal) - Update a deal
 
+### [Decision](docs/sdks/decision/README.md)
+
+* [create_genai_decision](docs/sdks/decision/README.md#create_genai_decision) - Create a decision
+
 ### [Deduction](docs/sdks/deduction/README.md)
 
 * [create_hris_deduction](docs/sdks/deduction/README.md#create_hris_deduction) - Create a deduction
@@ -1446,6 +1450,7 @@ end
 ### [Enrich](docs/sdks/enrich/README.md)
 
 * [list_enrich_companies](docs/sdks/enrich/README.md#list_enrich_companies) - Retrieve enrichment information for a company
+* [list_enrich_locations](docs/sdks/enrich/README.md#list_enrich_locations) - Retrieve geocoding information for a location
 * [list_enrich_people](docs/sdks/enrich/README.md#list_enrich_people) - Retrieve enrichment information for a person
 * [search_enrich_companies](docs/sdks/enrich/README.md#search_enrich_companies) - Search for companies
 * [search_enrich_people](docs/sdks/enrich/README.md#search_enrich_people) - Search for people
@@ -1602,6 +1607,7 @@ end
 ### [Genai](docs/sdks/genai/README.md)
 
 * [create_genai_agent](docs/sdks/genai/README.md#create_genai_agent) - Create an agent
+* [create_genai_decision](docs/sdks/genai/README.md#create_genai_decision) - Create a decision
 * [create_genai_embedding](docs/sdks/genai/README.md#create_genai_embedding) - Create an embedding
 * [create_genai_memory](docs/sdks/genai/README.md#create_genai_memory) - Create a memory
 * [create_genai_organization](docs/sdks/genai/README.md#create_genai_organization) - Create an organization
@@ -2153,6 +2159,7 @@ end
 * [list_calendar_locations](docs/sdks/location/README.md#list_calendar_locations) - List all locations
 * [list_clubs_locations](docs/sdks/location/README.md#list_clubs_locations) - List all locations
 * [list_commerce_locations](docs/sdks/location/README.md#list_commerce_locations) - List all locations
+* [list_enrich_locations](docs/sdks/location/README.md#list_enrich_locations) - Retrieve geocoding information for a location
 * [list_fhir_locations](docs/sdks/location/README.md#list_fhir_locations) - Search Location resources
 * [list_healthcare_locations](docs/sdks/location/README.md#list_healthcare_locations) - List all locations
 * [list_hris_locations](docs/sdks/location/README.md#list_hris_locations) - List all locations
@@ -3609,7 +3616,7 @@ begin
       currency: 'CAD',
       customer_defined_code: '6170',
       description: 'Comedo vilitas harum cupiditate animus quo iste.',
-      id: 'da0e21ad-8aad-4d11-bbe0-914c084e848d',
+      id: '6a4c8653-1782-4abb-9cc4-b9d8ff3556db',
       is_payable: false,
       metadata: [],
       name: 'Savings Account',
@@ -3622,7 +3629,7 @@ begin
         ),
       ],
       type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-      updated_at: DateTime.iso8601('2023-08-21T09:12:01.217Z')
+      updated_at: DateTime.iso8601('2023-08-21T15:18:15.146Z')
     ), connection_id: '<id>')
 
     unless res.accounting_account.nil?
@@ -3667,7 +3674,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: 'da0e21ad-8aad-4d11-bbe0-914c084e848d',
+  id: '6a4c8653-1782-4abb-9cc4-b9d8ff3556db',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -3680,7 +3687,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-21T09:12:01.217Z')
+  updated_at: DateTime.iso8601('2023-08-21T15:18:15.146Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -3708,7 +3715,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: 'da0e21ad-8aad-4d11-bbe0-914c084e848d',
+  id: '6a4c8653-1782-4abb-9cc4-b9d8ff3556db',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -3721,7 +3728,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-21T09:12:01.217Z')
+  updated_at: DateTime.iso8601('2023-08-21T15:18:15.146Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?

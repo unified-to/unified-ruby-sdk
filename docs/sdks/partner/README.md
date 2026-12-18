@@ -32,7 +32,7 @@ res = s.partner.create_affiliate_partner(affiliate_partner: Models::Shared::Affi
   created_at: DateTime.iso8601('2020-05-07T10:20:02.883Z'),
   description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
   has_collaborated: false,
-  id: '4ed04b6a-1ec2-4fb6-860a-b2e92a751c47',
+  id: 'f25e14e7-1a38-4e45-b0b9-80440d04bc05',
   metadata: [],
   metrics: [
     Models::Shared::AffiliateMetric.new(
@@ -55,7 +55,7 @@ res = s.partner.create_affiliate_partner(affiliate_partner: Models::Shared::Affi
   ],
   name: 'Harry Schumm',
   region: 'VN',
-  updated_at: DateTime.iso8601('2024-08-31T22:30:26.974Z'),
+  updated_at: DateTime.iso8601('2024-09-01T14:11:44.809Z'),
   username: 'harry.grant'
 ), connection_id: '<id>')
 
@@ -194,7 +194,7 @@ req = Models::Operations::PatchAffiliatePartnerRequest.new(
     created_at: DateTime.iso8601('2020-05-07T10:20:02.883Z'),
     description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
     has_collaborated: false,
-    id: '96b026ec-1e0b-4b61-ba6e-8c4ccce0f41f',
+    id: '9bcbae1d-d68b-40f0-a951-af1954b0c257',
     metadata: [],
     metrics: [
       Models::Shared::AffiliateMetric.new(
@@ -217,7 +217,7 @@ req = Models::Operations::PatchAffiliatePartnerRequest.new(
     ],
     name: 'Harry Schumm',
     region: 'VN',
-    updated_at: DateTime.iso8601('2024-08-31T22:30:26.978Z'),
+    updated_at: DateTime.iso8601('2024-09-01T14:11:44.814Z'),
     username: 'harry.grant'
   ),
   connection_id: '<id>',
@@ -312,7 +312,7 @@ req = Models::Operations::UpdateAffiliatePartnerRequest.new(
     created_at: DateTime.iso8601('2020-05-07T10:20:02.883Z'),
     description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
     has_collaborated: false,
-    id: '96b026ec-1e0b-4b61-ba6e-8c4ccce0f41f',
+    id: '9bcbae1d-d68b-40f0-a951-af1954b0c257',
     metadata: [],
     metrics: [
       Models::Shared::AffiliateMetric.new(
@@ -335,7 +335,7 @@ req = Models::Operations::UpdateAffiliatePartnerRequest.new(
     ],
     name: 'Harry Schumm',
     region: 'VN',
-    updated_at: DateTime.iso8601('2024-08-31T22:30:26.978Z'),
+    updated_at: DateTime.iso8601('2024-09-01T14:11:44.814Z'),
     username: 'harry.grant'
   ),
   connection_id: '<id>',

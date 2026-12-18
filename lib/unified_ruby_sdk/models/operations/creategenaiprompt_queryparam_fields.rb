@@ -19,8 +19,6 @@ module UnifiedRubySDK
           MCP_URL = new('mcp_url')
           MCP_DEFERRED_TOOLS = new('mcp_deferred_tools')
           MCP_AUTHORIZATION_TOKEN = new('mcp_authorization_token')
-          QUESTIONS = new('questions')
-          ANSWERS = new('answers')
           SKILL_IDS = new('skill_ids')
           ID = new('id')
           PARENT_ID = new('parent_id')

@@ -31,9 +31,9 @@ res = s.program.create_affiliate_program(affiliate_program: Models::Shared::Affi
   commission_rate: 23.1,
   created_at: DateTime.iso8601('2022-01-28T02:01:16.336Z'),
   description: 'Summopere acervus triumphus est necessitatibus.',
-  end_at: DateTime.iso8601('2025-03-28T10:24:15.854Z'),
+  end_at: DateTime.iso8601('2025-03-29T01:42:09.478Z'),
   has_free_sample: true,
-  id: '7d45952e-f6d0-40ff-937e-27f139ac95c4',
+  id: 'a01757e4-6464-4b60-bd3c-c9a72a5871a5',
   item_ids: [],
   metadata: [],
   metrics: [
@@ -48,10 +48,10 @@ res = s.program.create_affiliate_program(affiliate_program: Models::Shared::Affi
   ],
   name: 'Handcrafted Baby collaboration',
   partner_ids: [],
-  start_at: DateTime.iso8601('2025-03-09T13:57:10.721Z'),
+  start_at: DateTime.iso8601('2025-03-10T05:15:04.345Z'),
   status: Models::Shared::AffiliateProgramStatus::ACTIVE,
   type: Models::Shared::AffiliateProgramType::OTHER,
-  updated_at: DateTime.iso8601('2026-07-28T06:31:05.715Z')
+  updated_at: DateTime.iso8601('2026-07-29T04:37:24.630Z')
 ), connection_id: '<id>')
 
 unless res.affiliate_program.nil?
@@ -188,9 +188,9 @@ req = Models::Operations::PatchAffiliateProgramRequest.new(
     commission_rate: 23.1,
     created_at: DateTime.iso8601('2022-01-28T02:01:16.336Z'),
     description: 'Summopere acervus triumphus est necessitatibus.',
-    end_at: DateTime.iso8601('2025-03-28T10:24:15.858Z'),
+    end_at: DateTime.iso8601('2025-03-29T01:42:09.486Z'),
     has_free_sample: true,
-    id: '62475ba2-d0a6-4e05-9798-20acd0d3a968',
+    id: '1f1c0eee-b1fb-40c4-b7d5-3dfbe34c41ed',
     item_ids: [],
     metadata: [],
     metrics: [
@@ -205,10 +205,10 @@ req = Models::Operations::PatchAffiliateProgramRequest.new(
     ],
     name: 'Handcrafted Baby collaboration',
     partner_ids: [],
-    start_at: DateTime.iso8601('2025-03-09T13:57:10.725Z'),
+    start_at: DateTime.iso8601('2025-03-10T05:15:04.353Z'),
     status: Models::Shared::AffiliateProgramStatus::ACTIVE,
     type: Models::Shared::AffiliateProgramType::OTHER,
-    updated_at: DateTime.iso8601('2026-07-28T06:31:05.721Z')
+    updated_at: DateTime.iso8601('2026-07-29T04:37:24.641Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -301,9 +301,9 @@ req = Models::Operations::UpdateAffiliateProgramRequest.new(
     commission_rate: 23.1,
     created_at: DateTime.iso8601('2022-01-28T02:01:16.336Z'),
     description: 'Summopere acervus triumphus est necessitatibus.',
-    end_at: DateTime.iso8601('2025-03-28T10:24:15.858Z'),
+    end_at: DateTime.iso8601('2025-03-29T01:42:09.486Z'),
     has_free_sample: true,
-    id: '62475ba2-d0a6-4e05-9798-20acd0d3a968',
+    id: '1f1c0eee-b1fb-40c4-b7d5-3dfbe34c41ed',
     item_ids: [],
     metadata: [],
     metrics: [
@@ -318,10 +318,10 @@ req = Models::Operations::UpdateAffiliateProgramRequest.new(
     ],
     name: 'Handcrafted Baby collaboration',
     partner_ids: [],
-    start_at: DateTime.iso8601('2025-03-09T13:57:10.725Z'),
+    start_at: DateTime.iso8601('2025-03-10T05:15:04.353Z'),
     status: Models::Shared::AffiliateProgramStatus::ACTIVE,
     type: Models::Shared::AffiliateProgramType::OTHER,
-    updated_at: DateTime.iso8601('2026-07-28T06:31:05.721Z')
+    updated_at: DateTime.iso8601('2026-07-29T04:37:24.641Z')
   ),
   connection_id: '<id>',
   id: '<id>'

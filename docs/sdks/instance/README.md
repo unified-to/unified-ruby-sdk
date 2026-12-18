@@ -46,7 +46,7 @@ res = s.instance.create_compute_instance(compute_instance: Models::Shared::Compu
   ],
   gpu_count: 0.0,
   has_internet_access: true,
-  id: 'd58b6792-642e-4c26-ad78-4ec67d23ebf7',
+  id: 'c1a70ae6-9660-49b3-ac5e-1197368c38f9',
   image: 'ubuntu:24.04',
   market: Models::Shared::Market::SPOT,
   memory_mb: 2048.0,
@@ -61,11 +61,11 @@ res = s.instance.create_compute_instance(compute_instance: Models::Shared::Compu
     port: 22.0,
     username: 'root'
   ),
-  started_at: DateTime.iso8601('2025-04-27T16:18:21.183Z'),
+  started_at: DateTime.iso8601('2025-04-28T06:56:13.288Z'),
   status: Models::Shared::ComputeInstanceStatus::ERROR,
   status_reason: 'Alioqui reiciendis arca.',
   type: Models::Shared::ComputeInstanceType::BAREMETAL,
-  updated_at: DateTime.iso8601('2025-07-24T03:57:01.113Z')
+  updated_at: DateTime.iso8601('2025-07-24T19:57:11.716Z')
 ), connection_id: '<id>')
 
 unless res.compute_instance.nil?
@@ -217,7 +217,7 @@ req = Models::Operations::PatchComputeInstanceRequest.new(
     ],
     gpu_count: 0.0,
     has_internet_access: true,
-    id: '4c351e60-a0de-4597-a25e-978f941a0a70',
+    id: '36ea7031-bbe1-4dbe-a18e-d99de0f5717e',
     image: 'ubuntu:24.04',
     market: Models::Shared::Market::SPOT,
     memory_mb: 2048.0,
@@ -232,11 +232,11 @@ req = Models::Operations::PatchComputeInstanceRequest.new(
       port: 22.0,
       username: 'root'
     ),
-    started_at: DateTime.iso8601('2025-04-27T16:18:21.192Z'),
+    started_at: DateTime.iso8601('2025-04-28T06:56:13.300Z'),
     status: Models::Shared::ComputeInstanceStatus::ERROR,
     status_reason: 'Alioqui reiciendis arca.',
     type: Models::Shared::ComputeInstanceType::BAREMETAL,
-    updated_at: DateTime.iso8601('2025-07-24T03:57:01.123Z')
+    updated_at: DateTime.iso8601('2025-07-24T19:57:11.730Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -344,7 +344,7 @@ req = Models::Operations::UpdateComputeInstanceRequest.new(
     ],
     gpu_count: 0.0,
     has_internet_access: true,
-    id: '4c351e60-a0de-4597-a25e-978f941a0a70',
+    id: '36ea7031-bbe1-4dbe-a18e-d99de0f5717e',
     image: 'ubuntu:24.04',
     market: Models::Shared::Market::SPOT,
     memory_mb: 2048.0,
@@ -359,11 +359,11 @@ req = Models::Operations::UpdateComputeInstanceRequest.new(
       port: 22.0,
       username: 'root'
     ),
-    started_at: DateTime.iso8601('2025-04-27T16:18:21.192Z'),
+    started_at: DateTime.iso8601('2025-04-28T06:56:13.300Z'),
     status: Models::Shared::ComputeInstanceStatus::ERROR,
     status_reason: 'Alioqui reiciendis arca.',
     type: Models::Shared::ComputeInstanceType::BAREMETAL,
-    updated_at: DateTime.iso8601('2025-07-24T03:57:01.123Z')
+    updated_at: DateTime.iso8601('2025-07-24T19:57:11.730Z')
   ),
   connection_id: '<id>',
   id: '<id>'
