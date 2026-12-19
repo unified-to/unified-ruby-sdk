@@ -14,7 +14,7 @@
 
 ## create_hris_taxonomy
 
-Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxonomy.
+Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxonomy.
 
 ### Example Usage
 
@@ -36,13 +36,13 @@ res = s.taxonomy.create_hris_taxonomy(hris_taxonomy: Models::Shared::HrisTaxonom
   created_at: DateTime.iso8601('2022-06-23T02:10:00.789Z'),
   description: 'Ea commodo turbo.',
   domain: 'Music',
-  id: 'b56d1d56-31ee-43d9-a3f2-373165f298ab',
+  id: '610ce0f1-c8d3-4e4f-882e-96d5b5cd67f2',
   is_active: false,
   metadata: [],
   name: 'Chief Accountability Representative',
   subcategory: 'Granite',
   type: Models::Shared::HrisTaxonomyType::KNOWLEDGE,
-  updated_at: DateTime.iso8601('2023-06-10T18:47:40.784Z'),
+  updated_at: DateTime.iso8601('2023-06-11T00:00:59.817Z'),
   url: 'https://happy-go-lucky-devastation.com'
 ), connection_id: '<id>')
 
@@ -204,7 +204,7 @@ end
 
 ## patch_hris_taxonomy
 
-Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -228,13 +228,13 @@ req = Models::Operations::PatchHrisTaxonomyRequest.new(
     created_at: DateTime.iso8601('2022-06-23T02:10:00.789Z'),
     description: 'Ea commodo turbo.',
     domain: 'Music',
-    id: 'c3a3061f-d494-4408-b083-87b0aa23e2e8',
+    id: '73b03c00-e3a4-4f56-b242-ace3106e8434',
     is_active: false,
     metadata: [],
     name: 'Chief Accountability Representative',
     subcategory: 'Granite',
     type: Models::Shared::HrisTaxonomyType::KNOWLEDGE,
-    updated_at: DateTime.iso8601('2023-06-10T18:47:40.786Z'),
+    updated_at: DateTime.iso8601('2023-06-11T00:00:59.819Z'),
     url: 'https://happy-go-lucky-devastation.com'
   ),
   connection_id: '<id>',
@@ -308,7 +308,7 @@ end
 
 ## update_hris_taxonomy
 
-Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -332,13 +332,13 @@ req = Models::Operations::UpdateHrisTaxonomyRequest.new(
     created_at: DateTime.iso8601('2022-06-23T02:10:00.789Z'),
     description: 'Ea commodo turbo.',
     domain: 'Music',
-    id: 'c3a3061f-d494-4408-b083-87b0aa23e2e8',
+    id: '73b03c00-e3a4-4f56-b242-ace3106e8434',
     is_active: false,
     metadata: [],
     name: 'Chief Accountability Representative',
     subcategory: 'Granite',
     type: Models::Shared::HrisTaxonomyType::KNOWLEDGE,
-    updated_at: DateTime.iso8601('2023-06-10T18:47:40.786Z'),
+    updated_at: DateTime.iso8601('2023-06-11T00:00:59.819Z'),
     url: 'https://happy-go-lucky-devastation.com'
   ),
   connection_id: '<id>',

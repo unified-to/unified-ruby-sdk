@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(repo_commit: Models::Shared::RepoCommit, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateRepoCommitQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateRepoCommitResponse) }
     def create_repo_commit(repo_commit:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_repo_commit - Create a commit
-      # Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Returns the created RepoCommit.
+      # Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoCommit.
       request = Models::Operations::CreateRepoCommitRequest.new(
         repo_commit: repo_commit,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchRepoCommitRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchRepoCommitResponse) }
     def patch_repo_commit(request:, timeout_ms: nil, http_headers: nil)
       # patch_repo_commit - Update a commit
-      # Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+      # Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateRepoCommitRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateRepoCommitResponse) }
     def update_repo_commit(request:, timeout_ms: nil, http_headers: nil)
       # update_repo_commit - Update a commit
-      # Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+      # Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

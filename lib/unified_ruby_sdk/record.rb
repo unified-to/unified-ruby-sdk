@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(datastore_record: Models::Shared::DatastoreRecord, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateDatastoreRecordQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateDatastoreRecordResponse) }
     def create_datastore_record(datastore_record:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_datastore_record - Create a record
-      # Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Returns the created DatastoreRecord.
+      # Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreRecord.
       request = Models::Operations::CreateDatastoreRecordRequest.new(
         datastore_record: datastore_record,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchDatastoreRecordRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchDatastoreRecordResponse) }
     def patch_datastore_record(request:, timeout_ms: nil, http_headers: nil)
       # patch_datastore_record - Update a record
-      # Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+      # Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateDatastoreRecordRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateDatastoreRecordResponse) }
     def update_datastore_record(request:, timeout_ms: nil, http_headers: nil)
       # update_datastore_record - Update a record
-      # Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+      # Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

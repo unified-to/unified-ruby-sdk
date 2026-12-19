@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(cdp_profile: Models::Shared::CdpProfile, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCdpProfileQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCdpProfileResponse) }
     def create_cdp_profile(cdp_profile:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_cdp_profile - Create a profile
-      # Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to the provider's API. Returns the created CdpProfile.
+      # Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpProfile.
       request = Models::Operations::CreateCdpProfileRequest.new(
         cdp_profile: cdp_profile,
         connection_id: connection_id,
@@ -644,7 +644,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCdpProfileRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCdpProfileResponse) }
     def patch_cdp_profile(request:, timeout_ms: nil, http_headers: nil)
       # patch_cdp_profile - Update a profile
-      # Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body.
+      # Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -891,7 +891,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCdpProfileRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCdpProfileResponse) }
     def update_cdp_profile(request:, timeout_ms: nil, http_headers: nil)
       # update_cdp_profile - Update a profile
-      # Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body.
+      # Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

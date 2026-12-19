@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ads_conversionevent: Models::Shared::AdsConversionevent, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsConversioneventQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsConversioneventResponse) }
     def create_ads_conversionevent(ads_conversionevent:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_conversionevent - Create a conversionevent
-      # Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Returns the created AdsConversionevent.
+      # Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversionevent.
       request = Models::Operations::CreateAdsConversioneventRequest.new(
         ads_conversionevent: ads_conversionevent,
         connection_id: connection_id,

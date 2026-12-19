@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ads_group: Models::Shared::AdsGroup, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsGroupQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsGroupResponse) }
     def create_ads_group(ads_group:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_group - Create a group
-      # Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Returns the created AdsGroup.
+      # Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsGroup.
       request = Models::Operations::CreateAdsGroupRequest.new(
         ads_group: ads_group,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(hris_group: Models::Shared::HrisGroup, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisGroupQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisGroupResponse) }
     def create_hris_group(hris_group:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_group - Create a group
-      # Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Returns the created HrisGroup.
+      # Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisGroup.
       request = Models::Operations::CreateHrisGroupRequest.new(
         hris_group: hris_group,
         connection_id: connection_id,
@@ -1365,7 +1365,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsGroupRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsGroupResponse) }
     def patch_ads_group(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_group - Update a group
-      # Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+      # Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1491,7 +1491,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisGroupRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisGroupResponse) }
     def patch_hris_group(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_group - Update a group
-      # Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+      # Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2104,7 +2104,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsGroupRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsGroupResponse) }
     def update_ads_group(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_group - Update a group
-      # Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+      # Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2230,7 +2230,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisGroupRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisGroupResponse) }
     def update_hris_group(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_group - Update a group
-      # Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+      # Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

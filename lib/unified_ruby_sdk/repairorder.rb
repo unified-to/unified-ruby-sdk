@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(dms_repairorder: Models::Shared::DmsRepairorder, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateDmsRepairorderQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateDmsRepairorderResponse) }
     def create_dms_repairorder(dms_repairorder:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_dms_repairorder - Create a repairorder
-      # Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Returns the created DmsRepairorder.
+      # Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsRepairorder.
       request = Models::Operations::CreateDmsRepairorderRequest.new(
         dms_repairorder: dms_repairorder,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchDmsRepairorderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchDmsRepairorderResponse) }
     def patch_dms_repairorder(request:, timeout_ms: nil, http_headers: nil)
       # patch_dms_repairorder - Update a repairorder
-      # Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+      # Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -536,7 +536,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateDmsRepairorderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateDmsRepairorderResponse) }
     def update_dms_repairorder(request:, timeout_ms: nil, http_headers: nil)
       # update_dms_repairorder - Update a repairorder
-      # Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+      # Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

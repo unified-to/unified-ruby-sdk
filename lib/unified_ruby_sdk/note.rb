@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ticketing_note: Models::Shared::TicketingNote, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateTicketingNoteQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateTicketingNoteResponse) }
     def create_ticketing_note(ticketing_note:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ticketing_note - Create a note
-      # Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Returns the created TicketingNote.
+      # Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingNote.
       request = Models::Operations::CreateTicketingNoteRequest.new(
         ticketing_note: ticketing_note,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchTicketingNoteRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchTicketingNoteResponse) }
     def patch_ticketing_note(request:, timeout_ms: nil, http_headers: nil)
       # patch_ticketing_note - Update a note
-      # Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+      # Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateTicketingNoteRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateTicketingNoteResponse) }
     def update_ticketing_note(request:, timeout_ms: nil, http_headers: nil)
       # update_ticketing_note - Update a note
-      # Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+      # Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ticketing_customer: Models::Shared::TicketingCustomer, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateTicketingCustomerQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateTicketingCustomerResponse) }
     def create_ticketing_customer(ticketing_customer:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ticketing_customer - Create a customer
-      # Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Returns the created TicketingCustomer.
+      # Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCustomer.
       request = Models::Operations::CreateTicketingCustomerRequest.new(
         ticketing_customer: ticketing_customer,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchTicketingCustomerRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchTicketingCustomerResponse) }
     def patch_ticketing_customer(request:, timeout_ms: nil, http_headers: nil)
       # patch_ticketing_customer - Update a customer
-      # Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+      # Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateTicketingCustomerRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateTicketingCustomerResponse) }
     def update_ticketing_customer(request:, timeout_ms: nil, http_headers: nil)
       # update_ticketing_customer - Update a customer
-      # Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+      # Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

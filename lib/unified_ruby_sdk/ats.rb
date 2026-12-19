@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ats_activity: Models::Shared::AtsActivity, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAtsActivityQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAtsActivityResponse) }
     def create_ats_activity(ats_activity:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ats_activity - Create an activity
-      # Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Returns the created AtsActivity.
+      # Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsActivity.
       request = Models::Operations::CreateAtsActivityRequest.new(
         ats_activity: ats_activity,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(ats_application: Models::Shared::AtsApplication, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAtsApplicationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAtsApplicationResponse) }
     def create_ats_application(ats_application:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ats_application - Create an application
-      # Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Returns the created AtsApplication.
+      # Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsApplication.
       request = Models::Operations::CreateAtsApplicationRequest.new(
         ats_application: ats_application,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(ats_candidate: Models::Shared::AtsCandidate, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAtsCandidateQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAtsCandidateResponse) }
     def create_ats_candidate(ats_candidate:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ats_candidate - Create a candidate
-      # Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Returns the created AtsCandidate.
+      # Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCandidate.
       request = Models::Operations::CreateAtsCandidateRequest.new(
         ats_candidate: ats_candidate,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(ats_company: Models::Shared::AtsCompany, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAtsCompanyQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAtsCompanyResponse) }
     def create_ats_company(ats_company:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ats_company - Create a company
-      # Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Returns the created AtsCompany.
+      # Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCompany.
       request = Models::Operations::CreateAtsCompanyRequest.new(
         ats_company: ats_company,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(ats_document: Models::Shared::AtsDocument, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAtsDocumentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAtsDocumentResponse) }
     def create_ats_document(ats_document:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ats_document - Create a document
-      # Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Returns the created AtsDocument.
+      # Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsDocument.
       request = Models::Operations::CreateAtsDocumentRequest.new(
         ats_document: ats_document,
         connection_id: connection_id,
@@ -704,7 +704,7 @@ module UnifiedRubySDK
     sig { params(ats_interview: Models::Shared::AtsInterview, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAtsInterviewQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAtsInterviewResponse) }
     def create_ats_interview(ats_interview:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ats_interview - Create an interview
-      # Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Returns the created AtsInterview.
+      # Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsInterview.
       request = Models::Operations::CreateAtsInterviewRequest.new(
         ats_interview: ats_interview,
         connection_id: connection_id,
@@ -836,7 +836,7 @@ module UnifiedRubySDK
     sig { params(ats_job: Models::Shared::AtsJob, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAtsJobQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAtsJobResponse) }
     def create_ats_job(ats_job:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ats_job - Create a job
-      # Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Returns the created AtsJob.
+      # Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsJob.
       request = Models::Operations::CreateAtsJobRequest.new(
         ats_job: ats_job,
         connection_id: connection_id,
@@ -968,7 +968,7 @@ module UnifiedRubySDK
     sig { params(ats_scorecard: Models::Shared::AtsScorecard, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAtsScorecardQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAtsScorecardResponse) }
     def create_ats_scorecard(ats_scorecard:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ats_scorecard - Create a scorecard
-      # Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Returns the created AtsScorecard.
+      # Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsScorecard.
       request = Models::Operations::CreateAtsScorecardRequest.new(
         ats_scorecard: ats_scorecard,
         connection_id: connection_id,
@@ -3206,7 +3206,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAtsActivityRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAtsActivityResponse) }
     def patch_ats_activity(request:, timeout_ms: nil, http_headers: nil)
       # patch_ats_activity - Update an activity
-      # Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+      # Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3332,7 +3332,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAtsApplicationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAtsApplicationResponse) }
     def patch_ats_application(request:, timeout_ms: nil, http_headers: nil)
       # patch_ats_application - Update an application
-      # Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+      # Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3458,7 +3458,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAtsCandidateRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAtsCandidateResponse) }
     def patch_ats_candidate(request:, timeout_ms: nil, http_headers: nil)
       # patch_ats_candidate - Update a candidate
-      # Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+      # Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3584,7 +3584,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAtsCompanyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAtsCompanyResponse) }
     def patch_ats_company(request:, timeout_ms: nil, http_headers: nil)
       # patch_ats_company - Update a company
-      # Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+      # Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3710,7 +3710,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAtsDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAtsDocumentResponse) }
     def patch_ats_document(request:, timeout_ms: nil, http_headers: nil)
       # patch_ats_document - Update a document
-      # Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+      # Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3836,7 +3836,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAtsInterviewRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAtsInterviewResponse) }
     def patch_ats_interview(request:, timeout_ms: nil, http_headers: nil)
       # patch_ats_interview - Update an interview
-      # Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+      # Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3962,7 +3962,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAtsJobRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAtsJobResponse) }
     def patch_ats_job(request:, timeout_ms: nil, http_headers: nil)
       # patch_ats_job - Update a job
-      # Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+      # Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4088,7 +4088,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAtsScorecardRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAtsScorecardResponse) }
     def patch_ats_scorecard(request:, timeout_ms: nil, http_headers: nil)
       # patch_ats_scorecard - Update a scorecard
-      # Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+      # Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5182,7 +5182,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAtsActivityRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAtsActivityResponse) }
     def update_ats_activity(request:, timeout_ms: nil, http_headers: nil)
       # update_ats_activity - Update an activity
-      # Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+      # Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5308,7 +5308,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAtsApplicationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAtsApplicationResponse) }
     def update_ats_application(request:, timeout_ms: nil, http_headers: nil)
       # update_ats_application - Update an application
-      # Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+      # Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5434,7 +5434,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAtsCandidateRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAtsCandidateResponse) }
     def update_ats_candidate(request:, timeout_ms: nil, http_headers: nil)
       # update_ats_candidate - Update a candidate
-      # Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+      # Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5560,7 +5560,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAtsCompanyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAtsCompanyResponse) }
     def update_ats_company(request:, timeout_ms: nil, http_headers: nil)
       # update_ats_company - Update a company
-      # Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+      # Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5686,7 +5686,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAtsDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAtsDocumentResponse) }
     def update_ats_document(request:, timeout_ms: nil, http_headers: nil)
       # update_ats_document - Update a document
-      # Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+      # Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5812,7 +5812,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAtsInterviewRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAtsInterviewResponse) }
     def update_ats_interview(request:, timeout_ms: nil, http_headers: nil)
       # update_ats_interview - Update an interview
-      # Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+      # Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5938,7 +5938,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAtsJobRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAtsJobResponse) }
     def update_ats_job(request:, timeout_ms: nil, http_headers: nil)
       # update_ats_job - Update a job
-      # Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+      # Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6064,7 +6064,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAtsScorecardRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAtsScorecardResponse) }
     def update_ats_scorecard(request:, timeout_ms: nil, http_headers: nil)
       # update_ats_scorecard - Update a scorecard
-      # Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+      # Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

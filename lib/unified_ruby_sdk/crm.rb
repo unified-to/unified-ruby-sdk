@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(crm_company: Models::Shared::CrmCompany, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCrmCompanyQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCrmCompanyResponse) }
     def create_crm_company(crm_company:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_crm_company - Create a company
-      # Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Returns the created CrmCompany.
+      # Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
       request = Models::Operations::CreateCrmCompanyRequest.new(
         crm_company: crm_company,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(crm_contact: Models::Shared::CrmContact, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCrmContactQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCrmContactResponse) }
     def create_crm_contact(crm_contact:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_crm_contact - Create a contact
-      # Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Returns the created CrmContact.
+      # Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmContact.
       request = Models::Operations::CreateCrmContactRequest.new(
         crm_contact: crm_contact,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(crm_deal: Models::Shared::CrmDeal, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCrmDealQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCrmDealResponse) }
     def create_crm_deal(crm_deal:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_crm_deal - Create a deal
-      # Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Returns the created CrmDeal.
+      # Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmDeal.
       request = Models::Operations::CreateCrmDealRequest.new(
         crm_deal: crm_deal,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(crm_event: Models::Shared::CrmEvent, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCrmEventQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCrmEventResponse) }
     def create_crm_event(crm_event:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_crm_event - Create an event
-      # Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Returns the created CrmEvent.
+      # Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
       request = Models::Operations::CreateCrmEventRequest.new(
         crm_event: crm_event,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(crm_lead: Models::Shared::CrmLead, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCrmLeadQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCrmLeadResponse) }
     def create_crm_lead(crm_lead:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_crm_lead - Create a lead
-      # Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the provider's API. Returns the created CrmLead.
+      # Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmLead.
       request = Models::Operations::CreateCrmLeadRequest.new(
         crm_lead: crm_lead,
         connection_id: connection_id,
@@ -704,7 +704,7 @@ module UnifiedRubySDK
     sig { params(crm_pipeline: Models::Shared::CrmPipeline, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCrmPipelineQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCrmPipelineResponse) }
     def create_crm_pipeline(crm_pipeline:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_crm_pipeline - Create a pipeline
-      # Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Returns the created CrmPipeline.
+      # Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmPipeline.
       request = Models::Operations::CreateCrmPipelineRequest.new(
         crm_pipeline: crm_pipeline,
         connection_id: connection_id,
@@ -2354,7 +2354,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCrmCompanyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCrmCompanyResponse) }
     def patch_crm_company(request:, timeout_ms: nil, http_headers: nil)
       # patch_crm_company - Update a company
-      # Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+      # Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2480,7 +2480,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCrmContactRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCrmContactResponse) }
     def patch_crm_contact(request:, timeout_ms: nil, http_headers: nil)
       # patch_crm_contact - Update a contact
-      # Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+      # Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2606,7 +2606,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCrmDealRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCrmDealResponse) }
     def patch_crm_deal(request:, timeout_ms: nil, http_headers: nil)
       # patch_crm_deal - Update a deal
-      # Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+      # Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2732,7 +2732,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCrmEventRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCrmEventResponse) }
     def patch_crm_event(request:, timeout_ms: nil, http_headers: nil)
       # patch_crm_event - Update an event
-      # Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+      # Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2858,7 +2858,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCrmLeadRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCrmLeadResponse) }
     def patch_crm_lead(request:, timeout_ms: nil, http_headers: nil)
       # patch_crm_lead - Update a lead
-      # Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body.
+      # Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2984,7 +2984,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCrmPipelineRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCrmPipelineResponse) }
     def patch_crm_pipeline(request:, timeout_ms: nil, http_headers: nil)
       # patch_crm_pipeline - Update a pipeline
-      # Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+      # Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3836,7 +3836,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCrmCompanyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCrmCompanyResponse) }
     def update_crm_company(request:, timeout_ms: nil, http_headers: nil)
       # update_crm_company - Update a company
-      # Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+      # Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3962,7 +3962,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCrmContactRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCrmContactResponse) }
     def update_crm_contact(request:, timeout_ms: nil, http_headers: nil)
       # update_crm_contact - Update a contact
-      # Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+      # Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4088,7 +4088,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCrmDealRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCrmDealResponse) }
     def update_crm_deal(request:, timeout_ms: nil, http_headers: nil)
       # update_crm_deal - Update a deal
-      # Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+      # Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4214,7 +4214,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCrmEventRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCrmEventResponse) }
     def update_crm_event(request:, timeout_ms: nil, http_headers: nil)
       # update_crm_event - Update an event
-      # Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+      # Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4340,7 +4340,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCrmLeadRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCrmLeadResponse) }
     def update_crm_lead(request:, timeout_ms: nil, http_headers: nil)
       # update_crm_lead - Update a lead
-      # Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body.
+      # Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4466,7 +4466,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCrmPipelineRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCrmPipelineResponse) }
     def update_crm_pipeline(request:, timeout_ms: nil, http_headers: nil)
       # update_crm_pipeline - Update a pipeline
-      # Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+      # Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

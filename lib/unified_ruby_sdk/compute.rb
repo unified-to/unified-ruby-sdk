@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(compute_deployment: Models::Shared::ComputeDeployment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateComputeDeploymentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateComputeDeploymentResponse) }
     def create_compute_deployment(compute_deployment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_compute_deployment - Create a deployment
-      # Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Returns the created ComputeDeployment.
+      # Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDeployment.
       request = Models::Operations::CreateComputeDeploymentRequest.new(
         compute_deployment: compute_deployment,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(compute_domain: Models::Shared::ComputeDomain, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateComputeDomainQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateComputeDomainResponse) }
     def create_compute_domain(compute_domain:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_compute_domain - Create a domain
-      # Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Returns the created ComputeDomain.
+      # Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDomain.
       request = Models::Operations::CreateComputeDomainRequest.new(
         compute_domain: compute_domain,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(compute_envvar: Models::Shared::ComputeEnvvar, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateComputeEnvvarQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateComputeEnvvarResponse) }
     def create_compute_envvar(compute_envvar:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_compute_envvar - Create an envvar
-      # Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Returns the created ComputeEnvvar.
+      # Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeEnvvar.
       request = Models::Operations::CreateComputeEnvvarRequest.new(
         compute_envvar: compute_envvar,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(compute_instance: Models::Shared::ComputeInstance, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateComputeInstanceQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateComputeInstanceResponse) }
     def create_compute_instance(compute_instance:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_compute_instance - Create an instance
-      # Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Returns the created ComputeInstance.
+      # Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeInstance.
       request = Models::Operations::CreateComputeInstanceRequest.new(
         compute_instance: compute_instance,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(compute_key: Models::Shared::ComputeKey, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateComputeKeyQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateComputeKeyResponse) }
     def create_compute_key(compute_key:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_compute_key - Create a key
-      # Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Returns the created ComputeKey.
+      # Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeKey.
       request = Models::Operations::CreateComputeKeyRequest.new(
         compute_key: compute_key,
         connection_id: connection_id,
@@ -704,7 +704,7 @@ module UnifiedRubySDK
     sig { params(compute_service: Models::Shared::ComputeService, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateComputeServiceQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateComputeServiceResponse) }
     def create_compute_service(compute_service:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_compute_service - Create a service
-      # Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Returns the created ComputeService.
+      # Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeService.
       request = Models::Operations::CreateComputeServiceRequest.new(
         compute_service: compute_service,
         connection_id: connection_id,
@@ -836,7 +836,7 @@ module UnifiedRubySDK
     sig { params(compute_snapshot: Models::Shared::ComputeSnapshot, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateComputeSnapshotQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateComputeSnapshotResponse) }
     def create_compute_snapshot(compute_snapshot:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_compute_snapshot - Create a snapshot
-      # Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Returns the created ComputeSnapshot.
+      # Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeSnapshot.
       request = Models::Operations::CreateComputeSnapshotRequest.new(
         compute_snapshot: compute_snapshot,
         connection_id: connection_id,
@@ -968,7 +968,7 @@ module UnifiedRubySDK
     sig { params(compute_template: Models::Shared::ComputeTemplate, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateComputeTemplateQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateComputeTemplateResponse) }
     def create_compute_template(compute_template:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_compute_template - Create a template
-      # Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Returns the created ComputeTemplate.
+      # Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeTemplate.
       request = Models::Operations::CreateComputeTemplateRequest.new(
         compute_template: compute_template,
         connection_id: connection_id,
@@ -1100,7 +1100,7 @@ module UnifiedRubySDK
     sig { params(compute_volume: Models::Shared::ComputeVolume, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateComputeVolumeQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateComputeVolumeResponse) }
     def create_compute_volume(compute_volume:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_compute_volume - Create a volume
-      # Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Returns the created ComputeVolume.
+      # Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeVolume.
       request = Models::Operations::CreateComputeVolumeRequest.new(
         compute_volume: compute_volume,
         connection_id: connection_id,
@@ -3920,7 +3920,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchComputeDeploymentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchComputeDeploymentResponse) }
     def patch_compute_deployment(request:, timeout_ms: nil, http_headers: nil)
       # patch_compute_deployment - Update a deployment
-      # Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+      # Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4046,7 +4046,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchComputeDomainRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchComputeDomainResponse) }
     def patch_compute_domain(request:, timeout_ms: nil, http_headers: nil)
       # patch_compute_domain - Update a domain
-      # Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+      # Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4172,7 +4172,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchComputeEnvvarRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchComputeEnvvarResponse) }
     def patch_compute_envvar(request:, timeout_ms: nil, http_headers: nil)
       # patch_compute_envvar - Update an envvar
-      # Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+      # Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4298,7 +4298,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchComputeInstanceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchComputeInstanceResponse) }
     def patch_compute_instance(request:, timeout_ms: nil, http_headers: nil)
       # patch_compute_instance - Update an instance
-      # Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+      # Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4424,7 +4424,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchComputeKeyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchComputeKeyResponse) }
     def patch_compute_key(request:, timeout_ms: nil, http_headers: nil)
       # patch_compute_key - Update a key
-      # Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+      # Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4550,7 +4550,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchComputeServiceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchComputeServiceResponse) }
     def patch_compute_service(request:, timeout_ms: nil, http_headers: nil)
       # patch_compute_service - Update a service
-      # Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+      # Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4676,7 +4676,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchComputeSnapshotRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchComputeSnapshotResponse) }
     def patch_compute_snapshot(request:, timeout_ms: nil, http_headers: nil)
       # patch_compute_snapshot - Update a snapshot
-      # Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+      # Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4802,7 +4802,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchComputeTemplateRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchComputeTemplateResponse) }
     def patch_compute_template(request:, timeout_ms: nil, http_headers: nil)
       # patch_compute_template - Update a template
-      # Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+      # Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4928,7 +4928,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchComputeVolumeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchComputeVolumeResponse) }
     def patch_compute_volume(request:, timeout_ms: nil, http_headers: nil)
       # patch_compute_volume - Update a volume
-      # Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+      # Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6143,7 +6143,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateComputeDeploymentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateComputeDeploymentResponse) }
     def update_compute_deployment(request:, timeout_ms: nil, http_headers: nil)
       # update_compute_deployment - Update a deployment
-      # Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+      # Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6269,7 +6269,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateComputeDomainRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateComputeDomainResponse) }
     def update_compute_domain(request:, timeout_ms: nil, http_headers: nil)
       # update_compute_domain - Update a domain
-      # Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+      # Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6395,7 +6395,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateComputeEnvvarRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateComputeEnvvarResponse) }
     def update_compute_envvar(request:, timeout_ms: nil, http_headers: nil)
       # update_compute_envvar - Update an envvar
-      # Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+      # Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6521,7 +6521,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateComputeInstanceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateComputeInstanceResponse) }
     def update_compute_instance(request:, timeout_ms: nil, http_headers: nil)
       # update_compute_instance - Update an instance
-      # Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+      # Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6647,7 +6647,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateComputeKeyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateComputeKeyResponse) }
     def update_compute_key(request:, timeout_ms: nil, http_headers: nil)
       # update_compute_key - Update a key
-      # Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+      # Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6773,7 +6773,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateComputeServiceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateComputeServiceResponse) }
     def update_compute_service(request:, timeout_ms: nil, http_headers: nil)
       # update_compute_service - Update a service
-      # Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+      # Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6899,7 +6899,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateComputeSnapshotRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateComputeSnapshotResponse) }
     def update_compute_snapshot(request:, timeout_ms: nil, http_headers: nil)
       # update_compute_snapshot - Update a snapshot
-      # Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+      # Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7025,7 +7025,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateComputeTemplateRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateComputeTemplateResponse) }
     def update_compute_template(request:, timeout_ms: nil, http_headers: nil)
       # update_compute_template - Update a template
-      # Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+      # Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7151,7 +7151,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateComputeVolumeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateComputeVolumeResponse) }
     def update_compute_volume(request:, timeout_ms: nil, http_headers: nil)
       # update_compute_volume - Update a volume
-      # Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+      # Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

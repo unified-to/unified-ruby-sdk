@@ -32,7 +32,7 @@
 
 ## create_analytics_event
 
-Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsEvent.
+Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsEvent.
 
 ### Example Usage
 
@@ -49,13 +49,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.event.create_analytics_event(analytics_event: Models::Shared::AnalyticsEvent.new(
   created_at: DateTime.iso8601('2023-06-21T03:13:22.954Z'),
   event_type: Models::Shared::EventType::SCREEN_VIEW,
-  id: 'a470cadb-a284-49c7-82af-140248cf59a9',
+  id: '705e72a9-01fb-4143-a8ec-1eea886ef849',
   metadata: {
     'key' => Models::Shared::PropertyAnalyticsEventMetadata.new,
   },
   name: 'page_view',
   page_url: 'https://colossal-intellect.info/',
-  updated_at: DateTime.iso8601('2023-09-29T05:31:35.161Z')
+  updated_at: DateTime.iso8601('2023-09-29T07:25:48.563Z')
 ), connection_id: '<id>')
 
 unless res.analytics_event.nil?
@@ -85,7 +85,7 @@ end
 
 ## create_calendar_event
 
-Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Returns the created CalendarEvent.
+Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
 
 ### Example Usage
 
@@ -103,9 +103,9 @@ res = s.event.create_calendar_event(calendar_event: Models::Shared::CalendarEven
   attachments: [],
   conference: [],
   created_at: '2019-08-04T14:33:51.814Z',
-  end_at: '2020-05-30T18:06:12.532Z',
+  end_at: '2020-05-30T20:48:30.842Z',
   has_conference: false,
-  id: '47b1e5c8-410c-4108-9f4b-2f9279ce049b',
+  id: '80577976-5790-48cf-8753-4c2945c756b9',
   is_all_day: false,
   is_free: false,
   is_private: false,
@@ -115,15 +115,15 @@ res = s.event.create_calendar_event(calendar_event: Models::Shared::CalendarEven
   recurrence: [
     Models::Shared::CalendarEventRecurrence.new(
       count: 4.0,
-      end_at: DateTime.iso8601('2025-05-08T22:59:21.451Z'),
+      end_at: DateTime.iso8601('2025-05-09T17:57:17.294Z'),
       excluded_dates: [
-        '2024-03-09T22:27:31.412Z',
+        '2024-03-10T13:35:37.378Z',
       ],
       frequency: Models::Shared::CalendarEventRecurrenceFrequency::YEARLY,
       included_dates: [
-        '2023-08-07T13:53:39.507Z',
-        '2025-03-08T21:25:35.159Z',
-        '2024-05-09T10:38:57.841Z',
+        '2023-08-08T03:05:18.202Z',
+        '2025-03-09T15:50:29.740Z',
+        '2024-05-10T02:19:46.992Z',
       ],
       interval: 7.0,
       on_days: [
@@ -460,11 +460,11 @@ res = s.event.create_calendar_event(calendar_event: Models::Shared::CalendarEven
       week_start: Models::Shared::WeekStart::TU
     ),
   ],
-  start_at: '2020-05-30T08:40:24.440Z',
+  start_at: '2020-05-30T11:22:30.001Z',
   status: Models::Shared::CalendarEventStatus::CONFIRMED,
   subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
   timezone: 'Europe/Moscow',
-  updated_at: '2020-07-07T11:58:58.338Z',
+  updated_at: '2020-07-07T15:01:41.286Z',
   web_url: 'https://good-natured-numeracy.net'
 ), connection_id: '<id>')
 
@@ -495,7 +495,7 @@ end
 
 ## create_cdp_event
 
-Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Returns the created CdpEvent.
+Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
 
 ### Example Usage
 
@@ -538,7 +538,7 @@ end
 
 ## create_crm_event
 
-Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Returns the created CrmEvent.
+Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
 
 ### Example Usage
 
@@ -556,13 +556,13 @@ res = s.event.create_crm_event(crm_event: Models::Shared::CrmEvent.new(
   call: Models::Shared::PropertyCrmEventCall.new(
     description: 'Accusantium attero deludo.',
     duration: 64.0,
-    start_at: DateTime.iso8601('2025-01-20T19:26:12.618Z')
+    start_at: DateTime.iso8601('2025-01-21T12:30:24.783Z')
   ),
   created_at: DateTime.iso8601('2020-07-14T04:53:23.784Z'),
-  id: '438a3cf7-4193-4014-8bff-87b93aaf5d52',
+  id: '91957d92-2cdd-4d44-8b99-81737aaf43a9',
   metadata: [],
   type: Models::Shared::CrmEventType::CALL,
-  updated_at: DateTime.iso8601('2026-12-08T06:18:22.285Z')
+  updated_at: DateTime.iso8601('2026-12-09T06:28:15.658Z')
 ), connection_id: '<id>')
 
 unless res.crm_event.nil?
@@ -1027,7 +1027,7 @@ end
 
 ## patch_calendar_event
 
-Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1047,9 +1047,9 @@ req = Models::Operations::PatchCalendarEventRequest.new(
     attachments: [],
     conference: [],
     created_at: '2019-08-04T14:33:51.814Z',
-    end_at: '2020-05-30T18:06:12.534Z',
+    end_at: '2020-05-30T20:48:30.844Z',
     has_conference: false,
-    id: '3c8420f6-e429-4a42-8c34-9357bc9fbbe2',
+    id: '2928ed59-115b-4e04-8ef4-402bf2b6f929',
     is_all_day: false,
     is_free: false,
     is_private: false,
@@ -1059,15 +1059,15 @@ req = Models::Operations::PatchCalendarEventRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 4.0,
-        end_at: DateTime.iso8601('2025-05-08T22:59:21.469Z'),
+        end_at: DateTime.iso8601('2025-05-09T17:57:17.309Z'),
         excluded_dates: [
-          '2024-03-09T22:27:31.426Z',
+          '2024-03-10T13:35:37.390Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::YEARLY,
         included_dates: [
-          '2023-08-07T13:53:39.519Z',
-          '2025-03-08T21:25:35.176Z',
-          '2024-05-09T10:38:57.856Z',
+          '2023-08-08T03:05:18.212Z',
+          '2025-03-09T15:50:29.754Z',
+          '2024-05-10T02:19:47.005Z',
         ],
         interval: 7.0,
         on_days: [
@@ -1404,11 +1404,11 @@ req = Models::Operations::PatchCalendarEventRequest.new(
         week_start: Models::Shared::WeekStart::TU
       ),
     ],
-    start_at: '2020-05-30T08:40:24.442Z',
+    start_at: '2020-05-30T11:22:30.003Z',
     status: Models::Shared::CalendarEventStatus::CONFIRMED,
     subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
     timezone: 'Europe/Moscow',
-    updated_at: '2020-07-07T11:58:58.341Z',
+    updated_at: '2020-07-07T15:01:41.288Z',
     web_url: 'https://good-natured-numeracy.net'
   ),
   connection_id: '<id>',
@@ -1440,7 +1440,7 @@ end
 
 ## patch_cdp_event
 
-Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1486,7 +1486,7 @@ end
 
 ## patch_crm_event
 
-Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1506,13 +1506,13 @@ req = Models::Operations::PatchCrmEventRequest.new(
     call: Models::Shared::PropertyCrmEventCall.new(
       description: 'Accusantium attero deludo.',
       duration: 64.0,
-      start_at: DateTime.iso8601('2025-01-20T19:26:12.632Z')
+      start_at: DateTime.iso8601('2025-01-21T12:30:24.795Z')
     ),
     created_at: DateTime.iso8601('2020-07-14T04:53:23.784Z'),
-    id: 'd48b7f0f-0af0-48c0-96f6-d4d4b007cbcb',
+    id: '95f8240b-cc16-4b5a-9157-3f15b1c62ef6',
     metadata: [],
     type: Models::Shared::CrmEventType::CALL,
-    updated_at: DateTime.iso8601('2026-12-08T06:18:22.305Z')
+    updated_at: DateTime.iso8601('2026-12-09T06:28:15.675Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1543,7 +1543,7 @@ end
 
 ## patch_messaging_event
 
-Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1565,7 +1565,7 @@ req = Models::Operations::PatchMessagingEventRequest.new(
       name: ''
     ),
     created_at: DateTime.iso8601('2019-05-30T19:44:46.461Z'),
-    id: 'd6b5b1b8-25ca-4524-a0dd-40a388fd3af1',
+    id: '5785c6b1-b95d-4c2d-a8b6-f7fbd3eaebf0',
     is_replacing_original: false,
     metadata: [],
     type: Models::Shared::MessagingEventType::BUTTON_CLICK
@@ -1725,7 +1725,7 @@ end
 
 ## update_calendar_event
 
-Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1745,9 +1745,9 @@ req = Models::Operations::UpdateCalendarEventRequest.new(
     attachments: [],
     conference: [],
     created_at: '2019-08-04T14:33:51.814Z',
-    end_at: '2020-05-30T18:06:12.534Z',
+    end_at: '2020-05-30T20:48:30.844Z',
     has_conference: false,
-    id: '3c8420f6-e429-4a42-8c34-9357bc9fbbe2',
+    id: '2928ed59-115b-4e04-8ef4-402bf2b6f929',
     is_all_day: false,
     is_free: false,
     is_private: false,
@@ -1757,15 +1757,15 @@ req = Models::Operations::UpdateCalendarEventRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 4.0,
-        end_at: DateTime.iso8601('2025-05-08T22:59:21.469Z'),
+        end_at: DateTime.iso8601('2025-05-09T17:57:17.309Z'),
         excluded_dates: [
-          '2024-03-09T22:27:31.426Z',
+          '2024-03-10T13:35:37.390Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::YEARLY,
         included_dates: [
-          '2023-08-07T13:53:39.519Z',
-          '2025-03-08T21:25:35.176Z',
-          '2024-05-09T10:38:57.856Z',
+          '2023-08-08T03:05:18.212Z',
+          '2025-03-09T15:50:29.754Z',
+          '2024-05-10T02:19:47.005Z',
         ],
         interval: 7.0,
         on_days: [
@@ -2102,11 +2102,11 @@ req = Models::Operations::UpdateCalendarEventRequest.new(
         week_start: Models::Shared::WeekStart::TU
       ),
     ],
-    start_at: '2020-05-30T08:40:24.442Z',
+    start_at: '2020-05-30T11:22:30.003Z',
     status: Models::Shared::CalendarEventStatus::CONFIRMED,
     subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
     timezone: 'Europe/Moscow',
-    updated_at: '2020-07-07T11:58:58.341Z',
+    updated_at: '2020-07-07T15:01:41.288Z',
     web_url: 'https://good-natured-numeracy.net'
   ),
   connection_id: '<id>',
@@ -2138,7 +2138,7 @@ end
 
 ## update_cdp_event
 
-Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2184,7 +2184,7 @@ end
 
 ## update_crm_event
 
-Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2204,13 +2204,13 @@ req = Models::Operations::UpdateCrmEventRequest.new(
     call: Models::Shared::PropertyCrmEventCall.new(
       description: 'Accusantium attero deludo.',
       duration: 64.0,
-      start_at: DateTime.iso8601('2025-01-20T19:26:12.632Z')
+      start_at: DateTime.iso8601('2025-01-21T12:30:24.795Z')
     ),
     created_at: DateTime.iso8601('2020-07-14T04:53:23.784Z'),
-    id: 'd48b7f0f-0af0-48c0-96f6-d4d4b007cbcb',
+    id: '95f8240b-cc16-4b5a-9157-3f15b1c62ef6',
     metadata: [],
     type: Models::Shared::CrmEventType::CALL,
-    updated_at: DateTime.iso8601('2026-12-08T06:18:22.305Z')
+    updated_at: DateTime.iso8601('2026-12-09T06:28:15.675Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2241,7 +2241,7 @@ end
 
 ## update_messaging_event
 
-Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2263,7 +2263,7 @@ req = Models::Operations::UpdateMessagingEventRequest.new(
       name: ''
     ),
     created_at: DateTime.iso8601('2019-05-30T19:44:46.461Z'),
-    id: 'd6b5b1b8-25ca-4524-a0dd-40a388fd3af1',
+    id: '5785c6b1-b95d-4c2d-a8b6-f7fbd3eaebf0',
     is_replacing_original: false,
     metadata: [],
     type: Models::Shared::MessagingEventType::BUTTON_CLICK

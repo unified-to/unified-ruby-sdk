@@ -17,7 +17,7 @@
 
 ## create_assessment_order
 
-Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Returns the created AssessmentOrder.
+Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AssessmentOrder.
 
 ### Example Usage
 
@@ -34,7 +34,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.assessment.create_assessment_order(assessment_order: Models::Shared::AssessmentOrder.new(
   connection_id: '',
   created_at: DateTime.iso8601('2021-09-18T10:33:57.803Z'),
-  id: '9e73f681-eb7a-4f24-94bf-887d20072fad',
+  id: 'c82740e8-d138-445f-9ded-a0f410b7dc6c',
   metadata: [],
   parameters: [],
   profile_addresses: [],
@@ -61,7 +61,7 @@ res = s.assessment.create_assessment_order(assessment_order: Models::Shared::Ass
   response_url: 'https://nervous-daughter.info/',
   status: Models::Shared::AssessmentOrderStatus::REJECTED,
   target_url: 'https://idolized-suv.info',
-  updated_at: DateTime.iso8601('2023-02-10T06:38:57.821Z'),
+  updated_at: DateTime.iso8601('2023-02-10T13:06:16.012Z'),
   workspace_id: '<id>'
 ), connection_id: '<id>')
 
@@ -114,7 +114,7 @@ res = s.assessment.create_assessment_package(assessment_package: Models::Shared:
   description: 'Urbs tergiversatio admitto summa accusator.',
   has_redirect_url: true,
   has_target_url: false,
-  id: '307ff4a9-b89c-49ce-ab2e-8dea322a13a3',
+  id: '61910f10-a5dc-4786-848a-ba2d145a852a',
   info_url: 'https://unkempt-habit.net',
   integration_types: [
     'tabesco',
@@ -129,7 +129,7 @@ res = s.assessment.create_assessment_package(assessment_package: Models::Shared:
     'eos',
   ],
   type: Models::Shared::AssessmentPackageType::VIDEO_INTERVIEW,
-  updated_at: DateTime.iso8601('2023-10-07T22:54:07.519Z')
+  updated_at: DateTime.iso8601('2023-10-08T04:09:49.930Z')
 ), connection_id: '<id>')
 
 unless res.assessment_package.nil?
@@ -283,7 +283,7 @@ end
 
 ## patch_assessment_order
 
-Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -302,7 +302,7 @@ req = Models::Operations::PatchAssessmentOrderRequest.new(
   assessment_order: Models::Shared::AssessmentOrder.new(
     connection_id: '',
     created_at: DateTime.iso8601('2021-09-18T10:33:57.803Z'),
-    id: '0d609789-b0a4-420f-89c7-e2a2cb0102ad',
+    id: 'e47c15e7-c3bf-4611-aefb-c46c5763102d',
     metadata: [],
     parameters: [],
     profile_addresses: [],
@@ -329,7 +329,7 @@ req = Models::Operations::PatchAssessmentOrderRequest.new(
     response_url: 'https://nervous-daughter.info/',
     status: Models::Shared::AssessmentOrderStatus::REJECTED,
     target_url: 'https://idolized-suv.info',
-    updated_at: DateTime.iso8601('2023-02-10T06:38:57.827Z'),
+    updated_at: DateTime.iso8601('2023-02-10T13:06:16.019Z'),
     workspace_id: '<id>'
   ),
   connection_id: '<id>',
@@ -383,7 +383,7 @@ res = s.assessment.patch_assessment_package(assessment_package: Models::Shared::
   description: 'Urbs tergiversatio admitto summa accusator.',
   has_redirect_url: true,
   has_target_url: false,
-  id: 'f7f1af99-a16b-4c18-94f0-314c3d486d05',
+  id: '4c14e5d8-f1a0-42f5-bf41-1ee753d360d1',
   info_url: 'https://unkempt-habit.net',
   integration_types: [
     'tabesco',
@@ -398,7 +398,7 @@ res = s.assessment.patch_assessment_package(assessment_package: Models::Shared::
     'eos',
   ],
   type: Models::Shared::AssessmentPackageType::VIDEO_INTERVIEW,
-  updated_at: DateTime.iso8601('2023-10-07T22:54:07.521Z')
+  updated_at: DateTime.iso8601('2023-10-08T04:09:49.933Z')
 ), connection_id: '<id>', id: '<id>')
 
 unless res.assessment_package.nil?
@@ -468,7 +468,7 @@ end
 
 ## update_assessment_order
 
-Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -487,7 +487,7 @@ req = Models::Operations::UpdateAssessmentOrderRequest.new(
   assessment_order: Models::Shared::AssessmentOrder.new(
     connection_id: '',
     created_at: DateTime.iso8601('2021-09-18T10:33:57.803Z'),
-    id: '0d609789-b0a4-420f-89c7-e2a2cb0102ad',
+    id: 'e47c15e7-c3bf-4611-aefb-c46c5763102d',
     metadata: [],
     parameters: [],
     profile_addresses: [],
@@ -514,7 +514,7 @@ req = Models::Operations::UpdateAssessmentOrderRequest.new(
     response_url: 'https://nervous-daughter.info/',
     status: Models::Shared::AssessmentOrderStatus::REJECTED,
     target_url: 'https://idolized-suv.info',
-    updated_at: DateTime.iso8601('2023-02-10T06:38:57.827Z'),
+    updated_at: DateTime.iso8601('2023-02-10T13:06:16.019Z'),
     workspace_id: '<id>'
   ),
   connection_id: '<id>',
@@ -568,7 +568,7 @@ res = s.assessment.update_assessment_package(assessment_package: Models::Shared:
   description: 'Urbs tergiversatio admitto summa accusator.',
   has_redirect_url: true,
   has_target_url: false,
-  id: 'f7f1af99-a16b-4c18-94f0-314c3d486d05',
+  id: '4c14e5d8-f1a0-42f5-bf41-1ee753d360d1',
   info_url: 'https://unkempt-habit.net',
   integration_types: [
     'tabesco',
@@ -583,7 +583,7 @@ res = s.assessment.update_assessment_package(assessment_package: Models::Shared:
     'eos',
   ],
   type: Models::Shared::AssessmentPackageType::VIDEO_INTERVIEW,
-  updated_at: DateTime.iso8601('2023-10-07T22:54:07.521Z')
+  updated_at: DateTime.iso8601('2023-10-08T04:09:49.933Z')
 ), connection_id: '<id>', id: '<id>')
 
 unless res.assessment_package.nil?

@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(property_guest: Models::Shared::PropertyGuest, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyGuestQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyGuestResponse) }
     def create_property_guest(property_guest:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_guest - Create a guest
-      # Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Returns the created PropertyGuest.
+      # Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyGuest.
       request = Models::Operations::CreatePropertyGuestRequest.new(
         property_guest: property_guest,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyGuestRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyGuestResponse) }
     def patch_property_guest(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_guest - Update a guest
-      # Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+      # Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyGuestRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyGuestResponse) }
     def update_property_guest(request:, timeout_ms: nil, http_headers: nil)
       # update_property_guest - Update a guest
-      # Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+      # Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

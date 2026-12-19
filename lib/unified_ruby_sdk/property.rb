@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(analytics_property: Models::Shared::AnalyticsProperty, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAnalyticsPropertyQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAnalyticsPropertyResponse) }
     def create_analytics_property(analytics_property:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_analytics_property - Create a property
-      # Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsProperty.
+      # Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsProperty.
       request = Models::Operations::CreateAnalyticsPropertyRequest.new(
         analytics_property: analytics_property,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(property_building: Models::Shared::PropertyBuilding, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyBuildingQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyBuildingResponse) }
     def create_property_building(property_building:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_building - Create a building
-      # Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Returns the created PropertyBuilding.
+      # Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyBuilding.
       request = Models::Operations::CreatePropertyBuildingRequest.new(
         property_building: property_building,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(property_charge: Models::Shared::PropertyCharge, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyChargeQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyChargeResponse) }
     def create_property_charge(property_charge:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_charge - Create a charge
-      # Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Returns the created PropertyCharge.
+      # Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyCharge.
       request = Models::Operations::CreatePropertyChargeRequest.new(
         property_charge: property_charge,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(property_conversation: Models::Shared::PropertyConversation, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyConversationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyConversationResponse) }
     def create_property_conversation(property_conversation:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_conversation - Create a conversation
-      # Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Returns the created PropertyConversation.
+      # Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyConversation.
       request = Models::Operations::CreatePropertyConversationRequest.new(
         property_conversation: property_conversation,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(property_guest: Models::Shared::PropertyGuest, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyGuestQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyGuestResponse) }
     def create_property_guest(property_guest:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_guest - Create a guest
-      # Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Returns the created PropertyGuest.
+      # Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyGuest.
       request = Models::Operations::CreatePropertyGuestRequest.new(
         property_guest: property_guest,
         connection_id: connection_id,
@@ -704,7 +704,7 @@ module UnifiedRubySDK
     sig { params(property_lease: Models::Shared::PropertyLease, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyLeaseQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyLeaseResponse) }
     def create_property_lease(property_lease:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_lease - Create a lease
-      # Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Returns the created PropertyLease.
+      # Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyLease.
       request = Models::Operations::CreatePropertyLeaseRequest.new(
         property_lease: property_lease,
         connection_id: connection_id,
@@ -836,7 +836,7 @@ module UnifiedRubySDK
     sig { params(property_listing: Models::Shared::PropertyListing, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyListingQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyListingResponse) }
     def create_property_listing(property_listing:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_listing - Create a listing
-      # Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Returns the created PropertyListing.
+      # Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyListing.
       request = Models::Operations::CreatePropertyListingRequest.new(
         property_listing: property_listing,
         connection_id: connection_id,
@@ -968,7 +968,7 @@ module UnifiedRubySDK
     sig { params(property_payment: Models::Shared::PropertyPayment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyPaymentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyPaymentResponse) }
     def create_property_payment(property_payment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_payment - Create a payment
-      # Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+      # Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyPayment.
       request = Models::Operations::CreatePropertyPaymentRequest.new(
         property_payment: property_payment,
         connection_id: connection_id,
@@ -1100,7 +1100,7 @@ module UnifiedRubySDK
     sig { params(property_prospect: Models::Shared::PropertyProspect, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyProspectQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyProspectResponse) }
     def create_property_prospect(property_prospect:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_prospect - Create a prospect
-      # Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Returns the created PropertyProspect.
+      # Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyProspect.
       request = Models::Operations::CreatePropertyProspectRequest.new(
         property_prospect: property_prospect,
         connection_id: connection_id,
@@ -1232,7 +1232,7 @@ module UnifiedRubySDK
     sig { params(property_quote: Models::Shared::PropertyQuote, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyQuoteQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyQuoteResponse) }
     def create_property_quote(property_quote:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_quote - Create a quote
-      # Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Returns the created PropertyQuote.
+      # Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyQuote.
       request = Models::Operations::CreatePropertyQuoteRequest.new(
         property_quote: property_quote,
         connection_id: connection_id,
@@ -1364,7 +1364,7 @@ module UnifiedRubySDK
     sig { params(property_reservation: Models::Shared::PropertyReservation, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyReservationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyReservationResponse) }
     def create_property_reservation(property_reservation:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_reservation - Create a reservation
-      # Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Returns the created PropertyReservation.
+      # Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyReservation.
       request = Models::Operations::CreatePropertyReservationRequest.new(
         property_reservation: property_reservation,
         connection_id: connection_id,
@@ -1496,7 +1496,7 @@ module UnifiedRubySDK
     sig { params(property_resident: Models::Shared::PropertyResident, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyResidentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyResidentResponse) }
     def create_property_resident(property_resident:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_resident - Create a resident
-      # Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Returns the created PropertyResident.
+      # Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyResident.
       request = Models::Operations::CreatePropertyResidentRequest.new(
         property_resident: property_resident,
         connection_id: connection_id,
@@ -1628,7 +1628,7 @@ module UnifiedRubySDK
     sig { params(property_unit: Models::Shared::PropertyUnit, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyUnitQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyUnitResponse) }
     def create_property_unit(property_unit:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_unit - Create an unit
-      # Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Returns the created PropertyUnit.
+      # Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyUnit.
       request = Models::Operations::CreatePropertyUnitRequest.new(
         property_unit: property_unit,
         connection_id: connection_id,
@@ -1760,7 +1760,7 @@ module UnifiedRubySDK
     sig { params(property_workorder: Models::Shared::PropertyWorkorder, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyWorkorderQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyWorkorderResponse) }
     def create_property_workorder(property_workorder:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_workorder - Create a workorder
-      # Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Returns the created PropertyWorkorder.
+      # Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyWorkorder.
       request = Models::Operations::CreatePropertyWorkorderRequest.new(
         property_workorder: property_workorder,
         connection_id: connection_id,
@@ -5750,7 +5750,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAnalyticsPropertyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAnalyticsPropertyResponse) }
     def patch_analytics_property(request:, timeout_ms: nil, http_headers: nil)
       # patch_analytics_property - Update a property
-      # Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+      # Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5876,7 +5876,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyBuildingRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyBuildingResponse) }
     def patch_property_building(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_building - Update a building
-      # Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+      # Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6002,7 +6002,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyChargeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyChargeResponse) }
     def patch_property_charge(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_charge - Update a charge
-      # Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+      # Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6128,7 +6128,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyGuestRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyGuestResponse) }
     def patch_property_guest(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_guest - Update a guest
-      # Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+      # Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6254,7 +6254,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyLeaseRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyLeaseResponse) }
     def patch_property_lease(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_lease - Update a lease
-      # Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+      # Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6380,7 +6380,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyListingRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyListingResponse) }
     def patch_property_listing(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_listing - Update a listing
-      # Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+      # Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6506,7 +6506,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyPaymentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyPaymentResponse) }
     def patch_property_payment(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_payment - Update a payment
-      # Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+      # Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6632,7 +6632,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyProspectRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyProspectResponse) }
     def patch_property_prospect(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_prospect - Update a prospect
-      # Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+      # Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6758,7 +6758,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyReservationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyReservationResponse) }
     def patch_property_reservation(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_reservation - Update a reservation
-      # Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+      # Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6884,7 +6884,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyResidentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyResidentResponse) }
     def patch_property_resident(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_resident - Update a resident
-      # Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+      # Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7010,7 +7010,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyReviewRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyReviewResponse) }
     def patch_property_review(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_review - Update a review
-      # Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+      # Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7136,7 +7136,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyUnitRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyUnitResponse) }
     def patch_property_unit(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_unit - Update an unit
-      # Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+      # Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7262,7 +7262,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyWorkorderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyWorkorderResponse) }
     def patch_property_workorder(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_workorder - Update a workorder
-      # Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+      # Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -8840,7 +8840,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAnalyticsPropertyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAnalyticsPropertyResponse) }
     def update_analytics_property(request:, timeout_ms: nil, http_headers: nil)
       # update_analytics_property - Update a property
-      # Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+      # Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -8966,7 +8966,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyBuildingRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyBuildingResponse) }
     def update_property_building(request:, timeout_ms: nil, http_headers: nil)
       # update_property_building - Update a building
-      # Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+      # Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -9092,7 +9092,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyChargeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyChargeResponse) }
     def update_property_charge(request:, timeout_ms: nil, http_headers: nil)
       # update_property_charge - Update a charge
-      # Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+      # Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -9218,7 +9218,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyGuestRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyGuestResponse) }
     def update_property_guest(request:, timeout_ms: nil, http_headers: nil)
       # update_property_guest - Update a guest
-      # Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+      # Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -9344,7 +9344,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyLeaseRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyLeaseResponse) }
     def update_property_lease(request:, timeout_ms: nil, http_headers: nil)
       # update_property_lease - Update a lease
-      # Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+      # Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -9470,7 +9470,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyListingRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyListingResponse) }
     def update_property_listing(request:, timeout_ms: nil, http_headers: nil)
       # update_property_listing - Update a listing
-      # Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+      # Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -9596,7 +9596,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyPaymentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyPaymentResponse) }
     def update_property_payment(request:, timeout_ms: nil, http_headers: nil)
       # update_property_payment - Update a payment
-      # Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+      # Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -9722,7 +9722,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyProspectRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyProspectResponse) }
     def update_property_prospect(request:, timeout_ms: nil, http_headers: nil)
       # update_property_prospect - Update a prospect
-      # Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+      # Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -9848,7 +9848,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyReservationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyReservationResponse) }
     def update_property_reservation(request:, timeout_ms: nil, http_headers: nil)
       # update_property_reservation - Update a reservation
-      # Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+      # Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -9974,7 +9974,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyResidentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyResidentResponse) }
     def update_property_resident(request:, timeout_ms: nil, http_headers: nil)
       # update_property_resident - Update a resident
-      # Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+      # Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10100,7 +10100,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyReviewRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyReviewResponse) }
     def update_property_review(request:, timeout_ms: nil, http_headers: nil)
       # update_property_review - Update a review
-      # Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+      # Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10226,7 +10226,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyUnitRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyUnitResponse) }
     def update_property_unit(request:, timeout_ms: nil, http_headers: nil)
       # update_property_unit - Update an unit
-      # Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+      # Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10352,7 +10352,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyWorkorderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyWorkorderResponse) }
     def update_property_workorder(request:, timeout_ms: nil, http_headers: nil)
       # update_property_workorder - Update a workorder
-      # Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+      # Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

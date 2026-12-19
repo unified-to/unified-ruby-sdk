@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(genai_decision: Models::Shared::GenaiDecision, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateGenaiDecisionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateGenaiDecisionResponse) }
     def create_genai_decision(genai_decision:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_genai_decision - Create a decision
-      # Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Returns the created GenaiDecision.
+      # Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiDecision.
       request = Models::Operations::CreateGenaiDecisionRequest.new(
         genai_decision: genai_decision,
         connection_id: connection_id,

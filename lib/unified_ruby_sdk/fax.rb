@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(uc_fax: Models::Shared::UcFax, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateUcFaxQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateUcFaxResponse) }
     def create_uc_fax(uc_fax:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_uc_fax - Create a fax
-      # Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Returns the created UcFax.
+      # Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcFax.
       request = Models::Operations::CreateUcFaxRequest.new(
         uc_fax: uc_fax,
         connection_id: connection_id,

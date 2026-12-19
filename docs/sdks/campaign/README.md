@@ -19,7 +19,7 @@
 
 ## create_ads_campaign
 
-Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Returns the created AdsCampaign.
+Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCampaign.
 
 ### Example Usage
 
@@ -40,18 +40,18 @@ res = s.campaign.create_ads_campaign(ads_campaign: Models::Shared::AdsCampaign.n
   created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
   currency: 'USD',
   effective_status: Models::Shared::AdsCampaignEffectiveStatus::NOT_ELIGIBLE,
-  end_at: DateTime.iso8601('2025-07-10T17:31:36.194Z'),
-  id: '94e191e3-6c86-47d7-8955-962e4af42eff',
+  end_at: DateTime.iso8601('2025-07-11T10:10:02.593Z'),
+  id: '3d43eba4-8394-43e4-9d29-5e40fdf7ff95',
   labels: [
     'adsuesco',
   ],
   metadata: [],
   name: 'Davis-Ziemann - Gerhold',
-  start_at: DateTime.iso8601('2022-07-23T15:29:56.518Z'),
+  start_at: DateTime.iso8601('2022-07-23T16:25:03.217Z'),
   status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
   targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
   total_spend_amount: 2349.8_642_875_347_286,
-  updated_at: DateTime.iso8601('2026-02-18T01:10:03.410Z')
+  updated_at: DateTime.iso8601('2026-02-18T21:02:07.696Z')
 ), connection_id: '<id>')
 
 unless res.ads_campaign.nil?
@@ -81,7 +81,7 @@ end
 
 ## create_martech_campaign
 
-Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Returns the created MarketingCampaign.
+Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingCampaign.
 
 ### Example Usage
 
@@ -99,7 +99,7 @@ res = s.campaign.create_martech_campaign(marketing_campaign: Models::Shared::Mar
   created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
   from_email: 'liana.dare@gmail.com',
   from_name: 'Liana Dare',
-  id: '76f0c5db-6fb3-43e5-9543-32ce9db7bc57',
+  id: 'fad858b1-f574-4aa6-95bc-7cb4cae2da64',
   metadata: [],
   name: 'Sumo trepide utpote conculco tibi solio supplanto.',
   preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -108,7 +108,7 @@ res = s.campaign.create_martech_campaign(marketing_campaign: Models::Shared::Mar
   status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
   subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
   type: 'absplit',
-  updated_at: DateTime.iso8601('2022-07-16T06:23:40.218Z')
+  updated_at: DateTime.iso8601('2022-07-16T16:30:12.767Z')
 ), connection_id: '<id>')
 
 unless res.marketing_campaign.nil?
@@ -312,7 +312,7 @@ end
 
 ## patch_ads_campaign
 
-Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -335,18 +335,18 @@ req = Models::Operations::PatchAdsCampaignRequest.new(
     created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsCampaignEffectiveStatus::NOT_ELIGIBLE,
-    end_at: DateTime.iso8601('2025-07-10T17:31:36.255Z'),
-    id: 'f6be6923-3cf5-41d9-98c8-8eef6f4f6009',
+    end_at: DateTime.iso8601('2025-07-11T10:10:02.646Z'),
+    id: '07c6c9d0-60da-47d1-8790-bbfe8dd76e43',
     labels: [
       'adsuesco',
     ],
     metadata: [],
     name: 'Davis-Ziemann - Gerhold',
-    start_at: DateTime.iso8601('2022-07-23T15:29:56.522Z'),
+    start_at: DateTime.iso8601('2022-07-23T16:25:03.220Z'),
     status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
     targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
     total_spend_amount: 2349.8_642_875_347_286,
-    updated_at: DateTime.iso8601('2026-02-18T01:10:03.482Z')
+    updated_at: DateTime.iso8601('2026-02-18T21:02:07.758Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -377,7 +377,7 @@ end
 
 ## patch_martech_campaign
 
-Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -397,7 +397,7 @@ req = Models::Operations::PatchMartechCampaignRequest.new(
     created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
     from_email: 'liana.dare@gmail.com',
     from_name: 'Liana Dare',
-    id: 'b19a725d-1df1-439d-8cbd-ccce0a06a419',
+    id: '9d03324d-c94c-48ed-944b-825fcd218c8a',
     metadata: [],
     name: 'Sumo trepide utpote conculco tibi solio supplanto.',
     preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -406,7 +406,7 @@ req = Models::Operations::PatchMartechCampaignRequest.new(
     status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
     subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
     type: 'absplit',
-    updated_at: DateTime.iso8601('2022-07-16T06:23:40.221Z')
+    updated_at: DateTime.iso8601('2022-07-16T16:30:12.769Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -521,7 +521,7 @@ end
 
 ## update_ads_campaign
 
-Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -544,18 +544,18 @@ req = Models::Operations::UpdateAdsCampaignRequest.new(
     created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsCampaignEffectiveStatus::NOT_ELIGIBLE,
-    end_at: DateTime.iso8601('2025-07-10T17:31:36.255Z'),
-    id: 'f6be6923-3cf5-41d9-98c8-8eef6f4f6009',
+    end_at: DateTime.iso8601('2025-07-11T10:10:02.646Z'),
+    id: '07c6c9d0-60da-47d1-8790-bbfe8dd76e43',
     labels: [
       'adsuesco',
     ],
     metadata: [],
     name: 'Davis-Ziemann - Gerhold',
-    start_at: DateTime.iso8601('2022-07-23T15:29:56.522Z'),
+    start_at: DateTime.iso8601('2022-07-23T16:25:03.220Z'),
     status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
     targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
     total_spend_amount: 2349.8_642_875_347_286,
-    updated_at: DateTime.iso8601('2026-02-18T01:10:03.482Z')
+    updated_at: DateTime.iso8601('2026-02-18T21:02:07.758Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -586,7 +586,7 @@ end
 
 ## update_martech_campaign
 
-Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -606,7 +606,7 @@ req = Models::Operations::UpdateMartechCampaignRequest.new(
     created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
     from_email: 'liana.dare@gmail.com',
     from_name: 'Liana Dare',
-    id: 'b19a725d-1df1-439d-8cbd-ccce0a06a419',
+    id: '9d03324d-c94c-48ed-944b-825fcd218c8a',
     metadata: [],
     name: 'Sumo trepide utpote conculco tibi solio supplanto.',
     preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -615,7 +615,7 @@ req = Models::Operations::UpdateMartechCampaignRequest.new(
     status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
     subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
     type: 'absplit',
-    updated_at: DateTime.iso8601('2022-07-16T06:23:40.221Z')
+    updated_at: DateTime.iso8601('2022-07-16T16:30:12.769Z')
   ),
   connection_id: '<id>',
   id: '<id>'

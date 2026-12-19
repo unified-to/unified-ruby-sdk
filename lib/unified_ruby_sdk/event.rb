@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(analytics_event: Models::Shared::AnalyticsEvent, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAnalyticsEventQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAnalyticsEventResponse) }
     def create_analytics_event(analytics_event:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_analytics_event - Create an event
-      # Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsEvent.
+      # Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsEvent.
       request = Models::Operations::CreateAnalyticsEventRequest.new(
         analytics_event: analytics_event,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(calendar_event: Models::Shared::CalendarEvent, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCalendarEventQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCalendarEventResponse) }
     def create_calendar_event(calendar_event:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_calendar_event - Create an event
-      # Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Returns the created CalendarEvent.
+      # Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
       request = Models::Operations::CreateCalendarEventRequest.new(
         calendar_event: calendar_event,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(cdp_event: Models::Shared::CdpEvent, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCdpEventQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCdpEventResponse) }
     def create_cdp_event(cdp_event:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_cdp_event - Create an event
-      # Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Returns the created CdpEvent.
+      # Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
       request = Models::Operations::CreateCdpEventRequest.new(
         cdp_event: cdp_event,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(crm_event: Models::Shared::CrmEvent, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCrmEventQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCrmEventResponse) }
     def create_crm_event(crm_event:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_crm_event - Create an event
-      # Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Returns the created CrmEvent.
+      # Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
       request = Models::Operations::CreateCrmEventRequest.new(
         crm_event: crm_event,
         connection_id: connection_id,
@@ -1742,7 +1742,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCalendarEventRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCalendarEventResponse) }
     def patch_calendar_event(request:, timeout_ms: nil, http_headers: nil)
       # patch_calendar_event - Update an event
-      # Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+      # Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1868,7 +1868,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCdpEventRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCdpEventResponse) }
     def patch_cdp_event(request:, timeout_ms: nil, http_headers: nil)
       # patch_cdp_event - Update an event
-      # Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+      # Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1994,7 +1994,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCrmEventRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCrmEventResponse) }
     def patch_crm_event(request:, timeout_ms: nil, http_headers: nil)
       # patch_crm_event - Update an event
-      # Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+      # Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2120,7 +2120,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchMessagingEventRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchMessagingEventResponse) }
     def patch_messaging_event(request:, timeout_ms: nil, http_headers: nil)
       # patch_messaging_event - Update an event
-      # Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+      # Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2609,7 +2609,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCalendarEventRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCalendarEventResponse) }
     def update_calendar_event(request:, timeout_ms: nil, http_headers: nil)
       # update_calendar_event - Update an event
-      # Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+      # Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2735,7 +2735,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCdpEventRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCdpEventResponse) }
     def update_cdp_event(request:, timeout_ms: nil, http_headers: nil)
       # update_cdp_event - Update an event
-      # Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+      # Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2861,7 +2861,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCrmEventRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCrmEventResponse) }
     def update_crm_event(request:, timeout_ms: nil, http_headers: nil)
       # update_crm_event - Update an event
-      # Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+      # Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2987,7 +2987,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateMessagingEventRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateMessagingEventResponse) }
     def update_messaging_event(request:, timeout_ms: nil, http_headers: nil)
       # update_messaging_event - Update an event
-      # Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+      # Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

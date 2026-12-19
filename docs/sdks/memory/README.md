@@ -13,7 +13,7 @@
 
 ## create_genai_memory
 
-Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Returns the created GenaiMemory.
+Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiMemory.
 
 ### Example Usage
 
@@ -30,7 +30,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.memory.create_genai_memory(genai_memory: Models::Shared::GenaiMemory.new(
   content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
   created_at: DateTime.iso8601('2021-10-22T04:14:41.668Z'),
-  id: '6d285740-559c-40e8-a243-4497c88de2c4',
+  id: '339579bf-ce9e-44b3-b362-ab8bf47aa49e',
   metadata: [
     Models::Shared::GenaiMetadata.new(
       extra_data: {
@@ -45,7 +45,7 @@ res = s.memory.create_genai_memory(genai_memory: Models::Shared::GenaiMemory.new
   ],
   name: 'tabella.md',
   type: Models::Shared::GenaiMemoryType::MEMORY,
-  updated_at: DateTime.iso8601('2023-05-13T09:18:51.751Z'),
+  updated_at: DateTime.iso8601('2023-05-13T16:38:14.525Z'),
   user_identifier: '70613433-847d-4db6-a8ea-96a2d7513dad'
 ), connection_id: '<id>')
 
@@ -163,7 +163,7 @@ end
 
 ## patch_genai_memory
 
-Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -182,7 +182,7 @@ req = Models::Operations::PatchGenaiMemoryRequest.new(
   genai_memory: Models::Shared::GenaiMemory.new(
     content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
     created_at: DateTime.iso8601('2021-10-22T04:14:41.668Z'),
-    id: 'a1689c0b-149f-4b07-a44c-e8106d17124a',
+    id: 'b9dc0647-e0da-4c75-80cb-b0c679f384e3',
     metadata: [
       Models::Shared::GenaiMetadata.new(
         extra_data: {
@@ -197,7 +197,7 @@ req = Models::Operations::PatchGenaiMemoryRequest.new(
     ],
     name: 'tabella.md',
     type: Models::Shared::GenaiMemoryType::MEMORY,
-    updated_at: DateTime.iso8601('2023-05-13T09:18:51.754Z'),
+    updated_at: DateTime.iso8601('2023-05-13T16:38:14.527Z'),
     user_identifier: '70613433-847d-4db6-a8ea-96a2d7513dad'
   ),
   connection_id: '<id>',
@@ -271,7 +271,7 @@ end
 
 ## update_genai_memory
 
-Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -290,7 +290,7 @@ req = Models::Operations::UpdateGenaiMemoryRequest.new(
   genai_memory: Models::Shared::GenaiMemory.new(
     content: 'Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.',
     created_at: DateTime.iso8601('2021-10-22T04:14:41.668Z'),
-    id: 'a1689c0b-149f-4b07-a44c-e8106d17124a',
+    id: 'b9dc0647-e0da-4c75-80cb-b0c679f384e3',
     metadata: [
       Models::Shared::GenaiMetadata.new(
         extra_data: {
@@ -305,7 +305,7 @@ req = Models::Operations::UpdateGenaiMemoryRequest.new(
     ],
     name: 'tabella.md',
     type: Models::Shared::GenaiMemoryType::MEMORY,
-    updated_at: DateTime.iso8601('2023-05-13T09:18:51.754Z'),
+    updated_at: DateTime.iso8601('2023-05-13T16:38:14.527Z'),
     user_identifier: '70613433-847d-4db6-a8ea-96a2d7513dad'
   ),
   connection_id: '<id>',

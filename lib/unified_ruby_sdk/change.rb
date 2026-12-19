@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(plm_change: Models::Shared::PlmChange, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePlmChangeQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePlmChangeResponse) }
     def create_plm_change(plm_change:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_plm_change - Create a change
-      # Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Returns the created PlmChange.
+      # Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmChange.
       request = Models::Operations::CreatePlmChangeRequest.new(
         plm_change: plm_change,
         connection_id: connection_id,
@@ -644,7 +644,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPlmChangeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPlmChangeResponse) }
     def patch_plm_change(request:, timeout_ms: nil, http_headers: nil)
       # patch_plm_change - Update a change
-      # Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+      # Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -770,7 +770,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePlmChangeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePlmChangeResponse) }
     def update_plm_change(request:, timeout_ms: nil, http_headers: nil)
       # update_plm_change - Update a change
-      # Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+      # Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

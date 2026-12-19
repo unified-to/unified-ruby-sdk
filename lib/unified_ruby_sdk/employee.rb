@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(hris_employee: Models::Shared::HrisEmployee, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisEmployeeQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisEmployeeResponse) }
     def create_hris_employee(hris_employee:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_employee - Create an employee
-      # Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Returns the created HrisEmployee.
+      # Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEmployee.
       request = Models::Operations::CreateHrisEmployeeRequest.new(
         hris_employee: hris_employee,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisEmployeeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisEmployeeResponse) }
     def patch_hris_employee(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_employee - Update an employee
-      # Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+      # Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisEmployeeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisEmployeeResponse) }
     def update_hris_employee(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_employee - Update an employee
-      # Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+      # Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

@@ -15,7 +15,7 @@
 
 ## create_ats_scorecard
 
-Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Returns the created AtsScorecard.
+Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsScorecard.
 
 ### Example Usage
 
@@ -32,7 +32,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.scorecard.create_ats_scorecard(ats_scorecard: Models::Shared::AtsScorecard.new(
   comment: 'Aliquam.',
   created_at: DateTime.iso8601('2022-02-20T17:09:45.498Z'),
-  id: 'f9778ce0-4c29-4f60-a2c3-2fdbdd1438fd',
+  id: '0ecf2401-a9a1-421d-811e-6b377365922c',
   metadata: [],
   questions: [
     Models::Shared::AtsScorecardQuestion.new(
@@ -46,7 +46,7 @@ res = s.scorecard.create_ats_scorecard(ats_scorecard: Models::Shared::AtsScoreca
     ),
   ],
   recommendation: Models::Shared::Recommendation::STRONG_YES,
-  updated_at: DateTime.iso8601('2023-06-21T13:24:47.255Z')
+  updated_at: DateTime.iso8601('2023-06-21T20:06:24.135Z')
 ), connection_id: '<id>')
 
 unless res.ats_scorecard.nil?
@@ -250,7 +250,7 @@ end
 
 ## patch_ats_scorecard
 
-Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -269,7 +269,7 @@ req = Models::Operations::PatchAtsScorecardRequest.new(
   ats_scorecard: Models::Shared::AtsScorecard.new(
     comment: 'Aliquam.',
     created_at: DateTime.iso8601('2022-02-20T17:09:45.498Z'),
-    id: '4f6417e2-4296-450f-a606-6e34ab2cedc7',
+    id: '84afd93c-7cc7-44e7-a363-64194b2a19bb',
     metadata: [],
     questions: [
       Models::Shared::AtsScorecardQuestion.new(
@@ -283,7 +283,7 @@ req = Models::Operations::PatchAtsScorecardRequest.new(
       ),
     ],
     recommendation: Models::Shared::Recommendation::STRONG_YES,
-    updated_at: DateTime.iso8601('2023-06-21T13:24:47.258Z')
+    updated_at: DateTime.iso8601('2023-06-21T20:06:24.137Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -356,7 +356,7 @@ end
 
 ## update_ats_scorecard
 
-Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -375,7 +375,7 @@ req = Models::Operations::UpdateAtsScorecardRequest.new(
   ats_scorecard: Models::Shared::AtsScorecard.new(
     comment: 'Aliquam.',
     created_at: DateTime.iso8601('2022-02-20T17:09:45.498Z'),
-    id: '4f6417e2-4296-450f-a606-6e34ab2cedc7',
+    id: '84afd93c-7cc7-44e7-a363-64194b2a19bb',
     metadata: [],
     questions: [
       Models::Shared::AtsScorecardQuestion.new(
@@ -389,7 +389,7 @@ req = Models::Operations::UpdateAtsScorecardRequest.new(
       ),
     ],
     recommendation: Models::Shared::Recommendation::STRONG_YES,
-    updated_at: DateTime.iso8601('2023-06-21T13:24:47.258Z')
+    updated_at: DateTime.iso8601('2023-06-21T20:06:24.137Z')
   ),
   connection_id: '<id>',
   id: '<id>'

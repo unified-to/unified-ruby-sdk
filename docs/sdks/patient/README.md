@@ -16,7 +16,7 @@
 
 ## create_healthcare_patient
 
-Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Returns the created HealthcarePatient.
+Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcarePatient.
 
 ### Example Usage
 
@@ -38,7 +38,7 @@ res = s.patient.create_healthcare_patient(healthcare_patient: Models::Shared::He
     postal_code: '99263-6004',
     region: 'New Jersey'
   ),
-  birthdate: '1942-01-16',
+  birthdate: '1942-01-17',
   contacts: [
     Models::Shared::HealthcarePatientContact.new(
       emails: [],
@@ -61,7 +61,7 @@ res = s.patient.create_healthcare_patient(healthcare_patient: Models::Shared::He
   ],
   first_name: 'Monroe',
   gender: Models::Shared::HealthcarePatientGender::FEMALE,
-  id: 'd92f24ea-7bc4-47e1-9314-f14ba6d44ffd',
+  id: '8beadb0a-0792-4a1b-9ee8-11d3c85b92a5',
   identifiers: [
     Models::Shared::HealthcareIdentifier.new(
       type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -81,7 +81,7 @@ res = s.patient.create_healthcare_patient(healthcare_patient: Models::Shared::He
       type: Models::Shared::HealthcareTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2026-08-16T06:17:24.550Z')
+  updated_at: DateTime.iso8601('2026-08-17T05:04:11.439Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_patient.nil?
@@ -373,7 +373,7 @@ end
 
 ## patch_healthcare_patient
 
-Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -397,7 +397,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
       postal_code: '99263-6004',
       region: 'New Jersey'
     ),
-    birthdate: '1942-01-16',
+    birthdate: '1942-01-17',
     contacts: [
       Models::Shared::HealthcarePatientContact.new(
         emails: [],
@@ -420,7 +420,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: '7e3e3b08-60c6-4d6a-a98c-7e3a1421e8b2',
+    id: '074f9703-f9bc-4a5f-ae77-3cc2674c494b',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -440,7 +440,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-16T06:17:24.569Z')
+    updated_at: DateTime.iso8601('2026-08-17T05:04:11.456Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -471,7 +471,7 @@ end
 
 ## update_healthcare_patient
 
-Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -495,7 +495,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
       postal_code: '99263-6004',
       region: 'New Jersey'
     ),
-    birthdate: '1942-01-16',
+    birthdate: '1942-01-17',
     contacts: [
       Models::Shared::HealthcarePatientContact.new(
         emails: [],
@@ -518,7 +518,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: '7e3e3b08-60c6-4d6a-a98c-7e3a1421e8b2',
+    id: '074f9703-f9bc-4a5f-ae77-3cc2674c494b',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -538,7 +538,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-16T06:17:24.569Z')
+    updated_at: DateTime.iso8601('2026-08-17T05:04:11.456Z')
   ),
   connection_id: '<id>',
   id: '<id>'

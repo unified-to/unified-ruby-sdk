@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ats_scorecard: Models::Shared::AtsScorecard, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAtsScorecardQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAtsScorecardResponse) }
     def create_ats_scorecard(ats_scorecard:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ats_scorecard - Create a scorecard
-      # Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Returns the created AtsScorecard.
+      # Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsScorecard.
       request = Models::Operations::CreateAtsScorecardRequest.new(
         ats_scorecard: ats_scorecard,
         connection_id: connection_id,
@@ -644,7 +644,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAtsScorecardRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAtsScorecardResponse) }
     def patch_ats_scorecard(request:, timeout_ms: nil, http_headers: nil)
       # patch_ats_scorecard - Update a scorecard
-      # Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+      # Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -891,7 +891,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAtsScorecardRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAtsScorecardResponse) }
     def update_ats_scorecard(request:, timeout_ms: nil, http_headers: nil)
       # update_ats_scorecard - Update a scorecard
-      # Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+      # Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

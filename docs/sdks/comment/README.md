@@ -31,7 +31,7 @@
 
 ## create_kms_comment
 
-Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Returns the created KmsComment.
+Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsComment.
 
 ### Example Usage
 
@@ -49,10 +49,10 @@ res = s.comment.create_kms_comment(kms_comment: Models::Shared::KmsComment.new(
   content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
   content_type: Models::Shared::KmsCommentContentType::HTML,
   created_at: DateTime.iso8601('2022-08-26T14:40:49.732Z'),
-  id: '667cdfae-731a-4798-a38a-92027f0f4925',
+  id: '7c30f828-adcf-4c02-8441-ba93beb1f914',
   metadata: [],
   type: Models::Shared::KmsCommentType::PAGE,
-  updated_at: DateTime.iso8601('2023-12-13T17:44:34.668Z')
+  updated_at: DateTime.iso8601('2023-12-14T01:03:01.981Z')
 ), connection_id: '<id>')
 
 unless res.kms_comment.nil?
@@ -82,7 +82,7 @@ end
 
 ## create_social_comment
 
-Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Returns the created SocialComment.
+Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialComment.
 
 ### Example Usage
 
@@ -125,7 +125,7 @@ end
 
 ## create_task_comment
 
-Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Returns the created TaskComment.
+Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskComment.
 
 ### Example Usage
 
@@ -142,10 +142,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.comment.create_task_comment(task_comment: Models::Shared::TaskComment.new(
   created_at: DateTime.iso8601('2019-10-12T20:33:37.879Z'),
   has_children: false,
-  id: 'a992511a-c854-437a-998c-d982d96e52cb',
+  id: '890d184e-45c6-4e9e-b802-6a4b49f9b4dc',
   metadata: [],
   text: 'Tabernus circumvenio demens placeat.',
-  updated_at: DateTime.iso8601('2021-10-19T15:15:46.247Z')
+  updated_at: DateTime.iso8601('2021-10-19T22:05:15.505Z')
 ), connection_id: '<id>')
 
 unless res.task_comment.nil?
@@ -175,7 +175,7 @@ end
 
 ## create_uc_comment
 
-Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
 
 ### Example Usage
 
@@ -192,9 +192,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.comment.create_uc_comment(uc_comment: Models::Shared::UcComment.new(
   content: 'Aestivus odit ducimus nulla talis.',
   created_at: '2023-04-02T23:42:31.571Z',
-  id: '069c3d50-ded4-47a7-92e6-70620197c3f4',
+  id: 'e85d8790-35a1-4b46-a891-0793fcf09631',
   metadata: [],
-  updated_at: '2024-02-23T17:58:53.538Z'
+  updated_at: '2024-02-23T23:49:59.692Z'
 ), connection_id: '<id>')
 
 unless res.uc_comment.nil?
@@ -572,7 +572,7 @@ end
 
 ## patch_kms_comment
 
-Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -592,10 +592,10 @@ req = Models::Operations::PatchKmsCommentRequest.new(
     content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
     content_type: Models::Shared::KmsCommentContentType::HTML,
     created_at: DateTime.iso8601('2022-08-26T14:40:49.732Z'),
-    id: 'f1b18f2c-a1dc-4204-ac62-65ca6b81961c',
+    id: '35f2d10a-e22b-49bf-8fc2-6d7822e7a1a1',
     metadata: [],
     type: Models::Shared::KmsCommentType::PAGE,
-    updated_at: DateTime.iso8601('2023-12-13T17:44:34.671Z')
+    updated_at: DateTime.iso8601('2023-12-14T01:03:01.983Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -626,7 +626,7 @@ end
 
 ## patch_social_comment
 
-Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -672,7 +672,7 @@ end
 
 ## patch_task_comment
 
-Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -691,10 +691,10 @@ req = Models::Operations::PatchTaskCommentRequest.new(
   task_comment: Models::Shared::TaskComment.new(
     created_at: DateTime.iso8601('2019-10-12T20:33:37.879Z'),
     has_children: false,
-    id: '8826ef3f-6238-447e-b689-f59f32fd67a4',
+    id: '84b12dd4-1484-4ba9-bc56-b453f960d8d5',
     metadata: [],
     text: 'Tabernus circumvenio demens placeat.',
-    updated_at: DateTime.iso8601('2021-10-19T15:15:46.249Z')
+    updated_at: DateTime.iso8601('2021-10-19T22:05:15.506Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -725,7 +725,7 @@ end
 
 ## patch_uc_comment
 
-Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -744,9 +744,9 @@ req = Models::Operations::PatchUcCommentRequest.new(
   uc_comment: Models::Shared::UcComment.new(
     content: 'Aestivus odit ducimus nulla talis.',
     created_at: '2023-04-02T23:42:31.571Z',
-    id: 'f4d7a9a4-3197-4541-a6e7-6ae84d2dc441',
+    id: '13269627-0e04-46ce-9528-479903a7aeb3',
     metadata: [],
-    updated_at: '2024-02-23T17:58:53.539Z'
+    updated_at: '2024-02-23T23:49:59.693Z'
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -945,7 +945,7 @@ end
 
 ## update_kms_comment
 
-Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -965,10 +965,10 @@ req = Models::Operations::UpdateKmsCommentRequest.new(
     content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
     content_type: Models::Shared::KmsCommentContentType::HTML,
     created_at: DateTime.iso8601('2022-08-26T14:40:49.732Z'),
-    id: 'f1b18f2c-a1dc-4204-ac62-65ca6b81961c',
+    id: '35f2d10a-e22b-49bf-8fc2-6d7822e7a1a1',
     metadata: [],
     type: Models::Shared::KmsCommentType::PAGE,
-    updated_at: DateTime.iso8601('2023-12-13T17:44:34.671Z')
+    updated_at: DateTime.iso8601('2023-12-14T01:03:01.983Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -999,7 +999,7 @@ end
 
 ## update_social_comment
 
-Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1045,7 +1045,7 @@ end
 
 ## update_task_comment
 
-Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1064,10 +1064,10 @@ req = Models::Operations::UpdateTaskCommentRequest.new(
   task_comment: Models::Shared::TaskComment.new(
     created_at: DateTime.iso8601('2019-10-12T20:33:37.879Z'),
     has_children: false,
-    id: '8826ef3f-6238-447e-b689-f59f32fd67a4',
+    id: '84b12dd4-1484-4ba9-bc56-b453f960d8d5',
     metadata: [],
     text: 'Tabernus circumvenio demens placeat.',
-    updated_at: DateTime.iso8601('2021-10-19T15:15:46.249Z')
+    updated_at: DateTime.iso8601('2021-10-19T22:05:15.506Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1098,7 +1098,7 @@ end
 
 ## update_uc_comment
 
-Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1117,9 +1117,9 @@ req = Models::Operations::UpdateUcCommentRequest.new(
   uc_comment: Models::Shared::UcComment.new(
     content: 'Aestivus odit ducimus nulla talis.',
     created_at: '2023-04-02T23:42:31.571Z',
-    id: 'f4d7a9a4-3197-4541-a6e7-6ae84d2dc441',
+    id: '13269627-0e04-46ce-9528-479903a7aeb3',
     metadata: [],
-    updated_at: '2024-02-23T17:58:53.539Z'
+    updated_at: '2024-02-23T23:49:59.693Z'
   ),
   connection_id: '<id>',
   id: '<id>'

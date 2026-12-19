@@ -15,7 +15,7 @@
 
 ## create_martech_member
 
-Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Returns the created MarketingMember.
+Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingMember.
 
 ### Example Usage
 
@@ -39,7 +39,7 @@ res = s.member.create_martech_member(marketing_member: Models::Shared::Marketing
     ),
   ],
   first_name: 'Jeremy',
-  id: '720e3ec0-739b-49ad-87ff-8df0733ab38f',
+  id: '20e9157a-c129-408e-a5cb-a58713d45ded',
   last_name: 'Franecki',
   metadata: [],
   name: 'Jeremy Franecki',
@@ -48,7 +48,7 @@ res = s.member.create_martech_member(marketing_member: Models::Shared::Marketing
     'deleniti',
     'subvenio',
   ],
-  updated_at: DateTime.iso8601('2025-08-19T07:17:04.965Z')
+  updated_at: DateTime.iso8601('2025-08-20T00:38:50.757Z')
 ), connection_id: '<id>')
 
 unless res.marketing_member.nil?
@@ -252,7 +252,7 @@ end
 
 ## patch_martech_member
 
-Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -278,7 +278,7 @@ req = Models::Operations::PatchMartechMemberRequest.new(
       ),
     ],
     first_name: 'Jeremy',
-    id: 'c489ce30-7a9c-47af-ba11-4c0d38919a8a',
+    id: '62f5d558-de6a-42ef-87b1-eeeea97cca7d',
     last_name: 'Franecki',
     metadata: [],
     name: 'Jeremy Franecki',
@@ -287,7 +287,7 @@ req = Models::Operations::PatchMartechMemberRequest.new(
       'deleniti',
       'subvenio',
     ],
-    updated_at: DateTime.iso8601('2025-08-19T07:17:04.971Z')
+    updated_at: DateTime.iso8601('2025-08-20T00:38:50.762Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -360,7 +360,7 @@ end
 
 ## update_martech_member
 
-Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -386,7 +386,7 @@ req = Models::Operations::UpdateMartechMemberRequest.new(
       ),
     ],
     first_name: 'Jeremy',
-    id: 'c489ce30-7a9c-47af-ba11-4c0d38919a8a',
+    id: '62f5d558-de6a-42ef-87b1-eeeea97cca7d',
     last_name: 'Franecki',
     metadata: [],
     name: 'Jeremy Franecki',
@@ -395,7 +395,7 @@ req = Models::Operations::UpdateMartechMemberRequest.new(
       'deleniti',
       'subvenio',
     ],
-    updated_at: DateTime.iso8601('2025-08-19T07:17:04.971Z')
+    updated_at: DateTime.iso8601('2025-08-20T00:38:50.762Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(compute_domain: Models::Shared::ComputeDomain, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateComputeDomainQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateComputeDomainResponse) }
     def create_compute_domain(compute_domain:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_compute_domain - Create a domain
-      # Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Returns the created ComputeDomain.
+      # Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDomain.
       request = Models::Operations::CreateComputeDomainRequest.new(
         compute_domain: compute_domain,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchComputeDomainRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchComputeDomainResponse) }
     def patch_compute_domain(request:, timeout_ms: nil, http_headers: nil)
       # patch_compute_domain - Update a domain
-      # Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+      # Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateComputeDomainRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateComputeDomainResponse) }
     def update_compute_domain(request:, timeout_ms: nil, http_headers: nil)
       # update_compute_domain - Update a domain
-      # Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+      # Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

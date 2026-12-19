@@ -2060,6 +2060,7 @@ module UnifiedRubySDK
       autoload :Role, 'unified_ruby_sdk/models/shared/role.rb'
       autoload :Saml, 'unified_ruby_sdk/models/shared/saml.rb'
       autoload :Sandbox, 'unified_ruby_sdk/models/shared/sandbox.rb'
+      autoload :SearchCountry, 'unified_ruby_sdk/models/shared/search_country.rb'
       autoload :SearchDomain, 'unified_ruby_sdk/models/shared/search_domain.rb'
       autoload :SearchEmail, 'unified_ruby_sdk/models/shared/search_email.rb'
       autoload :SearchId, 'unified_ruby_sdk/models/shared/search_id.rb'

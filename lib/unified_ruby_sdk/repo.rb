@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(repo_branch: Models::Shared::RepoBranch, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateRepoBranchQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateRepoBranchResponse) }
     def create_repo_branch(repo_branch:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_repo_branch - Create a branch
-      # Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Returns the created RepoBranch.
+      # Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoBranch.
       request = Models::Operations::CreateRepoBranchRequest.new(
         repo_branch: repo_branch,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(repo_commit: Models::Shared::RepoCommit, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateRepoCommitQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateRepoCommitResponse) }
     def create_repo_commit(repo_commit:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_repo_commit - Create a commit
-      # Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Returns the created RepoCommit.
+      # Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoCommit.
       request = Models::Operations::CreateRepoCommitRequest.new(
         repo_commit: repo_commit,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(repo_organization: Models::Shared::RepoOrganization, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateRepoOrganizationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateRepoOrganizationResponse) }
     def create_repo_organization(repo_organization:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_repo_organization - Create an organization
-      # Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Returns the created RepoOrganization.
+      # Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoOrganization.
       request = Models::Operations::CreateRepoOrganizationRequest.new(
         repo_organization: repo_organization,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(repo_pullrequest: Models::Shared::RepoPullrequest, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateRepoPullrequestQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateRepoPullrequestResponse) }
     def create_repo_pullrequest(repo_pullrequest:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_repo_pullrequest - Create a pullrequest
-      # Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Returns the created RepoPullrequest.
+      # Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoPullrequest.
       request = Models::Operations::CreateRepoPullrequestRequest.new(
         repo_pullrequest: repo_pullrequest,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(repo_repository: Models::Shared::RepoRepository, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateRepoRepositoryQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateRepoRepositoryResponse) }
     def create_repo_repository(repo_repository:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_repo_repository - Create a repository
-      # Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Returns the created RepoRepository.
+      # Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoRepository.
       request = Models::Operations::CreateRepoRepositoryRequest.new(
         repo_repository: repo_repository,
         connection_id: connection_id,
@@ -1874,7 +1874,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchRepoBranchRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchRepoBranchResponse) }
     def patch_repo_branch(request:, timeout_ms: nil, http_headers: nil)
       # patch_repo_branch - Update a branch
-      # Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+      # Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2000,7 +2000,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchRepoCommitRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchRepoCommitResponse) }
     def patch_repo_commit(request:, timeout_ms: nil, http_headers: nil)
       # patch_repo_commit - Update a commit
-      # Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+      # Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2126,7 +2126,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchRepoOrganizationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchRepoOrganizationResponse) }
     def patch_repo_organization(request:, timeout_ms: nil, http_headers: nil)
       # patch_repo_organization - Update an organization
-      # Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+      # Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2252,7 +2252,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchRepoPullrequestRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchRepoPullrequestResponse) }
     def patch_repo_pullrequest(request:, timeout_ms: nil, http_headers: nil)
       # patch_repo_pullrequest - Update a pullrequest
-      # Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+      # Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2378,7 +2378,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchRepoRepositoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchRepoRepositoryResponse) }
     def patch_repo_repository(request:, timeout_ms: nil, http_headers: nil)
       # patch_repo_repository - Update a repository
-      # Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+      # Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3109,7 +3109,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateRepoBranchRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateRepoBranchResponse) }
     def update_repo_branch(request:, timeout_ms: nil, http_headers: nil)
       # update_repo_branch - Update a branch
-      # Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+      # Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3235,7 +3235,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateRepoCommitRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateRepoCommitResponse) }
     def update_repo_commit(request:, timeout_ms: nil, http_headers: nil)
       # update_repo_commit - Update a commit
-      # Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+      # Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3361,7 +3361,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateRepoOrganizationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateRepoOrganizationResponse) }
     def update_repo_organization(request:, timeout_ms: nil, http_headers: nil)
       # update_repo_organization - Update an organization
-      # Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+      # Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3487,7 +3487,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateRepoPullrequestRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateRepoPullrequestResponse) }
     def update_repo_pullrequest(request:, timeout_ms: nil, http_headers: nil)
       # update_repo_pullrequest - Update a pullrequest
-      # Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+      # Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3613,7 +3613,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateRepoRepositoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateRepoRepositoryResponse) }
     def update_repo_repository(request:, timeout_ms: nil, http_headers: nil)
       # update_repo_repository - Update a repository
-      # Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+      # Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

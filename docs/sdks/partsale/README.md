@@ -12,7 +12,7 @@
 
 ## create_dms_partsale
 
-Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Returns the created DmsPartsale.
+Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPartsale.
 
 ### Example Usage
 
@@ -32,10 +32,10 @@ res = s.partsale.create_dms_partsale(dms_partsale: Models::Shared::DmsPartsale.n
   currency: 'USD',
   discount_amount: 0.0,
   freight_amount: 0.0,
-  id: '037f1b5a-bdd8-445f-94db-a4f188edaa19',
+  id: '0b998ad0-da63-4572-8892-d4896d95505b',
   lines: [
     Models::Shared::DmsPartline.new(
-      id: '7dc23e59-2ad8-4edc-be74-a57eecf2047a',
+      id: '4d0f5888-a2da-4017-8b5a-aec69559dfd2',
       pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
       quantity: 5.0,
       quantity_ordered: 5.0,
@@ -43,7 +43,7 @@ res = s.partsale.create_dms_partsale(dms_partsale: Models::Shared::DmsPartsale.n
       unit_price_amount: 98.29
     ),
     Models::Shared::DmsPartline.new(
-      id: '5dd5424d-5229-4aa8-9004-03de0b0f3c2f',
+      id: 'd66aaa1a-fb9f-4e45-80e4-a437bd1413fa',
       pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
       quantity: 2.0,
       quantity_ordered: 2.0,
@@ -51,7 +51,7 @@ res = s.partsale.create_dms_partsale(dms_partsale: Models::Shared::DmsPartsale.n
       unit_price_amount: 120.45
     ),
     Models::Shared::DmsPartline.new(
-      id: '09ceec5a-c9ec-4772-ba4d-2fa4af0c2ce4',
+      id: '8bc71386-a6f8-4582-afb0-8367170fe479',
       pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
       quantity: 3.0,
       quantity_ordered: 3.0,
@@ -67,7 +67,7 @@ res = s.partsale.create_dms_partsale(dms_partsale: Models::Shared::DmsPartsale.n
   tax_amount: 68.73,
   total_amount: 1050.62,
   type: Models::Shared::DmsPartsaleType::SALE,
-  updated_at: DateTime.iso8601('2026-05-05T20:57:11.242Z')
+  updated_at: DateTime.iso8601('2026-05-06T17:01:00.230Z')
 ), connection_id: '<id>')
 
 unless res.dms_partsale.nil?
@@ -184,7 +184,7 @@ end
 
 ## patch_dms_partsale
 
-Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -206,10 +206,10 @@ req = Models::Operations::PatchDmsPartsaleRequest.new(
     currency: 'USD',
     discount_amount: 0.0,
     freight_amount: 0.0,
-    id: '2307b5bc-fd46-4c51-9544-15586312a5ec',
+    id: 'c1a239c9-87f0-49a1-9406-83a3c3d6a305',
     lines: [
       Models::Shared::DmsPartline.new(
-        id: 'a7f33549-c8d4-4ac9-89b2-481ea95dfd0f',
+        id: '8a09fe1f-d779-45c2-bf7e-e89f030f688c',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 5.0,
         quantity_ordered: 5.0,
@@ -217,7 +217,7 @@ req = Models::Operations::PatchDmsPartsaleRequest.new(
         unit_price_amount: 98.29
       ),
       Models::Shared::DmsPartline.new(
-        id: '428f53e8-b8a9-40f8-8103-c604f189f38d',
+        id: '92fc879a-f791-42ad-a911-557b1fd84fb0',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 2.0,
         quantity_ordered: 2.0,
@@ -225,7 +225,7 @@ req = Models::Operations::PatchDmsPartsaleRequest.new(
         unit_price_amount: 120.45
       ),
       Models::Shared::DmsPartline.new(
-        id: '6f1a34dc-da00-4c57-897b-0b1997facabc',
+        id: '10d181c8-26e7-435d-baed-877e44643d48',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 3.0,
         quantity_ordered: 3.0,
@@ -241,7 +241,7 @@ req = Models::Operations::PatchDmsPartsaleRequest.new(
     tax_amount: 68.73,
     total_amount: 1050.62,
     type: Models::Shared::DmsPartsaleType::SALE,
-    updated_at: DateTime.iso8601('2026-05-05T20:57:11.259Z')
+    updated_at: DateTime.iso8601('2026-05-06T17:01:00.244Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -272,7 +272,7 @@ end
 
 ## update_dms_partsale
 
-Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -294,10 +294,10 @@ req = Models::Operations::UpdateDmsPartsaleRequest.new(
     currency: 'USD',
     discount_amount: 0.0,
     freight_amount: 0.0,
-    id: '2307b5bc-fd46-4c51-9544-15586312a5ec',
+    id: 'c1a239c9-87f0-49a1-9406-83a3c3d6a305',
     lines: [
       Models::Shared::DmsPartline.new(
-        id: 'a7f33549-c8d4-4ac9-89b2-481ea95dfd0f',
+        id: '8a09fe1f-d779-45c2-bf7e-e89f030f688c',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 5.0,
         quantity_ordered: 5.0,
@@ -305,7 +305,7 @@ req = Models::Operations::UpdateDmsPartsaleRequest.new(
         unit_price_amount: 98.29
       ),
       Models::Shared::DmsPartline.new(
-        id: '428f53e8-b8a9-40f8-8103-c604f189f38d',
+        id: '92fc879a-f791-42ad-a911-557b1fd84fb0',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 2.0,
         quantity_ordered: 2.0,
@@ -313,7 +313,7 @@ req = Models::Operations::UpdateDmsPartsaleRequest.new(
         unit_price_amount: 120.45
       ),
       Models::Shared::DmsPartline.new(
-        id: '6f1a34dc-da00-4c57-897b-0b1997facabc',
+        id: '10d181c8-26e7-435d-baed-877e44643d48',
         pay_type: Models::Shared::DmsPartlinePayType::CUSTOMER,
         quantity: 3.0,
         quantity_ordered: 3.0,
@@ -329,7 +329,7 @@ req = Models::Operations::UpdateDmsPartsaleRequest.new(
     tax_amount: 68.73,
     total_amount: 1050.62,
     type: Models::Shared::DmsPartsaleType::SALE,
-    updated_at: DateTime.iso8601('2026-05-05T20:57:11.259Z')
+    updated_at: DateTime.iso8601('2026-05-06T17:01:00.244Z')
   ),
   connection_id: '<id>',
   id: '<id>'

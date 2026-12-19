@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(plm_bomline: Models::Shared::PlmBomline, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePlmBomlineQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePlmBomlineResponse) }
     def create_plm_bomline(plm_bomline:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_plm_bomline - Create a bomline
-      # Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Returns the created PlmBomline.
+      # Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmBomline.
       request = Models::Operations::CreatePlmBomlineRequest.new(
         plm_bomline: plm_bomline,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPlmBomlineRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPlmBomlineResponse) }
     def patch_plm_bomline(request:, timeout_ms: nil, http_headers: nil)
       # patch_plm_bomline - Update a bomline
-      # Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+      # Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePlmBomlineRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePlmBomlineResponse) }
     def update_plm_bomline(request:, timeout_ms: nil, http_headers: nil)
       # update_plm_bomline - Update a bomline
-      # Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+      # Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

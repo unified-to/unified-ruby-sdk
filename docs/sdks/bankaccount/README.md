@@ -13,7 +13,7 @@
 
 ## create_hris_bankaccount
 
-Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Returns the created HrisBankaccount.
+Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBankaccount.
 
 ### Example Usage
 
@@ -36,7 +36,7 @@ res = s.bankaccount.create_hris_bankaccount(hris_bankaccount: Models::Shared::Hr
   created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
   currency: 'USD',
   holder_name: 'Rafaela Romaguera',
-  id: '1864ba1d-3611-4f91-b3f3-e13052c3fefb',
+  id: 'bd2753e2-7c11-448c-952f-32e5b0fdce52',
   is_primary: true,
   metadata: [],
   name: 'Rafaela Romaguera - Checking',
@@ -44,7 +44,7 @@ res = s.bankaccount.create_hris_bankaccount(hris_bankaccount: Models::Shared::Hr
   routing_number: '021172195',
   split_amount: 98.0,
   split_type: Models::Shared::SplitType::PERCENTAGE,
-  updated_at: DateTime.iso8601('2025-08-17T07:22:38.828Z')
+  updated_at: DateTime.iso8601('2025-08-18T03:04:14.446Z')
 ), connection_id: '<id>')
 
 unless res.hris_bankaccount.nil?
@@ -161,7 +161,7 @@ end
 
 ## patch_hris_bankaccount
 
-Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -186,7 +186,7 @@ req = Models::Operations::PatchHrisBankaccountRequest.new(
     created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
     currency: 'USD',
     holder_name: 'Rafaela Romaguera',
-    id: '17b2efd7-6a83-488a-b1ef-5ac95406ec8d',
+    id: '9ae07963-4561-4448-9ca6-6a3b1b87171a',
     is_primary: true,
     metadata: [],
     name: 'Rafaela Romaguera - Checking',
@@ -194,7 +194,7 @@ req = Models::Operations::PatchHrisBankaccountRequest.new(
     routing_number: '021172195',
     split_amount: 98.0,
     split_type: Models::Shared::SplitType::PERCENTAGE,
-    updated_at: DateTime.iso8601('2025-08-17T07:22:38.836Z')
+    updated_at: DateTime.iso8601('2025-08-18T03:04:14.452Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -267,7 +267,7 @@ end
 
 ## update_hris_bankaccount
 
-Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -292,7 +292,7 @@ req = Models::Operations::UpdateHrisBankaccountRequest.new(
     created_at: DateTime.iso8601('2019-11-16T16:43:45.976Z'),
     currency: 'USD',
     holder_name: 'Rafaela Romaguera',
-    id: '17b2efd7-6a83-488a-b1ef-5ac95406ec8d',
+    id: '9ae07963-4561-4448-9ca6-6a3b1b87171a',
     is_primary: true,
     metadata: [],
     name: 'Rafaela Romaguera - Checking',
@@ -300,7 +300,7 @@ req = Models::Operations::UpdateHrisBankaccountRequest.new(
     routing_number: '021172195',
     split_amount: 98.0,
     split_type: Models::Shared::SplitType::PERCENTAGE,
-    updated_at: DateTime.iso8601('2025-08-17T07:22:38.836Z')
+    updated_at: DateTime.iso8601('2025-08-18T03:04:14.452Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -13,7 +13,7 @@
 
 ## create_accounting_creditmemo
 
-Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Returns the created AccountingCreditmemo.
+Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCreditmemo.
 
 ### Example Usage
 
@@ -35,7 +35,7 @@ res = s.creditmemo.create_accounting_creditmemo(accounting_creditmemo: Models::S
   creditmemo_number: 'CM-99537',
   currency: 'AUD',
   discount_amount: 0.0,
-  id: '5fd63f66-ac8f-4f74-b56f-b39459cff407',
+  id: '10cd44c0-8904-4948-a56e-c5ce3c1da54d',
   issued_at: DateTime.iso8601('2023-09-20T01:47:01.571Z'),
   lineitems: [],
   metadata: [],
@@ -45,7 +45,7 @@ res = s.creditmemo.create_accounting_creditmemo(accounting_creditmemo: Models::S
   status: Models::Shared::AccountingCreditmemoStatus::AUTHORIZED,
   tax_amount: 0.0,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2025-10-18T11:32:47.943Z')
+  updated_at: DateTime.iso8601('2025-10-19T03:05:54.306Z')
 ), connection_id: '<id>')
 
 unless res.accounting_creditmemo.nil?
@@ -162,7 +162,7 @@ end
 
 ## patch_accounting_creditmemo
 
-Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -186,7 +186,7 @@ req = Models::Operations::PatchAccountingCreditmemoRequest.new(
     creditmemo_number: 'CM-99537',
     currency: 'AUD',
     discount_amount: 0.0,
-    id: 'a4e81f67-5adc-4452-969c-0c248453f4db',
+    id: 'd2fa2b8c-a693-48ff-a246-a3096dd19335',
     issued_at: DateTime.iso8601('2023-09-20T01:47:01.571Z'),
     lineitems: [],
     metadata: [],
@@ -196,7 +196,7 @@ req = Models::Operations::PatchAccountingCreditmemoRequest.new(
     status: Models::Shared::AccountingCreditmemoStatus::AUTHORIZED,
     tax_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2025-10-18T11:32:47.958Z')
+    updated_at: DateTime.iso8601('2025-10-19T03:05:54.316Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -269,7 +269,7 @@ end
 
 ## update_accounting_creditmemo
 
-Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -293,7 +293,7 @@ req = Models::Operations::UpdateAccountingCreditmemoRequest.new(
     creditmemo_number: 'CM-99537',
     currency: 'AUD',
     discount_amount: 0.0,
-    id: 'a4e81f67-5adc-4452-969c-0c248453f4db',
+    id: 'd2fa2b8c-a693-48ff-a246-a3096dd19335',
     issued_at: DateTime.iso8601('2023-09-20T01:47:01.571Z'),
     lineitems: [],
     metadata: [],
@@ -303,7 +303,7 @@ req = Models::Operations::UpdateAccountingCreditmemoRequest.new(
     status: Models::Shared::AccountingCreditmemoStatus::AUTHORIZED,
     tax_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2025-10-18T11:32:47.958Z')
+    updated_at: DateTime.iso8601('2025-10-19T03:05:54.316Z')
   ),
   connection_id: '<id>',
   id: '<id>'

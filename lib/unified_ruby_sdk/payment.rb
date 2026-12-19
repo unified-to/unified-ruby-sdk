@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(payment_link: Models::Shared::PaymentLink, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePaymentLinkQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePaymentLinkResponse) }
     def create_payment_link(payment_link:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_payment_link - Create a link
-      # Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Returns the created PaymentLink.
+      # Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentLink.
       request = Models::Operations::CreatePaymentLinkRequest.new(
         payment_link: payment_link,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(payment_payment: Models::Shared::PaymentPayment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePaymentPaymentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePaymentPaymentResponse) }
     def create_payment_payment(payment_payment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_payment_payment - Create a payment
-      # Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider's API. Returns the created PaymentPayment.
+      # Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentPayment.
       request = Models::Operations::CreatePaymentPaymentRequest.new(
         payment_payment: payment_payment,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(payment_subscription: Models::Shared::PaymentSubscription, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePaymentSubscriptionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePaymentSubscriptionResponse) }
     def create_payment_subscription(payment_subscription:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_payment_subscription - Create a subscription
-      # Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Returns the created PaymentSubscription.
+      # Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentSubscription.
       request = Models::Operations::CreatePaymentSubscriptionRequest.new(
         payment_subscription: payment_subscription,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(property_payment: Models::Shared::PropertyPayment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyPaymentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyPaymentResponse) }
     def create_property_payment(property_payment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_payment - Create a payment
-      # Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+      # Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyPayment.
       request = Models::Operations::CreatePropertyPaymentRequest.new(
         property_payment: property_payment,
         connection_id: connection_id,
@@ -1976,7 +1976,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPaymentLinkRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPaymentLinkResponse) }
     def patch_payment_link(request:, timeout_ms: nil, http_headers: nil)
       # patch_payment_link - Update a link
-      # Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+      # Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2102,7 +2102,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPaymentPaymentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPaymentPaymentResponse) }
     def patch_payment_payment(request:, timeout_ms: nil, http_headers: nil)
       # patch_payment_payment - Update a payment
-      # Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body.
+      # Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2228,7 +2228,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPaymentSubscriptionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPaymentSubscriptionResponse) }
     def patch_payment_subscription(request:, timeout_ms: nil, http_headers: nil)
       # patch_payment_subscription - Update a subscription
-      # Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+      # Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2354,7 +2354,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyPaymentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyPaymentResponse) }
     def patch_property_payment(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_payment - Update a payment
-      # Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+      # Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2964,7 +2964,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePaymentLinkRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePaymentLinkResponse) }
     def update_payment_link(request:, timeout_ms: nil, http_headers: nil)
       # update_payment_link - Update a link
-      # Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+      # Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3090,7 +3090,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePaymentPaymentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePaymentPaymentResponse) }
     def update_payment_payment(request:, timeout_ms: nil, http_headers: nil)
       # update_payment_payment - Update a payment
-      # Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body.
+      # Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3216,7 +3216,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePaymentSubscriptionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePaymentSubscriptionResponse) }
     def update_payment_subscription(request:, timeout_ms: nil, http_headers: nil)
       # update_payment_subscription - Update a subscription
-      # Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+      # Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3342,7 +3342,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyPaymentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyPaymentResponse) }
     def update_property_payment(request:, timeout_ms: nil, http_headers: nil)
       # update_property_payment - Update a payment
-      # Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+      # Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

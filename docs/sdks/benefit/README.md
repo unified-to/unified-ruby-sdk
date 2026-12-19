@@ -13,7 +13,7 @@
 
 ## create_hris_benefit
 
-Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Returns the created HrisBenefit.
+Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBenefit.
 
 ### Example Usage
 
@@ -37,13 +37,13 @@ res = s.benefit.create_hris_benefit(hris_benefit: Models::Shared::HrisBenefit.ne
   employer_contribution_max_amount: 179_093.0,
   employer_contribution_type: Models::Shared::EmployerContributionType::PERCENTAGE,
   frequency: Models::Shared::HrisBenefitFrequency::MONTH,
-  id: '338f0113-c262-4f3b-9689-6e717a847c53',
+  id: 'bfe7c8b2-10fc-437d-8ff5-01c1e71169c1',
   is_active: false,
   metadata: [],
   name: 'Unbranded Wooden Keyboard',
   tax: Models::Shared::Tax::PRE_TAX,
   type: Models::Shared::HrisBenefitType::EMPLOYER_TAX_CONTRIBUTION,
-  updated_at: DateTime.iso8601('2025-08-09T11:35:47.324Z')
+  updated_at: DateTime.iso8601('2025-08-10T06:48:42.496Z')
 ), connection_id: '<id>')
 
 unless res.hris_benefit.nil?
@@ -160,7 +160,7 @@ end
 
 ## patch_hris_benefit
 
-Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -186,13 +186,13 @@ req = Models::Operations::PatchHrisBenefitRequest.new(
     employer_contribution_max_amount: 179_093.0,
     employer_contribution_type: Models::Shared::EmployerContributionType::PERCENTAGE,
     frequency: Models::Shared::HrisBenefitFrequency::MONTH,
-    id: 'b261174a-8220-44b8-b39d-9d900b746aa8',
+    id: 'd08b0686-8c29-4f18-8bec-337e2c8d798f',
     is_active: false,
     metadata: [],
     name: 'Unbranded Wooden Keyboard',
     tax: Models::Shared::Tax::PRE_TAX,
     type: Models::Shared::HrisBenefitType::EMPLOYER_TAX_CONTRIBUTION,
-    updated_at: DateTime.iso8601('2025-08-09T11:35:47.332Z')
+    updated_at: DateTime.iso8601('2025-08-10T06:48:42.504Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -265,7 +265,7 @@ end
 
 ## update_hris_benefit
 
-Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -291,13 +291,13 @@ req = Models::Operations::UpdateHrisBenefitRequest.new(
     employer_contribution_max_amount: 179_093.0,
     employer_contribution_type: Models::Shared::EmployerContributionType::PERCENTAGE,
     frequency: Models::Shared::HrisBenefitFrequency::MONTH,
-    id: 'b261174a-8220-44b8-b39d-9d900b746aa8',
+    id: 'd08b0686-8c29-4f18-8bec-337e2c8d798f',
     is_active: false,
     metadata: [],
     name: 'Unbranded Wooden Keyboard',
     tax: Models::Shared::Tax::PRE_TAX,
     type: Models::Shared::HrisBenefitType::EMPLOYER_TAX_CONTRIBUTION,
-    updated_at: DateTime.iso8601('2025-08-09T11:35:47.332Z')
+    updated_at: DateTime.iso8601('2025-08-10T06:48:42.504Z')
   ),
   connection_id: '<id>',
   id: '<id>'

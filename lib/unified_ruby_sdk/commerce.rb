@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(commerce_collection: Models::Shared::CommerceCollection, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCommerceCollectionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCommerceCollectionResponse) }
     def create_commerce_collection(commerce_collection:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_commerce_collection - Create a collection
-      # Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Returns the created CommerceCollection.
+      # Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
       request = Models::Operations::CreateCommerceCollectionRequest.new(
         commerce_collection: commerce_collection,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(commerce_inventory: Models::Shared::CommerceInventory, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCommerceInventoryQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCommerceInventoryResponse) }
     def create_commerce_inventory(commerce_inventory:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_commerce_inventory - Create an inventory
-      # Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Returns the created CommerceInventory.
+      # Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceInventory.
       request = Models::Operations::CreateCommerceInventoryRequest.new(
         commerce_inventory: commerce_inventory,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(commerce_item: Models::Shared::CommerceItem, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCommerceItemQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCommerceItemResponse) }
     def create_commerce_item(commerce_item:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_commerce_item - Create an item
-      # Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Returns the created CommerceItem.
+      # Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItem.
       request = Models::Operations::CreateCommerceItemRequest.new(
         commerce_item: commerce_item,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(commerce_itemvariant: Models::Shared::CommerceItemvariant, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCommerceItemvariantQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCommerceItemvariantResponse) }
     def create_commerce_itemvariant(commerce_itemvariant:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_commerce_itemvariant - Create an itemvariant
-      # Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Returns the created CommerceItemvariant.
+      # Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItemvariant.
       request = Models::Operations::CreateCommerceItemvariantRequest.new(
         commerce_itemvariant: commerce_itemvariant,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(commerce_location: Models::Shared::CommerceLocation, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCommerceLocationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCommerceLocationResponse) }
     def create_commerce_location(commerce_location:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_commerce_location - Create a location
-      # Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Returns the created CommerceLocation.
+      # Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceLocation.
       request = Models::Operations::CreateCommerceLocationRequest.new(
         commerce_location: commerce_location,
         connection_id: connection_id,
@@ -704,7 +704,7 @@ module UnifiedRubySDK
     sig { params(commerce_reservation: Models::Shared::CommerceReservation, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCommerceReservationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCommerceReservationResponse) }
     def create_commerce_reservation(commerce_reservation:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_commerce_reservation - Create a reservation
-      # Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Returns the created CommerceReservation.
+      # Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReservation.
       request = Models::Operations::CreateCommerceReservationRequest.new(
         commerce_reservation: commerce_reservation,
         connection_id: connection_id,
@@ -836,7 +836,7 @@ module UnifiedRubySDK
     sig { params(commerce_review: Models::Shared::CommerceReview, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCommerceReviewQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCommerceReviewResponse) }
     def create_commerce_review(commerce_review:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_commerce_review - Create a review
-      # Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Returns the created CommerceReview.
+      # Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReview.
       request = Models::Operations::CreateCommerceReviewRequest.new(
         commerce_review: commerce_review,
         connection_id: connection_id,
@@ -968,7 +968,7 @@ module UnifiedRubySDK
     sig { params(commerce_saleschannel: Models::Shared::CommerceSaleschannel, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCommerceSaleschannelQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCommerceSaleschannelResponse) }
     def create_commerce_saleschannel(commerce_saleschannel:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_commerce_saleschannel - Create a saleschannel
-      # Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Returns the created CommerceSaleschannel.
+      # Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceSaleschannel.
       request = Models::Operations::CreateCommerceSaleschannelRequest.new(
         commerce_saleschannel: commerce_saleschannel,
         connection_id: connection_id,
@@ -3554,7 +3554,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCommerceCollectionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCommerceCollectionResponse) }
     def patch_commerce_collection(request:, timeout_ms: nil, http_headers: nil)
       # patch_commerce_collection - Update a collection
-      # Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+      # Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3680,7 +3680,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCommerceInventoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCommerceInventoryResponse) }
     def patch_commerce_inventory(request:, timeout_ms: nil, http_headers: nil)
       # patch_commerce_inventory - Update an inventory
-      # Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+      # Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3806,7 +3806,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCommerceItemRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCommerceItemResponse) }
     def patch_commerce_item(request:, timeout_ms: nil, http_headers: nil)
       # patch_commerce_item - Update an item
-      # Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+      # Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3932,7 +3932,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCommerceItemvariantRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCommerceItemvariantResponse) }
     def patch_commerce_itemvariant(request:, timeout_ms: nil, http_headers: nil)
       # patch_commerce_itemvariant - Update an itemvariant
-      # Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+      # Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4058,7 +4058,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCommerceLocationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCommerceLocationResponse) }
     def patch_commerce_location(request:, timeout_ms: nil, http_headers: nil)
       # patch_commerce_location - Update a location
-      # Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+      # Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4184,7 +4184,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCommerceReservationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCommerceReservationResponse) }
     def patch_commerce_reservation(request:, timeout_ms: nil, http_headers: nil)
       # patch_commerce_reservation - Update a reservation
-      # Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+      # Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4310,7 +4310,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCommerceReviewRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCommerceReviewResponse) }
     def patch_commerce_review(request:, timeout_ms: nil, http_headers: nil)
       # patch_commerce_review - Update a review
-      # Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+      # Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4436,7 +4436,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCommerceSaleschannelRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCommerceSaleschannelResponse) }
     def patch_commerce_saleschannel(request:, timeout_ms: nil, http_headers: nil)
       # patch_commerce_saleschannel - Update a saleschannel
-      # Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+      # Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5530,7 +5530,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCommerceCollectionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCommerceCollectionResponse) }
     def update_commerce_collection(request:, timeout_ms: nil, http_headers: nil)
       # update_commerce_collection - Update a collection
-      # Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+      # Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5656,7 +5656,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCommerceInventoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCommerceInventoryResponse) }
     def update_commerce_inventory(request:, timeout_ms: nil, http_headers: nil)
       # update_commerce_inventory - Update an inventory
-      # Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+      # Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5782,7 +5782,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCommerceItemRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCommerceItemResponse) }
     def update_commerce_item(request:, timeout_ms: nil, http_headers: nil)
       # update_commerce_item - Update an item
-      # Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+      # Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5908,7 +5908,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCommerceItemvariantRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCommerceItemvariantResponse) }
     def update_commerce_itemvariant(request:, timeout_ms: nil, http_headers: nil)
       # update_commerce_itemvariant - Update an itemvariant
-      # Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+      # Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6034,7 +6034,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCommerceLocationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCommerceLocationResponse) }
     def update_commerce_location(request:, timeout_ms: nil, http_headers: nil)
       # update_commerce_location - Update a location
-      # Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+      # Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6160,7 +6160,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCommerceReservationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCommerceReservationResponse) }
     def update_commerce_reservation(request:, timeout_ms: nil, http_headers: nil)
       # update_commerce_reservation - Update a reservation
-      # Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+      # Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6286,7 +6286,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCommerceReviewRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCommerceReviewResponse) }
     def update_commerce_review(request:, timeout_ms: nil, http_headers: nil)
       # update_commerce_review - Update a review
-      # Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+      # Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6412,7 +6412,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCommerceSaleschannelRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCommerceSaleschannelResponse) }
     def update_commerce_saleschannel(request:, timeout_ms: nil, http_headers: nil)
       # update_commerce_saleschannel - Update a saleschannel
-      # Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+      # Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

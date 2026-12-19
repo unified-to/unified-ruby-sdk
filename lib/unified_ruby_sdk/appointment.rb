@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(dms_appointment: Models::Shared::DmsAppointment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateDmsAppointmentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateDmsAppointmentResponse) }
     def create_dms_appointment(dms_appointment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_dms_appointment - Create an appointment
-      # Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Returns the created DmsAppointment.
+      # Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsAppointment.
       request = Models::Operations::CreateDmsAppointmentRequest.new(
         dms_appointment: dms_appointment,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(healthcare_appointment: Models::Shared::HealthcareAppointment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHealthcareAppointmentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHealthcareAppointmentResponse) }
     def create_healthcare_appointment(healthcare_appointment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_healthcare_appointment - Create an appointment
-      # Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+      # Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareAppointment.
       request = Models::Operations::CreateHealthcareAppointmentRequest.new(
         healthcare_appointment: healthcare_appointment,
         connection_id: connection_id,
@@ -1006,7 +1006,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchDmsAppointmentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchDmsAppointmentResponse) }
     def patch_dms_appointment(request:, timeout_ms: nil, http_headers: nil)
       # patch_dms_appointment - Update an appointment
-      # Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+      # Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1132,7 +1132,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHealthcareAppointmentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHealthcareAppointmentResponse) }
     def patch_healthcare_appointment(request:, timeout_ms: nil, http_headers: nil)
       # patch_healthcare_appointment - Update an appointment
-      # Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+      # Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1500,7 +1500,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateDmsAppointmentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateDmsAppointmentResponse) }
     def update_dms_appointment(request:, timeout_ms: nil, http_headers: nil)
       # update_dms_appointment - Update an appointment
-      # Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+      # Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1626,7 +1626,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHealthcareAppointmentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHealthcareAppointmentResponse) }
     def update_healthcare_appointment(request:, timeout_ms: nil, http_headers: nil)
       # update_healthcare_appointment - Update an appointment
-      # Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+      # Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

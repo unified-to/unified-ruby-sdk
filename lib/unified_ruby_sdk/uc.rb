@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(uc_call: Models::Shared::UcCall, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateUcCallQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateUcCallResponse) }
     def create_uc_call(uc_call:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_uc_call - Create a call
-      # Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Returns the created UcCall.
+      # Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcCall.
       request = Models::Operations::CreateUcCallRequest.new(
         uc_call: uc_call,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(uc_comment: Models::Shared::UcComment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateUcCommentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateUcCommentResponse) }
     def create_uc_comment(uc_comment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_uc_comment - Create a comment
-      # Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+      # Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
       request = Models::Operations::CreateUcCommentRequest.new(
         uc_comment: uc_comment,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(uc_contact: Models::Shared::UcContact, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateUcContactQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateUcContactResponse) }
     def create_uc_contact(uc_contact:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_uc_contact - Create a contact
-      # Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Returns the created UcContact.
+      # Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcContact.
       request = Models::Operations::CreateUcContactRequest.new(
         uc_contact: uc_contact,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(uc_fax: Models::Shared::UcFax, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateUcFaxQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateUcFaxResponse) }
     def create_uc_fax(uc_fax:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_uc_fax - Create a fax
-      # Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Returns the created UcFax.
+      # Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcFax.
       request = Models::Operations::CreateUcFaxRequest.new(
         uc_fax: uc_fax,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(uc_recording: Models::Shared::UcRecording, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateUcRecordingQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateUcRecordingResponse) }
     def create_uc_recording(uc_recording:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_uc_recording - Create a recording
-      # Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Returns the created UcRecording.
+      # Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcRecording.
       request = Models::Operations::CreateUcRecordingRequest.new(
         uc_recording: uc_recording,
         connection_id: connection_id,
@@ -2342,7 +2342,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchUcCallRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchUcCallResponse) }
     def patch_uc_call(request:, timeout_ms: nil, http_headers: nil)
       # patch_uc_call - Update a call
-      # Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+      # Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2468,7 +2468,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchUcCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchUcCommentResponse) }
     def patch_uc_comment(request:, timeout_ms: nil, http_headers: nil)
       # patch_uc_comment - Update a comment
-      # Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+      # Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2594,7 +2594,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchUcContactRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchUcContactResponse) }
     def patch_uc_contact(request:, timeout_ms: nil, http_headers: nil)
       # patch_uc_contact - Update a contact
-      # Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+      # Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2720,7 +2720,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchUcRecordingRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchUcRecordingResponse) }
     def patch_uc_recording(request:, timeout_ms: nil, http_headers: nil)
       # patch_uc_recording - Update a recording
-      # Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+      # Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3330,7 +3330,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateUcCallRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateUcCallResponse) }
     def update_uc_call(request:, timeout_ms: nil, http_headers: nil)
       # update_uc_call - Update a call
-      # Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+      # Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3456,7 +3456,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateUcCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateUcCommentResponse) }
     def update_uc_comment(request:, timeout_ms: nil, http_headers: nil)
       # update_uc_comment - Update a comment
-      # Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+      # Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3582,7 +3582,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateUcContactRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateUcContactResponse) }
     def update_uc_contact(request:, timeout_ms: nil, http_headers: nil)
       # update_uc_contact - Update a contact
-      # Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+      # Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3708,7 +3708,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateUcRecordingRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateUcRecordingResponse) }
     def update_uc_recording(request:, timeout_ms: nil, http_headers: nil)
       # update_uc_recording - Update a recording
-      # Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+      # Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

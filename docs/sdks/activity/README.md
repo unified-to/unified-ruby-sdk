@@ -21,7 +21,7 @@
 
 ## create_ats_activity
 
-Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Returns the created AtsActivity.
+Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsActivity.
 
 ### Example Usage
 
@@ -38,7 +38,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.activity.create_ats_activity(ats_activity: Models::Shared::AtsActivity.new(
   created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
   description: 'Reprehenderit.',
-  id: '95e4838f-f9a7-4efd-8423-e544843c97c3',
+  id: 'ff61e7ff-8e6b-4bea-ade7-2f2c349c0d3b',
   is_private: false,
   metadata: [
     Models::Shared::AtsMetadata.new(
@@ -46,7 +46,7 @@ res = s.activity.create_ats_activity(ats_activity: Models::Shared::AtsActivity.n
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '6d457b4f-59da-4510-a3ef-f9c1ba179443',
+      id: '6c70b033-5d77-49b3-9249-4a18017cf621',
       namespace: 'activity',
       slug: 'verto',
       value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -55,7 +55,7 @@ res = s.activity.create_ats_activity(ats_activity: Models::Shared::AtsActivity.n
   sub_type: 'TASK',
   title: 'Amplus sapiente cimentarius.',
   type: Models::Shared::AtsActivityType::TASK,
-  updated_at: DateTime.iso8601('2026-05-24T16:51:51.865Z')
+  updated_at: DateTime.iso8601('2026-05-25T13:58:26.811Z')
 ), connection_id: '<id>')
 
 unless res.ats_activity.nil?
@@ -85,7 +85,7 @@ end
 
 ## create_lms_activity
 
-Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Returns the created LmsActivity.
+Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsActivity.
 
 ### Example Usage
 
@@ -101,15 +101,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.activity.create_lms_activity(lms_activity: Models::Shared::LmsActivity.new(
   assigned_grade: 'deserunt',
-  completed_at: DateTime.iso8601('2024-01-05T05:19:04.376Z'),
+  completed_at: DateTime.iso8601('2024-01-05T17:58:29.840Z'),
   created_at: DateTime.iso8601('2020-10-17T01:25:21.745Z'),
   duration_minutes: 55.0,
-  id: '28c95821-9b6c-4494-95f7-af05bfbc0d23',
+  id: 'c7031473-48b0-4069-9201-0cdb759ebbb9',
   is_completed: true,
   metadata: [],
   progress_percentage: 100.0,
-  started_at: DateTime.iso8601('2021-04-30T04:53:25.343Z'),
-  updated_at: DateTime.iso8601('2022-02-12T10:09:25.528Z')
+  started_at: DateTime.iso8601('2021-04-30T06:59:31.829Z'),
+  updated_at: DateTime.iso8601('2022-02-12T15:21:47.367Z')
 ), connection_id: '<id>')
 
 unless res.lms_activity.nil?
@@ -400,7 +400,7 @@ end
 
 ## patch_ats_activity
 
-Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -419,7 +419,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
   ats_activity: Models::Shared::AtsActivity.new(
     created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
     description: 'Reprehenderit.',
-    id: 'c68d6af0-8e48-40c5-bece-f2d854d745fc',
+    id: 'd9c4613e-5127-42a1-a7ac-6829721fb613',
     is_private: false,
     metadata: [
       Models::Shared::AtsMetadata.new(
@@ -427,7 +427,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '86e04d60-7fff-4ba4-aeb8-1f6e8a9e3c32',
+        id: 'c0233cd8-0845-4451-9119-dd9d3b85ecf6',
         namespace: 'activity',
         slug: 'verto',
         value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -436,7 +436,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
     sub_type: 'TASK',
     title: 'Amplus sapiente cimentarius.',
     type: Models::Shared::AtsActivityType::TASK,
-    updated_at: DateTime.iso8601('2026-05-24T16:51:51.875Z')
+    updated_at: DateTime.iso8601('2026-05-25T13:58:26.820Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -467,7 +467,7 @@ end
 
 ## patch_lms_activity
 
-Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -485,15 +485,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchLmsActivityRequest.new(
   lms_activity: Models::Shared::LmsActivity.new(
     assigned_grade: 'deserunt',
-    completed_at: DateTime.iso8601('2024-01-05T05:19:04.378Z'),
+    completed_at: DateTime.iso8601('2024-01-05T17:58:29.843Z'),
     created_at: DateTime.iso8601('2020-10-17T01:25:21.745Z'),
     duration_minutes: 55.0,
-    id: '128664a2-2f37-42e5-8772-04bac9cf33f5',
+    id: '6f34c14c-f48b-4512-8b92-da0a9bae6ba8',
     is_completed: true,
     metadata: [],
     progress_percentage: 100.0,
-    started_at: DateTime.iso8601('2021-04-30T04:53:25.343Z'),
-    updated_at: DateTime.iso8601('2022-02-12T10:09:25.529Z')
+    started_at: DateTime.iso8601('2021-04-30T06:59:31.829Z'),
+    updated_at: DateTime.iso8601('2022-02-12T15:21:47.368Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -608,7 +608,7 @@ end
 
 ## update_ats_activity
 
-Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -627,7 +627,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
   ats_activity: Models::Shared::AtsActivity.new(
     created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
     description: 'Reprehenderit.',
-    id: 'c68d6af0-8e48-40c5-bece-f2d854d745fc',
+    id: 'd9c4613e-5127-42a1-a7ac-6829721fb613',
     is_private: false,
     metadata: [
       Models::Shared::AtsMetadata.new(
@@ -635,7 +635,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '86e04d60-7fff-4ba4-aeb8-1f6e8a9e3c32',
+        id: 'c0233cd8-0845-4451-9119-dd9d3b85ecf6',
         namespace: 'activity',
         slug: 'verto',
         value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -644,7 +644,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
     sub_type: 'TASK',
     title: 'Amplus sapiente cimentarius.',
     type: Models::Shared::AtsActivityType::TASK,
-    updated_at: DateTime.iso8601('2026-05-24T16:51:51.875Z')
+    updated_at: DateTime.iso8601('2026-05-25T13:58:26.820Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -675,7 +675,7 @@ end
 
 ## update_lms_activity
 
-Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -693,15 +693,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateLmsActivityRequest.new(
   lms_activity: Models::Shared::LmsActivity.new(
     assigned_grade: 'deserunt',
-    completed_at: DateTime.iso8601('2024-01-05T05:19:04.378Z'),
+    completed_at: DateTime.iso8601('2024-01-05T17:58:29.843Z'),
     created_at: DateTime.iso8601('2020-10-17T01:25:21.745Z'),
     duration_minutes: 55.0,
-    id: '128664a2-2f37-42e5-8772-04bac9cf33f5',
+    id: '6f34c14c-f48b-4512-8b92-da0a9bae6ba8',
     is_completed: true,
     metadata: [],
     progress_percentage: 100.0,
-    started_at: DateTime.iso8601('2021-04-30T04:53:25.343Z'),
-    updated_at: DateTime.iso8601('2022-02-12T10:09:25.529Z')
+    started_at: DateTime.iso8601('2021-04-30T06:59:31.829Z'),
+    updated_at: DateTime.iso8601('2022-02-12T15:21:47.368Z')
   ),
   connection_id: '<id>',
   id: '<id>'

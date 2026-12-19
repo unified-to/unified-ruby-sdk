@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(forms_form: Models::Shared::FormsForm, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateFormsFormQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateFormsFormResponse) }
     def create_forms_form(forms_form:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_forms_form - Create a form
-      # Creates a FormsForm. Provide the unified FormsForm fields in the request body; they are mapped to the provider's API. Returns the created FormsForm.
+      # Creates a FormsForm. Provide the unified FormsForm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created FormsForm.
       request = Models::Operations::CreateFormsFormRequest.new(
         forms_form: forms_form,
         connection_id: connection_id,
@@ -644,7 +644,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchFormsFormRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchFormsFormResponse) }
     def patch_forms_form(request:, timeout_ms: nil, http_headers: nil)
       # patch_forms_form - Update a form
-      # Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body.
+      # Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -891,7 +891,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateFormsFormRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateFormsFormResponse) }
     def update_forms_form(request:, timeout_ms: nil, http_headers: nil)
       # update_forms_form - Update a form
-      # Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body.
+      # Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(accounting_account: Models::Shared::AccountingAccount, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::Fields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingAccountResponse) }
     def create_accounting_account(accounting_account:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_account - Create an account
-      # Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingAccount.
+      # Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingAccount.
       request = Models::Operations::CreateAccountingAccountRequest.new(
         accounting_account: accounting_account,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(accounting_bankfeedaccount: Models::Shared::AccountingBankfeedaccount, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingBankfeedaccountQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingBankfeedaccountResponse) }
     def create_accounting_bankfeedaccount(accounting_bankfeedaccount:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_bankfeedaccount - Create a bankfeedaccount
-      # Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedaccount.
+      # Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedaccount.
       request = Models::Operations::CreateAccountingBankfeedaccountRequest.new(
         accounting_bankfeedaccount: accounting_bankfeedaccount,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(accounting_bankfeedtransaction: Models::Shared::AccountingBankfeedtransaction, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingBankfeedtransactionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingBankfeedtransactionResponse) }
     def create_accounting_bankfeedtransaction(accounting_bankfeedtransaction:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_bankfeedtransaction - Create a bankfeedtransaction
-      # Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedtransaction.
+      # Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedtransaction.
       request = Models::Operations::CreateAccountingBankfeedtransactionRequest.new(
         accounting_bankfeedtransaction: accounting_bankfeedtransaction,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(accounting_bill: Models::Shared::AccountingBill, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingBillQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingBillResponse) }
     def create_accounting_bill(accounting_bill:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_bill - Create a bill
-      # Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Returns the created AccountingBill.
+      # Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBill.
       request = Models::Operations::CreateAccountingBillRequest.new(
         accounting_bill: accounting_bill,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(accounting_category: Models::Shared::AccountingCategory, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingCategoryQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingCategoryResponse) }
     def create_accounting_category(accounting_category:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_category - Create a category
-      # Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Returns the created AccountingCategory.
+      # Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCategory.
       request = Models::Operations::CreateAccountingCategoryRequest.new(
         accounting_category: accounting_category,
         connection_id: connection_id,
@@ -704,7 +704,7 @@ module UnifiedRubySDK
     sig { params(accounting_contact: Models::Shared::AccountingContact, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingContactQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingContactResponse) }
     def create_accounting_contact(accounting_contact:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_contact - Create a contact
-      # Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Returns the created AccountingContact.
+      # Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingContact.
       request = Models::Operations::CreateAccountingContactRequest.new(
         accounting_contact: accounting_contact,
         connection_id: connection_id,
@@ -836,7 +836,7 @@ module UnifiedRubySDK
     sig { params(accounting_creditmemo: Models::Shared::AccountingCreditmemo, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingCreditmemoQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingCreditmemoResponse) }
     def create_accounting_creditmemo(accounting_creditmemo:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_creditmemo - Create a creditmemo
-      # Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Returns the created AccountingCreditmemo.
+      # Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCreditmemo.
       request = Models::Operations::CreateAccountingCreditmemoRequest.new(
         accounting_creditmemo: accounting_creditmemo,
         connection_id: connection_id,
@@ -968,7 +968,7 @@ module UnifiedRubySDK
     sig { params(accounting_expense: Models::Shared::AccountingExpense, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingExpenseQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingExpenseResponse) }
     def create_accounting_expense(accounting_expense:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_expense - Create an expense
-      # Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpense.
+      # Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpense.
       request = Models::Operations::CreateAccountingExpenseRequest.new(
         accounting_expense: accounting_expense,
         connection_id: connection_id,
@@ -1100,7 +1100,7 @@ module UnifiedRubySDK
     sig { params(accounting_expensereport: Models::Shared::AccountingExpensereport, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingExpensereportQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingExpensereportResponse) }
     def create_accounting_expensereport(accounting_expensereport:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_expensereport - Create an expensereport
-      # Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpensereport.
+      # Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpensereport.
       request = Models::Operations::CreateAccountingExpensereportRequest.new(
         accounting_expensereport: accounting_expensereport,
         connection_id: connection_id,
@@ -1232,7 +1232,7 @@ module UnifiedRubySDK
     sig { params(accounting_invoice: Models::Shared::AccountingInvoice, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingInvoiceQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingInvoiceResponse) }
     def create_accounting_invoice(accounting_invoice:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_invoice - Create an invoice
-      # Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Returns the created AccountingInvoice.
+      # Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingInvoice.
       request = Models::Operations::CreateAccountingInvoiceRequest.new(
         accounting_invoice: accounting_invoice,
         connection_id: connection_id,
@@ -1364,7 +1364,7 @@ module UnifiedRubySDK
     sig { params(accounting_journal: Models::Shared::AccountingJournal, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingJournalQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingJournalResponse) }
     def create_accounting_journal(accounting_journal:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_journal - Create a journal
-      # Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Returns the created AccountingJournal.
+      # Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingJournal.
       request = Models::Operations::CreateAccountingJournalRequest.new(
         accounting_journal: accounting_journal,
         connection_id: connection_id,
@@ -1496,7 +1496,7 @@ module UnifiedRubySDK
     sig { params(accounting_order: Models::Shared::AccountingOrder, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingOrderQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingOrderResponse) }
     def create_accounting_order(accounting_order:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_order - Create an order
-      # Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Returns the created AccountingOrder.
+      # Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
       #
       # @deprecated method: This will be removed in a future release, please migrate away from it as soon as possible.
       request = Models::Operations::CreateAccountingOrderRequest.new(
@@ -1630,7 +1630,7 @@ module UnifiedRubySDK
     sig { params(accounting_paymentterm: Models::Shared::AccountingPaymentterm, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingPaymenttermQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingPaymenttermResponse) }
     def create_accounting_paymentterm(accounting_paymentterm:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_paymentterm - Create a paymentterm
-      # Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Returns the created AccountingPaymentterm.
+      # Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPaymentterm.
       request = Models::Operations::CreateAccountingPaymenttermRequest.new(
         accounting_paymentterm: accounting_paymentterm,
         connection_id: connection_id,
@@ -1762,7 +1762,7 @@ module UnifiedRubySDK
     sig { params(accounting_project: Models::Shared::AccountingProject, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingProjectQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingProjectResponse) }
     def create_accounting_project(accounting_project:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_project - Create a project
-      # Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Returns the created AccountingProject.
+      # Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingProject.
       request = Models::Operations::CreateAccountingProjectRequest.new(
         accounting_project: accounting_project,
         connection_id: connection_id,
@@ -1894,7 +1894,7 @@ module UnifiedRubySDK
     sig { params(accounting_purchaseorder: Models::Shared::AccountingPurchaseorder, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingPurchaseorderQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingPurchaseorderResponse) }
     def create_accounting_purchaseorder(accounting_purchaseorder:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_purchaseorder - Create a purchaseorder
-      # Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingPurchaseorder.
+      # Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPurchaseorder.
       request = Models::Operations::CreateAccountingPurchaseorderRequest.new(
         accounting_purchaseorder: accounting_purchaseorder,
         connection_id: connection_id,
@@ -2026,7 +2026,7 @@ module UnifiedRubySDK
     sig { params(accounting_quote: Models::Shared::AccountingQuote, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingQuoteQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingQuoteResponse) }
     def create_accounting_quote(accounting_quote:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_quote - Create a quote
-      # Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Returns the created AccountingQuote.
+      # Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingQuote.
       request = Models::Operations::CreateAccountingQuoteRequest.new(
         accounting_quote: accounting_quote,
         connection_id: connection_id,
@@ -2158,7 +2158,7 @@ module UnifiedRubySDK
     sig { params(accounting_salesorder: Models::Shared::AccountingSalesorder, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingSalesorderQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingSalesorderResponse) }
     def create_accounting_salesorder(accounting_salesorder:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_salesorder - Create a salesorder
-      # Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingSalesorder.
+      # Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingSalesorder.
       request = Models::Operations::CreateAccountingSalesorderRequest.new(
         accounting_salesorder: accounting_salesorder,
         connection_id: connection_id,
@@ -2290,7 +2290,7 @@ module UnifiedRubySDK
     sig { params(accounting_taxrate: Models::Shared::AccountingTaxrate, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingTaxrateQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingTaxrateResponse) }
     def create_accounting_taxrate(accounting_taxrate:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_taxrate - Create a taxrate
-      # Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Returns the created AccountingTaxrate.
+      # Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTaxrate.
       request = Models::Operations::CreateAccountingTaxrateRequest.new(
         accounting_taxrate: accounting_taxrate,
         connection_id: connection_id,
@@ -2422,7 +2422,7 @@ module UnifiedRubySDK
     sig { params(accounting_transaction: Models::Shared::AccountingTransaction, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingTransactionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingTransactionResponse) }
     def create_accounting_transaction(accounting_transaction:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_transaction - Create a transaction
-      # Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingTransaction.
+      # Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTransaction.
       request = Models::Operations::CreateAccountingTransactionRequest.new(
         accounting_transaction: accounting_transaction,
         connection_id: connection_id,
@@ -2554,7 +2554,7 @@ module UnifiedRubySDK
     sig { params(accounting_vendorcredit: Models::Shared::AccountingVendorcredit, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingVendorcreditQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingVendorcreditResponse) }
     def create_accounting_vendorcredit(accounting_vendorcredit:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_vendorcredit - Create a vendorcredit
-      # Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Returns the created AccountingVendorcredit.
+      # Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingVendorcredit.
       request = Models::Operations::CreateAccountingVendorcreditRequest.new(
         accounting_vendorcredit: accounting_vendorcredit,
         connection_id: connection_id,
@@ -9476,7 +9476,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingAccountRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingAccountResponse) }
     def patch_accounting_account(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_account - Update an account
-      # Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+      # Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -9602,7 +9602,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingBankfeedaccountRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingBankfeedaccountResponse) }
     def patch_accounting_bankfeedaccount(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_bankfeedaccount - Update a bankfeedaccount
-      # Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+      # Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -9728,7 +9728,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingBankfeedtransactionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingBankfeedtransactionResponse) }
     def patch_accounting_bankfeedtransaction(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_bankfeedtransaction - Update a bankfeedtransaction
-      # Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+      # Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -9854,7 +9854,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingBillRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingBillResponse) }
     def patch_accounting_bill(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_bill - Update a bill
-      # Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+      # Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -9980,7 +9980,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingCategoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingCategoryResponse) }
     def patch_accounting_category(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_category - Update a category
-      # Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+      # Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10106,7 +10106,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingContactRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingContactResponse) }
     def patch_accounting_contact(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_contact - Update a contact
-      # Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+      # Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10232,7 +10232,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingCreditmemoRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingCreditmemoResponse) }
     def patch_accounting_creditmemo(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_creditmemo - Update a creditmemo
-      # Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+      # Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10358,7 +10358,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingExpenseRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingExpenseResponse) }
     def patch_accounting_expense(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_expense - Update an expense
-      # Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+      # Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10484,7 +10484,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingExpensereportRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingExpensereportResponse) }
     def patch_accounting_expensereport(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_expensereport - Update an expensereport
-      # Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+      # Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10610,7 +10610,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingInvoiceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingInvoiceResponse) }
     def patch_accounting_invoice(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_invoice - Update an invoice
-      # Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+      # Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10736,7 +10736,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingJournalRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingJournalResponse) }
     def patch_accounting_journal(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_journal - Update a journal
-      # Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+      # Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10862,7 +10862,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingOrderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingOrderResponse) }
     def patch_accounting_order(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_order - Update an order
-      # Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+      # Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       #
       # @deprecated method: This will be removed in a future release, please migrate away from it as soon as possible.
       url, params = @sdk_configuration.get_server_details
@@ -10990,7 +10990,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingPaymenttermRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingPaymenttermResponse) }
     def patch_accounting_paymentterm(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_paymentterm - Update a paymentterm
-      # Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+      # Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11116,7 +11116,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingProjectRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingProjectResponse) }
     def patch_accounting_project(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_project - Update a project
-      # Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+      # Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11242,7 +11242,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingPurchaseorderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingPurchaseorderResponse) }
     def patch_accounting_purchaseorder(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_purchaseorder - Update a purchaseorder
-      # Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+      # Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11368,7 +11368,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingQuoteRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingQuoteResponse) }
     def patch_accounting_quote(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_quote - Update a quote
-      # Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+      # Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11494,7 +11494,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingSalesorderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingSalesorderResponse) }
     def patch_accounting_salesorder(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_salesorder - Update a salesorder
-      # Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+      # Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11620,7 +11620,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingTaxrateRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingTaxrateResponse) }
     def patch_accounting_taxrate(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_taxrate - Update a taxrate
-      # Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+      # Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11746,7 +11746,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingTransactionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingTransactionResponse) }
     def patch_accounting_transaction(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_transaction - Update a transaction
-      # Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+      # Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11872,7 +11872,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingVendorcreditRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingVendorcreditResponse) }
     def patch_accounting_vendorcredit(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_vendorcredit - Update a vendorcredit
-      # Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+      # Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -14420,7 +14420,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingAccountRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingAccountResponse) }
     def update_accounting_account(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_account - Update an account
-      # Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+      # Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -14546,7 +14546,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingBankfeedaccountRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingBankfeedaccountResponse) }
     def update_accounting_bankfeedaccount(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_bankfeedaccount - Update a bankfeedaccount
-      # Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+      # Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -14672,7 +14672,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingBankfeedtransactionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingBankfeedtransactionResponse) }
     def update_accounting_bankfeedtransaction(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_bankfeedtransaction - Update a bankfeedtransaction
-      # Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+      # Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -14798,7 +14798,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingBillRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingBillResponse) }
     def update_accounting_bill(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_bill - Update a bill
-      # Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+      # Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -14924,7 +14924,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingCategoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingCategoryResponse) }
     def update_accounting_category(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_category - Update a category
-      # Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+      # Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -15050,7 +15050,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingContactRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingContactResponse) }
     def update_accounting_contact(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_contact - Update a contact
-      # Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+      # Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -15176,7 +15176,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingCreditmemoRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingCreditmemoResponse) }
     def update_accounting_creditmemo(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_creditmemo - Update a creditmemo
-      # Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+      # Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -15302,7 +15302,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingExpenseRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingExpenseResponse) }
     def update_accounting_expense(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_expense - Update an expense
-      # Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+      # Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -15428,7 +15428,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingExpensereportRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingExpensereportResponse) }
     def update_accounting_expensereport(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_expensereport - Update an expensereport
-      # Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+      # Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -15554,7 +15554,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingInvoiceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingInvoiceResponse) }
     def update_accounting_invoice(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_invoice - Update an invoice
-      # Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+      # Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -15680,7 +15680,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingJournalRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingJournalResponse) }
     def update_accounting_journal(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_journal - Update a journal
-      # Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+      # Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -15806,7 +15806,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingOrderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingOrderResponse) }
     def update_accounting_order(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_order - Update an order
-      # Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+      # Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       #
       # @deprecated method: This will be removed in a future release, please migrate away from it as soon as possible.
       url, params = @sdk_configuration.get_server_details
@@ -15934,7 +15934,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingPaymenttermRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingPaymenttermResponse) }
     def update_accounting_paymentterm(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_paymentterm - Update a paymentterm
-      # Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+      # Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -16060,7 +16060,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingProjectRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingProjectResponse) }
     def update_accounting_project(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_project - Update a project
-      # Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+      # Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -16186,7 +16186,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingPurchaseorderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingPurchaseorderResponse) }
     def update_accounting_purchaseorder(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_purchaseorder - Update a purchaseorder
-      # Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+      # Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -16312,7 +16312,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingQuoteRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingQuoteResponse) }
     def update_accounting_quote(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_quote - Update a quote
-      # Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+      # Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -16438,7 +16438,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingSalesorderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingSalesorderResponse) }
     def update_accounting_salesorder(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_salesorder - Update a salesorder
-      # Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+      # Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -16564,7 +16564,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingTaxrateRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingTaxrateResponse) }
     def update_accounting_taxrate(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_taxrate - Update a taxrate
-      # Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+      # Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -16690,7 +16690,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingTransactionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingTransactionResponse) }
     def update_accounting_transaction(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_transaction - Update a transaction
-      # Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+      # Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -16816,7 +16816,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingVendorcreditRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingVendorcreditResponse) }
     def update_accounting_vendorcredit(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_vendorcredit - Update a vendorcredit
-      # Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+      # Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

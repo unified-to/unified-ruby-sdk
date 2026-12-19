@@ -21,7 +21,7 @@
 
 ## create_messaging_channel
 
-Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they are mapped to the provider's API. Returns the created MessagingChannel.
+Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MessagingChannel.
 
 ### Example Usage
 
@@ -39,13 +39,13 @@ res = s.messaging.create_messaging_channel(messaging_channel: Models::Shared::Me
   created_at: DateTime.iso8601('2023-10-05T02:09:22.795Z'),
   description: 'Triduana tenuis.',
   has_subchannels: true,
-  id: '14f7b76d-af17-45e5-91f0-4ec41680cb76',
+  id: '11d52c5e-ad29-42bb-82c5-3449897bf3f1',
   is_active: false,
   is_private: true,
   members: [],
   metadata: [],
   name: 'tutis',
-  updated_at: DateTime.iso8601('2026-07-10T14:19:48.701Z'),
+  updated_at: DateTime.iso8601('2026-07-11T11:16:08.993Z'),
   web_url: 'https://blue-intent.biz'
 ), connection_id: '<id>')
 
@@ -76,7 +76,7 @@ end
 
 ## create_messaging_message
 
-Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Returns the created MessagingMessage.
+Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MessagingMessage.
 
 ### Example Usage
 
@@ -93,17 +93,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.messaging.create_messaging_message(messaging_message: Models::Shared::MessagingMessage.new(
   attachments: [
     Models::Shared::MessagingAttachment.new(
-      content_identifier: '84590226-0721-46b1-98e5-9cac018b5384',
+      content_identifier: 'edebd314-4e7f-465d-9a86-d8774152a24d',
       content_type: 'coaegresco',
       download_url: 'https://rotating-advertisement.org',
       filename: 'super',
-      message_id: '827291dd-e2a7-4d58-8cc8-c44e726c2632',
+      message_id: '4804bf37-54c7-4b3c-8fcd-9b4bee60139f',
       size: 327.0
     ),
   ],
   buttons: [
     Models::Shared::MessagingButton.new(
-      id: 'fca03cce-ce9b-4918-8984-506f1a871e78',
+      id: '59e7e766-2cf7-4fd1-ae0d-7545ba7f4e06',
       text: 'comparo'
     ),
   ],
@@ -111,7 +111,7 @@ res = s.messaging.create_messaging_message(messaging_message: Models::Shared::Me
   destination_members: [],
   has_children: true,
   hidden_members: [],
-  id: '827291dd-e2a7-4d58-8cc8-c44e726c2632',
+  id: '4804bf37-54c7-4b3c-8fcd-9b4bee60139f',
   is_unread: false,
   mentioned_members: [],
   message: 'Sum utique aliquid.',
@@ -120,7 +120,7 @@ res = s.messaging.create_messaging_message(messaging_message: Models::Shared::Me
   metadata: [],
   reactions: [],
   subject: 'Summisse in.',
-  updated_at: DateTime.iso8601('2023-08-05T20:52:17.812Z'),
+  updated_at: DateTime.iso8601('2023-08-06T04:58:52.551Z'),
   web_url: 'https://grumpy-kit.net'
 ), connection_id: '<id>')
 
@@ -325,7 +325,7 @@ end
 
 ## patch_messaging_channel
 
-Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body.
+Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -345,13 +345,13 @@ req = Models::Operations::PatchMessagingChannelRequest.new(
     created_at: DateTime.iso8601('2023-10-05T02:09:22.795Z'),
     description: 'Triduana tenuis.',
     has_subchannels: true,
-    id: '23d159fa-c5f8-4226-8530-b84933a3f3e5',
+    id: '8c5e05c2-e1ed-45e4-8a40-4e07b8a991c4',
     is_active: false,
     is_private: true,
     members: [],
     metadata: [],
     name: 'tutis',
-    updated_at: DateTime.iso8601('2026-07-10T14:19:48.710Z'),
+    updated_at: DateTime.iso8601('2026-07-11T11:16:08.997Z'),
     web_url: 'https://blue-intent.biz'
   ),
   connection_id: '<id>',
@@ -383,7 +383,7 @@ end
 
 ## patch_messaging_event
 
-Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -405,7 +405,7 @@ req = Models::Operations::PatchMessagingEventRequest.new(
       name: ''
     ),
     created_at: DateTime.iso8601('2019-05-30T19:44:46.461Z'),
-    id: 'd6b5b1b8-25ca-4524-a0dd-40a388fd3af1',
+    id: '5785c6b1-b95d-4c2d-a8b6-f7fbd3eaebf0',
     is_replacing_original: false,
     metadata: [],
     type: Models::Shared::MessagingEventType::BUTTON_CLICK
@@ -439,7 +439,7 @@ end
 
 ## patch_messaging_message
 
-Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -458,17 +458,17 @@ req = Models::Operations::PatchMessagingMessageRequest.new(
   messaging_message: Models::Shared::MessagingMessage.new(
     attachments: [
       Models::Shared::MessagingAttachment.new(
-        content_identifier: '27c6016b-b50a-494c-b39f-174f0f8ac80e',
+        content_identifier: 'dbd2d1dd-d924-4607-bd42-79ea740976ba',
         content_type: 'coaegresco',
         download_url: 'https://rotating-advertisement.org',
         filename: 'super',
-        message_id: '823ce4e1-9deb-417f-85f6-02aa36fa62c3',
+        message_id: 'cf835d62-2f9a-4426-859e-58aa01db28b2',
         size: 327.0
       ),
     ],
     buttons: [
       Models::Shared::MessagingButton.new(
-        id: '64d089ae-3360-48af-8595-401eb9482366',
+        id: '896a1e35-92dd-4822-bd5b-adcf5c6d911a',
         text: 'comparo'
       ),
     ],
@@ -476,7 +476,7 @@ req = Models::Operations::PatchMessagingMessageRequest.new(
     destination_members: [],
     has_children: true,
     hidden_members: [],
-    id: '823ce4e1-9deb-417f-85f6-02aa36fa62c3',
+    id: 'cf835d62-2f9a-4426-859e-58aa01db28b2',
     is_unread: false,
     mentioned_members: [],
     message: 'Sum utique aliquid.',
@@ -485,7 +485,7 @@ req = Models::Operations::PatchMessagingMessageRequest.new(
     metadata: [],
     reactions: [],
     subject: 'Summisse in.',
-    updated_at: DateTime.iso8601('2023-08-05T20:52:17.821Z'),
+    updated_at: DateTime.iso8601('2023-08-06T04:58:52.555Z'),
     web_url: 'https://grumpy-kit.net'
   ),
   connection_id: '<id>',
@@ -601,7 +601,7 @@ end
 
 ## update_messaging_channel
 
-Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body.
+Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -621,13 +621,13 @@ req = Models::Operations::UpdateMessagingChannelRequest.new(
     created_at: DateTime.iso8601('2023-10-05T02:09:22.795Z'),
     description: 'Triduana tenuis.',
     has_subchannels: true,
-    id: '23d159fa-c5f8-4226-8530-b84933a3f3e5',
+    id: '8c5e05c2-e1ed-45e4-8a40-4e07b8a991c4',
     is_active: false,
     is_private: true,
     members: [],
     metadata: [],
     name: 'tutis',
-    updated_at: DateTime.iso8601('2026-07-10T14:19:48.710Z'),
+    updated_at: DateTime.iso8601('2026-07-11T11:16:08.997Z'),
     web_url: 'https://blue-intent.biz'
   ),
   connection_id: '<id>',
@@ -659,7 +659,7 @@ end
 
 ## update_messaging_event
 
-Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -681,7 +681,7 @@ req = Models::Operations::UpdateMessagingEventRequest.new(
       name: ''
     ),
     created_at: DateTime.iso8601('2019-05-30T19:44:46.461Z'),
-    id: 'd6b5b1b8-25ca-4524-a0dd-40a388fd3af1',
+    id: '5785c6b1-b95d-4c2d-a8b6-f7fbd3eaebf0',
     is_replacing_original: false,
     metadata: [],
     type: Models::Shared::MessagingEventType::BUTTON_CLICK
@@ -715,7 +715,7 @@ end
 
 ## update_messaging_message
 
-Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -734,17 +734,17 @@ req = Models::Operations::UpdateMessagingMessageRequest.new(
   messaging_message: Models::Shared::MessagingMessage.new(
     attachments: [
       Models::Shared::MessagingAttachment.new(
-        content_identifier: '27c6016b-b50a-494c-b39f-174f0f8ac80e',
+        content_identifier: 'dbd2d1dd-d924-4607-bd42-79ea740976ba',
         content_type: 'coaegresco',
         download_url: 'https://rotating-advertisement.org',
         filename: 'super',
-        message_id: '823ce4e1-9deb-417f-85f6-02aa36fa62c3',
+        message_id: 'cf835d62-2f9a-4426-859e-58aa01db28b2',
         size: 327.0
       ),
     ],
     buttons: [
       Models::Shared::MessagingButton.new(
-        id: '64d089ae-3360-48af-8595-401eb9482366',
+        id: '896a1e35-92dd-4822-bd5b-adcf5c6d911a',
         text: 'comparo'
       ),
     ],
@@ -752,7 +752,7 @@ req = Models::Operations::UpdateMessagingMessageRequest.new(
     destination_members: [],
     has_children: true,
     hidden_members: [],
-    id: '823ce4e1-9deb-417f-85f6-02aa36fa62c3',
+    id: 'cf835d62-2f9a-4426-859e-58aa01db28b2',
     is_unread: false,
     mentioned_members: [],
     message: 'Sum utique aliquid.',
@@ -761,7 +761,7 @@ req = Models::Operations::UpdateMessagingMessageRequest.new(
     metadata: [],
     reactions: [],
     subject: 'Summisse in.',
-    updated_at: DateTime.iso8601('2023-08-05T20:52:17.821Z'),
+    updated_at: DateTime.iso8601('2023-08-06T04:58:52.555Z'),
     web_url: 'https://grumpy-kit.net'
   ),
   connection_id: '<id>',

@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(lms_activity: Models::Shared::LmsActivity, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLmsActivityQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLmsActivityResponse) }
     def create_lms_activity(lms_activity:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_lms_activity - Create an activity
-      # Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Returns the created LmsActivity.
+      # Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsActivity.
       request = Models::Operations::CreateLmsActivityRequest.new(
         lms_activity: lms_activity,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(lms_class: Models::Shared::LmsClass, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLmsClassQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLmsClassResponse) }
     def create_lms_class(lms_class:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_lms_class - Create a class
-      # Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Returns the created LmsClass.
+      # Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsClass.
       request = Models::Operations::CreateLmsClassRequest.new(
         lms_class: lms_class,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(lms_collection: Models::Shared::LmsCollection, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLmsCollectionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLmsCollectionResponse) }
     def create_lms_collection(lms_collection:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_lms_collection - Create a collection
-      # Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Returns the created LmsCollection.
+      # Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCollection.
       request = Models::Operations::CreateLmsCollectionRequest.new(
         lms_collection: lms_collection,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(lms_content: Models::Shared::LmsContent, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLmsContentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLmsContentResponse) }
     def create_lms_content(lms_content:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_lms_content - Create a content
-      # Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Returns the created LmsContent.
+      # Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsContent.
       request = Models::Operations::CreateLmsContentRequest.new(
         lms_content: lms_content,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(lms_course: Models::Shared::LmsCourse, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLmsCourseQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLmsCourseResponse) }
     def create_lms_course(lms_course:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_lms_course - Create a course
-      # Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Returns the created LmsCourse.
+      # Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCourse.
       request = Models::Operations::CreateLmsCourseRequest.new(
         lms_course: lms_course,
         connection_id: connection_id,
@@ -704,7 +704,7 @@ module UnifiedRubySDK
     sig { params(lms_instructor: Models::Shared::LmsInstructor, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLmsInstructorQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLmsInstructorResponse) }
     def create_lms_instructor(lms_instructor:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_lms_instructor - Create an instructor
-      # Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Returns the created LmsInstructor.
+      # Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsInstructor.
       request = Models::Operations::CreateLmsInstructorRequest.new(
         lms_instructor: lms_instructor,
         connection_id: connection_id,
@@ -836,7 +836,7 @@ module UnifiedRubySDK
     sig { params(lms_student: Models::Shared::LmsStudent, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLmsStudentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLmsStudentResponse) }
     def create_lms_student(lms_student:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_lms_student - Create a student
-      # Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Returns the created LmsStudent.
+      # Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsStudent.
       request = Models::Operations::CreateLmsStudentRequest.new(
         lms_student: lms_student,
         connection_id: connection_id,
@@ -2606,7 +2606,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLmsActivityRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLmsActivityResponse) }
     def patch_lms_activity(request:, timeout_ms: nil, http_headers: nil)
       # patch_lms_activity - Update an activity
-      # Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+      # Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2732,7 +2732,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLmsClassRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLmsClassResponse) }
     def patch_lms_class(request:, timeout_ms: nil, http_headers: nil)
       # patch_lms_class - Update a class
-      # Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+      # Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2858,7 +2858,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLmsCollectionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLmsCollectionResponse) }
     def patch_lms_collection(request:, timeout_ms: nil, http_headers: nil)
       # patch_lms_collection - Update a collection
-      # Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+      # Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2984,7 +2984,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLmsContentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLmsContentResponse) }
     def patch_lms_content(request:, timeout_ms: nil, http_headers: nil)
       # patch_lms_content - Update a content
-      # Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+      # Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3110,7 +3110,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLmsCourseRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLmsCourseResponse) }
     def patch_lms_course(request:, timeout_ms: nil, http_headers: nil)
       # patch_lms_course - Update a course
-      # Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+      # Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3236,7 +3236,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLmsInstructorRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLmsInstructorResponse) }
     def patch_lms_instructor(request:, timeout_ms: nil, http_headers: nil)
       # patch_lms_instructor - Update an instructor
-      # Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+      # Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3362,7 +3362,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLmsStudentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLmsStudentResponse) }
     def patch_lms_student(request:, timeout_ms: nil, http_headers: nil)
       # patch_lms_student - Update a student
-      # Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+      # Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4335,7 +4335,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLmsActivityRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLmsActivityResponse) }
     def update_lms_activity(request:, timeout_ms: nil, http_headers: nil)
       # update_lms_activity - Update an activity
-      # Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+      # Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4461,7 +4461,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLmsClassRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLmsClassResponse) }
     def update_lms_class(request:, timeout_ms: nil, http_headers: nil)
       # update_lms_class - Update a class
-      # Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+      # Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4587,7 +4587,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLmsCollectionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLmsCollectionResponse) }
     def update_lms_collection(request:, timeout_ms: nil, http_headers: nil)
       # update_lms_collection - Update a collection
-      # Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+      # Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4713,7 +4713,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLmsContentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLmsContentResponse) }
     def update_lms_content(request:, timeout_ms: nil, http_headers: nil)
       # update_lms_content - Update a content
-      # Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+      # Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4839,7 +4839,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLmsCourseRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLmsCourseResponse) }
     def update_lms_course(request:, timeout_ms: nil, http_headers: nil)
       # update_lms_course - Update a course
-      # Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+      # Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4965,7 +4965,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLmsInstructorRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLmsInstructorResponse) }
     def update_lms_instructor(request:, timeout_ms: nil, http_headers: nil)
       # update_lms_instructor - Update an instructor
-      # Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+      # Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5091,7 +5091,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLmsStudentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLmsStudentResponse) }
     def update_lms_student(request:, timeout_ms: nil, http_headers: nil)
       # update_lms_student - Update a student
-      # Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+      # Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

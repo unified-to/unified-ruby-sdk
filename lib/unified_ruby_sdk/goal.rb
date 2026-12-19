@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(performance_goal: Models::Shared::PerformanceGoal, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePerformanceGoalQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePerformanceGoalResponse) }
     def create_performance_goal(performance_goal:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_performance_goal - Create a goal
-      # Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider's API. Returns the created PerformanceGoal.
+      # Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceGoal.
       request = Models::Operations::CreatePerformanceGoalRequest.new(
         performance_goal: performance_goal,
         connection_id: connection_id,
@@ -874,7 +874,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPerformanceGoalRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPerformanceGoalResponse) }
     def patch_performance_goal(request:, timeout_ms: nil, http_headers: nil)
       # patch_performance_goal - Update a goal
-      # Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body.
+      # Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1121,7 +1121,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePerformanceGoalRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePerformanceGoalResponse) }
     def update_performance_goal(request:, timeout_ms: nil, http_headers: nil)
       # update_performance_goal - Update a goal
-      # Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body.
+      # Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

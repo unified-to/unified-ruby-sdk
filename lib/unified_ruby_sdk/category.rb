@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(accounting_category: Models::Shared::AccountingCategory, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingCategoryQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingCategoryResponse) }
     def create_accounting_category(accounting_category:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_category - Create a category
-      # Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Returns the created AccountingCategory.
+      # Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCategory.
       request = Models::Operations::CreateAccountingCategoryRequest.new(
         accounting_category: accounting_category,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(ticketing_category: Models::Shared::TicketingCategory, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateTicketingCategoryQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateTicketingCategoryResponse) }
     def create_ticketing_category(ticketing_category:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ticketing_category - Create a category
-      # Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Returns the created TicketingCategory.
+      # Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCategory.
       request = Models::Operations::CreateTicketingCategoryRequest.new(
         ticketing_category: ticketing_category,
         connection_id: connection_id,
@@ -1010,7 +1010,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingCategoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingCategoryResponse) }
     def patch_accounting_category(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_category - Update a category
-      # Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+      # Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1136,7 +1136,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchTicketingCategoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchTicketingCategoryResponse) }
     def patch_ticketing_category(request:, timeout_ms: nil, http_headers: nil)
       # patch_ticketing_category - Update a category
-      # Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+      # Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1504,7 +1504,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingCategoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingCategoryResponse) }
     def update_accounting_category(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_category - Update a category
-      # Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+      # Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1630,7 +1630,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateTicketingCategoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateTicketingCategoryResponse) }
     def update_ticketing_category(request:, timeout_ms: nil, http_headers: nil)
       # update_ticketing_category - Update a category
-      # Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+      # Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

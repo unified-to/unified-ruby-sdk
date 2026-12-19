@@ -13,7 +13,7 @@
 
 ## create_compute_envvar
 
-Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Returns the created ComputeEnvvar.
+Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeEnvvar.
 
 ### Example Usage
 
@@ -32,11 +32,11 @@ res = s.envvar.create_compute_envvar(compute_envvar: Models::Shared::ComputeEnvv
   environments: [
     Models::Shared::PropertyComputeEnvvarEnvironments::PREVIEW,
   ],
-  id: 'a48214b3-7884-4045-bc38-b2db59495be5',
+  id: '2831d16e-8d76-4e41-862c-d4d9cb200e27',
   is_secret: true,
   metadata: [],
   name: 'CLAMO_TOLLO',
-  updated_at: DateTime.iso8601('2025-08-16T00:37:19.619Z')
+  updated_at: DateTime.iso8601('2025-08-16T18:48:06.195Z')
 ), connection_id: '<id>')
 
 unless res.compute_envvar.nil?
@@ -153,7 +153,7 @@ end
 
 ## patch_compute_envvar
 
-Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -174,11 +174,11 @@ req = Models::Operations::PatchComputeEnvvarRequest.new(
     environments: [
       Models::Shared::PropertyComputeEnvvarEnvironments::PREVIEW,
     ],
-    id: 'eeb217be-e0b2-4243-98ce-fba500a15b82',
+    id: '171f9edd-cbb6-4b1f-b263-9ac8ff602c17',
     is_secret: true,
     metadata: [],
     name: 'CLAMO_TOLLO',
-    updated_at: DateTime.iso8601('2025-08-16T00:37:19.623Z')
+    updated_at: DateTime.iso8601('2025-08-16T18:48:06.198Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -251,7 +251,7 @@ end
 
 ## update_compute_envvar
 
-Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -272,11 +272,11 @@ req = Models::Operations::UpdateComputeEnvvarRequest.new(
     environments: [
       Models::Shared::PropertyComputeEnvvarEnvironments::PREVIEW,
     ],
-    id: 'eeb217be-e0b2-4243-98ce-fba500a15b82',
+    id: '171f9edd-cbb6-4b1f-b263-9ac8ff602c17',
     is_secret: true,
     metadata: [],
     name: 'CLAMO_TOLLO',
-    updated_at: DateTime.iso8601('2025-08-16T00:37:19.623Z')
+    updated_at: DateTime.iso8601('2025-08-16T18:48:06.198Z')
   ),
   connection_id: '<id>',
   id: '<id>'

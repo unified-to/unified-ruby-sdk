@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(kms_comment: Models::Shared::KmsComment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateKmsCommentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateKmsCommentResponse) }
     def create_kms_comment(kms_comment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_kms_comment - Create a comment
-      # Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Returns the created KmsComment.
+      # Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsComment.
       request = Models::Operations::CreateKmsCommentRequest.new(
         kms_comment: kms_comment,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(kms_page: Models::Shared::KmsPage, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateKmsPageQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateKmsPageResponse) }
     def create_kms_page(kms_page:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_kms_page - Create a page
-      # Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Returns the created KmsPage.
+      # Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsPage.
       request = Models::Operations::CreateKmsPageRequest.new(
         kms_page: kms_page,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(kms_space: Models::Shared::KmsSpace, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateKmsSpaceQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateKmsSpaceResponse) }
     def create_kms_space(kms_space:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_kms_space - Create a space
-      # Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the provider's API. Returns the created KmsSpace.
+      # Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsSpace.
       request = Models::Operations::CreateKmsSpaceRequest.new(
         kms_space: kms_space,
         connection_id: connection_id,
@@ -1142,7 +1142,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchKmsCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchKmsCommentResponse) }
     def patch_kms_comment(request:, timeout_ms: nil, http_headers: nil)
       # patch_kms_comment - Update a comment
-      # Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+      # Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1268,7 +1268,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchKmsPageRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchKmsPageResponse) }
     def patch_kms_page(request:, timeout_ms: nil, http_headers: nil)
       # patch_kms_page - Update a page
-      # Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+      # Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1394,7 +1394,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchKmsSpaceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchKmsSpaceResponse) }
     def patch_kms_space(request:, timeout_ms: nil, http_headers: nil)
       # patch_kms_space - Update a space
-      # Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body.
+      # Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1883,7 +1883,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateKmsCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateKmsCommentResponse) }
     def update_kms_comment(request:, timeout_ms: nil, http_headers: nil)
       # update_kms_comment - Update a comment
-      # Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+      # Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2009,7 +2009,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateKmsPageRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateKmsPageResponse) }
     def update_kms_page(request:, timeout_ms: nil, http_headers: nil)
       # update_kms_page - Update a page
-      # Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+      # Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2135,7 +2135,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateKmsSpaceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateKmsSpaceResponse) }
     def update_kms_space(request:, timeout_ms: nil, http_headers: nil)
       # update_kms_space - Update a space
-      # Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body.
+      # Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

@@ -13,7 +13,7 @@
 
 ## create_accounting_paymentterm
 
-Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Returns the created AccountingPaymentterm.
+Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPaymentterm.
 
 ### Example Usage
 
@@ -37,12 +37,12 @@ res = s.paymentterm.create_accounting_paymentterm(accounting_paymentterm: Models
   discount_percent: 5.0,
   due_days: 57.0,
   due_next_month_days: 9.0,
-  id: '7cece15a-d113-48d5-b5ac-291c71c921a5',
+  id: '302a195b-aafb-4dbf-b4ea-0b9c8d7c32fd',
   is_active: false,
   metadata: [],
   name: 'Net 30',
   type: Models::Shared::AccountingPaymenttermType::NET_15,
-  updated_at: DateTime.iso8601('2026-02-26T15:37:21.062Z')
+  updated_at: DateTime.iso8601('2026-02-27T12:12:43.483Z')
 ), connection_id: '<id>')
 
 unless res.accounting_paymentterm.nil?
@@ -159,7 +159,7 @@ end
 
 ## patch_accounting_paymentterm
 
-Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -185,12 +185,12 @@ req = Models::Operations::PatchAccountingPaymenttermRequest.new(
     discount_percent: 5.0,
     due_days: 57.0,
     due_next_month_days: 9.0,
-    id: '1c8c01f2-f975-49b1-8922-5857b0c1b229',
+    id: 'aace5e8f-44b6-4a37-8e28-c94363020d72',
     is_active: false,
     metadata: [],
     name: 'Net 30',
     type: Models::Shared::AccountingPaymenttermType::NET_15,
-    updated_at: DateTime.iso8601('2026-02-26T15:37:21.068Z')
+    updated_at: DateTime.iso8601('2026-02-27T12:12:43.488Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -263,7 +263,7 @@ end
 
 ## update_accounting_paymentterm
 
-Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -289,12 +289,12 @@ req = Models::Operations::UpdateAccountingPaymenttermRequest.new(
     discount_percent: 5.0,
     due_days: 57.0,
     due_next_month_days: 9.0,
-    id: '1c8c01f2-f975-49b1-8922-5857b0c1b229',
+    id: 'aace5e8f-44b6-4a37-8e28-c94363020d72',
     is_active: false,
     metadata: [],
     name: 'Net 30',
     type: Models::Shared::AccountingPaymenttermType::NET_15,
-    updated_at: DateTime.iso8601('2026-02-26T15:37:21.068Z')
+    updated_at: DateTime.iso8601('2026-02-27T12:12:43.488Z')
   ),
   connection_id: '<id>',
   id: '<id>'

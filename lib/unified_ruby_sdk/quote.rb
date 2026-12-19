@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(accounting_quote: Models::Shared::AccountingQuote, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingQuoteQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingQuoteResponse) }
     def create_accounting_quote(accounting_quote:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_quote - Create a quote
-      # Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Returns the created AccountingQuote.
+      # Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingQuote.
       request = Models::Operations::CreateAccountingQuoteRequest.new(
         accounting_quote: accounting_quote,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(printing_quote: Models::Shared::PrintingQuote, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePrintingQuoteQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePrintingQuoteResponse) }
     def create_printing_quote(printing_quote:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_printing_quote - Create a quote
-      # Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Returns the created PrintingQuote.
+      # Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingQuote.
       request = Models::Operations::CreatePrintingQuoteRequest.new(
         printing_quote: printing_quote,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(property_quote: Models::Shared::PropertyQuote, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyQuoteQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyQuoteResponse) }
     def create_property_quote(property_quote:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_quote - Create a quote
-      # Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Returns the created PropertyQuote.
+      # Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyQuote.
       request = Models::Operations::CreatePropertyQuoteRequest.new(
         property_quote: property_quote,
         connection_id: connection_id,
@@ -674,7 +674,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingQuoteRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingQuoteResponse) }
     def patch_accounting_quote(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_quote - Update a quote
-      # Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+      # Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -921,7 +921,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingQuoteRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingQuoteResponse) }
     def update_accounting_quote(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_quote - Update a quote
-      # Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+      # Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

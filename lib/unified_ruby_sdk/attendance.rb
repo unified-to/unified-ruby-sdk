@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(hris_attendance: Models::Shared::HrisAttendance, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisAttendanceQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisAttendanceResponse) }
     def create_hris_attendance(hris_attendance:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_attendance - Create an attendance
-      # Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Returns the created HrisAttendance.
+      # Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisAttendance.
       request = Models::Operations::CreateHrisAttendanceRequest.new(
         hris_attendance: hris_attendance,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisAttendanceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisAttendanceResponse) }
     def patch_hris_attendance(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_attendance - Update an attendance
-      # Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+      # Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisAttendanceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisAttendanceResponse) }
     def update_hris_attendance(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_attendance - Update an attendance
-      # Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+      # Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

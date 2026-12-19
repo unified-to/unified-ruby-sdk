@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(hris_attendance: Models::Shared::HrisAttendance, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisAttendanceQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisAttendanceResponse) }
     def create_hris_attendance(hris_attendance:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_attendance - Create an attendance
-      # Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Returns the created HrisAttendance.
+      # Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisAttendance.
       request = Models::Operations::CreateHrisAttendanceRequest.new(
         hris_attendance: hris_attendance,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(hris_bankaccount: Models::Shared::HrisBankaccount, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisBankaccountQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisBankaccountResponse) }
     def create_hris_bankaccount(hris_bankaccount:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_bankaccount - Create a bankaccount
-      # Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Returns the created HrisBankaccount.
+      # Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBankaccount.
       request = Models::Operations::CreateHrisBankaccountRequest.new(
         hris_bankaccount: hris_bankaccount,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(hris_benefit: Models::Shared::HrisBenefit, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisBenefitQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisBenefitResponse) }
     def create_hris_benefit(hris_benefit:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_benefit - Create a benefit
-      # Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Returns the created HrisBenefit.
+      # Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBenefit.
       request = Models::Operations::CreateHrisBenefitRequest.new(
         hris_benefit: hris_benefit,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(hris_company: Models::Shared::HrisCompany, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisCompanyQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisCompanyResponse) }
     def create_hris_company(hris_company:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_company - Create a company
-      # Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Returns the created HrisCompany.
+      # Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
       request = Models::Operations::CreateHrisCompanyRequest.new(
         hris_company: hris_company,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(hris_deduction: Models::Shared::HrisDeduction, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisDeductionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisDeductionResponse) }
     def create_hris_deduction(hris_deduction:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_deduction - Create a deduction
-      # Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Returns the created HrisDeduction.
+      # Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDeduction.
       request = Models::Operations::CreateHrisDeductionRequest.new(
         hris_deduction: hris_deduction,
         connection_id: connection_id,
@@ -704,7 +704,7 @@ module UnifiedRubySDK
     sig { params(hris_device: Models::Shared::HrisDevice, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisDeviceQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisDeviceResponse) }
     def create_hris_device(hris_device:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_device - Create a device
-      # Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Returns the created HrisDevice.
+      # Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDevice.
       request = Models::Operations::CreateHrisDeviceRequest.new(
         hris_device: hris_device,
         connection_id: connection_id,
@@ -836,7 +836,7 @@ module UnifiedRubySDK
     sig { params(hris_document: Models::Shared::HrisDocument, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisDocumentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisDocumentResponse) }
     def create_hris_document(hris_document:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_document - Create a document
-      # Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Returns the created HrisDocument.
+      # Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDocument.
       request = Models::Operations::CreateHrisDocumentRequest.new(
         hris_document: hris_document,
         connection_id: connection_id,
@@ -968,7 +968,7 @@ module UnifiedRubySDK
     sig { params(hris_earning: Models::Shared::HrisEarning, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisEarningQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisEarningResponse) }
     def create_hris_earning(hris_earning:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_earning - Create an earning
-      # Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Returns the created HrisEarning.
+      # Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEarning.
       request = Models::Operations::CreateHrisEarningRequest.new(
         hris_earning: hris_earning,
         connection_id: connection_id,
@@ -1100,7 +1100,7 @@ module UnifiedRubySDK
     sig { params(hris_employee: Models::Shared::HrisEmployee, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisEmployeeQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisEmployeeResponse) }
     def create_hris_employee(hris_employee:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_employee - Create an employee
-      # Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Returns the created HrisEmployee.
+      # Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEmployee.
       request = Models::Operations::CreateHrisEmployeeRequest.new(
         hris_employee: hris_employee,
         connection_id: connection_id,
@@ -1232,7 +1232,7 @@ module UnifiedRubySDK
     sig { params(hris_group: Models::Shared::HrisGroup, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisGroupQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisGroupResponse) }
     def create_hris_group(hris_group:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_group - Create a group
-      # Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Returns the created HrisGroup.
+      # Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisGroup.
       request = Models::Operations::CreateHrisGroupRequest.new(
         hris_group: hris_group,
         connection_id: connection_id,
@@ -1364,7 +1364,7 @@ module UnifiedRubySDK
     sig { params(hris_job: Models::Shared::HrisJob, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisJobQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisJobResponse) }
     def create_hris_job(hris_job:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_job - Create a job
-      # Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Returns the created HrisJob.
+      # Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
       request = Models::Operations::CreateHrisJobRequest.new(
         hris_job: hris_job,
         connection_id: connection_id,
@@ -1496,7 +1496,7 @@ module UnifiedRubySDK
     sig { params(hris_location: Models::Shared::HrisLocation, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisLocationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisLocationResponse) }
     def create_hris_location(hris_location:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_location - Create a location
-      # Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Returns the created HrisLocation.
+      # Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisLocation.
       request = Models::Operations::CreateHrisLocationRequest.new(
         hris_location: hris_location,
         connection_id: connection_id,
@@ -1628,7 +1628,7 @@ module UnifiedRubySDK
     sig { params(hris_taxonomy: Models::Shared::HrisTaxonomy, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisTaxonomyQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisTaxonomyResponse) }
     def create_hris_taxonomy(hris_taxonomy:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_taxonomy - Create a taxonomy
-      # Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxonomy.
+      # Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxonomy.
       request = Models::Operations::CreateHrisTaxonomyRequest.new(
         hris_taxonomy: hris_taxonomy,
         connection_id: connection_id,
@@ -1760,7 +1760,7 @@ module UnifiedRubySDK
     sig { params(hris_taxwithholding: Models::Shared::HrisTaxwithholding, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisTaxwithholdingQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisTaxwithholdingResponse) }
     def create_hris_taxwithholding(hris_taxwithholding:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_taxwithholding - Create a taxwithholding
-      # Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+      # Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxwithholding.
       request = Models::Operations::CreateHrisTaxwithholdingRequest.new(
         hris_taxwithholding: hris_taxwithholding,
         connection_id: connection_id,
@@ -1892,7 +1892,7 @@ module UnifiedRubySDK
     sig { params(hris_timeoff: Models::Shared::HrisTimeoff, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisTimeoffQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisTimeoffResponse) }
     def create_hris_timeoff(hris_timeoff:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_timeoff - Create a timeoff
-      # Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeoff.
+      # Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeoff.
       request = Models::Operations::CreateHrisTimeoffRequest.new(
         hris_timeoff: hris_timeoff,
         connection_id: connection_id,
@@ -2024,7 +2024,7 @@ module UnifiedRubySDK
     sig { params(hris_timeshift: Models::Shared::HrisTimeshift, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisTimeshiftQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisTimeshiftResponse) }
     def create_hris_timeshift(hris_timeshift:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_timeshift - Create a timeshift
-      # Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeshift.
+      # Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeshift.
       request = Models::Operations::CreateHrisTimeshiftRequest.new(
         hris_timeshift: hris_timeshift,
         connection_id: connection_id,
@@ -6602,7 +6602,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisAttendanceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisAttendanceResponse) }
     def patch_hris_attendance(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_attendance - Update an attendance
-      # Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+      # Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6728,7 +6728,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisBankaccountRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisBankaccountResponse) }
     def patch_hris_bankaccount(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_bankaccount - Update a bankaccount
-      # Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+      # Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6854,7 +6854,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisBenefitRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisBenefitResponse) }
     def patch_hris_benefit(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_benefit - Update a benefit
-      # Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+      # Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -6980,7 +6980,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisCompanyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisCompanyResponse) }
     def patch_hris_company(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_company - Update a company
-      # Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+      # Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7106,7 +7106,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisDeductionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisDeductionResponse) }
     def patch_hris_deduction(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_deduction - Update a deduction
-      # Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+      # Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7232,7 +7232,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisDeviceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisDeviceResponse) }
     def patch_hris_device(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_device - Update a device
-      # Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+      # Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7358,7 +7358,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisDocumentResponse) }
     def patch_hris_document(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_document - Update a document
-      # Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+      # Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7484,7 +7484,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisEarningRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisEarningResponse) }
     def patch_hris_earning(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_earning - Update an earning
-      # Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+      # Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7610,7 +7610,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisEmployeeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisEmployeeResponse) }
     def patch_hris_employee(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_employee - Update an employee
-      # Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+      # Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7736,7 +7736,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisGroupRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisGroupResponse) }
     def patch_hris_group(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_group - Update a group
-      # Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+      # Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7862,7 +7862,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisJobRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisJobResponse) }
     def patch_hris_job(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_job - Update a job
-      # Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+      # Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7988,7 +7988,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisLocationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisLocationResponse) }
     def patch_hris_location(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_location - Update a location
-      # Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+      # Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -8114,7 +8114,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisTaxonomyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisTaxonomyResponse) }
     def patch_hris_taxonomy(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_taxonomy - Update a taxonomy
-      # Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+      # Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -8240,7 +8240,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisTaxwithholdingRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisTaxwithholdingResponse) }
     def patch_hris_taxwithholding(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_taxwithholding - Update a taxwithholding
-      # Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+      # Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -8366,7 +8366,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisTimeoffRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisTimeoffResponse) }
     def patch_hris_timeoff(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_timeoff - Update a timeoff
-      # Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+      # Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -8492,7 +8492,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisTimeshiftRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisTimeshiftResponse) }
     def patch_hris_timeshift(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_timeshift - Update a timeshift
-      # Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+      # Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10554,7 +10554,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisAttendanceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisAttendanceResponse) }
     def update_hris_attendance(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_attendance - Update an attendance
-      # Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+      # Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10680,7 +10680,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisBankaccountRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisBankaccountResponse) }
     def update_hris_bankaccount(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_bankaccount - Update a bankaccount
-      # Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+      # Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10806,7 +10806,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisBenefitRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisBenefitResponse) }
     def update_hris_benefit(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_benefit - Update a benefit
-      # Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+      # Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -10932,7 +10932,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisCompanyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisCompanyResponse) }
     def update_hris_company(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_company - Update a company
-      # Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+      # Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11058,7 +11058,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisDeductionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisDeductionResponse) }
     def update_hris_deduction(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_deduction - Update a deduction
-      # Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+      # Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11184,7 +11184,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisDeviceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisDeviceResponse) }
     def update_hris_device(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_device - Update a device
-      # Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+      # Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11310,7 +11310,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisDocumentResponse) }
     def update_hris_document(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_document - Update a document
-      # Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+      # Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11436,7 +11436,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisEarningRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisEarningResponse) }
     def update_hris_earning(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_earning - Update an earning
-      # Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+      # Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11562,7 +11562,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisEmployeeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisEmployeeResponse) }
     def update_hris_employee(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_employee - Update an employee
-      # Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+      # Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11688,7 +11688,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisGroupRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisGroupResponse) }
     def update_hris_group(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_group - Update a group
-      # Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+      # Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11814,7 +11814,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisJobRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisJobResponse) }
     def update_hris_job(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_job - Update a job
-      # Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+      # Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -11940,7 +11940,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisLocationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisLocationResponse) }
     def update_hris_location(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_location - Update a location
-      # Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+      # Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -12066,7 +12066,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisTaxonomyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisTaxonomyResponse) }
     def update_hris_taxonomy(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_taxonomy - Update a taxonomy
-      # Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+      # Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -12192,7 +12192,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisTaxwithholdingRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisTaxwithholdingResponse) }
     def update_hris_taxwithholding(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_taxwithholding - Update a taxwithholding
-      # Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+      # Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -12318,7 +12318,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisTimeoffRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisTimeoffResponse) }
     def update_hris_timeoff(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_timeoff - Update a timeoff
-      # Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+      # Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -12444,7 +12444,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisTimeshiftRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisTimeshiftResponse) }
     def update_hris_timeshift(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_timeshift - Update a timeshift
-      # Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+      # Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(commerce_review: Models::Shared::CommerceReview, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCommerceReviewQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCommerceReviewResponse) }
     def create_commerce_review(commerce_review:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_commerce_review - Create a review
-      # Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Returns the created CommerceReview.
+      # Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReview.
       request = Models::Operations::CreateCommerceReviewRequest.new(
         commerce_review: commerce_review,
         connection_id: connection_id,
@@ -1112,7 +1112,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCommerceReviewRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCommerceReviewResponse) }
     def patch_commerce_review(request:, timeout_ms: nil, http_headers: nil)
       # patch_commerce_review - Update a review
-      # Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+      # Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1238,7 +1238,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyReviewRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyReviewResponse) }
     def patch_property_review(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_review - Update a review
-      # Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+      # Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1364,7 +1364,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchSocialReviewRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchSocialReviewResponse) }
     def patch_social_review(request:, timeout_ms: nil, http_headers: nil)
       # patch_social_review - Update a review
-      # Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+      # Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1611,7 +1611,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCommerceReviewRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCommerceReviewResponse) }
     def update_commerce_review(request:, timeout_ms: nil, http_headers: nil)
       # update_commerce_review - Update a review
-      # Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+      # Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1737,7 +1737,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyReviewRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyReviewResponse) }
     def update_property_review(request:, timeout_ms: nil, http_headers: nil)
       # update_property_review - Update a review
-      # Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+      # Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1863,7 +1863,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateSocialReviewRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateSocialReviewResponse) }
     def update_social_review(request:, timeout_ms: nil, http_headers: nil)
       # update_social_review - Update a review
-      # Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+      # Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

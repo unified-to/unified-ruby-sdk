@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(metadata_metadata: Models::Shared::MetadataMetadata, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateMetadataMetadataQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateMetadataMetadataResponse) }
     def create_metadata_metadata(metadata_metadata:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_metadata_metadata - Create a metadata
-      # Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider's API. Returns the created MetadataMetadata.
+      # Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MetadataMetadata.
       request = Models::Operations::CreateMetadataMetadataRequest.new(
         metadata_metadata: metadata_metadata,
         connection_id: connection_id,
@@ -525,7 +525,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchMetadataMetadataRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchMetadataMetadataResponse) }
     def patch_metadata_metadata(request:, timeout_ms: nil, http_headers: nil)
       # patch_metadata_metadata - Update a metadata
-      # Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body.
+      # Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -772,7 +772,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateMetadataMetadataRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateMetadataMetadataResponse) }
     def update_metadata_metadata(request:, timeout_ms: nil, http_headers: nil)
       # update_metadata_metadata - Update a metadata
-      # Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body.
+      # Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

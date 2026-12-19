@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(affiliate_partner: Models::Shared::AffiliatePartner, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAffiliatePartnerQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAffiliatePartnerResponse) }
     def create_affiliate_partner(affiliate_partner:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_affiliate_partner - Create a partner
-      # Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Returns the created AffiliatePartner.
+      # Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliatePartner.
       request = Models::Operations::CreateAffiliatePartnerRequest.new(
         affiliate_partner: affiliate_partner,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAffiliatePartnerRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAffiliatePartnerResponse) }
     def patch_affiliate_partner(request:, timeout_ms: nil, http_headers: nil)
       # patch_affiliate_partner - Update a partner
-      # Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+      # Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAffiliatePartnerRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAffiliatePartnerResponse) }
     def update_affiliate_partner(request:, timeout_ms: nil, http_headers: nil)
       # update_affiliate_partner - Update a partner
-      # Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+      # Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

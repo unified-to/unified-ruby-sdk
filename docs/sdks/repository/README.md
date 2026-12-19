@@ -13,7 +13,7 @@
 
 ## create_repo_repository
 
-Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Returns the created RepoRepository.
+Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoRepository.
 
 ### Example Usage
 
@@ -30,11 +30,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.repository.create_repo_repository(repo_repository: Models::Shared::RepoRepository.new(
   created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
   description: 'Armarium suus depono apostolus.',
-  id: '75bf7507-cf34-424b-9240-1bf9cc941d43',
+  id: '360e674a-9677-4ded-bb8c-bfcbec96996b',
   is_private: false,
   metadata: [],
   name: 'intently-book',
-  updated_at: DateTime.iso8601('2024-03-13T12:00:14.226Z'),
+  updated_at: DateTime.iso8601('2024-03-13T17:12:01.601Z'),
   web_url: 'https://evil-pantyhose.name'
 ), connection_id: '<id>')
 
@@ -152,7 +152,7 @@ end
 
 ## patch_repo_repository
 
-Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -171,11 +171,11 @@ req = Models::Operations::PatchRepoRepositoryRequest.new(
   repo_repository: Models::Shared::RepoRepository.new(
     created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
     description: 'Armarium suus depono apostolus.',
-    id: 'eff52e9a-1242-42f0-a2fe-27f44a174a8e',
+    id: '4e0b7bcb-01d2-4912-8324-17047c57ccca',
     is_private: false,
     metadata: [],
     name: 'intently-book',
-    updated_at: DateTime.iso8601('2024-03-13T12:00:14.227Z'),
+    updated_at: DateTime.iso8601('2024-03-13T17:12:01.602Z'),
     web_url: 'https://evil-pantyhose.name'
   ),
   connection_id: '<id>',
@@ -249,7 +249,7 @@ end
 
 ## update_repo_repository
 
-Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -268,11 +268,11 @@ req = Models::Operations::UpdateRepoRepositoryRequest.new(
   repo_repository: Models::Shared::RepoRepository.new(
     created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
     description: 'Armarium suus depono apostolus.',
-    id: 'eff52e9a-1242-42f0-a2fe-27f44a174a8e',
+    id: '4e0b7bcb-01d2-4912-8324-17047c57ccca',
     is_private: false,
     metadata: [],
     name: 'intently-book',
-    updated_at: DateTime.iso8601('2024-03-13T12:00:14.227Z'),
+    updated_at: DateTime.iso8601('2024-03-13T17:12:01.602Z'),
     web_url: 'https://evil-pantyhose.name'
   ),
   connection_id: '<id>',

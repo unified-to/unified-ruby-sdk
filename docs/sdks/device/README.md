@@ -13,7 +13,7 @@
 
 ## create_hris_device
 
-Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Returns the created HrisDevice.
+Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDevice.
 
 ### Example Usage
 
@@ -36,7 +36,7 @@ res = s.device.create_hris_device(hris_device: Models::Shared::HrisDevice.new(
   has_hd_encrypted: true,
   has_password_manager: true,
   has_screenlock: false,
-  id: 'e33a164d-0f1e-45bd-8d96-91241d7740c9',
+  id: '0079be99-1e1f-421b-b4f5-39ba75dfea74',
   is_missing: false,
   manufacturer: 'Erdman - Huels',
   metadata: [],
@@ -44,7 +44,7 @@ res = s.device.create_hris_device(hris_device: Models::Shared::HrisDevice.new(
   name: 'nedra-laptop',
   os: 'program',
   os_version: '4.14.16',
-  updated_at: DateTime.iso8601('2023-07-10T09:19:46.168Z'),
+  updated_at: DateTime.iso8601('2023-07-10T22:45:36.190Z'),
   version: '2.15.16'
 ), connection_id: '<id>')
 
@@ -162,7 +162,7 @@ end
 
 ## patch_hris_device
 
-Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -187,7 +187,7 @@ req = Models::Operations::PatchHrisDeviceRequest.new(
     has_hd_encrypted: true,
     has_password_manager: true,
     has_screenlock: false,
-    id: '93bd15ef-bf9c-4904-bed3-4b01ef3fe3f2',
+    id: 'da81da7a-db4b-4a2d-b561-9b43fc261d12',
     is_missing: false,
     manufacturer: 'Erdman - Huels',
     metadata: [],
@@ -195,7 +195,7 @@ req = Models::Operations::PatchHrisDeviceRequest.new(
     name: 'nedra-laptop',
     os: 'program',
     os_version: '4.14.16',
-    updated_at: DateTime.iso8601('2023-07-10T09:19:46.174Z'),
+    updated_at: DateTime.iso8601('2023-07-10T22:45:36.193Z'),
     version: '2.15.16'
   ),
   connection_id: '<id>',
@@ -269,7 +269,7 @@ end
 
 ## update_hris_device
 
-Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -294,7 +294,7 @@ req = Models::Operations::UpdateHrisDeviceRequest.new(
     has_hd_encrypted: true,
     has_password_manager: true,
     has_screenlock: false,
-    id: '93bd15ef-bf9c-4904-bed3-4b01ef3fe3f2',
+    id: 'da81da7a-db4b-4a2d-b561-9b43fc261d12',
     is_missing: false,
     manufacturer: 'Erdman - Huels',
     metadata: [],
@@ -302,7 +302,7 @@ req = Models::Operations::UpdateHrisDeviceRequest.new(
     name: 'nedra-laptop',
     os: 'program',
     os_version: '4.14.16',
-    updated_at: DateTime.iso8601('2023-07-10T09:19:46.174Z'),
+    updated_at: DateTime.iso8601('2023-07-10T22:45:36.193Z'),
     version: '2.15.16'
   ),
   connection_id: '<id>',

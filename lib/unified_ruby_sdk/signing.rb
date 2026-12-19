@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(signing_document: Models::Shared::SigningDocument, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateSigningDocumentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateSigningDocumentResponse) }
     def create_signing_document(signing_document:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_signing_document - Create a document
-      # Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Returns the created SigningDocument.
+      # Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
       request = Models::Operations::CreateSigningDocumentRequest.new(
         signing_document: signing_document,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(signing_signatory: Models::Shared::SigningSignatory, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateSigningSignatoryQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateSigningSignatoryResponse) }
     def create_signing_signatory(signing_signatory:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_signing_signatory - Create a signatory
-      # Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Returns the created SigningSignatory.
+      # Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningSignatory.
       request = Models::Operations::CreateSigningSignatoryRequest.new(
         signing_signatory: signing_signatory,
         connection_id: connection_id,
@@ -1010,7 +1010,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchSigningDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchSigningDocumentResponse) }
     def patch_signing_document(request:, timeout_ms: nil, http_headers: nil)
       # patch_signing_document - Update a document
-      # Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+      # Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1136,7 +1136,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchSigningSignatoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchSigningSignatoryResponse) }
     def patch_signing_signatory(request:, timeout_ms: nil, http_headers: nil)
       # patch_signing_signatory - Update a signatory
-      # Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+      # Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1504,7 +1504,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateSigningDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateSigningDocumentResponse) }
     def update_signing_document(request:, timeout_ms: nil, http_headers: nil)
       # update_signing_document - Update a document
-      # Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+      # Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1630,7 +1630,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateSigningSignatoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateSigningSignatoryResponse) }
     def update_signing_signatory(request:, timeout_ms: nil, http_headers: nil)
       # update_signing_signatory - Update a signatory
-      # Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+      # Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

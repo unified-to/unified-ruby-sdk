@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(compute_snapshot: Models::Shared::ComputeSnapshot, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateComputeSnapshotQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateComputeSnapshotResponse) }
     def create_compute_snapshot(compute_snapshot:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_compute_snapshot - Create a snapshot
-      # Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Returns the created ComputeSnapshot.
+      # Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeSnapshot.
       request = Models::Operations::CreateComputeSnapshotRequest.new(
         compute_snapshot: compute_snapshot,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchComputeSnapshotRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchComputeSnapshotResponse) }
     def patch_compute_snapshot(request:, timeout_ms: nil, http_headers: nil)
       # patch_compute_snapshot - Update a snapshot
-      # Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+      # Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateComputeSnapshotRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateComputeSnapshotResponse) }
     def update_compute_snapshot(request:, timeout_ms: nil, http_headers: nil)
       # update_compute_snapshot - Update a snapshot
-      # Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+      # Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

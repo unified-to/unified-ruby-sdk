@@ -13,7 +13,7 @@
 
 ## create_lms_course
 
-Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Returns the created LmsCourse.
+Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCourse.
 
 ### Example Usage
 
@@ -36,7 +36,7 @@ res = s.course.create_lms_course(lms_course: Models::Shared::LmsCourse.new(
   currency: 'DZD',
   description: 'Aut.',
   duration_minutes: 148.0,
-  id: 'e9945466-fd97-4525-ae8e-29ca37601e8b',
+  id: '848166d7-2836-4d0a-8ccd-f41865b19dbc',
   instructors: [],
   is_active: true,
   is_private: false,
@@ -63,14 +63,14 @@ res = s.course.create_lms_course(lms_course: Models::Shared::LmsCourse.new(
   name: 'vinco',
   price_amount: 84.0,
   provider_name: 'Roberts Group',
-  published_at: DateTime.iso8601('2022-11-06T22:47:24.865Z'),
+  published_at: DateTime.iso8601('2022-11-06T23:17:21.085Z'),
   skills: [
     'aveho',
     'via',
   ],
   students: [],
   time_estimate_minutes: 100.0,
-  updated_at: DateTime.iso8601('2023-02-14T17:27:08.294Z')
+  updated_at: DateTime.iso8601('2023-02-14T19:31:48.038Z')
 ), connection_id: '<id>')
 
 unless res.lms_course.nil?
@@ -187,7 +187,7 @@ end
 
 ## patch_lms_course
 
-Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -212,7 +212,7 @@ req = Models::Operations::PatchLmsCourseRequest.new(
     currency: 'DZD',
     description: 'Aut.',
     duration_minutes: 148.0,
-    id: '18e92dd4-1165-4133-8caa-1ab750ba3fcb',
+    id: 'b7e8623c-7a1d-4973-808d-e059229f3acb',
     instructors: [],
     is_active: true,
     is_private: false,
@@ -239,14 +239,14 @@ req = Models::Operations::PatchLmsCourseRequest.new(
     name: 'vinco',
     price_amount: 84.0,
     provider_name: 'Roberts Group',
-    published_at: DateTime.iso8601('2022-11-06T22:47:24.865Z'),
+    published_at: DateTime.iso8601('2022-11-06T23:17:21.086Z'),
     skills: [
       'aveho',
       'via',
     ],
     students: [],
     time_estimate_minutes: 100.0,
-    updated_at: DateTime.iso8601('2023-02-14T17:27:08.295Z')
+    updated_at: DateTime.iso8601('2023-02-14T19:31:48.039Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -319,7 +319,7 @@ end
 
 ## update_lms_course
 
-Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -344,7 +344,7 @@ req = Models::Operations::UpdateLmsCourseRequest.new(
     currency: 'DZD',
     description: 'Aut.',
     duration_minutes: 148.0,
-    id: '18e92dd4-1165-4133-8caa-1ab750ba3fcb',
+    id: 'b7e8623c-7a1d-4973-808d-e059229f3acb',
     instructors: [],
     is_active: true,
     is_private: false,
@@ -371,14 +371,14 @@ req = Models::Operations::UpdateLmsCourseRequest.new(
     name: 'vinco',
     price_amount: 84.0,
     provider_name: 'Roberts Group',
-    published_at: DateTime.iso8601('2022-11-06T22:47:24.865Z'),
+    published_at: DateTime.iso8601('2022-11-06T23:17:21.086Z'),
     skills: [
       'aveho',
       'via',
     ],
     students: [],
     time_estimate_minutes: 100.0,
-    updated_at: DateTime.iso8601('2023-02-14T17:27:08.295Z')
+    updated_at: DateTime.iso8601('2023-02-14T19:31:48.039Z')
   ),
   connection_id: '<id>',
   id: '<id>'

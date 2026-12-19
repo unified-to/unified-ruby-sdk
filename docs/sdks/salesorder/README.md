@@ -13,7 +13,7 @@
 
 ## create_accounting_salesorder
 
-Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingSalesorder.
+Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingSalesorder.
 
 ### Example Usage
 
@@ -39,13 +39,13 @@ res = s.salesorder.create_accounting_salesorder(accounting_salesorder: Models::S
     region_code: 'MT'
   ),
   category_ids: [],
-  closed_at: DateTime.iso8601('2023-04-08T22:45:48.160Z'),
+  closed_at: DateTime.iso8601('2023-04-09T04:47:42.690Z'),
   created_at: DateTime.iso8601('2022-01-17T16:11:50.310Z'),
   currency: 'USD',
   discount_amount: 0.0,
   fees: [],
   fulfillment_type: Models::Shared::FulfillmentType::OTHER,
-  id: '85d295b2-80a9-4876-964d-fdcebc81fc7f',
+  id: 'eab6bf68-d694-4b53-8ed8-2570a3ccfcc0',
   lineitems: [],
   metadata: [],
   order_number: '832663',
@@ -68,7 +68,7 @@ res = s.salesorder.create_accounting_salesorder(accounting_salesorder: Models::S
   tax_amount: 0.0,
   tip_amount: 0.0,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2023-04-08T22:45:48.160Z')
+  updated_at: DateTime.iso8601('2023-04-09T04:47:42.690Z')
 ), connection_id: '<id>')
 
 unless res.accounting_salesorder.nil?
@@ -185,7 +185,7 @@ end
 
 ## patch_accounting_salesorder
 
-Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -213,13 +213,13 @@ req = Models::Operations::PatchAccountingSalesorderRequest.new(
       region_code: 'MT'
     ),
     category_ids: [],
-    closed_at: DateTime.iso8601('2023-04-08T22:45:48.169Z'),
+    closed_at: DateTime.iso8601('2023-04-09T04:47:42.696Z'),
     created_at: DateTime.iso8601('2022-01-17T16:11:50.310Z'),
     currency: 'USD',
     discount_amount: 0.0,
     fees: [],
     fulfillment_type: Models::Shared::FulfillmentType::OTHER,
-    id: '4d09014e-7f30-4f48-aaf5-f9ef7ba653b5',
+    id: '44d50acf-e69c-4b21-bccf-934047ded0b5',
     lineitems: [],
     metadata: [],
     order_number: '832663',
@@ -242,7 +242,7 @@ req = Models::Operations::PatchAccountingSalesorderRequest.new(
     tax_amount: 0.0,
     tip_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-04-08T22:45:48.169Z')
+    updated_at: DateTime.iso8601('2023-04-09T04:47:42.696Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -315,7 +315,7 @@ end
 
 ## update_accounting_salesorder
 
-Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -343,13 +343,13 @@ req = Models::Operations::UpdateAccountingSalesorderRequest.new(
       region_code: 'MT'
     ),
     category_ids: [],
-    closed_at: DateTime.iso8601('2023-04-08T22:45:48.169Z'),
+    closed_at: DateTime.iso8601('2023-04-09T04:47:42.696Z'),
     created_at: DateTime.iso8601('2022-01-17T16:11:50.310Z'),
     currency: 'USD',
     discount_amount: 0.0,
     fees: [],
     fulfillment_type: Models::Shared::FulfillmentType::OTHER,
-    id: '4d09014e-7f30-4f48-aaf5-f9ef7ba653b5',
+    id: '44d50acf-e69c-4b21-bccf-934047ded0b5',
     lineitems: [],
     metadata: [],
     order_number: '832663',
@@ -372,7 +372,7 @@ req = Models::Operations::UpdateAccountingSalesorderRequest.new(
     tax_amount: 0.0,
     tip_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-04-08T22:45:48.169Z')
+    updated_at: DateTime.iso8601('2023-04-09T04:47:42.696Z')
   ),
   connection_id: '<id>',
   id: '<id>'

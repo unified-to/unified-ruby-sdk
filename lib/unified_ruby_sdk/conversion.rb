@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ads_conversion: Models::Shared::AdsConversion, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsConversionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsConversionResponse) }
     def create_ads_conversion(ads_conversion:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_conversion - Create a conversion
-      # Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Returns the created AdsConversion.
+      # Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversion.
       request = Models::Operations::CreateAdsConversionRequest.new(
         ads_conversion: ads_conversion,
         connection_id: connection_id,
@@ -644,7 +644,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsConversionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsConversionResponse) }
     def patch_ads_conversion(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_conversion - Update a conversion
-      # Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+      # Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -891,7 +891,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsConversionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsConversionResponse) }
     def update_ads_conversion(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_conversion - Update a conversion
-      # Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+      # Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

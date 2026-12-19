@@ -13,7 +13,7 @@
 
 ## create_compute_instance
 
-Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Returns the created ComputeInstance.
+Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeInstance.
 
 ### Example Usage
 
@@ -46,7 +46,7 @@ res = s.instance.create_compute_instance(compute_instance: Models::Shared::Compu
   ],
   gpu_count: 0.0,
   has_internet_access: true,
-  id: 'c1a70ae6-9660-49b3-ac5e-1197368c38f9',
+  id: '41170d8f-cd94-4800-803d-f8d5f41944b4',
   image: 'ubuntu:24.04',
   market: Models::Shared::Market::SPOT,
   memory_mb: 2048.0,
@@ -61,11 +61,11 @@ res = s.instance.create_compute_instance(compute_instance: Models::Shared::Compu
     port: 22.0,
     username: 'root'
   ),
-  started_at: DateTime.iso8601('2025-04-28T06:56:13.288Z'),
+  started_at: DateTime.iso8601('2025-04-28T21:43:19.077Z'),
   status: Models::Shared::ComputeInstanceStatus::ERROR,
   status_reason: 'Alioqui reiciendis arca.',
   type: Models::Shared::ComputeInstanceType::BAREMETAL,
-  updated_at: DateTime.iso8601('2025-07-24T19:57:11.716Z')
+  updated_at: DateTime.iso8601('2025-07-25T12:07:27.917Z')
 ), connection_id: '<id>')
 
 unless res.compute_instance.nil?
@@ -182,7 +182,7 @@ end
 
 ## patch_compute_instance
 
-Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -217,7 +217,7 @@ req = Models::Operations::PatchComputeInstanceRequest.new(
     ],
     gpu_count: 0.0,
     has_internet_access: true,
-    id: '36ea7031-bbe1-4dbe-a18e-d99de0f5717e',
+    id: 'ee26acad-e3ec-476a-a040-a2c98ebce25f',
     image: 'ubuntu:24.04',
     market: Models::Shared::Market::SPOT,
     memory_mb: 2048.0,
@@ -232,11 +232,11 @@ req = Models::Operations::PatchComputeInstanceRequest.new(
       port: 22.0,
       username: 'root'
     ),
-    started_at: DateTime.iso8601('2025-04-28T06:56:13.300Z'),
+    started_at: DateTime.iso8601('2025-04-28T21:43:19.087Z'),
     status: Models::Shared::ComputeInstanceStatus::ERROR,
     status_reason: 'Alioqui reiciendis arca.',
     type: Models::Shared::ComputeInstanceType::BAREMETAL,
-    updated_at: DateTime.iso8601('2025-07-24T19:57:11.730Z')
+    updated_at: DateTime.iso8601('2025-07-25T12:07:27.928Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -309,7 +309,7 @@ end
 
 ## update_compute_instance
 
-Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -344,7 +344,7 @@ req = Models::Operations::UpdateComputeInstanceRequest.new(
     ],
     gpu_count: 0.0,
     has_internet_access: true,
-    id: '36ea7031-bbe1-4dbe-a18e-d99de0f5717e',
+    id: 'ee26acad-e3ec-476a-a040-a2c98ebce25f',
     image: 'ubuntu:24.04',
     market: Models::Shared::Market::SPOT,
     memory_mb: 2048.0,
@@ -359,11 +359,11 @@ req = Models::Operations::UpdateComputeInstanceRequest.new(
       port: 22.0,
       username: 'root'
     ),
-    started_at: DateTime.iso8601('2025-04-28T06:56:13.300Z'),
+    started_at: DateTime.iso8601('2025-04-28T21:43:19.087Z'),
     status: Models::Shared::ComputeInstanceStatus::ERROR,
     status_reason: 'Alioqui reiciendis arca.',
     type: Models::Shared::ComputeInstanceType::BAREMETAL,
-    updated_at: DateTime.iso8601('2025-07-24T19:57:11.730Z')
+    updated_at: DateTime.iso8601('2025-07-25T12:07:27.928Z')
   ),
   connection_id: '<id>',
   id: '<id>'

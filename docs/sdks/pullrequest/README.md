@@ -13,7 +13,7 @@
 
 ## create_repo_pullrequest
 
-Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Returns the created RepoPullrequest.
+Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoPullrequest.
 
 ### Example Usage
 
@@ -28,9 +28,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.pullrequest.create_repo_pullrequest(repo_pullrequest: Models::Shared::RepoPullrequest.new(
-  closed_at: DateTime.iso8601('2025-06-05T03:33:53.509Z'),
+  closed_at: DateTime.iso8601('2025-06-05T18:02:12.168Z'),
   created_at: DateTime.iso8601('2023-02-27T09:37:13.663Z'),
-  id: 'f8e38d85-3c7c-4ec4-b5e4-18bf923806d9',
+  id: '4965f8a8-cb65-4e25-bdcf-2a4ba945a6ff',
   labels: [
     'crudelis',
     'uxor',
@@ -39,7 +39,7 @@ res = s.pullrequest.create_repo_pullrequest(repo_pullrequest: Models::Shared::Re
   notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
   status: Models::Shared::RepoPullrequestStatus::APPROVED,
   title: 'compress redundant application',
-  updated_at: DateTime.iso8601('2026-03-04T05:09:24.813Z')
+  updated_at: DateTime.iso8601('2026-03-05T00:22:46.737Z')
 ), connection_id: '<id>')
 
 unless res.repo_pullrequest.nil?
@@ -156,7 +156,7 @@ end
 
 ## patch_repo_pullrequest
 
-Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -173,9 +173,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchRepoPullrequestRequest.new(
   repo_pullrequest: Models::Shared::RepoPullrequest.new(
-    closed_at: DateTime.iso8601('2025-06-05T03:33:53.513Z'),
+    closed_at: DateTime.iso8601('2025-06-05T18:02:12.172Z'),
     created_at: DateTime.iso8601('2023-02-27T09:37:13.663Z'),
-    id: 'c547629d-ced5-4d40-a1d7-2be1921fbd61',
+    id: '1f9c33c5-febc-455e-8d59-34ab4b67f0d3',
     labels: [
       'crudelis',
       'uxor',
@@ -184,7 +184,7 @@ req = Models::Operations::PatchRepoPullrequestRequest.new(
     notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
     status: Models::Shared::RepoPullrequestStatus::APPROVED,
     title: 'compress redundant application',
-    updated_at: DateTime.iso8601('2026-03-04T05:09:24.818Z')
+    updated_at: DateTime.iso8601('2026-03-05T00:22:46.742Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -257,7 +257,7 @@ end
 
 ## update_repo_pullrequest
 
-Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -274,9 +274,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateRepoPullrequestRequest.new(
   repo_pullrequest: Models::Shared::RepoPullrequest.new(
-    closed_at: DateTime.iso8601('2025-06-05T03:33:53.513Z'),
+    closed_at: DateTime.iso8601('2025-06-05T18:02:12.172Z'),
     created_at: DateTime.iso8601('2023-02-27T09:37:13.663Z'),
-    id: 'c547629d-ced5-4d40-a1d7-2be1921fbd61',
+    id: '1f9c33c5-febc-455e-8d59-34ab4b67f0d3',
     labels: [
       'crudelis',
       'uxor',
@@ -285,7 +285,7 @@ req = Models::Operations::UpdateRepoPullrequestRequest.new(
     notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
     status: Models::Shared::RepoPullrequestStatus::APPROVED,
     title: 'compress redundant application',
-    updated_at: DateTime.iso8601('2026-03-04T05:09:24.818Z')
+    updated_at: DateTime.iso8601('2026-03-05T00:22:46.742Z')
   ),
   connection_id: '<id>',
   id: '<id>'

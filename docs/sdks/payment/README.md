@@ -35,7 +35,7 @@
 
 ## create_payment_link
 
-Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Returns the created PaymentLink.
+Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentLink.
 
 ### Example Usage
 
@@ -57,13 +57,13 @@ res = s.payment.create_payment_link(payment_link: Models::Shared::PaymentLink.ne
   created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
   currency: 'CAD',
   description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-  id: '2f9c11bc-4d1b-444a-a90c-46ef9c5952b0',
+  id: 'b2528322-ff7f-4525-bc61-69ec8b8f6885',
   is_active: true,
   is_chargeable_now: true,
   lineitems: [
     Models::Shared::PaymentLineitem.new(
       created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-      id: 'aa2e7651-92e7-4b39-85ee-5d6eed71493c',
+      id: 'c58c8bfb-d3b9-48e0-b013-eda901d4f4ca',
       item_description: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
       item_name: 'Electronic Metal Tuna',
       tax_amount: 0.0,
@@ -75,7 +75,7 @@ res = s.payment.create_payment_link(payment_link: Models::Shared::PaymentLink.ne
     Models::Shared::PaymentLineitem.new(
       created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
       discount_amount: 424.32,
-      id: '8c56d64b-e325-4980-8242-936650d8d011',
+      id: '8564e58a-8d38-4fa0-8702-055676b8c608',
       item_description: 'Soft Computer designed with Bronze for junior performance',
       item_name: 'Rustic Concrete Shoes',
       notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -87,7 +87,7 @@ res = s.payment.create_payment_link(payment_link: Models::Shared::PaymentLink.ne
     ),
     Models::Shared::PaymentLineitem.new(
       created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-      id: '0bdde9c9-f8d6-49d1-910b-584e9a653c5c',
+      id: 'f425a1cb-1def-4ce2-8967-90e5973e5686',
       item_description: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
       item_name: 'Intelligent Marble Keyboard',
       notes: 'Damnatio aut bene.',
@@ -100,8 +100,8 @@ res = s.payment.create_payment_link(payment_link: Models::Shared::PaymentLink.ne
   ],
   metadata: [],
   success_url: 'https://finished-retention.com',
-  updated_at: DateTime.iso8601('2024-04-28T03:06:02.810Z'),
-  url: 'https://pay.example.com/2f9c11bc-4d1b-444a-a90c-46ef9c5952b0'
+  updated_at: DateTime.iso8601('2024-04-28T09:16:05.188Z'),
+  url: 'https://pay.example.com/b2528322-ff7f-4525-bc61-69ec8b8f6885'
 ), connection_id: '<id>')
 
 unless res.payment_link.nil?
@@ -131,7 +131,7 @@ end
 
 ## create_payment_payment
 
-Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider's API. Returns the created PaymentPayment.
+Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentPayment.
 
 ### Example Usage
 
@@ -153,7 +153,7 @@ res = s.payment.create_payment_payment(payment_payment: Models::Shared::PaymentP
   created_at: DateTime.iso8601('2022-03-10T00:19:42.086Z'),
   currency: 'EUR',
   fee_amount: 2055.82,
-  id: '93f21a85-73fe-4148-b1cb-9b2c86e6c990',
+  id: 'd063eb18-dbe3-41fa-8330-1d40e459173b',
   metadata: [],
   net_amount: 68_824.18,
   notes: 'Auctus patruus causa vulnus decet thymum curvo eligendi.',
@@ -165,7 +165,7 @@ res = s.payment.create_payment_payment(payment_payment: Models::Shared::PaymentP
   tip_amount: 0.0,
   total_amount: 70_880.0,
   type: Models::Shared::PaymentPaymentType::INVOICE,
-  updated_at: DateTime.iso8601('2025-11-21T23:51:04.675Z')
+  updated_at: DateTime.iso8601('2025-11-22T18:40:35.103Z')
 ), connection_id: '<id>')
 
 unless res.payment_payment.nil?
@@ -195,7 +195,7 @@ end
 
 ## create_payment_subscription
 
-Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Returns the created PaymentSubscription.
+Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentSubscription.
 
 ### Example Usage
 
@@ -216,7 +216,7 @@ res = s.payment.create_payment_subscription(payment_subscription: Models::Shared
   current_period_start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
   day_of_month: 8.0,
   description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-  id: 'b30a3638-c196-4193-b6e8-164711c46d85',
+  id: '50b4a76a-2596-4426-914b-092107ec6421',
   interval: 1.0,
   interval_unit: Models::Shared::IntervalUnit::YEAR,
   lineitems: [],
@@ -225,7 +225,7 @@ res = s.payment.create_payment_subscription(payment_subscription: Models::Shared
   start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
   status: Models::Shared::PaymentSubscriptionStatus::ACTIVE,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2023-10-11T09:18:24.278Z')
+  updated_at: DateTime.iso8601('2023-10-11T12:10:29.143Z')
 ), connection_id: '<id>')
 
 unless res.payment_subscription.nil?
@@ -255,7 +255,7 @@ end
 
 ## create_property_payment
 
-Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyPayment.
 
 ### Example Usage
 
@@ -272,14 +272,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.payment.create_property_payment(property_payment: Models::Shared::PropertyPayment.new(
   created_at: DateTime.iso8601('2021-04-12T17:20:54.352Z'),
   currency: 'USD',
-  id: 'd2378f55-4b3a-4699-b9bd-0b741f6c14e1',
+  id: 'cc8418d9-2437-4360-ad7e-fe2935707ea1',
   metadata: [],
   method: Models::Shared::Method::DEBIT_CARD,
   notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
   paid_at: DateTime.iso8601('2023-12-18T07:11:07.579Z'),
   status: Models::Shared::PropertyPaymentStatus::OTHER,
   total_amount: 4484.0,
-  updated_at: DateTime.iso8601('2021-12-23T11:28:26.447Z')
+  updated_at: DateTime.iso8601('2021-12-23T14:27:09.880Z')
 ), connection_id: '<id>')
 
 unless res.property_payment.nil?
@@ -831,7 +831,7 @@ end
 
 ## patch_payment_link
 
-Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -855,13 +855,13 @@ req = Models::Operations::PatchPaymentLinkRequest.new(
     created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
     currency: 'CAD',
     description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-    id: '923c2f1b-c034-4f7f-9fe9-ca4919aa0e3a',
+    id: '14183744-d6f3-4249-8f15-ff8802c51e64',
     is_active: true,
     is_chargeable_now: true,
     lineitems: [
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-        id: 'a1f6598c-7ad9-4bb0-a1fc-a16dc2bc34a1',
+        id: 'e3e99e4e-eed2-4737-88e8-ea8c16ce95c6',
         item_description: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
         item_name: 'Electronic Metal Tuna',
         tax_amount: 0.0,
@@ -873,7 +873,7 @@ req = Models::Operations::PatchPaymentLinkRequest.new(
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
         discount_amount: 424.32,
-        id: '275b48dc-2513-4ffe-ae01-5447cd250875',
+        id: '0f8bab76-0653-4220-b6ea-21fdc820fc2d',
         item_description: 'Soft Computer designed with Bronze for junior performance',
         item_name: 'Rustic Concrete Shoes',
         notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -885,7 +885,7 @@ req = Models::Operations::PatchPaymentLinkRequest.new(
       ),
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-        id: '0659a165-b602-4720-8068-13570cc91751',
+        id: 'acf7e3f3-b846-445c-a6f7-40024a531fca',
         item_description: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
         item_name: 'Intelligent Marble Keyboard',
         notes: 'Damnatio aut bene.',
@@ -898,8 +898,8 @@ req = Models::Operations::PatchPaymentLinkRequest.new(
     ],
     metadata: [],
     success_url: 'https://finished-retention.com',
-    updated_at: DateTime.iso8601('2024-04-28T03:06:02.813Z'),
-    url: 'https://pay.example.com/923c2f1b-c034-4f7f-9fe9-ca4919aa0e3a'
+    updated_at: DateTime.iso8601('2024-04-28T09:16:05.190Z'),
+    url: 'https://pay.example.com/14183744-d6f3-4249-8f15-ff8802c51e64'
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -930,7 +930,7 @@ end
 
 ## patch_payment_payment
 
-Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body.
+Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -954,7 +954,7 @@ req = Models::Operations::PatchPaymentPaymentRequest.new(
     created_at: DateTime.iso8601('2022-03-10T00:19:42.086Z'),
     currency: 'EUR',
     fee_amount: 2055.82,
-    id: 'dfdd4cc2-f818-43b8-a676-303c1a9edd1c',
+    id: 'e9ff1363-bf86-472e-9162-7cdd6a0df464',
     metadata: [],
     net_amount: 68_824.18,
     notes: 'Auctus patruus causa vulnus decet thymum curvo eligendi.',
@@ -966,7 +966,7 @@ req = Models::Operations::PatchPaymentPaymentRequest.new(
     tip_amount: 0.0,
     total_amount: 70_880.0,
     type: Models::Shared::PaymentPaymentType::INVOICE,
-    updated_at: DateTime.iso8601('2025-11-21T23:51:04.689Z')
+    updated_at: DateTime.iso8601('2025-11-22T18:40:35.114Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -997,7 +997,7 @@ end
 
 ## patch_payment_subscription
 
-Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1020,7 +1020,7 @@ req = Models::Operations::PatchPaymentSubscriptionRequest.new(
     current_period_start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
     day_of_month: 8.0,
     description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-    id: 'a351f041-9ead-4317-86fd-e2733db7a14c',
+    id: 'b4f95440-c36f-402b-b963-147fa3f31be4',
     interval: 1.0,
     interval_unit: Models::Shared::IntervalUnit::YEAR,
     lineitems: [],
@@ -1029,7 +1029,7 @@ req = Models::Operations::PatchPaymentSubscriptionRequest.new(
     start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
     status: Models::Shared::PaymentSubscriptionStatus::ACTIVE,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-11T09:18:24.279Z')
+    updated_at: DateTime.iso8601('2023-10-11T12:10:29.144Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1060,7 +1060,7 @@ end
 
 ## patch_property_payment
 
-Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1079,14 +1079,14 @@ req = Models::Operations::PatchPropertyPaymentRequest.new(
   property_payment: Models::Shared::PropertyPayment.new(
     created_at: DateTime.iso8601('2021-04-12T17:20:54.352Z'),
     currency: 'USD',
-    id: '660d953b-db7c-4bd9-9799-89a5dbfe00bd',
+    id: '926ade1a-e9e4-4b8c-a754-90463177733d',
     metadata: [],
     method: Models::Shared::Method::DEBIT_CARD,
     notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
     paid_at: DateTime.iso8601('2023-12-18T07:11:07.579Z'),
     status: Models::Shared::PropertyPaymentStatus::OTHER,
     total_amount: 4484.0,
-    updated_at: DateTime.iso8601('2021-12-23T11:28:26.448Z')
+    updated_at: DateTime.iso8601('2021-12-23T14:27:09.880Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1285,7 +1285,7 @@ end
 
 ## update_payment_link
 
-Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1309,13 +1309,13 @@ req = Models::Operations::UpdatePaymentLinkRequest.new(
     created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
     currency: 'CAD',
     description: 'The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen',
-    id: '923c2f1b-c034-4f7f-9fe9-ca4919aa0e3a',
+    id: '14183744-d6f3-4249-8f15-ff8802c51e64',
     is_active: true,
     is_chargeable_now: true,
     lineitems: [
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-        id: 'a1f6598c-7ad9-4bb0-a1fc-a16dc2bc34a1',
+        id: 'e3e99e4e-eed2-4737-88e8-ea8c16ce95c6',
         item_description: 'Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship',
         item_name: 'Electronic Metal Tuna',
         tax_amount: 0.0,
@@ -1327,7 +1327,7 @@ req = Models::Operations::UpdatePaymentLinkRequest.new(
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
         discount_amount: 424.32,
-        id: '275b48dc-2513-4ffe-ae01-5447cd250875',
+        id: '0f8bab76-0653-4220-b6ea-21fdc820fc2d',
         item_description: 'Soft Computer designed with Bronze for junior performance',
         item_name: 'Rustic Concrete Shoes',
         notes: 'Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.',
@@ -1339,7 +1339,7 @@ req = Models::Operations::UpdatePaymentLinkRequest.new(
       ),
       Models::Shared::PaymentLineitem.new(
         created_at: DateTime.iso8601('2023-06-04T16:11:45.685Z'),
-        id: '0659a165-b602-4720-8068-13570cc91751',
+        id: 'acf7e3f3-b846-445c-a6f7-40024a531fca',
         item_description: 'The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons',
         item_name: 'Intelligent Marble Keyboard',
         notes: 'Damnatio aut bene.',
@@ -1352,8 +1352,8 @@ req = Models::Operations::UpdatePaymentLinkRequest.new(
     ],
     metadata: [],
     success_url: 'https://finished-retention.com',
-    updated_at: DateTime.iso8601('2024-04-28T03:06:02.813Z'),
-    url: 'https://pay.example.com/923c2f1b-c034-4f7f-9fe9-ca4919aa0e3a'
+    updated_at: DateTime.iso8601('2024-04-28T09:16:05.190Z'),
+    url: 'https://pay.example.com/14183744-d6f3-4249-8f15-ff8802c51e64'
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1384,7 +1384,7 @@ end
 
 ## update_payment_payment
 
-Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body.
+Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1408,7 +1408,7 @@ req = Models::Operations::UpdatePaymentPaymentRequest.new(
     created_at: DateTime.iso8601('2022-03-10T00:19:42.086Z'),
     currency: 'EUR',
     fee_amount: 2055.82,
-    id: 'dfdd4cc2-f818-43b8-a676-303c1a9edd1c',
+    id: 'e9ff1363-bf86-472e-9162-7cdd6a0df464',
     metadata: [],
     net_amount: 68_824.18,
     notes: 'Auctus patruus causa vulnus decet thymum curvo eligendi.',
@@ -1420,7 +1420,7 @@ req = Models::Operations::UpdatePaymentPaymentRequest.new(
     tip_amount: 0.0,
     total_amount: 70_880.0,
     type: Models::Shared::PaymentPaymentType::INVOICE,
-    updated_at: DateTime.iso8601('2025-11-21T23:51:04.689Z')
+    updated_at: DateTime.iso8601('2025-11-22T18:40:35.114Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1451,7 +1451,7 @@ end
 
 ## update_payment_subscription
 
-Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1474,7 +1474,7 @@ req = Models::Operations::UpdatePaymentSubscriptionRequest.new(
     current_period_start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
     day_of_month: 8.0,
     description: 'New Bike model with 94 GB RAM, 813 GB storage, and narrow features',
-    id: 'a351f041-9ead-4317-86fd-e2733db7a14c',
+    id: 'b4f95440-c36f-402b-b963-147fa3f31be4',
     interval: 1.0,
     interval_unit: Models::Shared::IntervalUnit::YEAR,
     lineitems: [],
@@ -1483,7 +1483,7 @@ req = Models::Operations::UpdatePaymentSubscriptionRequest.new(
     start_at: DateTime.iso8601('2023-05-08T10:11:03.414Z'),
     status: Models::Shared::PaymentSubscriptionStatus::ACTIVE,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-11T09:18:24.279Z')
+    updated_at: DateTime.iso8601('2023-10-11T12:10:29.144Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1514,7 +1514,7 @@ end
 
 ## update_property_payment
 
-Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1533,14 +1533,14 @@ req = Models::Operations::UpdatePropertyPaymentRequest.new(
   property_payment: Models::Shared::PropertyPayment.new(
     created_at: DateTime.iso8601('2021-04-12T17:20:54.352Z'),
     currency: 'USD',
-    id: '660d953b-db7c-4bd9-9799-89a5dbfe00bd',
+    id: '926ade1a-e9e4-4b8c-a754-90463177733d',
     metadata: [],
     method: Models::Shared::Method::DEBIT_CARD,
     notes: 'Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.',
     paid_at: DateTime.iso8601('2023-12-18T07:11:07.579Z'),
     status: Models::Shared::PropertyPaymentStatus::OTHER,
     total_amount: 4484.0,
-    updated_at: DateTime.iso8601('2021-12-23T11:28:26.448Z')
+    updated_at: DateTime.iso8601('2021-12-23T14:27:09.880Z')
   ),
   connection_id: '<id>',
   id: '<id>'

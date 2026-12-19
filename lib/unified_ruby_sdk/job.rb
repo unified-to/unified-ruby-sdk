@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ats_job: Models::Shared::AtsJob, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAtsJobQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAtsJobResponse) }
     def create_ats_job(ats_job:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ats_job - Create a job
-      # Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Returns the created AtsJob.
+      # Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsJob.
       request = Models::Operations::CreateAtsJobRequest.new(
         ats_job: ats_job,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(hris_job: Models::Shared::HrisJob, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisJobQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisJobResponse) }
     def create_hris_job(hris_job:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_job - Create a job
-      # Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Returns the created HrisJob.
+      # Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
       request = Models::Operations::CreateHrisJobRequest.new(
         hris_job: hris_job,
         connection_id: connection_id,
@@ -776,7 +776,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAtsJobRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAtsJobResponse) }
     def patch_ats_job(request:, timeout_ms: nil, http_headers: nil)
       # patch_ats_job - Update a job
-      # Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+      # Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -902,7 +902,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisJobRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisJobResponse) }
     def patch_hris_job(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_job - Update a job
-      # Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+      # Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1270,7 +1270,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAtsJobRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAtsJobResponse) }
     def update_ats_job(request:, timeout_ms: nil, http_headers: nil)
       # update_ats_job - Update a job
-      # Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+      # Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1396,7 +1396,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisJobRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisJobResponse) }
     def update_hris_job(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_job - Update a job
-      # Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+      # Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

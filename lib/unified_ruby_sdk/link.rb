@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(calendar_link: Models::Shared::CalendarLink, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCalendarLinkQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCalendarLinkResponse) }
     def create_calendar_link(calendar_link:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_calendar_link - Create a link
-      # Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Returns the created CalendarLink.
+      # Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarLink.
       request = Models::Operations::CreateCalendarLinkRequest.new(
         calendar_link: calendar_link,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(payment_link: Models::Shared::PaymentLink, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePaymentLinkQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePaymentLinkResponse) }
     def create_payment_link(payment_link:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_payment_link - Create a link
-      # Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Returns the created PaymentLink.
+      # Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentLink.
       request = Models::Operations::CreatePaymentLinkRequest.new(
         payment_link: payment_link,
         connection_id: connection_id,
@@ -776,7 +776,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCalendarLinkRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCalendarLinkResponse) }
     def patch_calendar_link(request:, timeout_ms: nil, http_headers: nil)
       # patch_calendar_link - Update a link
-      # Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+      # Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -902,7 +902,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPaymentLinkRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPaymentLinkResponse) }
     def patch_payment_link(request:, timeout_ms: nil, http_headers: nil)
       # patch_payment_link - Update a link
-      # Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+      # Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1270,7 +1270,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCalendarLinkRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCalendarLinkResponse) }
     def update_calendar_link(request:, timeout_ms: nil, http_headers: nil)
       # update_calendar_link - Update a link
-      # Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+      # Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1396,7 +1396,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePaymentLinkRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePaymentLinkResponse) }
     def update_payment_link(request:, timeout_ms: nil, http_headers: nil)
       # update_payment_link - Update a link
-      # Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+      # Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

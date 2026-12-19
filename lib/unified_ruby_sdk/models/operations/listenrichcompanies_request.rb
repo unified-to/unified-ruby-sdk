@@ -14,14 +14,17 @@ module UnifiedRubySDK
 
         # ID of the connection
         field :connection_id, ::String, { 'path_param': { 'field_name': 'connection_id', 'style': 'simple', 'explode': false } }
+        # The company's country (an ISO 3166-1 alpha-2 code or a name), to narrow the lookup; required by some integrations
+        field :country, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'country', 'style': 'form', 'explode': true } }
         # The domain of the company to search
         field :domain, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'domain', 'style': 'form', 'explode': true } }
         # The name of the company to search
         field :name, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'name', 'style': 'form', 'explode': true } }
 
-        sig { params(connection_id: ::String, domain: T.nilable(::String), name: T.nilable(::String)).void }
-        def initialize(connection_id:, domain: nil, name: nil)
+        sig { params(connection_id: ::String, country: T.nilable(::String), domain: T.nilable(::String), name: T.nilable(::String)).void }
+        def initialize(connection_id:, country: nil, domain: nil, name: nil)
           @connection_id = connection_id
+          @country = country
           @domain = domain
           @name = name
         end
@@ -30,6 +33,7 @@ module UnifiedRubySDK
         def ==(other)
           return false unless other.is_a? self.class
           return false unless @connection_id == other.connection_id
+          return false unless @country == other.country
           return false unless @domain == other.domain
           return false unless @name == other.name
           true

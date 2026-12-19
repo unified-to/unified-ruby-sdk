@@ -13,7 +13,7 @@
 
 ## create_hris_taxwithholding
 
-Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxwithholding.
 
 ### Example Usage
 
@@ -35,7 +35,7 @@ res = s.taxwithholding.create_hris_taxwithholding(hris_taxwithholding: Models::S
   extra_withholding_amount: 10.0,
   filing_status: Models::Shared::FilingStatus::QUALIFYING_SURVIVOR,
   form: Models::Shared::Form::STATE_FORM,
-  id: '47a67444-34f9-48c4-a442-5f68f05ee4f0',
+  id: '577420f9-59f8-4f9c-b01e-e8900e243cb1',
   is_exempt: false,
   is_resident: true,
   jurisdiction: 'MI',
@@ -43,7 +43,7 @@ res = s.taxwithholding.create_hris_taxwithholding(hris_taxwithholding: Models::S
   metadata: [],
   override_amount: 19.0,
   override_type: Models::Shared::OverrideType::FIXED_AMOUNT,
-  updated_at: DateTime.iso8601('2026-10-28T08:04:45.647Z')
+  updated_at: DateTime.iso8601('2026-10-29T07:34:12.783Z')
 ), connection_id: '<id>')
 
 unless res.hris_taxwithholding.nil?
@@ -160,7 +160,7 @@ end
 
 ## patch_hris_taxwithholding
 
-Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -184,7 +184,7 @@ req = Models::Operations::PatchHrisTaxwithholdingRequest.new(
     extra_withholding_amount: 10.0,
     filing_status: Models::Shared::FilingStatus::QUALIFYING_SURVIVOR,
     form: Models::Shared::Form::STATE_FORM,
-    id: '0069798f-59ea-44a3-a3e7-34e21776686d',
+    id: '6db1b33a-eaec-451c-aec0-fa9e383cbdc4',
     is_exempt: false,
     is_resident: true,
     jurisdiction: 'MI',
@@ -192,7 +192,7 @@ req = Models::Operations::PatchHrisTaxwithholdingRequest.new(
     metadata: [],
     override_amount: 19.0,
     override_type: Models::Shared::OverrideType::FIXED_AMOUNT,
-    updated_at: DateTime.iso8601('2026-10-28T08:04:45.658Z')
+    updated_at: DateTime.iso8601('2026-10-29T07:34:12.792Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -265,7 +265,7 @@ end
 
 ## update_hris_taxwithholding
 
-Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -289,7 +289,7 @@ req = Models::Operations::UpdateHrisTaxwithholdingRequest.new(
     extra_withholding_amount: 10.0,
     filing_status: Models::Shared::FilingStatus::QUALIFYING_SURVIVOR,
     form: Models::Shared::Form::STATE_FORM,
-    id: '0069798f-59ea-44a3-a3e7-34e21776686d',
+    id: '6db1b33a-eaec-451c-aec0-fa9e383cbdc4',
     is_exempt: false,
     is_resident: true,
     jurisdiction: 'MI',
@@ -297,7 +297,7 @@ req = Models::Operations::UpdateHrisTaxwithholdingRequest.new(
     metadata: [],
     override_amount: 19.0,
     override_type: Models::Shared::OverrideType::FIXED_AMOUNT,
-    updated_at: DateTime.iso8601('2026-10-28T08:04:45.658Z')
+    updated_at: DateTime.iso8601('2026-10-29T07:34:12.792Z')
   ),
   connection_id: '<id>',
   id: '<id>'

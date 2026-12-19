@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ads_asset: Models::Shared::AdsAsset, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsAssetQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsAssetResponse) }
     def create_ads_asset(ads_asset:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_asset - Create an asset
-      # Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Returns the created AdsAsset.
+      # Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAsset.
       request = Models::Operations::CreateAdsAssetRequest.new(
         ads_asset: ads_asset,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsAssetRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsAssetResponse) }
     def patch_ads_asset(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_asset - Update an asset
-      # Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+      # Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -536,7 +536,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsAssetRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsAssetResponse) }
     def update_ads_asset(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_asset - Update an asset
-      # Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+      # Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

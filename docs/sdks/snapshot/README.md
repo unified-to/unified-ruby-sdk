@@ -13,7 +13,7 @@
 
 ## create_compute_snapshot
 
-Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Returns the created ComputeSnapshot.
+Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeSnapshot.
 
 ### Example Usage
 
@@ -29,13 +29,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.snapshot.create_compute_snapshot(compute_snapshot: Models::Shared::ComputeSnapshot.new(
   created_at: DateTime.iso8601('2021-09-24T14:40:06.110Z'),
-  id: 'fe4e40ab-c5f6-4abb-89a2-b4a9bda14997',
+  id: '8c0da5b9-e072-43dd-a504-104d13b1e402',
   metadata: [],
   name: 'snap-cito',
   size_mb: 169_984.0,
   status: Models::Shared::ComputeSnapshotStatus::DELETING,
   type: Models::Shared::ComputeSnapshotType::DISK,
-  updated_at: DateTime.iso8601('2026-05-21T11:15:00.322Z')
+  updated_at: DateTime.iso8601('2026-05-22T08:50:28.625Z')
 ), connection_id: '<id>')
 
 unless res.compute_snapshot.nil?
@@ -152,7 +152,7 @@ end
 
 ## patch_compute_snapshot
 
-Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -170,13 +170,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchComputeSnapshotRequest.new(
   compute_snapshot: Models::Shared::ComputeSnapshot.new(
     created_at: DateTime.iso8601('2021-09-24T14:40:06.110Z'),
-    id: '6bb8a6fd-5111-4d68-8bc2-2ad6fbec253f',
+    id: '0e300904-c586-4894-be5a-dd6b351886d0',
     metadata: [],
     name: 'snap-cito',
     size_mb: 169_984.0,
     status: Models::Shared::ComputeSnapshotStatus::DELETING,
     type: Models::Shared::ComputeSnapshotType::DISK,
-    updated_at: DateTime.iso8601('2026-05-21T11:15:00.333Z')
+    updated_at: DateTime.iso8601('2026-05-22T08:50:28.629Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -249,7 +249,7 @@ end
 
 ## update_compute_snapshot
 
-Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -267,13 +267,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateComputeSnapshotRequest.new(
   compute_snapshot: Models::Shared::ComputeSnapshot.new(
     created_at: DateTime.iso8601('2021-09-24T14:40:06.110Z'),
-    id: '6bb8a6fd-5111-4d68-8bc2-2ad6fbec253f',
+    id: '0e300904-c586-4894-be5a-dd6b351886d0',
     metadata: [],
     name: 'snap-cito',
     size_mb: 169_984.0,
     status: Models::Shared::ComputeSnapshotStatus::DELETING,
     type: Models::Shared::ComputeSnapshotType::DISK,
-    updated_at: DateTime.iso8601('2026-05-21T11:15:00.333Z')
+    updated_at: DateTime.iso8601('2026-05-22T08:50:28.629Z')
   ),
   connection_id: '<id>',
   id: '<id>'

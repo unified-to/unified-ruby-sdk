@@ -23,7 +23,7 @@
 
 ## create_commerce_review
 
-Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Returns the created CommerceReview.
+Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReview.
 
 ### Example Usage
 
@@ -46,7 +46,7 @@ res = s.review.create_commerce_review(commerce_review: Models::Shared::CommerceR
   content: 'Vix taedium thymum adipiscor amicitia.',
   created_at: DateTime.iso8601('2019-12-12T18:10:22.988Z'),
   helpful_votes: 66.0,
-  id: 'a72a2faa-b125-41ed-b94c-9a56a5bbe753',
+  id: '5138c49a-8981-46a9-b96b-2ae7efdeb5e2',
   is_featured: false,
   is_public: true,
   is_verified: false,
@@ -54,10 +54,10 @@ res = s.review.create_commerce_review(commerce_review: Models::Shared::CommerceR
     Models::Shared::CommerceItemMedia.new(
       alt: 'Teneo.',
       height: 749.0,
-      id: '1021e7b6-de5f-4fa9-b60a-0dce403e16d6',
+      id: '0922fba6-9ace-4137-8388-55d188143d14',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '4c1387cf-8c35-4e91-8ace-06217c99947e',
+          id: 'eca99328-9bef-48b8-baf7-5374a54057ca',
           slug: 'numquam',
           value: 'bos'
         ),
@@ -70,10 +70,10 @@ res = s.review.create_commerce_review(commerce_review: Models::Shared::CommerceR
     Models::Shared::CommerceItemMedia.new(
       alt: 'Ratione vulticulus arbitro ultio pauci.',
       height: 957.0,
-      id: '11ec40d6-3e64-4d3a-9aa3-9d5843cf475e',
+      id: '8c41e455-9272-4d63-b9cd-469ef36058da',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '5e2aed44-c17b-4ebb-90ba-8d908592cc91',
+          id: '941134bc-08df-4e77-a4e3-58f5f397cf17',
           slug: 'timidus',
           value: 'sol'
         ),
@@ -89,7 +89,7 @@ res = s.review.create_commerce_review(commerce_review: Models::Shared::CommerceR
   status: Models::Shared::CommerceReviewStatus::APPROVED,
   title: 'Auxilium.',
   unhelpful_votes: 88.0,
-  updated_at: DateTime.iso8601('2025-10-08T11:23:22.613Z'),
+  updated_at: DateTime.iso8601('2025-10-09T07:31:49.198Z'),
   url: 'https://whispered-hawk.name',
   verified_purchase: true
 ), connection_id: '<id>')
@@ -469,7 +469,7 @@ end
 
 ## patch_commerce_review
 
-Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -494,7 +494,7 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
     content: 'Vix taedium thymum adipiscor amicitia.',
     created_at: DateTime.iso8601('2019-12-12T18:10:22.988Z'),
     helpful_votes: 66.0,
-    id: 'c5a1f438-ebef-432c-9088-a58785144009',
+    id: '30df3d4a-ef59-49dd-b0b4-2069355e0401',
     is_featured: false,
     is_public: true,
     is_verified: false,
@@ -502,10 +502,10 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Teneo.',
         height: 749.0,
-        id: '92910cf1-e993-4291-ae6f-55e167f06d14',
+        id: '57833813-3d76-4664-a00a-176a886d6aaf',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'c0977a33-e93f-46e1-84be-98b29c0503b4',
+            id: 'ec56c8f9-2891-4f83-8294-7c58e989c742',
             slug: 'numquam',
             value: 'bos'
           ),
@@ -518,10 +518,10 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Ratione vulticulus arbitro ultio pauci.',
         height: 957.0,
-        id: '9c31a427-647b-47df-a304-e74b652776bb',
+        id: '812c39d9-4e1e-45c4-bab3-46dfcde0dcfb',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '3f0d5c6b-71b1-4086-b4b0-23aaed5690dc',
+            id: '4c590c66-5a6e-47ef-bd1f-2a25a726f1e1',
             slug: 'timidus',
             value: 'sol'
           ),
@@ -537,7 +537,7 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
     status: Models::Shared::CommerceReviewStatus::APPROVED,
     title: 'Auxilium.',
     unhelpful_votes: 88.0,
-    updated_at: DateTime.iso8601('2025-10-08T11:23:22.631Z'),
+    updated_at: DateTime.iso8601('2025-10-09T07:31:49.214Z'),
     url: 'https://whispered-hawk.name',
     verified_purchase: true
   ),
@@ -570,7 +570,7 @@ end
 
 ## patch_property_review
 
-Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -619,13 +619,13 @@ req = Models::Operations::PatchPropertyReviewRequest.new(
     ],
     content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
     created_at: DateTime.iso8601('2022-10-17T11:17:07.682Z'),
-    id: '9fae6051-8f70-4262-8ece-6fe4e956d83b',
+    id: '0547f01e-13de-4cf8-b2c3-b0b8079daea3',
     is_public: true,
     metadata: [],
     private_feedback: 'Patria stella magni.',
     rating: 3.0,
     source: 'Airbnb',
-    updated_at: DateTime.iso8601('2026-03-30T21:56:01.606Z')
+    updated_at: DateTime.iso8601('2026-03-31T18:01:19.959Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -656,7 +656,7 @@ end
 
 ## patch_social_review
 
-Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -744,7 +744,7 @@ end
 
 ## update_commerce_review
 
-Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -769,7 +769,7 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
     content: 'Vix taedium thymum adipiscor amicitia.',
     created_at: DateTime.iso8601('2019-12-12T18:10:22.988Z'),
     helpful_votes: 66.0,
-    id: 'c5a1f438-ebef-432c-9088-a58785144009',
+    id: '30df3d4a-ef59-49dd-b0b4-2069355e0401',
     is_featured: false,
     is_public: true,
     is_verified: false,
@@ -777,10 +777,10 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Teneo.',
         height: 749.0,
-        id: '92910cf1-e993-4291-ae6f-55e167f06d14',
+        id: '57833813-3d76-4664-a00a-176a886d6aaf',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'c0977a33-e93f-46e1-84be-98b29c0503b4',
+            id: 'ec56c8f9-2891-4f83-8294-7c58e989c742',
             slug: 'numquam',
             value: 'bos'
           ),
@@ -793,10 +793,10 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Ratione vulticulus arbitro ultio pauci.',
         height: 957.0,
-        id: '9c31a427-647b-47df-a304-e74b652776bb',
+        id: '812c39d9-4e1e-45c4-bab3-46dfcde0dcfb',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '3f0d5c6b-71b1-4086-b4b0-23aaed5690dc',
+            id: '4c590c66-5a6e-47ef-bd1f-2a25a726f1e1',
             slug: 'timidus',
             value: 'sol'
           ),
@@ -812,7 +812,7 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
     status: Models::Shared::CommerceReviewStatus::APPROVED,
     title: 'Auxilium.',
     unhelpful_votes: 88.0,
-    updated_at: DateTime.iso8601('2025-10-08T11:23:22.631Z'),
+    updated_at: DateTime.iso8601('2025-10-09T07:31:49.214Z'),
     url: 'https://whispered-hawk.name',
     verified_purchase: true
   ),
@@ -845,7 +845,7 @@ end
 
 ## update_property_review
 
-Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -894,13 +894,13 @@ req = Models::Operations::UpdatePropertyReviewRequest.new(
     ],
     content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
     created_at: DateTime.iso8601('2022-10-17T11:17:07.682Z'),
-    id: '9fae6051-8f70-4262-8ece-6fe4e956d83b',
+    id: '0547f01e-13de-4cf8-b2c3-b0b8079daea3',
     is_public: true,
     metadata: [],
     private_feedback: 'Patria stella magni.',
     rating: 3.0,
     source: 'Airbnb',
-    updated_at: DateTime.iso8601('2026-03-30T21:56:01.606Z')
+    updated_at: DateTime.iso8601('2026-03-31T18:01:19.959Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -931,7 +931,7 @@ end
 
 ## update_social_review
 
-Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 

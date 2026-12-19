@@ -38,7 +38,7 @@
 
 ## create_uc_call
 
-Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Returns the created UcCall.
+Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcCall.
 
 ### Example Usage
 
@@ -53,16 +53,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.uc.create_uc_call(uc_call: Models::Shared::UcCall.new(
-  answer_at: DateTime.iso8601('2025-06-16T18:15:11.353Z'),
+  answer_at: DateTime.iso8601('2025-06-17T08:32:13.885Z'),
   contacts: [],
-  conversation_identifier: '36d08299-9d76-4cf5-ab65-ce033bed2f0d',
+  conversation_identifier: '251b2d01-24c5-457e-ace7-b3be84e7421f',
   cost_amount: 2.7016,
   created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
   currency: 'USD',
   disposition: 'CALLBACK',
   duration_seconds: 2132.0,
-  end_at: DateTime.iso8601('2024-06-17T08:49:27.277Z'),
-  id: '36d08299-9d76-4cf5-ab65-ce033bed2f0d',
+  end_at: DateTime.iso8601('2024-06-17T16:29:09.048Z'),
+  id: '251b2d01-24c5-457e-ace7-b3be84e7421f',
   is_private: false,
   metadata: [
     Models::Shared::UcMetadata.new(
@@ -70,7 +70,7 @@ res = s.uc.create_uc_call(uc_call: Models::Shared::UcCall.new(
 
       },
       format: Models::Shared::UcMetadataFormat::TEXT,
-      id: '32cfcf8a-3c25-4d59-8cd1-e9fdb98a4049',
+      id: 'e3766429-1150-4b0b-b144-ce4f3a214d06',
       namespace: 'custom',
       slug: 'custom_field',
       value: 'curo'
@@ -78,7 +78,7 @@ res = s.uc.create_uc_call(uc_call: Models::Shared::UcCall.new(
   ],
   notes: 'Torrens est arbor audentia laboriosam.',
   queue_identifier: 'YvIYeD8s',
-  start_at: DateTime.iso8601('2023-12-28T05:55:57.623Z'),
+  start_at: DateTime.iso8601('2023-12-28T10:27:58.242Z'),
   status: Models::Shared::UcCallStatus::IN_PROGRESS,
   tags: [
     'ratione',
@@ -88,7 +88,7 @@ res = s.uc.create_uc_call(uc_call: Models::Shared::UcCall.new(
     type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
   ),
   type: Models::Shared::UcCallType::INBOUND,
-  updated_at: DateTime.iso8601('2023-08-08T00:17:15.961Z'),
+  updated_at: DateTime.iso8601('2023-08-08T02:14:10.702Z'),
   user_phone: '1-894-431-7163 x39343'
 ), connection_id: '<id>')
 
@@ -119,7 +119,7 @@ end
 
 ## create_uc_comment
 
-Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
 
 ### Example Usage
 
@@ -136,9 +136,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.uc.create_uc_comment(uc_comment: Models::Shared::UcComment.new(
   content: 'Aestivus odit ducimus nulla talis.',
   created_at: '2023-04-02T23:42:31.571Z',
-  id: '069c3d50-ded4-47a7-92e6-70620197c3f4',
+  id: 'e85d8790-35a1-4b46-a891-0793fcf09631',
   metadata: [],
-  updated_at: '2024-02-23T17:58:53.538Z'
+  updated_at: '2024-02-23T23:49:59.692Z'
 ), connection_id: '<id>')
 
 unless res.uc_comment.nil?
@@ -168,7 +168,7 @@ end
 
 ## create_uc_contact
 
-Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Returns the created UcContact.
+Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcContact.
 
 ### Example Usage
 
@@ -192,7 +192,7 @@ res = s.uc.create_uc_contact(uc_contact: Models::Shared::UcContact.new(
     ),
   ],
   first_name: 'Norval',
-  id: '0a76808f-d02d-4b9a-aec7-4ce92e230429',
+  id: '5194410c-01af-45f7-9ade-2602483440c3',
   last_name: 'Brekke',
   metadata: [],
   name: 'Norval Brekke',
@@ -211,7 +211,7 @@ res = s.uc.create_uc_contact(uc_contact: Models::Shared::UcContact.new(
     ),
   ],
   title: 'Internal Creative Director',
-  updated_at: DateTime.iso8601('2024-01-11T12:36:49.192Z')
+  updated_at: DateTime.iso8601('2024-01-12T02:54:29.022Z')
 ), connection_id: '<id>')
 
 unless res.uc_contact.nil?
@@ -241,7 +241,7 @@ end
 
 ## create_uc_fax
 
-Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Returns the created UcFax.
+Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcFax.
 
 ### Example Usage
 
@@ -260,14 +260,14 @@ res = s.uc.create_uc_fax(uc_fax: Models::Shared::UcFax.new(
   created_at: DateTime.iso8601('2022-10-25T13:37:51.431Z'),
   currency: 'USD',
   from_telephone: '+15108540908',
-  id: '83592aec-34b9-40e3-b832-207ed763f547',
+  id: '72ee6a08-0eed-435c-a482-b0aecd5cff1d',
   media_url: 'https://pitiful-stranger.net/',
   metadata: [],
   pages: 10.0,
   status: Models::Shared::UcFaxStatus::DELIVERED,
   to_telephone: '+13999866972',
   type: Models::Shared::UcFaxType::INBOUND,
-  updated_at: DateTime.iso8601('2023-04-20T13:38:23.850Z')
+  updated_at: DateTime.iso8601('2023-04-20T16:28:33.724Z')
 ), connection_id: '<id>')
 
 unless res.uc_fax.nil?
@@ -297,7 +297,7 @@ end
 
 ## create_uc_recording
 
-Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Returns the created UcRecording.
+Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcRecording.
 
 ### Example Usage
 
@@ -313,36 +313,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.uc.create_uc_recording(uc_recording: Models::Shared::UcRecording.new(
   contacts: [],
-  conversation_identifier: 'ae8b6091-6a76-4131-b9ae-63460132499e',
+  conversation_identifier: 'c94d7af6-ceea-4db8-9aff-92bafa70d49a',
   created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-  end_at: DateTime.iso8601('2024-05-28T02:03:29.736Z'),
-  expires_at: DateTime.iso8601('2026-06-16T20:36:12.064Z'),
-  id: 'ae8b6091-6a76-4131-b9ae-63460132499e',
+  end_at: DateTime.iso8601('2024-05-28T11:43:25.667Z'),
+  expires_at: DateTime.iso8601('2026-06-17T17:59:25.170Z'),
+  id: 'c94d7af6-ceea-4db8-9aff-92bafa70d49a',
   media: [
     Models::Shared::UcRecordingMedia.new(
-      end_at: DateTime.iso8601('2024-04-23T14:50:03.971Z'),
+      end_at: DateTime.iso8601('2024-04-23T23:57:40.064Z'),
       language: 'en',
       recording_download_url: 'https://parched-wasabi.com/',
-      start_at: DateTime.iso8601('2026-07-06T06:03:00.793Z'),
+      start_at: DateTime.iso8601('2026-07-07T03:44:25.372Z'),
       transcript_download_url: 'https://colossal-cuckoo.name',
       transcripts: [
         Models::Shared::UcRecordingTranscript.new(
-          end_at: DateTime.iso8601('2026-04-14T05:23:34.910Z'),
-          start_at: DateTime.iso8601('2024-06-26T10:30:28.894Z'),
+          end_at: DateTime.iso8601('2026-04-15T01:47:06.712Z'),
+          start_at: DateTime.iso8601('2024-06-26T20:37:56.759Z'),
           text: 'Turpis maiores ducimus tero speculum.'
         ),
         Models::Shared::UcRecordingTranscript.new(
-          end_at: DateTime.iso8601('2024-11-10T20:49:05.950Z'),
-          start_at: DateTime.iso8601('2026-09-26T18:35:28.976Z'),
+          end_at: DateTime.iso8601('2024-11-11T09:05:28.347Z'),
+          start_at: DateTime.iso8601('2026-09-27T17:34:17.920Z'),
           text: 'Magnam consuasor uxor tergiversatio subseco.'
         ),
       ]
     ),
   ],
   metadata: [],
-  start_at: DateTime.iso8601('2023-05-06T08:41:52.468Z'),
+  start_at: DateTime.iso8601('2023-05-06T12:18:07.347Z'),
   type: Models::Shared::UcRecordingType::OUTBOUND,
-  updated_at: DateTime.iso8601('2025-04-20T18:58:38.681Z'),
+  updated_at: DateTime.iso8601('2025-04-21T09:45:57.833Z'),
   user_phone: '(327) 242-9509',
   web_url: 'https://ignorant-tuba.biz'
 ), connection_id: '<id>')
@@ -983,7 +983,7 @@ end
 
 ## patch_uc_call
 
-Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1000,16 +1000,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchUcCallRequest.new(
   uc_call: Models::Shared::UcCall.new(
-    answer_at: DateTime.iso8601('2025-06-16T18:15:11.366Z'),
+    answer_at: DateTime.iso8601('2025-06-17T08:32:13.894Z'),
     contacts: [],
-    conversation_identifier: 'f7336158-504d-4665-b5a1-e70106ebe4da',
+    conversation_identifier: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
     cost_amount: 2.7016,
     created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
     currency: 'USD',
     disposition: 'CALLBACK',
     duration_seconds: 2132.0,
-    end_at: DateTime.iso8601('2024-06-17T08:49:27.284Z'),
-    id: 'f7336158-504d-4665-b5a1-e70106ebe4da',
+    end_at: DateTime.iso8601('2024-06-17T16:29:09.053Z'),
+    id: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
     is_private: false,
     metadata: [
       Models::Shared::UcMetadata.new(
@@ -1017,7 +1017,7 @@ req = Models::Operations::PatchUcCallRequest.new(
 
         },
         format: Models::Shared::UcMetadataFormat::TEXT,
-        id: '2aabeecc-4440-435c-ad86-5da034cd742d',
+        id: '428ee12e-bd0a-44be-b722-a5672911a343',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'curo'
@@ -1025,7 +1025,7 @@ req = Models::Operations::PatchUcCallRequest.new(
     ],
     notes: 'Torrens est arbor audentia laboriosam.',
     queue_identifier: 'YvIYeD8s',
-    start_at: DateTime.iso8601('2023-12-28T05:55:57.627Z'),
+    start_at: DateTime.iso8601('2023-12-28T10:27:58.245Z'),
     status: Models::Shared::UcCallStatus::IN_PROGRESS,
     tags: [
       'ratione',
@@ -1035,7 +1035,7 @@ req = Models::Operations::PatchUcCallRequest.new(
       type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
     ),
     type: Models::Shared::UcCallType::INBOUND,
-    updated_at: DateTime.iso8601('2023-08-08T00:17:15.963Z'),
+    updated_at: DateTime.iso8601('2023-08-08T02:14:10.704Z'),
     user_phone: '1-894-431-7163 x39343'
   ),
   connection_id: '<id>',
@@ -1067,7 +1067,7 @@ end
 
 ## patch_uc_comment
 
-Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1086,9 +1086,9 @@ req = Models::Operations::PatchUcCommentRequest.new(
   uc_comment: Models::Shared::UcComment.new(
     content: 'Aestivus odit ducimus nulla talis.',
     created_at: '2023-04-02T23:42:31.571Z',
-    id: 'f4d7a9a4-3197-4541-a6e7-6ae84d2dc441',
+    id: '13269627-0e04-46ce-9528-479903a7aeb3',
     metadata: [],
-    updated_at: '2024-02-23T17:58:53.539Z'
+    updated_at: '2024-02-23T23:49:59.693Z'
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1119,7 +1119,7 @@ end
 
 ## patch_uc_contact
 
-Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1145,7 +1145,7 @@ req = Models::Operations::PatchUcContactRequest.new(
       ),
     ],
     first_name: 'Norval',
-    id: '13c4e1b2-dd28-4749-91a8-426bbbeda5ed',
+    id: 'e2db485d-0694-4f5e-b1ad-491dcd236eba',
     last_name: 'Brekke',
     metadata: [],
     name: 'Norval Brekke',
@@ -1164,7 +1164,7 @@ req = Models::Operations::PatchUcContactRequest.new(
       ),
     ],
     title: 'Internal Creative Director',
-    updated_at: DateTime.iso8601('2024-01-11T12:36:49.196Z')
+    updated_at: DateTime.iso8601('2024-01-12T02:54:29.026Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1195,7 +1195,7 @@ end
 
 ## patch_uc_recording
 
-Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1213,36 +1213,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchUcRecordingRequest.new(
   uc_recording: Models::Shared::UcRecording.new(
     contacts: [],
-    conversation_identifier: '08337e5c-e750-4852-8d18-ef115a078af9',
+    conversation_identifier: '2de59c9b-f30e-4a8e-ba9b-a09717876af3',
     created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-    end_at: DateTime.iso8601('2024-05-28T02:03:29.741Z'),
-    expires_at: DateTime.iso8601('2026-06-16T20:36:12.076Z'),
-    id: '08337e5c-e750-4852-8d18-ef115a078af9',
+    end_at: DateTime.iso8601('2024-05-28T11:43:25.673Z'),
+    expires_at: DateTime.iso8601('2026-06-17T17:59:25.183Z'),
+    id: '2de59c9b-f30e-4a8e-ba9b-a09717876af3',
     media: [
       Models::Shared::UcRecordingMedia.new(
-        end_at: DateTime.iso8601('2024-04-23T14:50:03.976Z'),
+        end_at: DateTime.iso8601('2024-04-23T23:57:40.070Z'),
         language: 'en',
         recording_download_url: 'https://parched-wasabi.com/',
-        start_at: DateTime.iso8601('2026-07-06T06:03:00.806Z'),
+        start_at: DateTime.iso8601('2026-07-07T03:44:25.385Z'),
         transcript_download_url: 'https://colossal-cuckoo.name',
         transcripts: [
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2026-04-14T05:23:34.922Z'),
-            start_at: DateTime.iso8601('2024-06-26T10:30:28.900Z'),
+            end_at: DateTime.iso8601('2026-04-15T01:47:06.724Z'),
+            start_at: DateTime.iso8601('2024-06-26T20:37:56.766Z'),
             text: 'Turpis maiores ducimus tero speculum.'
           ),
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2024-11-10T20:49:05.958Z'),
-            start_at: DateTime.iso8601('2026-09-26T18:35:28.990Z'),
+            end_at: DateTime.iso8601('2024-11-11T09:05:28.354Z'),
+            start_at: DateTime.iso8601('2026-09-27T17:34:17.934Z'),
             text: 'Magnam consuasor uxor tergiversatio subseco.'
           ),
         ]
       ),
     ],
     metadata: [],
-    start_at: DateTime.iso8601('2023-05-06T08:41:52.471Z'),
+    start_at: DateTime.iso8601('2023-05-06T12:18:07.349Z'),
     type: Models::Shared::UcRecordingType::OUTBOUND,
-    updated_at: DateTime.iso8601('2025-04-20T18:58:38.689Z'),
+    updated_at: DateTime.iso8601('2025-04-21T09:45:57.842Z'),
     user_phone: '(327) 242-9509',
     web_url: 'https://ignorant-tuba.biz'
   ),
@@ -1443,7 +1443,7 @@ end
 
 ## update_uc_call
 
-Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1460,16 +1460,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateUcCallRequest.new(
   uc_call: Models::Shared::UcCall.new(
-    answer_at: DateTime.iso8601('2025-06-16T18:15:11.366Z'),
+    answer_at: DateTime.iso8601('2025-06-17T08:32:13.894Z'),
     contacts: [],
-    conversation_identifier: 'f7336158-504d-4665-b5a1-e70106ebe4da',
+    conversation_identifier: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
     cost_amount: 2.7016,
     created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
     currency: 'USD',
     disposition: 'CALLBACK',
     duration_seconds: 2132.0,
-    end_at: DateTime.iso8601('2024-06-17T08:49:27.284Z'),
-    id: 'f7336158-504d-4665-b5a1-e70106ebe4da',
+    end_at: DateTime.iso8601('2024-06-17T16:29:09.053Z'),
+    id: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
     is_private: false,
     metadata: [
       Models::Shared::UcMetadata.new(
@@ -1477,7 +1477,7 @@ req = Models::Operations::UpdateUcCallRequest.new(
 
         },
         format: Models::Shared::UcMetadataFormat::TEXT,
-        id: '2aabeecc-4440-435c-ad86-5da034cd742d',
+        id: '428ee12e-bd0a-44be-b722-a5672911a343',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'curo'
@@ -1485,7 +1485,7 @@ req = Models::Operations::UpdateUcCallRequest.new(
     ],
     notes: 'Torrens est arbor audentia laboriosam.',
     queue_identifier: 'YvIYeD8s',
-    start_at: DateTime.iso8601('2023-12-28T05:55:57.627Z'),
+    start_at: DateTime.iso8601('2023-12-28T10:27:58.245Z'),
     status: Models::Shared::UcCallStatus::IN_PROGRESS,
     tags: [
       'ratione',
@@ -1495,7 +1495,7 @@ req = Models::Operations::UpdateUcCallRequest.new(
       type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
     ),
     type: Models::Shared::UcCallType::INBOUND,
-    updated_at: DateTime.iso8601('2023-08-08T00:17:15.963Z'),
+    updated_at: DateTime.iso8601('2023-08-08T02:14:10.704Z'),
     user_phone: '1-894-431-7163 x39343'
   ),
   connection_id: '<id>',
@@ -1527,7 +1527,7 @@ end
 
 ## update_uc_comment
 
-Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1546,9 +1546,9 @@ req = Models::Operations::UpdateUcCommentRequest.new(
   uc_comment: Models::Shared::UcComment.new(
     content: 'Aestivus odit ducimus nulla talis.',
     created_at: '2023-04-02T23:42:31.571Z',
-    id: 'f4d7a9a4-3197-4541-a6e7-6ae84d2dc441',
+    id: '13269627-0e04-46ce-9528-479903a7aeb3',
     metadata: [],
-    updated_at: '2024-02-23T17:58:53.539Z'
+    updated_at: '2024-02-23T23:49:59.693Z'
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1579,7 +1579,7 @@ end
 
 ## update_uc_contact
 
-Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1605,7 +1605,7 @@ req = Models::Operations::UpdateUcContactRequest.new(
       ),
     ],
     first_name: 'Norval',
-    id: '13c4e1b2-dd28-4749-91a8-426bbbeda5ed',
+    id: 'e2db485d-0694-4f5e-b1ad-491dcd236eba',
     last_name: 'Brekke',
     metadata: [],
     name: 'Norval Brekke',
@@ -1624,7 +1624,7 @@ req = Models::Operations::UpdateUcContactRequest.new(
       ),
     ],
     title: 'Internal Creative Director',
-    updated_at: DateTime.iso8601('2024-01-11T12:36:49.196Z')
+    updated_at: DateTime.iso8601('2024-01-12T02:54:29.026Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1655,7 +1655,7 @@ end
 
 ## update_uc_recording
 
-Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1673,36 +1673,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateUcRecordingRequest.new(
   uc_recording: Models::Shared::UcRecording.new(
     contacts: [],
-    conversation_identifier: '08337e5c-e750-4852-8d18-ef115a078af9',
+    conversation_identifier: '2de59c9b-f30e-4a8e-ba9b-a09717876af3',
     created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-    end_at: DateTime.iso8601('2024-05-28T02:03:29.741Z'),
-    expires_at: DateTime.iso8601('2026-06-16T20:36:12.076Z'),
-    id: '08337e5c-e750-4852-8d18-ef115a078af9',
+    end_at: DateTime.iso8601('2024-05-28T11:43:25.673Z'),
+    expires_at: DateTime.iso8601('2026-06-17T17:59:25.183Z'),
+    id: '2de59c9b-f30e-4a8e-ba9b-a09717876af3',
     media: [
       Models::Shared::UcRecordingMedia.new(
-        end_at: DateTime.iso8601('2024-04-23T14:50:03.976Z'),
+        end_at: DateTime.iso8601('2024-04-23T23:57:40.070Z'),
         language: 'en',
         recording_download_url: 'https://parched-wasabi.com/',
-        start_at: DateTime.iso8601('2026-07-06T06:03:00.806Z'),
+        start_at: DateTime.iso8601('2026-07-07T03:44:25.385Z'),
         transcript_download_url: 'https://colossal-cuckoo.name',
         transcripts: [
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2026-04-14T05:23:34.922Z'),
-            start_at: DateTime.iso8601('2024-06-26T10:30:28.900Z'),
+            end_at: DateTime.iso8601('2026-04-15T01:47:06.724Z'),
+            start_at: DateTime.iso8601('2024-06-26T20:37:56.766Z'),
             text: 'Turpis maiores ducimus tero speculum.'
           ),
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2024-11-10T20:49:05.958Z'),
-            start_at: DateTime.iso8601('2026-09-26T18:35:28.990Z'),
+            end_at: DateTime.iso8601('2024-11-11T09:05:28.354Z'),
+            start_at: DateTime.iso8601('2026-09-27T17:34:17.934Z'),
             text: 'Magnam consuasor uxor tergiversatio subseco.'
           ),
         ]
       ),
     ],
     metadata: [],
-    start_at: DateTime.iso8601('2023-05-06T08:41:52.471Z'),
+    start_at: DateTime.iso8601('2023-05-06T12:18:07.349Z'),
     type: Models::Shared::UcRecordingType::OUTBOUND,
-    updated_at: DateTime.iso8601('2025-04-20T18:58:38.689Z'),
+    updated_at: DateTime.iso8601('2025-04-21T09:45:57.842Z'),
     user_phone: '(327) 242-9509',
     web_url: 'https://ignorant-tuba.biz'
   ),

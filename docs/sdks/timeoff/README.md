@@ -13,7 +13,7 @@
 
 ## create_hris_timeoff
 
-Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeoff.
+Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeoff.
 
 ### Example Usage
 
@@ -28,7 +28,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.timeoff.create_hris_timeoff(hris_timeoff: Models::Shared::HrisTimeoff.new(
-  approved_at: DateTime.iso8601('2022-02-27T18:41:49.961Z'),
+  approved_at: DateTime.iso8601('2022-02-27T20:32:18.053Z'),
   attachments: [
     Models::Shared::HrisAttachment.new(
       content_type: 'application/pdf',
@@ -42,16 +42,16 @@ res = s.timeoff.create_hris_timeoff(hris_timeoff: Models::Shared::HrisTimeoff.ne
   created_at: DateTime.iso8601('2021-10-06T18:00:20.615Z'),
   duration: 4.0,
   duration_type: Models::Shared::DurationType::DAY,
-  end_at: DateTime.iso8601('2025-02-03T20:32:29.103Z'),
-  id: '8b7c315e-db1d-4ef3-933b-f0a83a171662',
+  end_at: DateTime.iso8601('2025-02-04T12:05:13.323Z'),
+  id: '00588d04-62fc-49a2-b25f-da7f0d303f2b',
   is_paid: true,
   metadata: [],
   original_type: 'blandior ventus',
   reason: 'tam',
-  start_at: DateTime.iso8601('2023-09-26T19:05:58.313Z'),
+  start_at: DateTime.iso8601('2023-09-27T04:18:14.241Z'),
   status: Models::Shared::HrisTimeoffStatus::DENIED,
   type: Models::Shared::HrisTimeoffType::IN_LIEU,
-  updated_at: DateTime.iso8601('2022-07-21T14:39:43.332Z'),
+  updated_at: DateTime.iso8601('2022-07-21T18:20:30.453Z'),
   user_id: '<id>'
 ), connection_id: '<id>')
 
@@ -169,7 +169,7 @@ end
 
 ## patch_hris_timeoff
 
-Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -186,7 +186,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchHrisTimeoffRequest.new(
   hris_timeoff: Models::Shared::HrisTimeoff.new(
-    approved_at: DateTime.iso8601('2022-02-27T18:41:49.962Z'),
+    approved_at: DateTime.iso8601('2022-02-27T20:32:18.054Z'),
     attachments: [
       Models::Shared::HrisAttachment.new(
         content_type: 'application/pdf',
@@ -200,16 +200,16 @@ req = Models::Operations::PatchHrisTimeoffRequest.new(
     created_at: DateTime.iso8601('2021-10-06T18:00:20.615Z'),
     duration: 4.0,
     duration_type: Models::Shared::DurationType::DAY,
-    end_at: DateTime.iso8601('2025-02-03T20:32:29.108Z'),
-    id: 'b3652438-4bfd-42db-b964-ddedfbfad79e',
+    end_at: DateTime.iso8601('2025-02-04T12:05:13.327Z'),
+    id: 'f53e6e79-5d61-4e02-b631-aa58f143c43e',
     is_paid: true,
     metadata: [],
     original_type: 'blandior ventus',
     reason: 'tam',
-    start_at: DateTime.iso8601('2023-09-26T19:05:58.316Z'),
+    start_at: DateTime.iso8601('2023-09-27T04:18:14.243Z'),
     status: Models::Shared::HrisTimeoffStatus::DENIED,
     type: Models::Shared::HrisTimeoffType::IN_LIEU,
-    updated_at: DateTime.iso8601('2022-07-21T14:39:43.333Z'),
+    updated_at: DateTime.iso8601('2022-07-21T18:20:30.454Z'),
     user_id: '<id>'
   ),
   connection_id: '<id>',
@@ -283,7 +283,7 @@ end
 
 ## update_hris_timeoff
 
-Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -300,7 +300,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateHrisTimeoffRequest.new(
   hris_timeoff: Models::Shared::HrisTimeoff.new(
-    approved_at: DateTime.iso8601('2022-02-27T18:41:49.962Z'),
+    approved_at: DateTime.iso8601('2022-02-27T20:32:18.054Z'),
     attachments: [
       Models::Shared::HrisAttachment.new(
         content_type: 'application/pdf',
@@ -314,16 +314,16 @@ req = Models::Operations::UpdateHrisTimeoffRequest.new(
     created_at: DateTime.iso8601('2021-10-06T18:00:20.615Z'),
     duration: 4.0,
     duration_type: Models::Shared::DurationType::DAY,
-    end_at: DateTime.iso8601('2025-02-03T20:32:29.108Z'),
-    id: 'b3652438-4bfd-42db-b964-ddedfbfad79e',
+    end_at: DateTime.iso8601('2025-02-04T12:05:13.327Z'),
+    id: 'f53e6e79-5d61-4e02-b631-aa58f143c43e',
     is_paid: true,
     metadata: [],
     original_type: 'blandior ventus',
     reason: 'tam',
-    start_at: DateTime.iso8601('2023-09-26T19:05:58.316Z'),
+    start_at: DateTime.iso8601('2023-09-27T04:18:14.243Z'),
     status: Models::Shared::HrisTimeoffStatus::DENIED,
     type: Models::Shared::HrisTimeoffType::IN_LIEU,
-    updated_at: DateTime.iso8601('2022-07-21T14:39:43.333Z'),
+    updated_at: DateTime.iso8601('2022-07-21T18:20:30.454Z'),
     user_id: '<id>'
   ),
   connection_id: '<id>',

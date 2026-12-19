@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(genai_task: Models::Shared::GenaiTask, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateGenaiTaskQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateGenaiTaskResponse) }
     def create_genai_task(genai_task:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_genai_task - Create a task
-      # Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Returns the created GenaiTask.
+      # Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiTask.
       request = Models::Operations::CreateGenaiTaskRequest.new(
         genai_task: genai_task,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(task_comment: Models::Shared::TaskComment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateTaskCommentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateTaskCommentResponse) }
     def create_task_comment(task_comment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_task_comment - Create a comment
-      # Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Returns the created TaskComment.
+      # Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskComment.
       request = Models::Operations::CreateTaskCommentRequest.new(
         task_comment: task_comment,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(task_project: Models::Shared::TaskProject, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateTaskProjectQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateTaskProjectResponse) }
     def create_task_project(task_project:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_task_project - Create a project
-      # Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Returns the created TaskProject.
+      # Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskProject.
       request = Models::Operations::CreateTaskProjectRequest.new(
         task_project: task_project,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(task_task: Models::Shared::TaskTask, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateTaskTaskQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateTaskTaskResponse) }
     def create_task_task(task_task:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_task_task - Create a task
-      # Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the provider's API. Returns the created TaskTask.
+      # Creates a TaskTask. Provide the unified TaskTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskTask.
       request = Models::Operations::CreateTaskTaskRequest.new(
         task_task: task_task,
         connection_id: connection_id,
@@ -1742,7 +1742,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchGenaiTaskRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchGenaiTaskResponse) }
     def patch_genai_task(request:, timeout_ms: nil, http_headers: nil)
       # patch_genai_task - Update a task
-      # Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+      # Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1868,7 +1868,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchTaskCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchTaskCommentResponse) }
     def patch_task_comment(request:, timeout_ms: nil, http_headers: nil)
       # patch_task_comment - Update a comment
-      # Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+      # Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1994,7 +1994,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchTaskProjectRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchTaskProjectResponse) }
     def patch_task_project(request:, timeout_ms: nil, http_headers: nil)
       # patch_task_project - Update a project
-      # Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+      # Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2120,7 +2120,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchTaskTaskRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchTaskTaskResponse) }
     def patch_task_task(request:, timeout_ms: nil, http_headers: nil)
       # patch_task_task - Update a task
-      # Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body.
+      # Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2730,7 +2730,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateGenaiTaskRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateGenaiTaskResponse) }
     def update_genai_task(request:, timeout_ms: nil, http_headers: nil)
       # update_genai_task - Update a task
-      # Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+      # Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2856,7 +2856,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateTaskCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateTaskCommentResponse) }
     def update_task_comment(request:, timeout_ms: nil, http_headers: nil)
       # update_task_comment - Update a comment
-      # Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+      # Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2982,7 +2982,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateTaskProjectRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateTaskProjectResponse) }
     def update_task_project(request:, timeout_ms: nil, http_headers: nil)
       # update_task_project - Update a project
-      # Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+      # Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3108,7 +3108,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateTaskTaskRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateTaskTaskResponse) }
     def update_task_task(request:, timeout_ms: nil, http_headers: nil)
       # update_task_task - Update a task
-      # Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body.
+      # Updates the TaskTask identified by `id`. Provide the unified TaskTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

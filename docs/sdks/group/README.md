@@ -27,7 +27,7 @@
 
 ## create_ads_group
 
-Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Returns the created AdsGroup.
+Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsGroup.
 
 ### Example Usage
 
@@ -49,16 +49,16 @@ res = s.group.create_ads_group(ads_group: Models::Shared::AdsGroup.new(
   created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
   currency: 'USD',
   effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-  end_at: DateTime.iso8601('2026-08-19T09:49:40.137Z'),
+  end_at: DateTime.iso8601('2026-08-20T08:59:45.441Z'),
   final_url: 'https://extra-large-fort.info',
-  id: '91e2de79-adb4-4d17-a2a8-f9be59ea0d9e',
+  id: 'a946ccf9-85c8-42e1-9499-9a2b33b3fa95',
   language_locale: 'fr-FR',
   metadata: [],
   name: 'Shanahan, Schumm and Emard',
-  start_at: DateTime.iso8601('2026-03-01T22:08:48.301Z'),
+  start_at: DateTime.iso8601('2026-03-02T19:45:50.019Z'),
   status: Models::Shared::AdsGroupStatus::PROCESSING,
   targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-  updated_at: DateTime.iso8601('2022-02-01T22:58:09.307Z')
+  updated_at: DateTime.iso8601('2022-02-02T07:02:26.111Z')
 ), connection_id: '<id>')
 
 unless res.ads_group.nil?
@@ -88,7 +88,7 @@ end
 
 ## create_hris_group
 
-Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Returns the created HrisGroup.
+Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisGroup.
 
 ### Example Usage
 
@@ -105,12 +105,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.group.create_hris_group(hris_group: Models::Shared::HrisGroup.new(
   created_at: DateTime.iso8601('2023-11-01T13:13:40.714Z'),
   description: 'Umbra comptus temporibus.',
-  id: 'd0b5ff03-ffbc-4720-bd3c-83a986a72de6',
+  id: '2ad1f055-a9ac-4161-8923-166332cff1a1',
   is_active: false,
   metadata: [],
   name: 'Computers',
   type: Models::Shared::HrisGroupType::BRANCH,
-  updated_at: DateTime.iso8601('2026-07-10T19:34:51.589Z')
+  updated_at: DateTime.iso8601('2026-07-11T16:26:40.619Z')
 ), connection_id: '<id>')
 
 unless res.hris_group.nil?
@@ -529,7 +529,7 @@ end
 
 ## patch_ads_group
 
-Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -553,16 +553,16 @@ req = Models::Operations::PatchAdsGroupRequest.new(
     created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-    end_at: DateTime.iso8601('2026-08-19T09:49:40.232Z'),
+    end_at: DateTime.iso8601('2026-08-20T08:59:45.519Z'),
     final_url: 'https://extra-large-fort.info',
-    id: 'ab3182b8-f54a-4e53-8750-0ba05c83eabc',
+    id: '518ff0b0-e9b7-4164-9390-de93cfc7ada0',
     language_locale: 'fr-FR',
     metadata: [],
     name: 'Shanahan, Schumm and Emard',
-    start_at: DateTime.iso8601('2026-03-01T22:08:48.390Z'),
+    start_at: DateTime.iso8601('2026-03-02T19:45:50.092Z'),
     status: Models::Shared::AdsGroupStatus::PROCESSING,
     targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-    updated_at: DateTime.iso8601('2022-02-01T22:58:09.340Z')
+    updated_at: DateTime.iso8601('2022-02-02T07:02:26.138Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -593,7 +593,7 @@ end
 
 ## patch_hris_group
 
-Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -612,12 +612,12 @@ req = Models::Operations::PatchHrisGroupRequest.new(
   hris_group: Models::Shared::HrisGroup.new(
     created_at: DateTime.iso8601('2023-11-01T13:13:40.714Z'),
     description: 'Umbra comptus temporibus.',
-    id: 'a422a3bf-d8a5-4394-913c-c27757981d5d',
+    id: '65f39f7e-26a0-4ef6-8ba9-8eb71080f0e0',
     is_active: false,
     metadata: [],
     name: 'Computers',
     type: Models::Shared::HrisGroupType::BRANCH,
-    updated_at: DateTime.iso8601('2026-07-10T19:34:51.595Z')
+    updated_at: DateTime.iso8601('2026-07-11T16:26:40.624Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -817,7 +817,7 @@ end
 
 ## update_ads_group
 
-Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -841,16 +841,16 @@ req = Models::Operations::UpdateAdsGroupRequest.new(
     created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-    end_at: DateTime.iso8601('2026-08-19T09:49:40.232Z'),
+    end_at: DateTime.iso8601('2026-08-20T08:59:45.519Z'),
     final_url: 'https://extra-large-fort.info',
-    id: 'ab3182b8-f54a-4e53-8750-0ba05c83eabc',
+    id: '518ff0b0-e9b7-4164-9390-de93cfc7ada0',
     language_locale: 'fr-FR',
     metadata: [],
     name: 'Shanahan, Schumm and Emard',
-    start_at: DateTime.iso8601('2026-03-01T22:08:48.390Z'),
+    start_at: DateTime.iso8601('2026-03-02T19:45:50.092Z'),
     status: Models::Shared::AdsGroupStatus::PROCESSING,
     targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-    updated_at: DateTime.iso8601('2022-02-01T22:58:09.340Z')
+    updated_at: DateTime.iso8601('2022-02-02T07:02:26.138Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -881,7 +881,7 @@ end
 
 ## update_hris_group
 
-Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -900,12 +900,12 @@ req = Models::Operations::UpdateHrisGroupRequest.new(
   hris_group: Models::Shared::HrisGroup.new(
     created_at: DateTime.iso8601('2023-11-01T13:13:40.714Z'),
     description: 'Umbra comptus temporibus.',
-    id: 'a422a3bf-d8a5-4394-913c-c27757981d5d',
+    id: '65f39f7e-26a0-4ef6-8ba9-8eb71080f0e0',
     is_active: false,
     metadata: [],
     name: 'Computers',
     type: Models::Shared::HrisGroupType::BRANCH,
-    updated_at: DateTime.iso8601('2026-07-10T19:34:51.595Z')
+    updated_at: DateTime.iso8601('2026-07-11T16:26:40.624Z')
   ),
   connection_id: '<id>',
   id: '<id>'

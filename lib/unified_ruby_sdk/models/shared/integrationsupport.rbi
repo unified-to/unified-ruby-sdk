@@ -336,6 +336,8 @@ class UnifiedRubySDK::Models::Shared::IntegrationSupport
   def native_webhook_visitor_id=(str_); end
   def outbound_fields(); end
   def outbound_fields=(str_); end
+  def search_country(); end
+  def search_country=(str_); end
   def search_domain(); end
   def search_domain=(str_); end
   def search_email(); end

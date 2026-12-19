@@ -13,7 +13,7 @@
 
 ## create_property_lease
 
-Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Returns the created PropertyLease.
+Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyLease.
 
 ### Example Usage
 
@@ -32,7 +32,7 @@ res = s.lease.create_property_lease(property_lease: Models::Shared::PropertyLeas
   created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
   currency: 'USD',
   end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
-  id: 'b363925d-72a5-4258-9e64-1912716369c1',
+  id: 'b2365acc-5ab7-445e-902a-0c1de14b50a5',
   is_month_to_month: true,
   metadata: [],
   move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
@@ -40,7 +40,7 @@ res = s.lease.create_property_lease(property_lease: Models::Shared::PropertyLeas
   rent_amount: 974.0,
   start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
   status: Models::Shared::PropertyLeaseStatus::ACTIVE,
-  updated_at: DateTime.iso8601('2024-01-26T11:23:05.181Z')
+  updated_at: DateTime.iso8601('2024-01-26T15:35:39.221Z')
 ), connection_id: '<id>')
 
 unless res.property_lease.nil?
@@ -157,7 +157,7 @@ end
 
 ## patch_property_lease
 
-Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -178,7 +178,7 @@ req = Models::Operations::PatchPropertyLeaseRequest.new(
     created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
     currency: 'USD',
     end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
-    id: '31401b09-d7bb-444d-aa58-ae4e776e8f73',
+    id: '080e1667-c165-43eb-85c8-1b1d682928ca',
     is_month_to_month: true,
     metadata: [],
     move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
@@ -186,7 +186,7 @@ req = Models::Operations::PatchPropertyLeaseRequest.new(
     rent_amount: 974.0,
     start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
     status: Models::Shared::PropertyLeaseStatus::ACTIVE,
-    updated_at: DateTime.iso8601('2024-01-26T11:23:05.183Z')
+    updated_at: DateTime.iso8601('2024-01-26T15:35:39.223Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -259,7 +259,7 @@ end
 
 ## update_property_lease
 
-Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -280,7 +280,7 @@ req = Models::Operations::UpdatePropertyLeaseRequest.new(
     created_at: DateTime.iso8601('2023-06-18T17:26:45.443Z'),
     currency: 'USD',
     end_at: DateTime.iso8601('2023-10-11T17:49:50.467Z'),
-    id: '31401b09-d7bb-444d-aa58-ae4e776e8f73',
+    id: '080e1667-c165-43eb-85c8-1b1d682928ca',
     is_month_to_month: true,
     metadata: [],
     move_in_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
@@ -288,7 +288,7 @@ req = Models::Operations::UpdatePropertyLeaseRequest.new(
     rent_amount: 974.0,
     start_at: DateTime.iso8601('2022-10-11T17:49:50.467Z'),
     status: Models::Shared::PropertyLeaseStatus::ACTIVE,
-    updated_at: DateTime.iso8601('2024-01-26T11:23:05.183Z')
+    updated_at: DateTime.iso8601('2024-01-26T15:35:39.223Z')
   ),
   connection_id: '<id>',
   id: '<id>'

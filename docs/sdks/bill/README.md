@@ -13,7 +13,7 @@
 
 ## create_accounting_bill
 
-Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Returns the created AccountingBill.
+Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBill.
 
 ### Example Usage
 
@@ -31,13 +31,13 @@ res = s.bill.create_accounting_bill(accounting_bill: Models::Shared::AccountingB
   attachments: [
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://mixed-flame.biz',
-      id: '43fe9de0-5d01-4e1b-b592-1dfdf4a93a12',
+      id: '69273fc0-1a91-4712-bfdd-627b9df6436e',
       mime_type: 'application/pdf',
       name: 'BILL-2466.pdf'
     ),
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://minor-testimonial.biz',
-      id: '01fd3fd3-5752-4c2f-a82f-43c4ad265421',
+      id: '91455165-e509-432c-a067-9ef06a4e25af',
       mime_type: 'application/pdf',
       name: 'BILL-2466-1.pdf'
     ),
@@ -50,7 +50,7 @@ res = s.bill.create_accounting_bill(accounting_bill: Models::Shared::AccountingB
   discount_amount: 0.0,
   due_at: DateTime.iso8601('2019-09-07T23:03:14.104Z'),
   extended_notes: [],
-  id: '50cb816c-08d1-4bdc-85f1-75e376121287',
+  id: '10e08911-26b2-42a8-acdc-0d9fca43f86d',
   issued_at: DateTime.iso8601('2019-08-08T23:03:14.104Z'),
   lineitems: [],
   metadata: [],
@@ -67,7 +67,7 @@ res = s.bill.create_accounting_bill(accounting_bill: Models::Shared::AccountingB
   tax_amount: 0.0,
   term: Models::Shared::Term::NET_90,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2020-06-07T15:51:50.176Z'),
+  updated_at: DateTime.iso8601('2020-06-07T18:33:04.255Z'),
   url: 'https://utilized-partridge.info/bills/BILL-2466'
 ), connection_id: '<id>')
 
@@ -185,7 +185,7 @@ end
 
 ## patch_accounting_bill
 
-Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -205,13 +205,13 @@ req = Models::Operations::PatchAccountingBillRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://mixed-flame.biz',
-        id: 'b569f360-069f-468e-a73a-c447542950ad',
+        id: '09f4807c-8bdd-4a65-aaed-5f00e4f18ad5',
         mime_type: 'application/pdf',
         name: 'BILL-2466.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://minor-testimonial.biz',
-        id: 'e8547121-3fa2-4dcc-85e7-39ce02af11a1',
+        id: 'c461c8c1-2388-4817-9a71-e9675ede4cf0',
         mime_type: 'application/pdf',
         name: 'BILL-2466-1.pdf'
       ),
@@ -224,7 +224,7 @@ req = Models::Operations::PatchAccountingBillRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2019-09-07T23:03:14.104Z'),
     extended_notes: [],
-    id: 'b6a29645-40e5-4b1a-bad1-05766fbe6efd',
+    id: '16cb08e1-4eb3-412f-9ac7-25b3403f95c2',
     issued_at: DateTime.iso8601('2019-08-08T23:03:14.104Z'),
     lineitems: [],
     metadata: [],
@@ -241,7 +241,7 @@ req = Models::Operations::PatchAccountingBillRequest.new(
     tax_amount: 0.0,
     term: Models::Shared::Term::NET_90,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2020-06-07T15:51:50.179Z'),
+    updated_at: DateTime.iso8601('2020-06-07T18:33:04.257Z'),
     url: 'https://utilized-partridge.info/bills/BILL-2466'
   ),
   connection_id: '<id>',
@@ -315,7 +315,7 @@ end
 
 ## update_accounting_bill
 
-Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -335,13 +335,13 @@ req = Models::Operations::UpdateAccountingBillRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://mixed-flame.biz',
-        id: 'b569f360-069f-468e-a73a-c447542950ad',
+        id: '09f4807c-8bdd-4a65-aaed-5f00e4f18ad5',
         mime_type: 'application/pdf',
         name: 'BILL-2466.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://minor-testimonial.biz',
-        id: 'e8547121-3fa2-4dcc-85e7-39ce02af11a1',
+        id: 'c461c8c1-2388-4817-9a71-e9675ede4cf0',
         mime_type: 'application/pdf',
         name: 'BILL-2466-1.pdf'
       ),
@@ -354,7 +354,7 @@ req = Models::Operations::UpdateAccountingBillRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2019-09-07T23:03:14.104Z'),
     extended_notes: [],
-    id: 'b6a29645-40e5-4b1a-bad1-05766fbe6efd',
+    id: '16cb08e1-4eb3-412f-9ac7-25b3403f95c2',
     issued_at: DateTime.iso8601('2019-08-08T23:03:14.104Z'),
     lineitems: [],
     metadata: [],
@@ -371,7 +371,7 @@ req = Models::Operations::UpdateAccountingBillRequest.new(
     tax_amount: 0.0,
     term: Models::Shared::Term::NET_90,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2020-06-07T15:51:50.179Z'),
+    updated_at: DateTime.iso8601('2020-06-07T18:33:04.257Z'),
     url: 'https://utilized-partridge.info/bills/BILL-2466'
   ),
   connection_id: '<id>',

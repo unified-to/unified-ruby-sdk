@@ -20,7 +20,7 @@
 
 ## create_performance_feedback
 
-Creates a PerformanceFeedback. Provide the unified PerformanceFeedback fields in the request body; they are mapped to the provider's API. Returns the created PerformanceFeedback.
+Creates a PerformanceFeedback. Provide the unified PerformanceFeedback fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceFeedback.
 
 ### Example Usage
 
@@ -36,7 +36,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.performance.create_performance_feedback(performance_feedback: Models::Shared::PerformanceFeedback.new(
   created_at: DateTime.iso8601('2023-04-11T16:21:53.862Z'),
-  id: '8280b7f1-2045-4291-9455-49fdfb2c7bd0',
+  id: '2f33d9ac-916c-4085-8597-840c90dfc9e4',
   is_visible: true,
   message: 'Aestus viscus curo iure cernuus contigo damno decor carpo succedo est tergiversatio.',
   metadata: [],
@@ -45,7 +45,7 @@ res = s.performance.create_performance_feedback(performance_feedback: Models::Sh
     'mathematics',
   ],
   type: Models::Shared::PerformanceFeedbackType::PRAISE,
-  updated_at: DateTime.iso8601('2025-10-13T12:49:48.185Z'),
+  updated_at: DateTime.iso8601('2025-10-14T05:20:13.490Z'),
   user_id: '<id>'
 ), connection_id: '<id>')
 
@@ -76,7 +76,7 @@ end
 
 ## create_performance_goal
 
-Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider's API. Returns the created PerformanceGoal.
+Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceGoal.
 
 ### Example Usage
 
@@ -93,14 +93,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.performance.create_performance_goal(performance_goal: Models::Shared::PerformanceGoal.new(
   created_at: DateTime.iso8601('2020-01-09T20:43:07.380Z'),
   description: 'Vel facere valeo vallum degero vado thymum patruus.',
-  due_at: DateTime.iso8601('2026-09-23T18:46:31.284Z'),
-  id: 'c3fae42b-ed95-415a-b11c-f7d5643649ee',
+  due_at: DateTime.iso8601('2026-09-24T18:13:28.353Z'),
+  id: '576e2d61-fdd8-44fc-b439-38961f5e8eba',
   metadata: [],
   milestones: [
     Models::Shared::PerformanceGoalMilestone.new(
       current_value: 10.0,
-      due_at: DateTime.iso8601('2026-07-28T14:04:27.796Z'),
-      id: '6edc5430-ccbd-47ef-b1b7-11ac03fb8699',
+      due_at: DateTime.iso8601('2026-07-29T12:58:33.256Z'),
+      id: 'd99ef9ca-f3b0-4399-a388-dd1184e37e96',
       is_completed: true,
       name: 'Balanced system-worthy collaboration',
       target_value: 32.0,
@@ -109,8 +109,8 @@ res = s.performance.create_performance_goal(performance_goal: Models::Shared::Pe
     ),
     Models::Shared::PerformanceGoalMilestone.new(
       current_value: 0.0,
-      due_at: DateTime.iso8601('2026-10-03T17:04:21.956Z'),
-      id: 'd2876d22-cbb1-4fc1-965b-09c2588839b2',
+      due_at: DateTime.iso8601('2026-10-04T16:37:01.291Z'),
+      id: 'ccd1fd41-f962-4f7d-aac2-18c9f8c5b8af',
       is_completed: true,
       name: 'Persevering zero tolerance forecast',
       target_value: 32.0,
@@ -119,8 +119,8 @@ res = s.performance.create_performance_goal(performance_goal: Models::Shared::Pe
     Models::Shared::PerformanceGoalMilestone.new(
       current_value: 31.0,
       description: 'Adiuvo ullus magnam eos cohors.',
-      due_at: DateTime.iso8601('2026-12-07T03:16:22.791Z'),
-      id: 'f98c05d9-402d-4a97-b86e-8fb76b945f3b',
+      due_at: DateTime.iso8601('2026-12-08T03:26:02.931Z'),
+      id: 'd2570791-4fc4-4929-9cf5-3af789cbf173',
       is_completed: true,
       name: 'Networked logistical toolset',
       target_value: 32.0,
@@ -129,10 +129,10 @@ res = s.performance.create_performance_goal(performance_goal: Models::Shared::Pe
   ],
   name: 'User-centric radical parallelism',
   progress: 3.0,
-  start_at: DateTime.iso8601('2025-09-08T16:54:45.378Z'),
+  start_at: DateTime.iso8601('2025-09-09T12:43:20.732Z'),
   status: Models::Shared::PerformanceGoalStatus::CLOSED,
   type: Models::Shared::PerformanceGoalSchemasType::COMPANY,
-  updated_at: DateTime.iso8601('2022-10-05T22:29:12.588Z'),
+  updated_at: DateTime.iso8601('2022-10-06T08:03:46.284Z'),
   weight: 5.0
 ), connection_id: '<id>')
 
@@ -511,7 +511,7 @@ end
 
 ## patch_performance_goal
 
-Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body.
+Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -530,14 +530,14 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
   performance_goal: Models::Shared::PerformanceGoal.new(
     created_at: DateTime.iso8601('2020-01-09T20:43:07.380Z'),
     description: 'Vel facere valeo vallum degero vado thymum patruus.',
-    due_at: DateTime.iso8601('2026-09-23T18:46:31.299Z'),
-    id: 'f445d25f-5d6b-4e12-ae94-da5315b7404d',
+    due_at: DateTime.iso8601('2026-09-24T18:13:28.365Z'),
+    id: 'bdfd07f9-7a12-497b-b6cc-66f7144b3eca',
     metadata: [],
     milestones: [
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 10.0,
-        due_at: DateTime.iso8601('2026-07-28T14:04:27.811Z'),
-        id: '9e072119-13e3-4682-909c-aa1744c78be7',
+        due_at: DateTime.iso8601('2026-07-29T12:58:33.268Z'),
+        id: 'ad5858e0-1c44-4bbd-8c92-5eab899ad2d5',
         is_completed: true,
         name: 'Balanced system-worthy collaboration',
         target_value: 32.0,
@@ -546,8 +546,8 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
       ),
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 0.0,
-        due_at: DateTime.iso8601('2026-10-03T17:04:21.971Z'),
-        id: '0caf68a7-0f88-4019-b82f-11c46985ea8a',
+        due_at: DateTime.iso8601('2026-10-04T16:37:01.302Z'),
+        id: '0102dcdc-46bf-459f-bf61-4ca6cbee6ec6',
         is_completed: true,
         name: 'Persevering zero tolerance forecast',
         target_value: 32.0,
@@ -556,8 +556,8 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 31.0,
         description: 'Adiuvo ullus magnam eos cohors.',
-        due_at: DateTime.iso8601('2026-12-07T03:16:22.807Z'),
-        id: '43fc11c2-964d-4e91-b517-a3c43a9e8472',
+        due_at: DateTime.iso8601('2026-12-08T03:26:02.943Z'),
+        id: '295d35c9-1cea-4ff8-a592-baf79344dc96',
         is_completed: true,
         name: 'Networked logistical toolset',
         target_value: 32.0,
@@ -566,10 +566,10 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
     ],
     name: 'User-centric radical parallelism',
     progress: 3.0,
-    start_at: DateTime.iso8601('2025-09-08T16:54:45.391Z'),
+    start_at: DateTime.iso8601('2025-09-09T12:43:20.742Z'),
     status: Models::Shared::PerformanceGoalStatus::CLOSED,
     type: Models::Shared::PerformanceGoalSchemasType::COMPANY,
-    updated_at: DateTime.iso8601('2022-10-05T22:29:12.595Z'),
+    updated_at: DateTime.iso8601('2022-10-06T08:03:46.289Z'),
     weight: 5.0
   ),
   connection_id: '<id>',
@@ -643,7 +643,7 @@ end
 
 ## update_performance_goal
 
-Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body.
+Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -662,14 +662,14 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
   performance_goal: Models::Shared::PerformanceGoal.new(
     created_at: DateTime.iso8601('2020-01-09T20:43:07.380Z'),
     description: 'Vel facere valeo vallum degero vado thymum patruus.',
-    due_at: DateTime.iso8601('2026-09-23T18:46:31.299Z'),
-    id: 'f445d25f-5d6b-4e12-ae94-da5315b7404d',
+    due_at: DateTime.iso8601('2026-09-24T18:13:28.365Z'),
+    id: 'bdfd07f9-7a12-497b-b6cc-66f7144b3eca',
     metadata: [],
     milestones: [
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 10.0,
-        due_at: DateTime.iso8601('2026-07-28T14:04:27.811Z'),
-        id: '9e072119-13e3-4682-909c-aa1744c78be7',
+        due_at: DateTime.iso8601('2026-07-29T12:58:33.268Z'),
+        id: 'ad5858e0-1c44-4bbd-8c92-5eab899ad2d5',
         is_completed: true,
         name: 'Balanced system-worthy collaboration',
         target_value: 32.0,
@@ -678,8 +678,8 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
       ),
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 0.0,
-        due_at: DateTime.iso8601('2026-10-03T17:04:21.971Z'),
-        id: '0caf68a7-0f88-4019-b82f-11c46985ea8a',
+        due_at: DateTime.iso8601('2026-10-04T16:37:01.302Z'),
+        id: '0102dcdc-46bf-459f-bf61-4ca6cbee6ec6',
         is_completed: true,
         name: 'Persevering zero tolerance forecast',
         target_value: 32.0,
@@ -688,8 +688,8 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 31.0,
         description: 'Adiuvo ullus magnam eos cohors.',
-        due_at: DateTime.iso8601('2026-12-07T03:16:22.807Z'),
-        id: '43fc11c2-964d-4e91-b517-a3c43a9e8472',
+        due_at: DateTime.iso8601('2026-12-08T03:26:02.943Z'),
+        id: '295d35c9-1cea-4ff8-a592-baf79344dc96',
         is_completed: true,
         name: 'Networked logistical toolset',
         target_value: 32.0,
@@ -698,10 +698,10 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
     ],
     name: 'User-centric radical parallelism',
     progress: 3.0,
-    start_at: DateTime.iso8601('2025-09-08T16:54:45.391Z'),
+    start_at: DateTime.iso8601('2025-09-09T12:43:20.742Z'),
     status: Models::Shared::PerformanceGoalStatus::CLOSED,
     type: Models::Shared::PerformanceGoalSchemasType::COMPANY,
-    updated_at: DateTime.iso8601('2022-10-05T22:29:12.595Z'),
+    updated_at: DateTime.iso8601('2022-10-06T08:03:46.289Z'),
     weight: 5.0
   ),
   connection_id: '<id>',

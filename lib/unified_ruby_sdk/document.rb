@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ats_document: Models::Shared::AtsDocument, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAtsDocumentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAtsDocumentResponse) }
     def create_ats_document(ats_document:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ats_document - Create a document
-      # Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Returns the created AtsDocument.
+      # Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsDocument.
       request = Models::Operations::CreateAtsDocumentRequest.new(
         ats_document: ats_document,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(healthcare_document: Models::Shared::HealthcareDocument, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHealthcareDocumentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHealthcareDocumentResponse) }
     def create_healthcare_document(healthcare_document:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_healthcare_document - Create a document
-      # Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Returns the created HealthcareDocument.
+      # Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareDocument.
       request = Models::Operations::CreateHealthcareDocumentRequest.new(
         healthcare_document: healthcare_document,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(hris_document: Models::Shared::HrisDocument, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisDocumentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisDocumentResponse) }
     def create_hris_document(hris_document:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_document - Create a document
-      # Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Returns the created HrisDocument.
+      # Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDocument.
       request = Models::Operations::CreateHrisDocumentRequest.new(
         hris_document: hris_document,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(plm_document: Models::Shared::PlmDocument, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePlmDocumentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePlmDocumentResponse) }
     def create_plm_document(plm_document:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_plm_document - Create a document
-      # Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Returns the created PlmDocument.
+      # Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmDocument.
       request = Models::Operations::CreatePlmDocumentRequest.new(
         plm_document: plm_document,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(signing_document: Models::Shared::SigningDocument, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateSigningDocumentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateSigningDocumentResponse) }
     def create_signing_document(signing_document:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_signing_document - Create a document
-      # Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Returns the created SigningDocument.
+      # Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
       request = Models::Operations::CreateSigningDocumentRequest.new(
         signing_document: signing_document,
         connection_id: connection_id,
@@ -1874,7 +1874,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAtsDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAtsDocumentResponse) }
     def patch_ats_document(request:, timeout_ms: nil, http_headers: nil)
       # patch_ats_document - Update a document
-      # Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+      # Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2000,7 +2000,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisDocumentResponse) }
     def patch_hris_document(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_document - Update a document
-      # Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+      # Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2126,7 +2126,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPlmDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPlmDocumentResponse) }
     def patch_plm_document(request:, timeout_ms: nil, http_headers: nil)
       # patch_plm_document - Update a document
-      # Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+      # Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2252,7 +2252,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchSigningDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchSigningDocumentResponse) }
     def patch_signing_document(request:, timeout_ms: nil, http_headers: nil)
       # patch_signing_document - Update a document
-      # Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+      # Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2741,7 +2741,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAtsDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAtsDocumentResponse) }
     def update_ats_document(request:, timeout_ms: nil, http_headers: nil)
       # update_ats_document - Update a document
-      # Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+      # Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2867,7 +2867,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisDocumentResponse) }
     def update_hris_document(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_document - Update a document
-      # Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+      # Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2993,7 +2993,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePlmDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePlmDocumentResponse) }
     def update_plm_document(request:, timeout_ms: nil, http_headers: nil)
       # update_plm_document - Update a document
-      # Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+      # Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3119,7 +3119,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateSigningDocumentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateSigningDocumentResponse) }
     def update_signing_document(request:, timeout_ms: nil, http_headers: nil)
       # update_signing_document - Update a document
-      # Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+      # Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

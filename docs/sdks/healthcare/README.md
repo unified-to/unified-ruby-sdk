@@ -51,7 +51,7 @@
 
 ## create_healthcare_appointment
 
-Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareAppointment.
 
 ### Example Usage
 
@@ -69,7 +69,7 @@ res = s.healthcare.create_healthcare_appointment(healthcare_appointment: Models:
   created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
   description: 'cubicularis caput viriliter',
   end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-  id: '25f69bba-b813-4b20-957b-ebf0d4ca37fa',
+  id: '3c649e88-220b-4543-9789-58d10dbfaccf',
   is_virtual: true,
   meeting_url: 'https://cautious-cannon.com/',
   metadata: [],
@@ -85,7 +85,7 @@ res = s.healthcare.create_healthcare_appointment(healthcare_appointment: Models:
   slot_ids: [],
   start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
   status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-  updated_at: DateTime.iso8601('2026-11-17T21:35:51.986Z')
+  updated_at: DateTime.iso8601('2026-11-18T21:19:15.486Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_appointment.nil?
@@ -115,7 +115,7 @@ end
 
 ## create_healthcare_document
 
-Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Returns the created HealthcareDocument.
+Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareDocument.
 
 ### Example Usage
 
@@ -141,7 +141,7 @@ res = s.healthcare.create_healthcare_document(healthcare_document: Models::Share
   created_at: DateTime.iso8601('2023-07-16T04:00:25.853Z'),
   document_url: 'https://noxious-abacus.biz/',
   filename: 'quip.eot',
-  id: '601d986e-7014-4995-a3db-eaf8a4160547',
+  id: '110c25e0-0919-4619-a1d7-71f4029bb7d0',
   is_ai_generated: false,
   is_draft: false,
   metadata: [],
@@ -149,7 +149,7 @@ res = s.healthcare.create_healthcare_document(healthcare_document: Models::Share
   name: 'History and physical',
   status: Models::Shared::HealthcareDocumentStatus::SUPERSEDED,
   type: Models::Shared::HealthcareDocumentType::CONSULTATION_NOTE,
-  updated_at: DateTime.iso8601('2025-01-21T12:09:44.963Z')
+  updated_at: DateTime.iso8601('2025-01-21T22:56:09.056Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_document.nil?
@@ -179,7 +179,7 @@ end
 
 ## create_healthcare_observation
 
-Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Returns the created HealthcareObservation.
+Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareObservation.
 
 ### Example Usage
 
@@ -226,15 +226,15 @@ res = s.healthcare.create_healthcare_observation(healthcare_observation: Models:
     ),
   ],
   created_at: DateTime.iso8601('2022-12-06T21:34:04.293Z'),
-  id: '07dc430c-6933-4981-b1dd-632eed7750cd',
+  id: '4189e92c-37f0-436f-a984-524fcfd032d2',
   interpretation: Models::Shared::Interpretation::CRITICAL_HIGH,
-  issued_at: DateTime.iso8601('2025-06-16T18:37:43.939Z'),
+  issued_at: DateTime.iso8601('2025-06-17T09:50:28.290Z'),
   metadata: [],
   name: 'Blood pressure panel',
-  observed_at: DateTime.iso8601('2025-02-20T22:40:45.948Z'),
+  observed_at: DateTime.iso8601('2025-02-21T11:58:56.774Z'),
   status: Models::Shared::HealthcareObservationStatus::CORRECTED,
   type: Models::Shared::HealthcareObservationType::VITAL_SIGNS,
-  updated_at: DateTime.iso8601('2026-05-12T14:13:53.668Z')
+  updated_at: DateTime.iso8601('2026-05-13T10:52:49.633Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_observation.nil?
@@ -264,7 +264,7 @@ end
 
 ## create_healthcare_patient
 
-Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Returns the created HealthcarePatient.
+Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcarePatient.
 
 ### Example Usage
 
@@ -286,7 +286,7 @@ res = s.healthcare.create_healthcare_patient(healthcare_patient: Models::Shared:
     postal_code: '99263-6004',
     region: 'New Jersey'
   ),
-  birthdate: '1942-01-16',
+  birthdate: '1942-01-17',
   contacts: [
     Models::Shared::HealthcarePatientContact.new(
       emails: [],
@@ -309,7 +309,7 @@ res = s.healthcare.create_healthcare_patient(healthcare_patient: Models::Shared:
   ],
   first_name: 'Monroe',
   gender: Models::Shared::HealthcarePatientGender::FEMALE,
-  id: 'd92f24ea-7bc4-47e1-9314-f14ba6d44ffd',
+  id: '8beadb0a-0792-4a1b-9ee8-11d3c85b92a5',
   identifiers: [
     Models::Shared::HealthcareIdentifier.new(
       type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -329,7 +329,7 @@ res = s.healthcare.create_healthcare_patient(healthcare_patient: Models::Shared:
       type: Models::Shared::HealthcareTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2026-08-16T06:17:24.550Z')
+  updated_at: DateTime.iso8601('2026-08-17T05:04:11.439Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_patient.nil?
@@ -1883,7 +1883,7 @@ end
 
 ## patch_healthcare_appointment
 
-Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1903,7 +1903,7 @@ req = Models::Operations::PatchHealthcareAppointmentRequest.new(
     created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
     description: 'cubicularis caput viriliter',
     end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-    id: '0d820a88-ec68-48d2-9215-ea500e49ba6f',
+    id: '32c222c4-c2f8-4e78-9c2b-eb48edfca441',
     is_virtual: true,
     meeting_url: 'https://cautious-cannon.com/',
     metadata: [],
@@ -1919,7 +1919,7 @@ req = Models::Operations::PatchHealthcareAppointmentRequest.new(
     slot_ids: [],
     start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
     status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-    updated_at: DateTime.iso8601('2026-11-17T21:35:51.999Z')
+    updated_at: DateTime.iso8601('2026-11-18T21:19:15.494Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1950,7 +1950,7 @@ end
 
 ## patch_healthcare_patient
 
-Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1974,7 +1974,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
       postal_code: '99263-6004',
       region: 'New Jersey'
     ),
-    birthdate: '1942-01-16',
+    birthdate: '1942-01-17',
     contacts: [
       Models::Shared::HealthcarePatientContact.new(
         emails: [],
@@ -1997,7 +1997,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: '7e3e3b08-60c6-4d6a-a98c-7e3a1421e8b2',
+    id: '074f9703-f9bc-4a5f-ae77-3cc2674c494b',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -2017,7 +2017,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-16T06:17:24.569Z')
+    updated_at: DateTime.iso8601('2026-08-17T05:04:11.456Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2090,7 +2090,7 @@ end
 
 ## update_healthcare_appointment
 
-Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2110,7 +2110,7 @@ req = Models::Operations::UpdateHealthcareAppointmentRequest.new(
     created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
     description: 'cubicularis caput viriliter',
     end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-    id: '0d820a88-ec68-48d2-9215-ea500e49ba6f',
+    id: '32c222c4-c2f8-4e78-9c2b-eb48edfca441',
     is_virtual: true,
     meeting_url: 'https://cautious-cannon.com/',
     metadata: [],
@@ -2126,7 +2126,7 @@ req = Models::Operations::UpdateHealthcareAppointmentRequest.new(
     slot_ids: [],
     start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
     status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-    updated_at: DateTime.iso8601('2026-11-17T21:35:51.999Z')
+    updated_at: DateTime.iso8601('2026-11-18T21:19:15.494Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2157,7 +2157,7 @@ end
 
 ## update_healthcare_patient
 
-Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2181,7 +2181,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
       postal_code: '99263-6004',
       region: 'New Jersey'
     ),
-    birthdate: '1942-01-16',
+    birthdate: '1942-01-17',
     contacts: [
       Models::Shared::HealthcarePatientContact.new(
         emails: [],
@@ -2204,7 +2204,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: '7e3e3b08-60c6-4d6a-a98c-7e3a1421e8b2',
+    id: '074f9703-f9bc-4a5f-ae77-3cc2674c494b',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -2224,7 +2224,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-16T06:17:24.569Z')
+    updated_at: DateTime.iso8601('2026-08-17T05:04:11.456Z')
   ),
   connection_id: '<id>',
   id: '<id>'

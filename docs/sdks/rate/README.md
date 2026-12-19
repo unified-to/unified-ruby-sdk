@@ -8,7 +8,7 @@
 
 ## create_shipping_rate
 
-Creates a ShippingRate. Provide the unified ShippingRate fields in the request body; they are mapped to the provider's API. Returns the created ShippingRate.
+Creates a ShippingRate. Provide the unified ShippingRate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingRate.
 
 ### Example Usage
 
@@ -24,7 +24,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.rate.create_shipping_rate(shipping_rate: Models::Shared::ShippingRate.new(
   currency: 'USD',
-  id: '568bb421-8705-4006-b9cb-4679b720deab',
+  id: '0661cb10-c625-4a1c-96f9-d2edfdca2c40',
   metadata: [],
   rates: [
     Models::Shared::ShippingRateRate.new(

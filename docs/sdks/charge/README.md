@@ -13,7 +13,7 @@
 
 ## create_property_charge
 
-Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Returns the created PropertyCharge.
+Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyCharge.
 
 ### Example Usage
 
@@ -32,14 +32,14 @@ res = s.charge.create_property_charge(property_charge: Models::Shared::PropertyC
   created_at: DateTime.iso8601('2020-02-13T15:06:35.052Z'),
   currency: 'USD',
   due_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
-  id: '27159435-ec8d-4cbf-bebc-2508f0aaa83e',
+  id: 'fb41ed11-1a8a-43b5-8017-acbbf492be99',
   is_recurring: true,
   metadata: [],
   name: 'Rent',
   posted_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
   total_amount: 2174.0,
   type: Models::Shared::PropertyChargeType::RENT,
-  updated_at: DateTime.iso8601('2021-08-07T20:26:11.405Z')
+  updated_at: DateTime.iso8601('2021-08-08T01:41:27.426Z')
 ), connection_id: '<id>')
 
 unless res.property_charge.nil?
@@ -156,7 +156,7 @@ end
 
 ## patch_property_charge
 
-Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -177,14 +177,14 @@ req = Models::Operations::PatchPropertyChargeRequest.new(
     created_at: DateTime.iso8601('2020-02-13T15:06:35.052Z'),
     currency: 'USD',
     due_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
-    id: '61419811-d586-444e-8100-0b29fda4d8d5',
+    id: 'ae3a5a7d-b83b-4fd3-a721-cf9d61b02f67',
     is_recurring: true,
     metadata: [],
     name: 'Rent',
     posted_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
     total_amount: 2174.0,
     type: Models::Shared::PropertyChargeType::RENT,
-    updated_at: DateTime.iso8601('2021-08-07T20:26:11.406Z')
+    updated_at: DateTime.iso8601('2021-08-08T01:41:27.428Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -257,7 +257,7 @@ end
 
 ## update_property_charge
 
-Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -278,14 +278,14 @@ req = Models::Operations::UpdatePropertyChargeRequest.new(
     created_at: DateTime.iso8601('2020-02-13T15:06:35.052Z'),
     currency: 'USD',
     due_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
-    id: '61419811-d586-444e-8100-0b29fda4d8d5',
+    id: 'ae3a5a7d-b83b-4fd3-a721-cf9d61b02f67',
     is_recurring: true,
     metadata: [],
     name: 'Rent',
     posted_at: DateTime.iso8601('2023-06-13T08:54:02.758Z'),
     total_amount: 2174.0,
     type: Models::Shared::PropertyChargeType::RENT,
-    updated_at: DateTime.iso8601('2021-08-07T20:26:11.406Z')
+    updated_at: DateTime.iso8601('2021-08-08T01:41:27.428Z')
   ),
   connection_id: '<id>',
   id: '<id>'

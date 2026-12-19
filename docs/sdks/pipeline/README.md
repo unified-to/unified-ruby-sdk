@@ -13,7 +13,7 @@
 
 ## create_crm_pipeline
 
-Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Returns the created CrmPipeline.
+Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmPipeline.
 
 ### Example Usage
 
@@ -31,7 +31,7 @@ res = s.pipeline.create_crm_pipeline(crm_pipeline: Models::Shared::CrmPipeline.n
   created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
   deal_probability: 99.0,
   display_order: 8.0,
-  id: 'ec4d68cd-d1b4-4dbd-9993-6d8c88ba6b5a',
+  id: 'ac0ce5aa-f8b7-4583-9e01-03b573fd1c2c',
   is_active: true,
   metadata: [],
   name: 'Bespoke Steel Chicken',
@@ -41,13 +41,13 @@ res = s.pipeline.create_crm_pipeline(crm_pipeline: Models::Shared::CrmPipeline.n
       created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
       deal_probability: 84.0,
       display_order: 72.0,
-      id: 'c2ffbc58-704a-442f-b789-c2abe2f5612b',
+      id: 'd3bd18a2-fd61-449c-bd02-21e61bfee5b7',
       is_closed: true,
       name: 'Barba.',
-      updated_at: DateTime.iso8601('2025-11-21T20:28:32.031Z')
+      updated_at: DateTime.iso8601('2025-11-22T14:11:50.720Z')
     ),
   ],
-  updated_at: DateTime.iso8601('2025-12-14T11:37:14.687Z')
+  updated_at: DateTime.iso8601('2025-12-15T05:43:16.407Z')
 ), connection_id: '<id>')
 
 unless res.crm_pipeline.nil?
@@ -164,7 +164,7 @@ end
 
 ## patch_crm_pipeline
 
-Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -184,7 +184,7 @@ req = Models::Operations::PatchCrmPipelineRequest.new(
     created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
     deal_probability: 99.0,
     display_order: 8.0,
-    id: '71b9e800-3384-409a-b2b7-123b53f055a4',
+    id: '0227136a-ed01-4a15-ba0d-fb8721ad89ea',
     is_active: true,
     metadata: [],
     name: 'Bespoke Steel Chicken',
@@ -194,13 +194,13 @@ req = Models::Operations::PatchCrmPipelineRequest.new(
         created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
         deal_probability: 84.0,
         display_order: 72.0,
-        id: '8948509e-ab19-4619-b02f-309b3e67fdbf',
+        id: '1ac4a6e3-2017-4599-96ab-b7387294d53a',
         is_closed: true,
         name: 'Barba.',
-        updated_at: DateTime.iso8601('2025-11-21T20:28:32.035Z')
+        updated_at: DateTime.iso8601('2025-11-22T14:11:50.725Z')
       ),
     ],
-    updated_at: DateTime.iso8601('2025-12-14T11:37:14.691Z')
+    updated_at: DateTime.iso8601('2025-12-15T05:43:16.412Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -273,7 +273,7 @@ end
 
 ## update_crm_pipeline
 
-Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -293,7 +293,7 @@ req = Models::Operations::UpdateCrmPipelineRequest.new(
     created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
     deal_probability: 99.0,
     display_order: 8.0,
-    id: '71b9e800-3384-409a-b2b7-123b53f055a4',
+    id: '0227136a-ed01-4a15-ba0d-fb8721ad89ea',
     is_active: true,
     metadata: [],
     name: 'Bespoke Steel Chicken',
@@ -303,13 +303,13 @@ req = Models::Operations::UpdateCrmPipelineRequest.new(
         created_at: DateTime.iso8601('2022-12-28T13:45:38.446Z'),
         deal_probability: 84.0,
         display_order: 72.0,
-        id: '8948509e-ab19-4619-b02f-309b3e67fdbf',
+        id: '1ac4a6e3-2017-4599-96ab-b7387294d53a',
         is_closed: true,
         name: 'Barba.',
-        updated_at: DateTime.iso8601('2025-11-21T20:28:32.035Z')
+        updated_at: DateTime.iso8601('2025-11-22T14:11:50.725Z')
       ),
     ],
-    updated_at: DateTime.iso8601('2025-12-14T11:37:14.691Z')
+    updated_at: DateTime.iso8601('2025-12-15T05:43:16.412Z')
   ),
   connection_id: '<id>',
   id: '<id>'

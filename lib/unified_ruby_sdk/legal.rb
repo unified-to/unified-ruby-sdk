@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(legal_expense: Models::Shared::LegalExpense, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLegalExpenseQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLegalExpenseResponse) }
     def create_legal_expense(legal_expense:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_legal_expense - Create an expense
-      # Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Returns the created LegalExpense.
+      # Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalExpense.
       request = Models::Operations::CreateLegalExpenseRequest.new(
         legal_expense: legal_expense,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(legal_matter: Models::Shared::LegalMatter, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLegalMatterQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLegalMatterResponse) }
     def create_legal_matter(legal_matter:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_legal_matter - Create a matter
-      # Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Returns the created LegalMatter.
+      # Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalMatter.
       request = Models::Operations::CreateLegalMatterRequest.new(
         legal_matter: legal_matter,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(legal_practicearea: Models::Shared::LegalPracticearea, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLegalPracticeareaQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLegalPracticeareaResponse) }
     def create_legal_practicearea(legal_practicearea:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_legal_practicearea - Create a practicearea
-      # Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Returns the created LegalPracticearea.
+      # Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalPracticearea.
       request = Models::Operations::CreateLegalPracticeareaRequest.new(
         legal_practicearea: legal_practicearea,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(legal_timeentry: Models::Shared::LegalTimeentry, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLegalTimeentryQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLegalTimeentryResponse) }
     def create_legal_timeentry(legal_timeentry:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_legal_timeentry - Create a timeentry
-      # Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Returns the created LegalTimeentry.
+      # Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
       request = Models::Operations::CreateLegalTimeentryRequest.new(
         legal_timeentry: legal_timeentry,
         connection_id: connection_id,
@@ -1508,7 +1508,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLegalExpenseRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLegalExpenseResponse) }
     def patch_legal_expense(request:, timeout_ms: nil, http_headers: nil)
       # patch_legal_expense - Update an expense
-      # Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+      # Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1634,7 +1634,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLegalMatterRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLegalMatterResponse) }
     def patch_legal_matter(request:, timeout_ms: nil, http_headers: nil)
       # patch_legal_matter - Update a matter
-      # Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+      # Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1760,7 +1760,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLegalPracticeareaRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLegalPracticeareaResponse) }
     def patch_legal_practicearea(request:, timeout_ms: nil, http_headers: nil)
       # patch_legal_practicearea - Update a practicearea
-      # Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+      # Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1886,7 +1886,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLegalTimeentryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLegalTimeentryResponse) }
     def patch_legal_timeentry(request:, timeout_ms: nil, http_headers: nil)
       # patch_legal_timeentry - Update a timeentry
-      # Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+      # Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2496,7 +2496,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLegalExpenseRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLegalExpenseResponse) }
     def update_legal_expense(request:, timeout_ms: nil, http_headers: nil)
       # update_legal_expense - Update an expense
-      # Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+      # Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2622,7 +2622,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLegalMatterRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLegalMatterResponse) }
     def update_legal_matter(request:, timeout_ms: nil, http_headers: nil)
       # update_legal_matter - Update a matter
-      # Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+      # Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2748,7 +2748,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLegalPracticeareaRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLegalPracticeareaResponse) }
     def update_legal_practicearea(request:, timeout_ms: nil, http_headers: nil)
       # update_legal_practicearea - Update a practicearea
-      # Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+      # Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2874,7 +2874,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLegalTimeentryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLegalTimeentryResponse) }
     def update_legal_timeentry(request:, timeout_ms: nil, http_headers: nil)
       # update_legal_timeentry - Update a timeentry
-      # Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+      # Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

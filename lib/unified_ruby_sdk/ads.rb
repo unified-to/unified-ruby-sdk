@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ads_ad: Models::Shared::AdsAd, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsAdQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsAdResponse) }
     def create_ads_ad(ads_ad:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_ad - Create an ad
-      # Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Returns the created AdsAd.
+      # Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAd.
       request = Models::Operations::CreateAdsAdRequest.new(
         ads_ad: ads_ad,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(ads_asset: Models::Shared::AdsAsset, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsAssetQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsAssetResponse) }
     def create_ads_asset(ads_asset:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_asset - Create an asset
-      # Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Returns the created AdsAsset.
+      # Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAsset.
       request = Models::Operations::CreateAdsAssetRequest.new(
         ads_asset: ads_asset,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(ads_audience: Models::Shared::AdsAudience, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsAudienceQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsAudienceResponse) }
     def create_ads_audience(ads_audience:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_audience - Create an audience
-      # Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Returns the created AdsAudience.
+      # Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudience.
       request = Models::Operations::CreateAdsAudienceRequest.new(
         ads_audience: ads_audience,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(ads_audiencemember: Models::Shared::AdsAudiencemember, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsAudiencememberQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsAudiencememberResponse) }
     def create_ads_audiencemember(ads_audiencemember:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_audiencemember - Create an audiencemember
-      # Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+      # Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudiencemember.
       request = Models::Operations::CreateAdsAudiencememberRequest.new(
         ads_audiencemember: ads_audiencemember,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(ads_campaign: Models::Shared::AdsCampaign, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsCampaignQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsCampaignResponse) }
     def create_ads_campaign(ads_campaign:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_campaign - Create a campaign
-      # Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Returns the created AdsCampaign.
+      # Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCampaign.
       request = Models::Operations::CreateAdsCampaignRequest.new(
         ads_campaign: ads_campaign,
         connection_id: connection_id,
@@ -704,7 +704,7 @@ module UnifiedRubySDK
     sig { params(ads_conversion: Models::Shared::AdsConversion, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsConversionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsConversionResponse) }
     def create_ads_conversion(ads_conversion:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_conversion - Create a conversion
-      # Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Returns the created AdsConversion.
+      # Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversion.
       request = Models::Operations::CreateAdsConversionRequest.new(
         ads_conversion: ads_conversion,
         connection_id: connection_id,
@@ -836,7 +836,7 @@ module UnifiedRubySDK
     sig { params(ads_conversionevent: Models::Shared::AdsConversionevent, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsConversioneventQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsConversioneventResponse) }
     def create_ads_conversionevent(ads_conversionevent:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_conversionevent - Create a conversionevent
-      # Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Returns the created AdsConversionevent.
+      # Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversionevent.
       request = Models::Operations::CreateAdsConversioneventRequest.new(
         ads_conversionevent: ads_conversionevent,
         connection_id: connection_id,
@@ -968,7 +968,7 @@ module UnifiedRubySDK
     sig { params(ads_creative: Models::Shared::AdsCreative, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsCreativeQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsCreativeResponse) }
     def create_ads_creative(ads_creative:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_creative - Create a creative
-      # Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Returns the created AdsCreative.
+      # Creates a AdsCreative. Provide the unified AdsCreative fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCreative.
       request = Models::Operations::CreateAdsCreativeRequest.new(
         ads_creative: ads_creative,
         connection_id: connection_id,
@@ -1100,7 +1100,7 @@ module UnifiedRubySDK
     sig { params(ads_group: Models::Shared::AdsGroup, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsGroupQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsGroupResponse) }
     def create_ads_group(ads_group:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_group - Create a group
-      # Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Returns the created AdsGroup.
+      # Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsGroup.
       request = Models::Operations::CreateAdsGroupRequest.new(
         ads_group: ads_group,
         connection_id: connection_id,
@@ -1232,7 +1232,7 @@ module UnifiedRubySDK
     sig { params(ads_insertionorder: Models::Shared::AdsInsertionorder, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsInsertionorderQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsInsertionorderResponse) }
     def create_ads_insertionorder(ads_insertionorder:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_insertionorder - Create an insertionorder
-      # Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they are mapped to the provider's API. Returns the created AdsInsertionorder.
+      # Creates a AdsInsertionorder. Provide the unified AdsInsertionorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsInsertionorder.
       request = Models::Operations::CreateAdsInsertionorderRequest.new(
         ads_insertionorder: ads_insertionorder,
         connection_id: connection_id,
@@ -1364,7 +1364,7 @@ module UnifiedRubySDK
     sig { params(ads_keyword: Models::Shared::AdsKeyword, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsKeywordQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsKeywordResponse) }
     def create_ads_keyword(ads_keyword:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_keyword - Create a keyword
-      # Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Returns the created AdsKeyword.
+      # Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsKeyword.
       request = Models::Operations::CreateAdsKeywordRequest.new(
         ads_keyword: ads_keyword,
         connection_id: connection_id,
@@ -1496,7 +1496,7 @@ module UnifiedRubySDK
     sig { params(ads_organization: Models::Shared::AdsOrganization, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsOrganizationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsOrganizationResponse) }
     def create_ads_organization(ads_organization:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_organization - Create an organization
-      # Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Returns the created AdsOrganization.
+      # Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsOrganization.
       request = Models::Operations::CreateAdsOrganizationRequest.new(
         ads_organization: ads_organization,
         connection_id: connection_id,
@@ -4784,7 +4784,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsAdRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsAdResponse) }
     def patch_ads_ad(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_ad - Update an ad
-      # Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+      # Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4910,7 +4910,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsAssetRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsAssetResponse) }
     def patch_ads_asset(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_asset - Update an asset
-      # Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+      # Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5036,7 +5036,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsAudienceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsAudienceResponse) }
     def patch_ads_audience(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_audience - Update an audience
-      # Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+      # Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5162,7 +5162,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsCampaignRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsCampaignResponse) }
     def patch_ads_campaign(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_campaign - Update a campaign
-      # Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+      # Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5288,7 +5288,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsConversionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsConversionResponse) }
     def patch_ads_conversion(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_conversion - Update a conversion
-      # Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+      # Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5414,7 +5414,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsCreativeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsCreativeResponse) }
     def patch_ads_creative(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_creative - Update a creative
-      # Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+      # Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5540,7 +5540,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsGroupRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsGroupResponse) }
     def patch_ads_group(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_group - Update a group
-      # Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+      # Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5666,7 +5666,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsInsertionorderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsInsertionorderResponse) }
     def patch_ads_insertionorder(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_insertionorder - Update an insertionorder
-      # Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body.
+      # Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5792,7 +5792,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsKeywordRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsKeywordResponse) }
     def patch_ads_keyword(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_keyword - Update a keyword
-      # Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+      # Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5918,7 +5918,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsOrganizationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsOrganizationResponse) }
     def patch_ads_organization(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_organization - Update an organization
-      # Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+      # Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7133,7 +7133,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsAdRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsAdResponse) }
     def update_ads_ad(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_ad - Update an ad
-      # Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+      # Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7259,7 +7259,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsAssetRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsAssetResponse) }
     def update_ads_asset(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_asset - Update an asset
-      # Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+      # Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7385,7 +7385,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsAudienceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsAudienceResponse) }
     def update_ads_audience(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_audience - Update an audience
-      # Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+      # Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7511,7 +7511,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsCampaignRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsCampaignResponse) }
     def update_ads_campaign(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_campaign - Update a campaign
-      # Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+      # Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7637,7 +7637,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsConversionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsConversionResponse) }
     def update_ads_conversion(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_conversion - Update a conversion
-      # Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+      # Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7763,7 +7763,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsCreativeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsCreativeResponse) }
     def update_ads_creative(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_creative - Update a creative
-      # Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
+      # Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -7889,7 +7889,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsGroupRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsGroupResponse) }
     def update_ads_group(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_group - Update a group
-      # Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+      # Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -8015,7 +8015,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsInsertionorderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsInsertionorderResponse) }
     def update_ads_insertionorder(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_insertionorder - Update an insertionorder
-      # Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body.
+      # Updates the AdsInsertionorder identified by `id`. Provide the unified AdsInsertionorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -8141,7 +8141,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsKeywordRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsKeywordResponse) }
     def update_ads_keyword(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_keyword - Update a keyword
-      # Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+      # Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -8267,7 +8267,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsOrganizationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsOrganizationResponse) }
     def update_ads_organization(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_organization - Update an organization
-      # Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+      # Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

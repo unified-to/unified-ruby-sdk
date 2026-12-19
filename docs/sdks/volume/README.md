@@ -13,7 +13,7 @@
 
 ## create_compute_volume
 
-Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Returns the created ComputeVolume.
+Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeVolume.
 
 ### Example Usage
 
@@ -29,14 +29,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.volume.create_compute_volume(compute_volume: Models::Shared::ComputeVolume.new(
   created_at: DateTime.iso8601('2022-11-15T15:12:48.055Z'),
-  id: 'e3005657-21c6-4a59-8d7d-11b11b5d7942',
+  id: '9086e711-06c4-461f-8d36-4307069bdf3b',
   instance_ids: [],
   metadata: [],
   name: 'vol-accommodo',
   size_mb: 1_024_000.0,
   status: Models::Shared::ComputeVolumeStatus::OTHER,
   type: Models::Shared::ComputeVolumeType::HIGH_PERFORMANCE,
-  updated_at: DateTime.iso8601('2024-02-28T03:13:19.845Z'),
+  updated_at: DateTime.iso8601('2024-02-28T10:51:03.687Z'),
   used_mb: 524_986.0
 ), connection_id: '<id>')
 
@@ -154,7 +154,7 @@ end
 
 ## patch_compute_volume
 
-Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -172,14 +172,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchComputeVolumeRequest.new(
   compute_volume: Models::Shared::ComputeVolume.new(
     created_at: DateTime.iso8601('2022-11-15T15:12:48.055Z'),
-    id: 'b162d139-133f-4f84-a6b2-a76e0b8adc88',
+    id: '763a758a-6346-4936-801b-23711bad3b9c',
     instance_ids: [],
     metadata: [],
     name: 'vol-accommodo',
     size_mb: 1_024_000.0,
     status: Models::Shared::ComputeVolumeStatus::OTHER,
     type: Models::Shared::ComputeVolumeType::HIGH_PERFORMANCE,
-    updated_at: DateTime.iso8601('2024-02-28T03:13:19.847Z'),
+    updated_at: DateTime.iso8601('2024-02-28T10:51:03.688Z'),
     used_mb: 524_986.0
   ),
   connection_id: '<id>',
@@ -253,7 +253,7 @@ end
 
 ## update_compute_volume
 
-Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -271,14 +271,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateComputeVolumeRequest.new(
   compute_volume: Models::Shared::ComputeVolume.new(
     created_at: DateTime.iso8601('2022-11-15T15:12:48.055Z'),
-    id: 'b162d139-133f-4f84-a6b2-a76e0b8adc88',
+    id: '763a758a-6346-4936-801b-23711bad3b9c',
     instance_ids: [],
     metadata: [],
     name: 'vol-accommodo',
     size_mb: 1_024_000.0,
     status: Models::Shared::ComputeVolumeStatus::OTHER,
     type: Models::Shared::ComputeVolumeType::HIGH_PERFORMANCE,
-    updated_at: DateTime.iso8601('2024-02-28T03:13:19.847Z'),
+    updated_at: DateTime.iso8601('2024-02-28T10:51:03.688Z'),
     used_mb: 524_986.0
   ),
   connection_id: '<id>',

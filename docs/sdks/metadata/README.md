@@ -14,7 +14,7 @@
 
 ## create_metadata_metadata
 
-Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider's API. Returns the created MetadataMetadata.
+Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MetadataMetadata.
 
 ### Example Usage
 
@@ -31,7 +31,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.metadata.create_metadata_metadata(metadata_metadata: Models::Shared::MetadataMetadata.new(
   created_at: DateTime.iso8601('2021-03-25T03:02:17.656Z'),
   format: Models::Shared::MetadataMetadataFormat::PRICE,
-  id: '1ee6f806-89cd-499d-b758-be82053ea519',
+  id: '98b1abc8-43c6-41b2-a01e-ee0a057bdd67',
   is_required: false,
   name: 'tollo',
   object_type: 'property_listing',
@@ -41,7 +41,7 @@ res = s.metadata.create_metadata_metadata(metadata_metadata: Models::Shared::Met
   options: [],
   original_format: 'deputo',
   slug: 'acidus',
-  updated_at: DateTime.iso8601('2025-05-02T11:20:42.269Z')
+  updated_at: DateTime.iso8601('2025-05-03T04:43:14.083Z')
 ), connection_id: '<id>')
 
 unless res.metadata_metadata.nil?
@@ -198,7 +198,7 @@ end
 
 ## patch_metadata_metadata
 
-Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body.
+Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -217,7 +217,7 @@ req = Models::Operations::PatchMetadataMetadataRequest.new(
   metadata_metadata: Models::Shared::MetadataMetadata.new(
     created_at: DateTime.iso8601('2021-03-25T03:02:17.656Z'),
     format: Models::Shared::MetadataMetadataFormat::PRICE,
-    id: 'ed7cda2a-d65b-44d9-9d8f-a71eae566814',
+    id: 'c7e16697-93f1-4952-b62d-b1d793d19a33',
     is_required: false,
     name: 'tollo',
     object_type: 'property_listing',
@@ -227,7 +227,7 @@ req = Models::Operations::PatchMetadataMetadataRequest.new(
     options: [],
     original_format: 'deputo',
     slug: 'acidus',
-    updated_at: DateTime.iso8601('2025-05-02T11:20:42.272Z')
+    updated_at: DateTime.iso8601('2025-05-03T04:43:14.086Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -300,7 +300,7 @@ end
 
 ## update_metadata_metadata
 
-Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body.
+Updates the MetadataMetadata identified by `id`. Provide the unified MetadataMetadata fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -319,7 +319,7 @@ req = Models::Operations::UpdateMetadataMetadataRequest.new(
   metadata_metadata: Models::Shared::MetadataMetadata.new(
     created_at: DateTime.iso8601('2021-03-25T03:02:17.656Z'),
     format: Models::Shared::MetadataMetadataFormat::PRICE,
-    id: 'ed7cda2a-d65b-44d9-9d8f-a71eae566814',
+    id: 'c7e16697-93f1-4952-b62d-b1d793d19a33',
     is_required: false,
     name: 'tollo',
     object_type: 'property_listing',
@@ -329,7 +329,7 @@ req = Models::Operations::UpdateMetadataMetadataRequest.new(
     options: [],
     original_format: 'deputo',
     slug: 'acidus',
-    updated_at: DateTime.iso8601('2025-05-02T11:20:42.272Z')
+    updated_at: DateTime.iso8601('2025-05-03T04:43:14.086Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -13,7 +13,7 @@
 
 ## create_forms_form
 
-Creates a FormsForm. Provide the unified FormsForm fields in the request body; they are mapped to the provider's API. Returns the created FormsForm.
+Creates a FormsForm. Provide the unified FormsForm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created FormsForm.
 
 ### Example Usage
 
@@ -34,24 +34,24 @@ res = s.form.create_forms_form(forms_form: Models::Shared::FormsForm.new(
   fields_: [
     Models::Shared::FormField.new(
       created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
-      id: '361d0b5d-fc45-4f0a-a04b-0974b26ee0bb',
+      id: 'e3f8badf-bf94-4525-bd5a-5e5274d61249',
       is_active: true,
       is_required: true,
       max_length: 146.0,
       name: 'voluntarius argumentum decumbo',
       order: 0.0,
       type: Models::Shared::FormFieldType::TEXTAREA,
-      updated_at: DateTime.iso8601('2025-05-28T10:48:29.303Z')
+      updated_at: DateTime.iso8601('2025-05-28T23:16:23.308Z')
     ),
     Models::Shared::FormField.new(
       created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
-      id: '301152b3-08e3-4cfa-90d6-bc5e6bdda096',
+      id: '990caaa1-ebda-4678-8b88-4f4498682c7e',
       is_active: true,
       is_required: false,
       name: 'desidero clibanus calcar',
       order: 1.0,
       type: Models::Shared::FormFieldType::TEXTAREA,
-      updated_at: DateTime.iso8601('2024-09-19T12:02:45.958Z')
+      updated_at: DateTime.iso8601('2024-09-19T19:18:08.761Z')
     ),
     Models::Shared::FormField.new(
       choices: [
@@ -63,36 +63,36 @@ res = s.form.create_forms_form(forms_form: Models::Shared::FormsForm.new(
       ],
       created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
       default_value: 'fugiat',
-      id: 'd3b08544-cec9-40ab-9f9e-8b3498cad75b',
+      id: '84f7ab5a-06d8-47f4-b321-15bcb18c769e',
       is_active: true,
       is_required: false,
       name: 'consequatur error cena',
       order: 2.0,
       type: Models::Shared::FormFieldType::MULTIPLE_SELECT,
-      updated_at: DateTime.iso8601('2024-03-04T20:07:04.553Z')
+      updated_at: DateTime.iso8601('2024-03-04T23:15:02.940Z')
     ),
     Models::Shared::FormField.new(
       created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
       description: 'Aurum voluptatum placeat audax tripudio amo.',
-      id: 'ece8fcf7-8023-48a7-b96c-867dbe0445e2',
+      id: 'dcf83771-ad4f-4b52-be15-f1d08287dff9',
       is_active: true,
       is_required: false,
       name: 'audentia subseco antepono',
       order: 3.0,
       type: Models::Shared::FormFieldType::TEXTAREA,
-      updated_at: DateTime.iso8601('2024-12-19T06:04:36.766Z')
+      updated_at: DateTime.iso8601('2024-12-19T15:13:00.626Z')
     ),
   ],
   has_multiple_submissions: false,
   has_progress_bar: false,
   has_shuffle_questions: true,
-  id: 'ff087b2a-155e-4750-b412-cd3e661bb1ce',
+  id: '4b0dd51c-8998-4e76-9b10-3eba64fd70c9',
   is_active: false,
   metadata: [],
   name: 'tandem tracto vivo Form',
   published_url: 'https://massive-blowgun.info',
   response_count: 423.0,
-  updated_at: DateTime.iso8601('2024-09-10T16:50:05.158Z')
+  updated_at: DateTime.iso8601('2024-09-10T23:54:30.378Z')
 ), connection_id: '<id>')
 
 unless res.forms_form.nil?
@@ -209,7 +209,7 @@ end
 
 ## patch_forms_form
 
-Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body.
+Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -232,24 +232,24 @@ req = Models::Operations::PatchFormsFormRequest.new(
     fields_: [
       Models::Shared::FormField.new(
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
-        id: '2cac8176-34a7-42e0-97c6-99ea949f4778',
+        id: '04f9d3e1-4bc8-4fe5-853a-e47e50ac0ddd',
         is_active: true,
         is_required: true,
         max_length: 146.0,
         name: 'voluntarius argumentum decumbo',
         order: 0.0,
         type: Models::Shared::FormFieldType::TEXTAREA,
-        updated_at: DateTime.iso8601('2025-05-28T10:48:29.308Z')
+        updated_at: DateTime.iso8601('2025-05-28T23:16:23.313Z')
       ),
       Models::Shared::FormField.new(
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
-        id: '6af55533-28db-4ff9-9202-2fcc066f0f50',
+        id: 'ac602a9c-4741-47ea-8eae-bc982b726e61',
         is_active: true,
         is_required: false,
         name: 'desidero clibanus calcar',
         order: 1.0,
         type: Models::Shared::FormFieldType::TEXTAREA,
-        updated_at: DateTime.iso8601('2024-09-19T12:02:45.961Z')
+        updated_at: DateTime.iso8601('2024-09-19T19:18:08.764Z')
       ),
       Models::Shared::FormField.new(
         choices: [
@@ -261,36 +261,36 @@ req = Models::Operations::PatchFormsFormRequest.new(
         ],
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
         default_value: 'fugiat',
-        id: 'c3be4760-c2c4-402f-af6f-f339a5dc6fdb',
+        id: '84687132-0eef-4e47-8108-4567e6809811',
         is_active: true,
         is_required: false,
         name: 'consequatur error cena',
         order: 2.0,
         type: Models::Shared::FormFieldType::MULTIPLE_SELECT,
-        updated_at: DateTime.iso8601('2024-03-04T20:07:04.554Z')
+        updated_at: DateTime.iso8601('2024-03-04T23:15:02.941Z')
       ),
       Models::Shared::FormField.new(
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
         description: 'Aurum voluptatum placeat audax tripudio amo.',
-        id: 'd6a7aea7-7e98-4f00-a66c-77b19d7e54c1',
+        id: 'cca7b305-59b3-4a58-852e-ee1e38eb4af7',
         is_active: true,
         is_required: false,
         name: 'audentia subseco antepono',
         order: 3.0,
         type: Models::Shared::FormFieldType::TEXTAREA,
-        updated_at: DateTime.iso8601('2024-12-19T06:04:36.769Z')
+        updated_at: DateTime.iso8601('2024-12-19T15:13:00.630Z')
       ),
     ],
     has_multiple_submissions: false,
     has_progress_bar: false,
     has_shuffle_questions: true,
-    id: 'bdebd840-93d8-44f4-986b-daa21215a742',
+    id: 'fd88105a-e061-4de5-a4ba-40f978f5d65d',
     is_active: false,
     metadata: [],
     name: 'tandem tracto vivo Form',
     published_url: 'https://massive-blowgun.info',
     response_count: 423.0,
-    updated_at: DateTime.iso8601('2024-09-10T16:50:05.161Z')
+    updated_at: DateTime.iso8601('2024-09-10T23:54:30.380Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -363,7 +363,7 @@ end
 
 ## update_forms_form
 
-Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body.
+Updates the FormsForm identified by `id`. Provide the unified FormsForm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -386,24 +386,24 @@ req = Models::Operations::UpdateFormsFormRequest.new(
     fields_: [
       Models::Shared::FormField.new(
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
-        id: '2cac8176-34a7-42e0-97c6-99ea949f4778',
+        id: '04f9d3e1-4bc8-4fe5-853a-e47e50ac0ddd',
         is_active: true,
         is_required: true,
         max_length: 146.0,
         name: 'voluntarius argumentum decumbo',
         order: 0.0,
         type: Models::Shared::FormFieldType::TEXTAREA,
-        updated_at: DateTime.iso8601('2025-05-28T10:48:29.308Z')
+        updated_at: DateTime.iso8601('2025-05-28T23:16:23.313Z')
       ),
       Models::Shared::FormField.new(
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
-        id: '6af55533-28db-4ff9-9202-2fcc066f0f50',
+        id: 'ac602a9c-4741-47ea-8eae-bc982b726e61',
         is_active: true,
         is_required: false,
         name: 'desidero clibanus calcar',
         order: 1.0,
         type: Models::Shared::FormFieldType::TEXTAREA,
-        updated_at: DateTime.iso8601('2024-09-19T12:02:45.961Z')
+        updated_at: DateTime.iso8601('2024-09-19T19:18:08.764Z')
       ),
       Models::Shared::FormField.new(
         choices: [
@@ -415,36 +415,36 @@ req = Models::Operations::UpdateFormsFormRequest.new(
         ],
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
         default_value: 'fugiat',
-        id: 'c3be4760-c2c4-402f-af6f-f339a5dc6fdb',
+        id: '84687132-0eef-4e47-8108-4567e6809811',
         is_active: true,
         is_required: false,
         name: 'consequatur error cena',
         order: 2.0,
         type: Models::Shared::FormFieldType::MULTIPLE_SELECT,
-        updated_at: DateTime.iso8601('2024-03-04T20:07:04.554Z')
+        updated_at: DateTime.iso8601('2024-03-04T23:15:02.941Z')
       ),
       Models::Shared::FormField.new(
         created_at: DateTime.iso8601('2023-10-05T21:34:29.094Z'),
         description: 'Aurum voluptatum placeat audax tripudio amo.',
-        id: 'd6a7aea7-7e98-4f00-a66c-77b19d7e54c1',
+        id: 'cca7b305-59b3-4a58-852e-ee1e38eb4af7',
         is_active: true,
         is_required: false,
         name: 'audentia subseco antepono',
         order: 3.0,
         type: Models::Shared::FormFieldType::TEXTAREA,
-        updated_at: DateTime.iso8601('2024-12-19T06:04:36.769Z')
+        updated_at: DateTime.iso8601('2024-12-19T15:13:00.630Z')
       ),
     ],
     has_multiple_submissions: false,
     has_progress_bar: false,
     has_shuffle_questions: true,
-    id: 'bdebd840-93d8-44f4-986b-daa21215a742',
+    id: 'fd88105a-e061-4de5-a4ba-40f978f5d65d',
     is_active: false,
     metadata: [],
     name: 'tandem tracto vivo Form',
     published_url: 'https://massive-blowgun.info',
     response_count: 423.0,
-    updated_at: DateTime.iso8601('2024-09-10T16:50:05.161Z')
+    updated_at: DateTime.iso8601('2024-09-10T23:54:30.380Z')
   ),
   connection_id: '<id>',
   id: '<id>'

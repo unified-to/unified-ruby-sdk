@@ -13,7 +13,7 @@
 
 ## create_ads_keyword
 
-Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Returns the created AdsKeyword.
+Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsKeyword.
 
 ### Example Usage
 
@@ -32,14 +32,14 @@ res = s.keyword.create_ads_keyword(ads_keyword: Models::Shared::AdsKeyword.new(
   bid_amount: 1.4_326_869_390_904_902,
   created_at: DateTime.iso8601('2019-02-09T06:31:13.682Z'),
   final_url: 'https://focused-utilization.info/',
-  id: 'a8c2cb06-ffb4-4ba6-87ac-a94064bef25b',
+  id: '7045976e-2bad-4b22-9748-5b0148d1bc81',
   is_negative: false,
   match_type: Models::Shared::AdsKeywordMatchType::PHRASE,
   metadata: [],
   quality_score: 10.0,
   status: Models::Shared::AdsKeywordStatus::PAUSED,
   text: 'trail running shoes',
-  updated_at: DateTime.iso8601('2020-12-16T21:13:57.314Z')
+  updated_at: DateTime.iso8601('2020-12-17T02:57:20.621Z')
 ), connection_id: '<id>')
 
 unless res.ads_keyword.nil?
@@ -156,7 +156,7 @@ end
 
 ## patch_ads_keyword
 
-Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -177,14 +177,14 @@ req = Models::Operations::PatchAdsKeywordRequest.new(
     bid_amount: 1.4_326_869_390_904_902,
     created_at: DateTime.iso8601('2019-02-09T06:31:13.682Z'),
     final_url: 'https://focused-utilization.info/',
-    id: '97d91737-8aa2-4d28-b9c3-00c8999cdbc5',
+    id: 'e0086070-ae6e-4993-95e7-b823574ef5e7',
     is_negative: false,
     match_type: Models::Shared::AdsKeywordPatchMatchType::PHRASE,
     metadata: [],
     quality_score: 10.0,
     status: Models::Shared::AdsKeywordPatchStatus::PAUSED,
     text: 'trail running shoes',
-    updated_at: DateTime.iso8601('2020-12-16T21:13:57.317Z')
+    updated_at: DateTime.iso8601('2020-12-17T02:57:20.624Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -257,7 +257,7 @@ end
 
 ## update_ads_keyword
 
-Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -278,14 +278,14 @@ req = Models::Operations::UpdateAdsKeywordRequest.new(
     bid_amount: 1.4_326_869_390_904_902,
     created_at: DateTime.iso8601('2019-02-09T06:31:13.682Z'),
     final_url: 'https://focused-utilization.info/',
-    id: 'caa75e73-f095-41a9-867c-043934aeb130',
+    id: '552980ec-9e60-490b-b945-29282b975985',
     is_negative: false,
     match_type: Models::Shared::AdsKeywordMatchType::PHRASE,
     metadata: [],
     quality_score: 10.0,
     status: Models::Shared::AdsKeywordStatus::PAUSED,
     text: 'trail running shoes',
-    updated_at: DateTime.iso8601('2020-12-16T21:13:57.316Z')
+    updated_at: DateTime.iso8601('2020-12-17T02:57:20.623Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -16,7 +16,7 @@
 
 ## create_printing_file
 
-Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Returns the created PrintingFile.
+Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingFile.
 
 ### Example Usage
 
@@ -34,7 +34,7 @@ res = s.file.create_printing_file(printing_file: Models::Shared::PrintingFile.ne
   created_at: DateTime.iso8601('2020-10-22T04:25:39.825Z'),
   dpi: 300.0,
   height: 5400.0,
-  id: 'ed4d516f-5603-42f0-b9c2-b005bb7b2f20',
+  id: 'da34305d-fe32-427e-8c90-fca3bfe610ec',
   metadata: [],
   mime_type: 'image/jpeg',
   name: 'blond-ecliptic.jpg',
@@ -73,7 +73,7 @@ end
 
 ## create_storage_file
 
-Creates a StorageFile. Provide the unified StorageFile fields in the request body; they are mapped to the provider's API. Returns the created StorageFile.
+Creates a StorageFile. Provide the unified StorageFile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created StorageFile.
 
 ### Example Usage
 
@@ -92,7 +92,7 @@ res = s.file.create_storage_file(storage_file: Models::Shared::StorageFile.new(
   description: 'Debilito cimentarius virgo acidus thymbra.',
   download_url: 'https://messy-clamp.net/',
   hash: '9d88dda7bc0acaa8472fdef2307f94a1fc355cef',
-  id: 'f9686a52-2c70-4141-8980-8b3d4a1cff7b',
+  id: '55f3dfbb-95f1-40b5-a198-ebd71d0cab7a',
   metadata: [],
   mime_type: 'application/pdf',
   name: 'joshingly.pdf',
@@ -101,7 +101,7 @@ res = s.file.create_storage_file(storage_file: Models::Shared::StorageFile.new(
     'derelinquo',
   ],
   type: Models::Shared::StorageFileType::FOLDER,
-  updated_at: DateTime.iso8601('2023-02-21T10:11:29.021Z'),
+  updated_at: DateTime.iso8601('2023-02-21T16:50:25.123Z'),
   version: '1',
   web_url: 'https://likable-widow.org/'
 ), connection_id: '<id>')
@@ -307,7 +307,7 @@ end
 
 ## patch_storage_file
 
-Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body.
+Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -328,7 +328,7 @@ req = Models::Operations::PatchStorageFileRequest.new(
     description: 'Debilito cimentarius virgo acidus thymbra.',
     download_url: 'https://messy-clamp.net/',
     hash: '9d88dda7bc0acaa8472fdef2307f94a1fc355cef',
-    id: 'affe70fa-db1a-445f-94c7-fba654bb1a4c',
+    id: 'be394cd1-6a03-4589-9791-c889d6ae7617',
     metadata: [],
     mime_type: 'application/pdf',
     name: 'joshingly.pdf',
@@ -337,7 +337,7 @@ req = Models::Operations::PatchStorageFileRequest.new(
       'derelinquo',
     ],
     type: Models::Shared::StorageFileType::FOLDER,
-    updated_at: DateTime.iso8601('2023-02-21T10:11:29.025Z'),
+    updated_at: DateTime.iso8601('2023-02-21T16:50:25.125Z'),
     version: '1',
     web_url: 'https://likable-widow.org/'
   ),
@@ -412,7 +412,7 @@ end
 
 ## update_storage_file
 
-Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body.
+Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -433,7 +433,7 @@ req = Models::Operations::UpdateStorageFileRequest.new(
     description: 'Debilito cimentarius virgo acidus thymbra.',
     download_url: 'https://messy-clamp.net/',
     hash: '9d88dda7bc0acaa8472fdef2307f94a1fc355cef',
-    id: 'affe70fa-db1a-445f-94c7-fba654bb1a4c',
+    id: 'be394cd1-6a03-4589-9791-c889d6ae7617',
     metadata: [],
     mime_type: 'application/pdf',
     name: 'joshingly.pdf',
@@ -442,7 +442,7 @@ req = Models::Operations::UpdateStorageFileRequest.new(
       'derelinquo',
     ],
     type: Models::Shared::StorageFileType::FOLDER,
-    updated_at: DateTime.iso8601('2023-02-21T10:11:29.025Z'),
+    updated_at: DateTime.iso8601('2023-02-21T16:50:25.125Z'),
     version: '1',
     web_url: 'https://likable-widow.org/'
   ),

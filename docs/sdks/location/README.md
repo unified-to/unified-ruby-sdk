@@ -28,7 +28,7 @@
 
 ## create_commerce_location
 
-Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Returns the created CommerceLocation.
+Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceLocation.
 
 ### Example Usage
 
@@ -55,7 +55,7 @@ res = s.location.create_commerce_location(commerce_location: Models::Shared::Com
   created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
   currency: 'WST',
   description: 'Vulgaris cruciamentum hic numquam tutamen.',
-  id: '3a177dff-36fa-4216-a821-47c0dde50aba',
+  id: 'fb6e8a15-28e1-4e5d-9fee-2523a5bbc197',
   image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
   is_active: false,
   language_locale: 'cibus',
@@ -66,10 +66,10 @@ res = s.location.create_commerce_location(commerce_location: Models::Shared::Com
     Models::Shared::CommerceItemMedia.new(
       alt: 'Amoveo cinis demulceo tutamen.',
       height: 283.0,
-      id: 'cb67d9cb-4154-465c-a118-851b6ade2393',
+      id: '631f301a-d8aa-4406-9404-8c4d7ed41f64',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '2a10ca21-13e3-446a-a51f-65e582f10667',
+          id: 'eb890206-d7f2-40f1-ae4b-fc3d9f4f0256',
           slug: 'taedium',
           value: 'censura'
         ),
@@ -95,7 +95,7 @@ res = s.location.create_commerce_location(commerce_location: Models::Shared::Com
       type: Models::Shared::CommerceTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2024-05-10T16:16:46.785Z'),
+  updated_at: DateTime.iso8601('2024-05-11T00:37:23.035Z'),
   web_url: 'https://formal-declaration.info/'
 ), connection_id: '<id>')
 
@@ -126,7 +126,7 @@ end
 
 ## create_hris_location
 
-Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Returns the created HrisLocation.
+Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisLocation.
 
 ### Example Usage
 
@@ -153,7 +153,7 @@ res = s.location.create_hris_location(hris_location: Models::Shared::HrisLocatio
   created_at: DateTime.iso8601('2021-07-18T10:32:01.414Z'),
   currency: 'ALL',
   description: 'Accendo sophismata verus.',
-  id: '152a1955-c77c-43d7-9c18-fea7317eb3c5',
+  id: '77a30c04-b87c-4858-ab2a-9f3cb276c966',
   is_active: false,
   is_hq: true,
   language_locale: 'it',
@@ -174,7 +174,7 @@ res = s.location.create_hris_location(hris_location: Models::Shared::HrisLocatio
     ),
   ],
   timezone: 'America/Toronto',
-  updated_at: DateTime.iso8601('2023-07-12T07:25:20.533Z')
+  updated_at: DateTime.iso8601('2023-07-12T16:18:00.298Z')
 ), connection_id: '<id>')
 
 unless res.hris_location.nil?
@@ -768,7 +768,7 @@ end
 
 ## patch_commerce_location
 
-Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -797,7 +797,7 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
     created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
     currency: 'WST',
     description: 'Vulgaris cruciamentum hic numquam tutamen.',
-    id: '5fafb233-1043-4e28-ae63-a02ab9a79b6c',
+    id: 'e040e1f0-82bc-4fd6-b663-1719c2ad6793',
     image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
     is_active: false,
     language_locale: 'cibus',
@@ -808,10 +808,10 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Amoveo cinis demulceo tutamen.',
         height: 283.0,
-        id: 'd6eddc1b-56a4-475d-9fa0-d9a83a759c69',
+        id: '8c688a31-5e91-4a6e-88df-a1bd440a22fe',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '8dcff103-41fb-4d8e-8db1-ef1c38f4b2dd',
+            id: 'c939aa0a-86cd-43e5-8022-b7efa768cbcb',
             slug: 'taedium',
             value: 'censura'
           ),
@@ -837,7 +837,7 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
         type: Models::Shared::CommerceTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2024-05-10T16:16:46.791Z'),
+    updated_at: DateTime.iso8601('2024-05-11T00:37:23.040Z'),
     web_url: 'https://formal-declaration.info/'
   ),
   connection_id: '<id>',
@@ -869,7 +869,7 @@ end
 
 ## patch_hris_location
 
-Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -898,7 +898,7 @@ req = Models::Operations::PatchHrisLocationRequest.new(
     created_at: DateTime.iso8601('2021-07-18T10:32:01.414Z'),
     currency: 'ALL',
     description: 'Accendo sophismata verus.',
-    id: 'd21656a5-4a4c-4112-87cf-f959a4fece9e',
+    id: '32599b6a-4890-48ef-b955-0cf473e6c361',
     is_active: false,
     is_hq: true,
     language_locale: 'it',
@@ -919,7 +919,7 @@ req = Models::Operations::PatchHrisLocationRequest.new(
       ),
     ],
     timezone: 'America/Toronto',
-    updated_at: DateTime.iso8601('2023-07-12T07:25:20.537Z')
+    updated_at: DateTime.iso8601('2023-07-12T16:18:00.301Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1034,7 +1034,7 @@ end
 
 ## update_commerce_location
 
-Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1063,7 +1063,7 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
     created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
     currency: 'WST',
     description: 'Vulgaris cruciamentum hic numquam tutamen.',
-    id: '5fafb233-1043-4e28-ae63-a02ab9a79b6c',
+    id: 'e040e1f0-82bc-4fd6-b663-1719c2ad6793',
     image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
     is_active: false,
     language_locale: 'cibus',
@@ -1074,10 +1074,10 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Amoveo cinis demulceo tutamen.',
         height: 283.0,
-        id: 'd6eddc1b-56a4-475d-9fa0-d9a83a759c69',
+        id: '8c688a31-5e91-4a6e-88df-a1bd440a22fe',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '8dcff103-41fb-4d8e-8db1-ef1c38f4b2dd',
+            id: 'c939aa0a-86cd-43e5-8022-b7efa768cbcb',
             slug: 'taedium',
             value: 'censura'
           ),
@@ -1103,7 +1103,7 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
         type: Models::Shared::CommerceTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2024-05-10T16:16:46.791Z'),
+    updated_at: DateTime.iso8601('2024-05-11T00:37:23.040Z'),
     web_url: 'https://formal-declaration.info/'
   ),
   connection_id: '<id>',
@@ -1135,7 +1135,7 @@ end
 
 ## update_hris_location
 
-Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1164,7 +1164,7 @@ req = Models::Operations::UpdateHrisLocationRequest.new(
     created_at: DateTime.iso8601('2021-07-18T10:32:01.414Z'),
     currency: 'ALL',
     description: 'Accendo sophismata verus.',
-    id: 'd21656a5-4a4c-4112-87cf-f959a4fece9e',
+    id: '32599b6a-4890-48ef-b955-0cf473e6c361',
     is_active: false,
     is_hq: true,
     language_locale: 'it',
@@ -1185,7 +1185,7 @@ req = Models::Operations::UpdateHrisLocationRequest.new(
       ),
     ],
     timezone: 'America/Toronto',
-    updated_at: DateTime.iso8601('2023-07-12T07:25:20.537Z')
+    updated_at: DateTime.iso8601('2023-07-12T16:18:00.301Z')
   ),
   connection_id: '<id>',
   id: '<id>'

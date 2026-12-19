@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ats_activity: Models::Shared::AtsActivity, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAtsActivityQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAtsActivityResponse) }
     def create_ats_activity(ats_activity:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ats_activity - Create an activity
-      # Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Returns the created AtsActivity.
+      # Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsActivity.
       request = Models::Operations::CreateAtsActivityRequest.new(
         ats_activity: ats_activity,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(lms_activity: Models::Shared::LmsActivity, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLmsActivityQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLmsActivityResponse) }
     def create_lms_activity(lms_activity:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_lms_activity - Create an activity
-      # Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Returns the created LmsActivity.
+      # Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsActivity.
       request = Models::Operations::CreateLmsActivityRequest.new(
         lms_activity: lms_activity,
         connection_id: connection_id,
@@ -1010,7 +1010,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAtsActivityRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAtsActivityResponse) }
     def patch_ats_activity(request:, timeout_ms: nil, http_headers: nil)
       # patch_ats_activity - Update an activity
-      # Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+      # Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1136,7 +1136,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLmsActivityRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLmsActivityResponse) }
     def patch_lms_activity(request:, timeout_ms: nil, http_headers: nil)
       # patch_lms_activity - Update an activity
-      # Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+      # Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1504,7 +1504,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAtsActivityRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAtsActivityResponse) }
     def update_ats_activity(request:, timeout_ms: nil, http_headers: nil)
       # update_ats_activity - Update an activity
-      # Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+      # Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1630,7 +1630,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLmsActivityRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLmsActivityResponse) }
     def update_lms_activity(request:, timeout_ms: nil, http_headers: nil)
       # update_lms_activity - Update an activity
-      # Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+      # Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

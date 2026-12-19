@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(property_lease: Models::Shared::PropertyLease, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyLeaseQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyLeaseResponse) }
     def create_property_lease(property_lease:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_lease - Create a lease
-      # Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Returns the created PropertyLease.
+      # Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyLease.
       request = Models::Operations::CreatePropertyLeaseRequest.new(
         property_lease: property_lease,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyLeaseRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyLeaseResponse) }
     def patch_property_lease(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_lease - Update a lease
-      # Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+      # Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyLeaseRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyLeaseResponse) }
     def update_property_lease(request:, timeout_ms: nil, http_headers: nil)
       # update_property_lease - Update a lease
-      # Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+      # Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(cdp_activation: Models::Shared::CdpActivation, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCdpActivationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCdpActivationResponse) }
     def create_cdp_activation(cdp_activation:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_cdp_activation - Create an activation
-      # Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are mapped to the provider's API. Returns the created CdpActivation.
+      # Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpActivation.
       request = Models::Operations::CreateCdpActivationRequest.new(
         cdp_activation: cdp_activation,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(cdp_destination: Models::Shared::CdpDestination, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCdpDestinationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCdpDestinationResponse) }
     def create_cdp_destination(cdp_destination:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_cdp_destination - Create a destination
-      # Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are mapped to the provider's API. Returns the created CdpDestination.
+      # Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpDestination.
       request = Models::Operations::CreateCdpDestinationRequest.new(
         cdp_destination: cdp_destination,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(cdp_event: Models::Shared::CdpEvent, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCdpEventQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCdpEventResponse) }
     def create_cdp_event(cdp_event:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_cdp_event - Create an event
-      # Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Returns the created CdpEvent.
+      # Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
       request = Models::Operations::CreateCdpEventRequest.new(
         cdp_event: cdp_event,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(cdp_profile: Models::Shared::CdpProfile, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCdpProfileQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCdpProfileResponse) }
     def create_cdp_profile(cdp_profile:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_cdp_profile - Create a profile
-      # Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to the provider's API. Returns the created CdpProfile.
+      # Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpProfile.
       request = Models::Operations::CreateCdpProfileRequest.new(
         cdp_profile: cdp_profile,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(cdp_segment: Models::Shared::CdpSegment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCdpSegmentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCdpSegmentResponse) }
     def create_cdp_segment(cdp_segment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_cdp_segment - Create a segment
-      # Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Returns the created CdpSegment.
+      # Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSegment.
       request = Models::Operations::CreateCdpSegmentRequest.new(
         cdp_segment: cdp_segment,
         connection_id: connection_id,
@@ -704,7 +704,7 @@ module UnifiedRubySDK
     sig { params(cdp_source: Models::Shared::CdpSource, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCdpSourceQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCdpSourceResponse) }
     def create_cdp_source(cdp_source:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_cdp_source - Create a source
-      # Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider's API. Returns the created CdpSource.
+      # Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSource.
       request = Models::Operations::CreateCdpSourceRequest.new(
         cdp_source: cdp_source,
         connection_id: connection_id,
@@ -2240,7 +2240,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCdpActivationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCdpActivationResponse) }
     def patch_cdp_activation(request:, timeout_ms: nil, http_headers: nil)
       # patch_cdp_activation - Update an activation
-      # Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body.
+      # Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2366,7 +2366,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCdpDestinationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCdpDestinationResponse) }
     def patch_cdp_destination(request:, timeout_ms: nil, http_headers: nil)
       # patch_cdp_destination - Update a destination
-      # Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body.
+      # Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2492,7 +2492,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCdpEventRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCdpEventResponse) }
     def patch_cdp_event(request:, timeout_ms: nil, http_headers: nil)
       # patch_cdp_event - Update an event
-      # Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+      # Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2618,7 +2618,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCdpProfileRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCdpProfileResponse) }
     def patch_cdp_profile(request:, timeout_ms: nil, http_headers: nil)
       # patch_cdp_profile - Update a profile
-      # Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body.
+      # Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2744,7 +2744,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCdpSegmentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCdpSegmentResponse) }
     def patch_cdp_segment(request:, timeout_ms: nil, http_headers: nil)
       # patch_cdp_segment - Update a segment
-      # Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+      # Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2870,7 +2870,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCdpSourceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCdpSourceResponse) }
     def patch_cdp_source(request:, timeout_ms: nil, http_headers: nil)
       # patch_cdp_source - Update a source
-      # Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body.
+      # Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3722,7 +3722,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCdpActivationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCdpActivationResponse) }
     def update_cdp_activation(request:, timeout_ms: nil, http_headers: nil)
       # update_cdp_activation - Update an activation
-      # Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body.
+      # Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3848,7 +3848,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCdpDestinationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCdpDestinationResponse) }
     def update_cdp_destination(request:, timeout_ms: nil, http_headers: nil)
       # update_cdp_destination - Update a destination
-      # Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body.
+      # Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3974,7 +3974,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCdpEventRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCdpEventResponse) }
     def update_cdp_event(request:, timeout_ms: nil, http_headers: nil)
       # update_cdp_event - Update an event
-      # Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+      # Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4100,7 +4100,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCdpProfileRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCdpProfileResponse) }
     def update_cdp_profile(request:, timeout_ms: nil, http_headers: nil)
       # update_cdp_profile - Update a profile
-      # Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body.
+      # Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4226,7 +4226,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCdpSegmentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCdpSegmentResponse) }
     def update_cdp_segment(request:, timeout_ms: nil, http_headers: nil)
       # update_cdp_segment - Update a segment
-      # Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+      # Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4352,7 +4352,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCdpSourceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCdpSourceResponse) }
     def update_cdp_source(request:, timeout_ms: nil, http_headers: nil)
       # update_cdp_source - Update a source
-      # Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body.
+      # Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

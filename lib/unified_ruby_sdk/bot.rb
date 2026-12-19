@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(calendar_bot: Models::Shared::CalendarBot, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCalendarBotQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCalendarBotResponse) }
     def create_calendar_bot(calendar_bot:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_calendar_bot - Create a bot
-      # Creates a CalendarBot. Provide the unified CalendarBot fields in the request body; they are mapped to the provider's API. Returns the created CalendarBot.
+      # Creates a CalendarBot. Provide the unified CalendarBot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarBot.
       request = Models::Operations::CreateCalendarBotRequest.new(
         calendar_bot: calendar_bot,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCalendarBotRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCalendarBotResponse) }
     def patch_calendar_bot(request:, timeout_ms: nil, http_headers: nil)
       # patch_calendar_bot - Update a bot
-      # Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body.
+      # Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCalendarBotRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCalendarBotResponse) }
     def update_calendar_bot(request:, timeout_ms: nil, http_headers: nil)
       # update_calendar_bot - Update a bot
-      # Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body.
+      # Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

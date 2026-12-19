@@ -14,17 +14,23 @@ module UnifiedRubySDK
 
 
         field :company_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('company_name') } }
+        # The duties or summary of the candidate's work in this position
+        field :description, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('description') } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :end_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('end_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # Whether this is the candidate's current position, from the vendor's explicit flag
+        field :is_current, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_current') } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :start_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('start_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :title, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('title') } }
 
-        sig { params(company_name: T.nilable(::String), end_at: T.nilable(::DateTime), start_at: T.nilable(::DateTime), title: T.nilable(::String)).void }
-        def initialize(company_name: nil, end_at: nil, start_at: nil, title: nil)
+        sig { params(company_name: T.nilable(::String), description: T.nilable(::String), end_at: T.nilable(::DateTime), is_current: T.nilable(T::Boolean), start_at: T.nilable(::DateTime), title: T.nilable(::String)).void }
+        def initialize(company_name: nil, description: nil, end_at: nil, is_current: nil, start_at: nil, title: nil)
           @company_name = company_name
+          @description = description
           @end_at = end_at
+          @is_current = is_current
           @start_at = start_at
           @title = title
         end
@@ -33,7 +39,9 @@ module UnifiedRubySDK
         def ==(other)
           return false unless other.is_a? self.class
           return false unless @company_name == other.company_name
+          return false unless @description == other.description
           return false unless @end_at == other.end_at
+          return false unless @is_current == other.is_current
           return false unless @start_at == other.start_at
           return false unless @title == other.title
           true

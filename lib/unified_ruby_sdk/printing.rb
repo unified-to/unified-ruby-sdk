@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(printing_file: Models::Shared::PrintingFile, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePrintingFileQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePrintingFileResponse) }
     def create_printing_file(printing_file:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_printing_file - Create a file
-      # Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Returns the created PrintingFile.
+      # Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingFile.
       request = Models::Operations::CreatePrintingFileRequest.new(
         printing_file: printing_file,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(printing_order: Models::Shared::PrintingOrder, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePrintingOrderQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePrintingOrderResponse) }
     def create_printing_order(printing_order:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_printing_order - Create an order
-      # Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Returns the created PrintingOrder.
+      # Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingOrder.
       request = Models::Operations::CreatePrintingOrderRequest.new(
         printing_order: printing_order,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(printing_quote: Models::Shared::PrintingQuote, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePrintingQuoteQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePrintingQuoteResponse) }
     def create_printing_quote(printing_quote:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_printing_quote - Create a quote
-      # Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Returns the created PrintingQuote.
+      # Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingQuote.
       request = Models::Operations::CreatePrintingQuoteRequest.new(
         printing_quote: printing_quote,
         connection_id: connection_id,
@@ -1376,7 +1376,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPrintingOrderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPrintingOrderResponse) }
     def patch_printing_order(request:, timeout_ms: nil, http_headers: nil)
       # patch_printing_order - Update an order
-      # Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+      # Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1623,7 +1623,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePrintingOrderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePrintingOrderResponse) }
     def update_printing_order(request:, timeout_ms: nil, http_headers: nil)
       # update_printing_order - Update an order
-      # Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+      # Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

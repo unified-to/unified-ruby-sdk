@@ -13,7 +13,7 @@
 
 ## create_cdp_source
 
-Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider's API. Returns the created CdpSource.
+Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSource.
 
 ### Example Usage
 
@@ -143,7 +143,7 @@ end
 
 ## patch_cdp_source
 
-Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body.
+Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -231,7 +231,7 @@ end
 
 ## update_cdp_source
 
-Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body.
+Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 

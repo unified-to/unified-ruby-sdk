@@ -27,7 +27,7 @@
 
 ## create_ats_company
 
-Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Returns the created AtsCompany.
+Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCompany.
 
 ### Example Usage
 
@@ -49,10 +49,10 @@ res = s.company.create_ats_company(ats_company: Models::Shared::AtsCompany.new(
       type: Models::Shared::AtsFeeType::CONTINGENCY
     ),
   ],
-  id: '2f939906-ba6a-41c2-918d-a9d2104d2236',
+  id: '449858d3-6315-465a-8fdc-38cfe9d44d91',
   name: 'Streich, Mohr and Barton',
   phone: '245-586-5728 x0090',
-  updated_at: DateTime.iso8601('2020-10-12T08:23:54.548Z'),
+  updated_at: DateTime.iso8601('2020-10-12T13:04:35.377Z'),
   website_url: 'https://www.streichmohr.com'
 ), connection_id: '<id>')
 
@@ -83,7 +83,7 @@ end
 
 ## create_crm_company
 
-Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Returns the created CrmCompany.
+Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
 
 ### Example Usage
 
@@ -127,7 +127,7 @@ res = s.company.create_crm_company(crm_company: Models::Shared::CrmCompany.new(
     ),
   ],
   employees: 4177.0,
-  id: 'c2366d8b-bad7-4643-ad33-a49b165a368e',
+  id: 'c0437c3f-b956-4b6f-96ec-09381beeceeb',
   industry: 'Accounts',
   is_active: true,
   link_urls: [
@@ -140,7 +140,7 @@ res = s.company.create_crm_company(crm_company: Models::Shared::CrmCompany.new(
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CrmMetadataFormat::TEXT,
-      id: 'ba57805d-eeae-409f-b170-56eee9b771ce',
+      id: '6445804b-058b-45c5-9405-f43b40c3ea24',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'crur'
@@ -159,7 +159,7 @@ res = s.company.create_crm_company(crm_company: Models::Shared::CrmCompany.new(
     ),
   ],
   timezone: 'Australia/Hobart',
-  updated_at: DateTime.iso8601('2025-04-15T10:02:16.387Z'),
+  updated_at: DateTime.iso8601('2025-04-16T04:08:55.244Z'),
   websites: [
     'https://www.muellergroup.com',
   ]
@@ -192,7 +192,7 @@ end
 
 ## create_hris_company
 
-Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Returns the created HrisCompany.
+Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
 
 ### Example Usage
 
@@ -216,11 +216,11 @@ res = s.company.create_hris_company(hris_company: Models::Shared::HrisCompany.ne
     region_code: 'DE'
   ),
   created_at: DateTime.iso8601('2021-05-02T22:27:38.970Z'),
-  id: '14e1ebbd-0b11-429c-bc8c-9a27841947b1',
+  id: '689f9f3d-0143-4cb1-bdbf-7389e7dca6dc',
   legal_name: 'Robel LLC LLC',
   metadata: [],
   name: 'Robel LLC',
-  updated_at: DateTime.iso8601('2026-12-05T06:55:41.575Z')
+  updated_at: DateTime.iso8601('2026-12-06T07:02:37.070Z')
 ), connection_id: '<id>')
 
 unless res.hris_company.nil?
@@ -491,11 +491,12 @@ end
 
 ### Parameters
 
-| Parameter                           | Type                                | Required                            | Description                         |
-| ----------------------------------- | ----------------------------------- | ----------------------------------- | ----------------------------------- |
-| `connection_id`                     | *::String*                          | :heavy_check_mark:                  | ID of the connection                |
-| `domain`                            | *T.nilable(::String)*               | :heavy_minus_sign:                  | The domain of the company to search |
-| `name`                              | *T.nilable(::String)*               | :heavy_minus_sign:                  | The name of the company to search   |
+| Parameter                                                                                                         | Type                                                                                                              | Required                                                                                                          | Description                                                                                                       |
+| ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `connection_id`                                                                                                   | *::String*                                                                                                        | :heavy_check_mark:                                                                                                | ID of the connection                                                                                              |
+| `country`                                                                                                         | *T.nilable(::String)*                                                                                             | :heavy_minus_sign:                                                                                                | The company's country (an ISO 3166-1 alpha-2 code or a name), to narrow the lookup; required by some integrations |
+| `domain`                                                                                                          | *T.nilable(::String)*                                                                                             | :heavy_minus_sign:                                                                                                | The domain of the company to search                                                                               |
+| `name`                                                                                                            | *T.nilable(::String)*                                                                                             | :heavy_minus_sign:                                                                                                | The name of the company to search                                                                                 |
 
 ### Response
 
@@ -553,7 +554,7 @@ end
 
 ## patch_ats_company
 
-Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -577,10 +578,10 @@ req = Models::Operations::PatchAtsCompanyRequest.new(
         type: Models::Shared::AtsFeeType::CONTINGENCY
       ),
     ],
-    id: '5879f7f5-edb2-41da-95fb-b9b7980e236c',
+    id: 'ac67e0a0-acf3-4276-ab75-b207490746ed',
     name: 'Streich, Mohr and Barton',
     phone: '245-586-5728 x0090',
-    updated_at: DateTime.iso8601('2020-10-12T08:23:54.550Z'),
+    updated_at: DateTime.iso8601('2020-10-12T13:04:35.379Z'),
     website_url: 'https://www.streichmohr.com'
   ),
   connection_id: '<id>',
@@ -612,7 +613,7 @@ end
 
 ## patch_crm_company
 
-Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -658,7 +659,7 @@ req = Models::Operations::PatchCrmCompanyRequest.new(
       ),
     ],
     employees: 4177.0,
-    id: 'da3a0e1b-3aa4-4ddb-8059-ef5f5eb42579',
+    id: 'b296c3a5-e942-4d56-bd52-354fcf08f53e',
     industry: 'Accounts',
     is_active: true,
     link_urls: [
@@ -671,7 +672,7 @@ req = Models::Operations::PatchCrmCompanyRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '27ab01a2-5f36-47ec-9f72-9d998711bf6e',
+        id: '4d4922f5-f7c3-4214-afc6-05afd92e4ab7',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'crur'
@@ -690,7 +691,7 @@ req = Models::Operations::PatchCrmCompanyRequest.new(
       ),
     ],
     timezone: 'Australia/Hobart',
-    updated_at: DateTime.iso8601('2025-04-15T10:02:16.397Z'),
+    updated_at: DateTime.iso8601('2025-04-16T04:08:55.251Z'),
     websites: [
       'https://www.muellergroup.com',
     ]
@@ -724,7 +725,7 @@ end
 
 ## patch_hris_company
 
-Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -750,11 +751,11 @@ req = Models::Operations::PatchHrisCompanyRequest.new(
       region_code: 'DE'
     ),
     created_at: DateTime.iso8601('2021-05-02T22:27:38.970Z'),
-    id: '8378b910-3448-4301-b4b8-377162c98016',
+    id: '0b77830c-6279-4579-949e-c940ef9bd8aa',
     legal_name: 'Robel LLC LLC',
     metadata: [],
     name: 'Robel LLC',
-    updated_at: DateTime.iso8601('2026-12-05T06:55:41.583Z')
+    updated_at: DateTime.iso8601('2026-12-06T07:02:37.076Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -955,7 +956,7 @@ end
 
 ## update_ats_company
 
-Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -979,10 +980,10 @@ req = Models::Operations::UpdateAtsCompanyRequest.new(
         type: Models::Shared::AtsFeeType::CONTINGENCY
       ),
     ],
-    id: '5879f7f5-edb2-41da-95fb-b9b7980e236c',
+    id: 'ac67e0a0-acf3-4276-ab75-b207490746ed',
     name: 'Streich, Mohr and Barton',
     phone: '245-586-5728 x0090',
-    updated_at: DateTime.iso8601('2020-10-12T08:23:54.550Z'),
+    updated_at: DateTime.iso8601('2020-10-12T13:04:35.379Z'),
     website_url: 'https://www.streichmohr.com'
   ),
   connection_id: '<id>',
@@ -1014,7 +1015,7 @@ end
 
 ## update_crm_company
 
-Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1060,7 +1061,7 @@ req = Models::Operations::UpdateCrmCompanyRequest.new(
       ),
     ],
     employees: 4177.0,
-    id: 'da3a0e1b-3aa4-4ddb-8059-ef5f5eb42579',
+    id: 'b296c3a5-e942-4d56-bd52-354fcf08f53e',
     industry: 'Accounts',
     is_active: true,
     link_urls: [
@@ -1073,7 +1074,7 @@ req = Models::Operations::UpdateCrmCompanyRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '27ab01a2-5f36-47ec-9f72-9d998711bf6e',
+        id: '4d4922f5-f7c3-4214-afc6-05afd92e4ab7',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'crur'
@@ -1092,7 +1093,7 @@ req = Models::Operations::UpdateCrmCompanyRequest.new(
       ),
     ],
     timezone: 'Australia/Hobart',
-    updated_at: DateTime.iso8601('2025-04-15T10:02:16.397Z'),
+    updated_at: DateTime.iso8601('2025-04-16T04:08:55.251Z'),
     websites: [
       'https://www.muellergroup.com',
     ]
@@ -1126,7 +1127,7 @@ end
 
 ## update_hris_company
 
-Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1152,11 +1153,11 @@ req = Models::Operations::UpdateHrisCompanyRequest.new(
       region_code: 'DE'
     ),
     created_at: DateTime.iso8601('2021-05-02T22:27:38.970Z'),
-    id: '8378b910-3448-4301-b4b8-377162c98016',
+    id: '0b77830c-6279-4579-949e-c940ef9bd8aa',
     legal_name: 'Robel LLC LLC',
     metadata: [],
     name: 'Robel LLC',
-    updated_at: DateTime.iso8601('2026-12-05T06:55:41.583Z')
+    updated_at: DateTime.iso8601('2026-12-06T07:02:37.076Z')
   ),
   connection_id: '<id>',
   id: '<id>'

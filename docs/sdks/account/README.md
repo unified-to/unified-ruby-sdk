@@ -13,7 +13,7 @@
 
 ## create_accounting_account
 
-Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingAccount.
+Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingAccount.
 
 ### Example Usage
 
@@ -33,7 +33,7 @@ res = s.account.create_accounting_account(accounting_account: Models::Shared::Ac
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '6a4c8653-1782-4abb-9cc4-b9d8ff3556db',
+  id: '2aa6723a-d41e-40fd-a7f6-ddd19bd53417',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -46,7 +46,7 @@ res = s.account.create_accounting_account(accounting_account: Models::Shared::Ac
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-21T15:18:15.146Z')
+  updated_at: DateTime.iso8601('2023-08-21T21:28:20.465Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -163,7 +163,7 @@ end
 
 ## patch_accounting_account
 
-Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -185,7 +185,7 @@ req = Models::Operations::PatchAccountingAccountRequest.new(
     currency: 'CAD',
     customer_defined_code: '6170',
     description: 'Comedo vilitas harum cupiditate animus quo iste.',
-    id: '71c094d3-1f51-4737-b71a-24c8c8781577',
+    id: '720d433b-27d0-4bb0-aa44-9e98514050bc',
     is_payable: false,
     metadata: [],
     name: 'Savings Account',
@@ -198,7 +198,7 @@ req = Models::Operations::PatchAccountingAccountRequest.new(
       ),
     ],
     type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-    updated_at: DateTime.iso8601('2023-08-21T15:18:15.148Z')
+    updated_at: DateTime.iso8601('2023-08-21T21:28:20.466Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -271,7 +271,7 @@ end
 
 ## update_accounting_account
 
-Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -293,7 +293,7 @@ req = Models::Operations::UpdateAccountingAccountRequest.new(
     currency: 'CAD',
     customer_defined_code: '6170',
     description: 'Comedo vilitas harum cupiditate animus quo iste.',
-    id: '71c094d3-1f51-4737-b71a-24c8c8781577',
+    id: '720d433b-27d0-4bb0-aa44-9e98514050bc',
     is_payable: false,
     metadata: [],
     name: 'Savings Account',
@@ -306,7 +306,7 @@ req = Models::Operations::UpdateAccountingAccountRequest.new(
       ),
     ],
     type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-    updated_at: DateTime.iso8601('2023-08-21T15:18:15.148Z')
+    updated_at: DateTime.iso8601('2023-08-21T21:28:20.466Z')
   ),
   connection_id: '<id>',
   id: '<id>'

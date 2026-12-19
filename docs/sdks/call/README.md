@@ -12,7 +12,7 @@
 
 ## create_uc_call
 
-Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Returns the created UcCall.
+Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcCall.
 
 ### Example Usage
 
@@ -27,16 +27,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.call.create_uc_call(uc_call: Models::Shared::UcCall.new(
-  answer_at: DateTime.iso8601('2025-06-16T18:15:11.353Z'),
+  answer_at: DateTime.iso8601('2025-06-17T08:32:13.885Z'),
   contacts: [],
-  conversation_identifier: '36d08299-9d76-4cf5-ab65-ce033bed2f0d',
+  conversation_identifier: '251b2d01-24c5-457e-ace7-b3be84e7421f',
   cost_amount: 2.7016,
   created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
   currency: 'USD',
   disposition: 'CALLBACK',
   duration_seconds: 2132.0,
-  end_at: DateTime.iso8601('2024-06-17T08:49:27.277Z'),
-  id: '36d08299-9d76-4cf5-ab65-ce033bed2f0d',
+  end_at: DateTime.iso8601('2024-06-17T16:29:09.048Z'),
+  id: '251b2d01-24c5-457e-ace7-b3be84e7421f',
   is_private: false,
   metadata: [
     Models::Shared::UcMetadata.new(
@@ -44,7 +44,7 @@ res = s.call.create_uc_call(uc_call: Models::Shared::UcCall.new(
 
       },
       format: Models::Shared::UcMetadataFormat::TEXT,
-      id: '32cfcf8a-3c25-4d59-8cd1-e9fdb98a4049',
+      id: 'e3766429-1150-4b0b-b144-ce4f3a214d06',
       namespace: 'custom',
       slug: 'custom_field',
       value: 'curo'
@@ -52,7 +52,7 @@ res = s.call.create_uc_call(uc_call: Models::Shared::UcCall.new(
   ],
   notes: 'Torrens est arbor audentia laboriosam.',
   queue_identifier: 'YvIYeD8s',
-  start_at: DateTime.iso8601('2023-12-28T05:55:57.623Z'),
+  start_at: DateTime.iso8601('2023-12-28T10:27:58.242Z'),
   status: Models::Shared::UcCallStatus::IN_PROGRESS,
   tags: [
     'ratione',
@@ -62,7 +62,7 @@ res = s.call.create_uc_call(uc_call: Models::Shared::UcCall.new(
     type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
   ),
   type: Models::Shared::UcCallType::INBOUND,
-  updated_at: DateTime.iso8601('2023-08-08T00:17:15.961Z'),
+  updated_at: DateTime.iso8601('2023-08-08T02:14:10.702Z'),
   user_phone: '1-894-431-7163 x39343'
 ), connection_id: '<id>')
 
@@ -180,7 +180,7 @@ end
 
 ## patch_uc_call
 
-Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -197,16 +197,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchUcCallRequest.new(
   uc_call: Models::Shared::UcCall.new(
-    answer_at: DateTime.iso8601('2025-06-16T18:15:11.366Z'),
+    answer_at: DateTime.iso8601('2025-06-17T08:32:13.894Z'),
     contacts: [],
-    conversation_identifier: 'f7336158-504d-4665-b5a1-e70106ebe4da',
+    conversation_identifier: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
     cost_amount: 2.7016,
     created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
     currency: 'USD',
     disposition: 'CALLBACK',
     duration_seconds: 2132.0,
-    end_at: DateTime.iso8601('2024-06-17T08:49:27.284Z'),
-    id: 'f7336158-504d-4665-b5a1-e70106ebe4da',
+    end_at: DateTime.iso8601('2024-06-17T16:29:09.053Z'),
+    id: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
     is_private: false,
     metadata: [
       Models::Shared::UcMetadata.new(
@@ -214,7 +214,7 @@ req = Models::Operations::PatchUcCallRequest.new(
 
         },
         format: Models::Shared::UcMetadataFormat::TEXT,
-        id: '2aabeecc-4440-435c-ad86-5da034cd742d',
+        id: '428ee12e-bd0a-44be-b722-a5672911a343',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'curo'
@@ -222,7 +222,7 @@ req = Models::Operations::PatchUcCallRequest.new(
     ],
     notes: 'Torrens est arbor audentia laboriosam.',
     queue_identifier: 'YvIYeD8s',
-    start_at: DateTime.iso8601('2023-12-28T05:55:57.627Z'),
+    start_at: DateTime.iso8601('2023-12-28T10:27:58.245Z'),
     status: Models::Shared::UcCallStatus::IN_PROGRESS,
     tags: [
       'ratione',
@@ -232,7 +232,7 @@ req = Models::Operations::PatchUcCallRequest.new(
       type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
     ),
     type: Models::Shared::UcCallType::INBOUND,
-    updated_at: DateTime.iso8601('2023-08-08T00:17:15.963Z'),
+    updated_at: DateTime.iso8601('2023-08-08T02:14:10.704Z'),
     user_phone: '1-894-431-7163 x39343'
   ),
   connection_id: '<id>',
@@ -264,7 +264,7 @@ end
 
 ## update_uc_call
 
-Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -281,16 +281,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateUcCallRequest.new(
   uc_call: Models::Shared::UcCall.new(
-    answer_at: DateTime.iso8601('2025-06-16T18:15:11.366Z'),
+    answer_at: DateTime.iso8601('2025-06-17T08:32:13.894Z'),
     contacts: [],
-    conversation_identifier: 'f7336158-504d-4665-b5a1-e70106ebe4da',
+    conversation_identifier: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
     cost_amount: 2.7016,
     created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
     currency: 'USD',
     disposition: 'CALLBACK',
     duration_seconds: 2132.0,
-    end_at: DateTime.iso8601('2024-06-17T08:49:27.284Z'),
-    id: 'f7336158-504d-4665-b5a1-e70106ebe4da',
+    end_at: DateTime.iso8601('2024-06-17T16:29:09.053Z'),
+    id: '68b435fa-cecc-4781-b2cb-4abb8c7fe6a3',
     is_private: false,
     metadata: [
       Models::Shared::UcMetadata.new(
@@ -298,7 +298,7 @@ req = Models::Operations::UpdateUcCallRequest.new(
 
         },
         format: Models::Shared::UcMetadataFormat::TEXT,
-        id: '2aabeecc-4440-435c-ad86-5da034cd742d',
+        id: '428ee12e-bd0a-44be-b722-a5672911a343',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'curo'
@@ -306,7 +306,7 @@ req = Models::Operations::UpdateUcCallRequest.new(
     ],
     notes: 'Torrens est arbor audentia laboriosam.',
     queue_identifier: 'YvIYeD8s',
-    start_at: DateTime.iso8601('2023-12-28T05:55:57.627Z'),
+    start_at: DateTime.iso8601('2023-12-28T10:27:58.245Z'),
     status: Models::Shared::UcCallStatus::IN_PROGRESS,
     tags: [
       'ratione',
@@ -316,7 +316,7 @@ req = Models::Operations::UpdateUcCallRequest.new(
       type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
     ),
     type: Models::Shared::UcCallType::INBOUND,
-    updated_at: DateTime.iso8601('2023-08-08T00:17:15.963Z'),
+    updated_at: DateTime.iso8601('2023-08-08T02:14:10.704Z'),
     user_phone: '1-894-431-7163 x39343'
   ),
   connection_id: '<id>',

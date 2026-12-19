@@ -21,7 +21,7 @@
 
 ## create_accounting_category
 
-Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Returns the created AccountingCategory.
+Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCategory.
 
 ### Example Usage
 
@@ -38,11 +38,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.category.create_accounting_category(accounting_category: Models::Shared::AccountingCategory.new(
   created_at: DateTime.iso8601('2023-05-30T12:29:04.257Z'),
   description: 'Labore basium corrumpo crinis ars subito pecto.',
-  id: '08d24537-c0ae-48cb-9524-98d401eb4e58',
+  id: 'cb1fbbdb-2aa9-4fe1-b476-2a64287771a5',
   is_active: false,
   metadata: [],
   name: 'Automotive',
-  updated_at: DateTime.iso8601('2025-10-20T13:19:59.636Z')
+  updated_at: DateTime.iso8601('2025-10-21T05:40:46.773Z')
 ), connection_id: '<id>')
 
 unless res.accounting_category.nil?
@@ -72,7 +72,7 @@ end
 
 ## create_ticketing_category
 
-Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Returns the created TicketingCategory.
+Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCategory.
 
 ### Example Usage
 
@@ -89,11 +89,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.category.create_ticketing_category(ticketing_category: Models::Shared::TicketingCategory.new(
   created_at: DateTime.iso8601('2019-10-19T22:02:51.067Z'),
   description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-  id: 'a2087f59-c254-4600-950a-fb857f9f62e3',
+  id: 'f37be81a-b9f3-4261-b8c5-15ee623b3239',
   is_active: true,
   metadata: [],
   name: 'tempus',
-  updated_at: DateTime.iso8601('2026-03-06T15:26:09.546Z')
+  updated_at: DateTime.iso8601('2026-03-07T13:02:43.045Z')
 ), connection_id: '<id>')
 
 unless res.ticketing_category.nil?
@@ -384,7 +384,7 @@ end
 
 ## patch_accounting_category
 
-Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -403,11 +403,11 @@ req = Models::Operations::PatchAccountingCategoryRequest.new(
   accounting_category: Models::Shared::AccountingCategory.new(
     created_at: DateTime.iso8601('2023-05-30T12:29:04.257Z'),
     description: 'Labore basium corrumpo crinis ars subito pecto.',
-    id: '4a9cafc6-6776-4160-9534-186a4d5b2117',
+    id: '18fbd069-17c3-4aeb-8ef4-ca8338c0cafe',
     is_active: false,
     metadata: [],
     name: 'Automotive',
-    updated_at: DateTime.iso8601('2025-10-20T13:19:59.642Z')
+    updated_at: DateTime.iso8601('2025-10-21T05:40:46.777Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -438,7 +438,7 @@ end
 
 ## patch_ticketing_category
 
-Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -457,11 +457,11 @@ req = Models::Operations::PatchTicketingCategoryRequest.new(
   ticketing_category: Models::Shared::TicketingCategory.new(
     created_at: DateTime.iso8601('2019-10-19T22:02:51.067Z'),
     description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-    id: '7c13cb6c-3aa9-4f10-bddd-13572b1c6b26',
+    id: 'ebbef4e9-f50f-429b-a161-1c8ed2b14d02',
     is_active: true,
     metadata: [],
     name: 'tempus',
-    updated_at: DateTime.iso8601('2026-03-06T15:26:09.551Z')
+    updated_at: DateTime.iso8601('2026-03-07T13:02:43.048Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -576,7 +576,7 @@ end
 
 ## update_accounting_category
 
-Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -595,11 +595,11 @@ req = Models::Operations::UpdateAccountingCategoryRequest.new(
   accounting_category: Models::Shared::AccountingCategory.new(
     created_at: DateTime.iso8601('2023-05-30T12:29:04.257Z'),
     description: 'Labore basium corrumpo crinis ars subito pecto.',
-    id: '4a9cafc6-6776-4160-9534-186a4d5b2117',
+    id: '18fbd069-17c3-4aeb-8ef4-ca8338c0cafe',
     is_active: false,
     metadata: [],
     name: 'Automotive',
-    updated_at: DateTime.iso8601('2025-10-20T13:19:59.642Z')
+    updated_at: DateTime.iso8601('2025-10-21T05:40:46.777Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -630,7 +630,7 @@ end
 
 ## update_ticketing_category
 
-Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -649,11 +649,11 @@ req = Models::Operations::UpdateTicketingCategoryRequest.new(
   ticketing_category: Models::Shared::TicketingCategory.new(
     created_at: DateTime.iso8601('2019-10-19T22:02:51.067Z'),
     description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-    id: '7c13cb6c-3aa9-4f10-bddd-13572b1c6b26',
+    id: 'ebbef4e9-f50f-429b-a161-1c8ed2b14d02',
     is_active: true,
     metadata: [],
     name: 'tempus',
-    updated_at: DateTime.iso8601('2026-03-06T15:26:09.551Z')
+    updated_at: DateTime.iso8601('2026-03-07T13:02:43.048Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -13,7 +13,7 @@
 
 ## create_ads_ad
 
-Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Returns the created AdsAd.
+Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAd.
 
 ### Example Usage
 
@@ -36,11 +36,11 @@ res = s.ad.create_ads_ad(ads_ad: Models::Shared::AdsAd.new(
   description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
   effective_status: Models::Shared::EffectiveStatus::REMOVED,
   final_url: 'https://tight-horde.biz',
-  id: 'd41e503d-fe15-4b5f-a46c-b95a1cb45ec6',
+  id: '468ebf4f-6890-4d1e-b580-c3cd152494e2',
   metadata: [],
   name: 'Rau, Runolfsson and Leannon',
   status: Models::Shared::AdsAdStatus::ARCHIVED,
-  updated_at: DateTime.iso8601('2024-07-12T04:59:09.728Z')
+  updated_at: DateTime.iso8601('2024-07-12T14:52:54.098Z')
 ), connection_id: '<id>')
 
 unless res.ads_ad.nil?
@@ -157,7 +157,7 @@ end
 
 ## patch_ads_ad
 
-Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -182,11 +182,11 @@ req = Models::Operations::PatchAdsAdRequest.new(
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
     effective_status: Models::Shared::EffectiveStatus::REMOVED,
     final_url: 'https://tight-horde.biz',
-    id: 'b80d45ea-79e7-4219-bc91-55243dac6533',
+    id: '781fcda0-0ac8-4cf6-9b15-145e5f4546ca',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-12T04:59:09.735Z')
+    updated_at: DateTime.iso8601('2024-07-12T14:52:54.105Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -259,7 +259,7 @@ end
 
 ## update_ads_ad
 
-Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -284,11 +284,11 @@ req = Models::Operations::UpdateAdsAdRequest.new(
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
     effective_status: Models::Shared::EffectiveStatus::REMOVED,
     final_url: 'https://tight-horde.biz',
-    id: 'b80d45ea-79e7-4219-bc91-55243dac6533',
+    id: '781fcda0-0ac8-4cf6-9b15-145e5f4546ca',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-12T04:59:09.735Z')
+    updated_at: DateTime.iso8601('2024-07-12T14:52:54.105Z')
   ),
   connection_id: '<id>',
   id: '<id>'

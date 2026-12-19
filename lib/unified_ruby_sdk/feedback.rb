@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(performance_feedback: Models::Shared::PerformanceFeedback, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePerformanceFeedbackQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePerformanceFeedbackResponse) }
     def create_performance_feedback(performance_feedback:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_performance_feedback - Create a feedback
-      # Creates a PerformanceFeedback. Provide the unified PerformanceFeedback fields in the request body; they are mapped to the provider's API. Returns the created PerformanceFeedback.
+      # Creates a PerformanceFeedback. Provide the unified PerformanceFeedback fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceFeedback.
       request = Models::Operations::CreatePerformanceFeedbackRequest.new(
         performance_feedback: performance_feedback,
         connection_id: connection_id,

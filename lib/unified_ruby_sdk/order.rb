@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(accounting_order: Models::Shared::AccountingOrder, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingOrderQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingOrderResponse) }
     def create_accounting_order(accounting_order:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_order - Create an order
-      # Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Returns the created AccountingOrder.
+      # Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
       #
       # @deprecated method: This will be removed in a future release, please migrate away from it as soon as possible.
       request = Models::Operations::CreateAccountingOrderRequest.new(
@@ -178,7 +178,7 @@ module UnifiedRubySDK
     sig { params(assessment_order: Models::Shared::AssessmentOrder, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAssessmentOrderQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAssessmentOrderResponse) }
     def create_assessment_order(assessment_order:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_assessment_order - Create an order
-      # Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Returns the created AssessmentOrder.
+      # Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AssessmentOrder.
       request = Models::Operations::CreateAssessmentOrderRequest.new(
         assessment_order: assessment_order,
         connection_id: connection_id,
@@ -310,7 +310,7 @@ module UnifiedRubySDK
     sig { params(printing_order: Models::Shared::PrintingOrder, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePrintingOrderQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePrintingOrderResponse) }
     def create_printing_order(printing_order:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_printing_order - Create an order
-      # Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Returns the created PrintingOrder.
+      # Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingOrder.
       request = Models::Operations::CreatePrintingOrderRequest.new(
         printing_order: printing_order,
         connection_id: connection_id,
@@ -1034,7 +1034,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingOrderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingOrderResponse) }
     def patch_accounting_order(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_order - Update an order
-      # Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+      # Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       #
       # @deprecated method: This will be removed in a future release, please migrate away from it as soon as possible.
       url, params = @sdk_configuration.get_server_details
@@ -1162,7 +1162,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAssessmentOrderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAssessmentOrderResponse) }
     def patch_assessment_order(request:, timeout_ms: nil, http_headers: nil)
       # patch_assessment_order - Update an order
-      # Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+      # Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1288,7 +1288,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPrintingOrderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPrintingOrderResponse) }
     def patch_printing_order(request:, timeout_ms: nil, http_headers: nil)
       # patch_printing_order - Update an order
-      # Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+      # Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1658,7 +1658,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingOrderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingOrderResponse) }
     def update_accounting_order(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_order - Update an order
-      # Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+      # Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       #
       # @deprecated method: This will be removed in a future release, please migrate away from it as soon as possible.
       url, params = @sdk_configuration.get_server_details
@@ -1786,7 +1786,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAssessmentOrderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAssessmentOrderResponse) }
     def update_assessment_order(request:, timeout_ms: nil, http_headers: nil)
       # update_assessment_order - Update an order
-      # Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+      # Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1912,7 +1912,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePrintingOrderRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePrintingOrderResponse) }
     def update_printing_order(request:, timeout_ms: nil, http_headers: nil)
       # update_printing_order - Update an order
-      # Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+      # Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

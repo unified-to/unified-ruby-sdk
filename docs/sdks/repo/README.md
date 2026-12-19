@@ -37,7 +37,7 @@
 
 ## create_repo_branch
 
-Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Returns the created RepoBranch.
+Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoBranch.
 
 ### Example Usage
 
@@ -53,11 +53,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.repo.create_repo_branch(repo_branch: Models::Shared::RepoBranch.new(
   created_at: DateTime.iso8601('2019-02-24T09:33:48.540Z'),
-  id: 'a5bc77f9-3452-4a0e-a9e1-3454c155ea29',
+  id: '90d831c1-471d-4214-9b9a-bb82bead210f',
   metadata: [],
   name: 'feed-generate',
   repo_id: '<id>',
-  updated_at: DateTime.iso8601('2020-01-13T21:45:36.886Z')
+  updated_at: DateTime.iso8601('2020-01-14T00:30:40.133Z')
 ), connection_id: '<id>')
 
 unless res.repo_branch.nil?
@@ -87,7 +87,7 @@ end
 
 ## create_repo_commit
 
-Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Returns the created RepoCommit.
+Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoCommit.
 
 ### Example Usage
 
@@ -103,14 +103,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.repo.create_repo_commit(repo_commit: Models::Shared::RepoCommit.new(
   created_at: DateTime.iso8601('2020-07-12T16:20:42.520Z'),
-  id: '135c90f0-7fce-4907-9fde-36f0f1f6bb6c',
+  id: '305441c4-9273-4bcd-b371-27fb54043e90',
   lines_added: 313.0,
   lines_changed: 659.0,
   lines_deleted: 482.0,
   message: 'input bluetooth circuit',
   metadata: [],
   repo_id: '<id>',
-  updated_at: DateTime.iso8601('2023-06-26T21:55:25.287Z')
+  updated_at: DateTime.iso8601('2023-06-27T09:04:14.470Z')
 ), connection_id: '<id>')
 
 unless res.repo_commit.nil?
@@ -140,7 +140,7 @@ end
 
 ## create_repo_organization
 
-Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Returns the created RepoOrganization.
+Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoOrganization.
 
 ### Example Usage
 
@@ -158,10 +158,10 @@ res = s.repo.create_repo_organization(repo_organization: Models::Shared::RepoOrg
   avatar_url: 'https://picsum.photos/seed/lrhLYL/442/3048',
   created_at: DateTime.iso8601('2022-07-07T00:18:40.748Z'),
   description: 'Stella coniuratio.',
-  id: '11e29102-62da-42b4-bffd-bab563f0f544',
+  id: 'e993fd09-7c3f-4a75-a6bb-35e1b614f125',
   metadata: [],
   name: 'Reilly, Schamberger and Dickens',
-  updated_at: DateTime.iso8601('2023-09-05T19:40:25.979Z'),
+  updated_at: DateTime.iso8601('2023-09-06T02:01:56.420Z'),
   web_url: 'https://authorized-convection.name/'
 ), connection_id: '<id>')
 
@@ -192,7 +192,7 @@ end
 
 ## create_repo_pullrequest
 
-Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Returns the created RepoPullrequest.
+Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoPullrequest.
 
 ### Example Usage
 
@@ -207,9 +207,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.repo.create_repo_pullrequest(repo_pullrequest: Models::Shared::RepoPullrequest.new(
-  closed_at: DateTime.iso8601('2025-06-05T03:33:53.509Z'),
+  closed_at: DateTime.iso8601('2025-06-05T18:02:12.168Z'),
   created_at: DateTime.iso8601('2023-02-27T09:37:13.663Z'),
-  id: 'f8e38d85-3c7c-4ec4-b5e4-18bf923806d9',
+  id: '4965f8a8-cb65-4e25-bdcf-2a4ba945a6ff',
   labels: [
     'crudelis',
     'uxor',
@@ -218,7 +218,7 @@ res = s.repo.create_repo_pullrequest(repo_pullrequest: Models::Shared::RepoPullr
   notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
   status: Models::Shared::RepoPullrequestStatus::APPROVED,
   title: 'compress redundant application',
-  updated_at: DateTime.iso8601('2026-03-04T05:09:24.813Z')
+  updated_at: DateTime.iso8601('2026-03-05T00:22:46.737Z')
 ), connection_id: '<id>')
 
 unless res.repo_pullrequest.nil?
@@ -248,7 +248,7 @@ end
 
 ## create_repo_repository
 
-Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Returns the created RepoRepository.
+Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoRepository.
 
 ### Example Usage
 
@@ -265,11 +265,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.repo.create_repo_repository(repo_repository: Models::Shared::RepoRepository.new(
   created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
   description: 'Armarium suus depono apostolus.',
-  id: '75bf7507-cf34-424b-9240-1bf9cc941d43',
+  id: '360e674a-9677-4ded-bb8c-bfcbec96996b',
   is_private: false,
   metadata: [],
   name: 'intently-book',
-  updated_at: DateTime.iso8601('2024-03-13T12:00:14.226Z'),
+  updated_at: DateTime.iso8601('2024-03-13T17:12:01.601Z'),
   web_url: 'https://evil-pantyhose.name'
 ), connection_id: '<id>')
 
@@ -735,7 +735,7 @@ end
 
 ## patch_repo_branch
 
-Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -753,11 +753,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchRepoBranchRequest.new(
   repo_branch: Models::Shared::RepoBranch.new(
     created_at: DateTime.iso8601('2019-02-24T09:33:48.540Z'),
-    id: '1ce9929c-4456-4aea-926b-4916ec2c0339',
+    id: '5626a9a0-4056-49a9-9158-77644cba25b8',
     metadata: [],
     name: 'feed-generate',
     repo_id: '<id>',
-    updated_at: DateTime.iso8601('2020-01-13T21:45:36.886Z')
+    updated_at: DateTime.iso8601('2020-01-14T00:30:40.133Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -788,7 +788,7 @@ end
 
 ## patch_repo_commit
 
-Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -806,14 +806,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchRepoCommitRequest.new(
   repo_commit: Models::Shared::RepoCommit.new(
     created_at: DateTime.iso8601('2020-07-12T16:20:42.520Z'),
-    id: '87d3d20d-7f2b-4085-9bae-1c8d2505ddf3',
+    id: 'af51b83b-0ab8-4320-ac79-5d5129213cb5',
     lines_added: 313.0,
     lines_changed: 659.0,
     lines_deleted: 482.0,
     message: 'input bluetooth circuit',
     metadata: [],
     repo_id: '<id>',
-    updated_at: DateTime.iso8601('2023-06-26T21:55:25.290Z')
+    updated_at: DateTime.iso8601('2023-06-27T09:04:14.472Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -844,7 +844,7 @@ end
 
 ## patch_repo_organization
 
-Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -864,10 +864,10 @@ req = Models::Operations::PatchRepoOrganizationRequest.new(
     avatar_url: 'https://picsum.photos/seed/lrhLYL/442/3048',
     created_at: DateTime.iso8601('2022-07-07T00:18:40.748Z'),
     description: 'Stella coniuratio.',
-    id: '019c4846-51e9-4947-b883-cbd675b60da6',
+    id: 'f2dcfa63-5577-40d9-815d-b52e61f57055',
     metadata: [],
     name: 'Reilly, Schamberger and Dickens',
-    updated_at: DateTime.iso8601('2023-09-05T19:40:25.980Z'),
+    updated_at: DateTime.iso8601('2023-09-06T02:01:56.422Z'),
     web_url: 'https://authorized-convection.name/'
   ),
   connection_id: '<id>',
@@ -899,7 +899,7 @@ end
 
 ## patch_repo_pullrequest
 
-Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -916,9 +916,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchRepoPullrequestRequest.new(
   repo_pullrequest: Models::Shared::RepoPullrequest.new(
-    closed_at: DateTime.iso8601('2025-06-05T03:33:53.513Z'),
+    closed_at: DateTime.iso8601('2025-06-05T18:02:12.172Z'),
     created_at: DateTime.iso8601('2023-02-27T09:37:13.663Z'),
-    id: 'c547629d-ced5-4d40-a1d7-2be1921fbd61',
+    id: '1f9c33c5-febc-455e-8d59-34ab4b67f0d3',
     labels: [
       'crudelis',
       'uxor',
@@ -927,7 +927,7 @@ req = Models::Operations::PatchRepoPullrequestRequest.new(
     notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
     status: Models::Shared::RepoPullrequestStatus::APPROVED,
     title: 'compress redundant application',
-    updated_at: DateTime.iso8601('2026-03-04T05:09:24.818Z')
+    updated_at: DateTime.iso8601('2026-03-05T00:22:46.742Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -958,7 +958,7 @@ end
 
 ## patch_repo_repository
 
-Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -977,11 +977,11 @@ req = Models::Operations::PatchRepoRepositoryRequest.new(
   repo_repository: Models::Shared::RepoRepository.new(
     created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
     description: 'Armarium suus depono apostolus.',
-    id: 'eff52e9a-1242-42f0-a2fe-27f44a174a8e',
+    id: '4e0b7bcb-01d2-4912-8324-17047c57ccca',
     is_private: false,
     metadata: [],
     name: 'intently-book',
-    updated_at: DateTime.iso8601('2024-03-13T12:00:14.227Z'),
+    updated_at: DateTime.iso8601('2024-03-13T17:12:01.602Z'),
     web_url: 'https://evil-pantyhose.name'
   ),
   connection_id: '<id>',
@@ -1223,7 +1223,7 @@ end
 
 ## update_repo_branch
 
-Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1241,11 +1241,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateRepoBranchRequest.new(
   repo_branch: Models::Shared::RepoBranch.new(
     created_at: DateTime.iso8601('2019-02-24T09:33:48.540Z'),
-    id: '1ce9929c-4456-4aea-926b-4916ec2c0339',
+    id: '5626a9a0-4056-49a9-9158-77644cba25b8',
     metadata: [],
     name: 'feed-generate',
     repo_id: '<id>',
-    updated_at: DateTime.iso8601('2020-01-13T21:45:36.886Z')
+    updated_at: DateTime.iso8601('2020-01-14T00:30:40.133Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1276,7 +1276,7 @@ end
 
 ## update_repo_commit
 
-Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1294,14 +1294,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateRepoCommitRequest.new(
   repo_commit: Models::Shared::RepoCommit.new(
     created_at: DateTime.iso8601('2020-07-12T16:20:42.520Z'),
-    id: '87d3d20d-7f2b-4085-9bae-1c8d2505ddf3',
+    id: 'af51b83b-0ab8-4320-ac79-5d5129213cb5',
     lines_added: 313.0,
     lines_changed: 659.0,
     lines_deleted: 482.0,
     message: 'input bluetooth circuit',
     metadata: [],
     repo_id: '<id>',
-    updated_at: DateTime.iso8601('2023-06-26T21:55:25.290Z')
+    updated_at: DateTime.iso8601('2023-06-27T09:04:14.472Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1332,7 +1332,7 @@ end
 
 ## update_repo_organization
 
-Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1352,10 +1352,10 @@ req = Models::Operations::UpdateRepoOrganizationRequest.new(
     avatar_url: 'https://picsum.photos/seed/lrhLYL/442/3048',
     created_at: DateTime.iso8601('2022-07-07T00:18:40.748Z'),
     description: 'Stella coniuratio.',
-    id: '019c4846-51e9-4947-b883-cbd675b60da6',
+    id: 'f2dcfa63-5577-40d9-815d-b52e61f57055',
     metadata: [],
     name: 'Reilly, Schamberger and Dickens',
-    updated_at: DateTime.iso8601('2023-09-05T19:40:25.980Z'),
+    updated_at: DateTime.iso8601('2023-09-06T02:01:56.422Z'),
     web_url: 'https://authorized-convection.name/'
   ),
   connection_id: '<id>',
@@ -1387,7 +1387,7 @@ end
 
 ## update_repo_pullrequest
 
-Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1404,9 +1404,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateRepoPullrequestRequest.new(
   repo_pullrequest: Models::Shared::RepoPullrequest.new(
-    closed_at: DateTime.iso8601('2025-06-05T03:33:53.513Z'),
+    closed_at: DateTime.iso8601('2025-06-05T18:02:12.172Z'),
     created_at: DateTime.iso8601('2023-02-27T09:37:13.663Z'),
-    id: 'c547629d-ced5-4d40-a1d7-2be1921fbd61',
+    id: '1f9c33c5-febc-455e-8d59-34ab4b67f0d3',
     labels: [
       'crudelis',
       'uxor',
@@ -1415,7 +1415,7 @@ req = Models::Operations::UpdateRepoPullrequestRequest.new(
     notes: 'Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.',
     status: Models::Shared::RepoPullrequestStatus::APPROVED,
     title: 'compress redundant application',
-    updated_at: DateTime.iso8601('2026-03-04T05:09:24.818Z')
+    updated_at: DateTime.iso8601('2026-03-05T00:22:46.742Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1446,7 +1446,7 @@ end
 
 ## update_repo_repository
 
-Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1465,11 +1465,11 @@ req = Models::Operations::UpdateRepoRepositoryRequest.new(
   repo_repository: Models::Shared::RepoRepository.new(
     created_at: DateTime.iso8601('2023-06-12T09:42:00.080Z'),
     description: 'Armarium suus depono apostolus.',
-    id: 'eff52e9a-1242-42f0-a2fe-27f44a174a8e',
+    id: '4e0b7bcb-01d2-4912-8324-17047c57ccca',
     is_private: false,
     metadata: [],
     name: 'intently-book',
-    updated_at: DateTime.iso8601('2024-03-13T12:00:14.227Z'),
+    updated_at: DateTime.iso8601('2024-03-13T17:12:01.602Z'),
     web_url: 'https://evil-pantyhose.name'
   ),
   connection_id: '<id>',

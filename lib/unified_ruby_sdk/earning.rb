@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(hris_earning: Models::Shared::HrisEarning, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisEarningQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisEarningResponse) }
     def create_hris_earning(hris_earning:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_earning - Create an earning
-      # Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Returns the created HrisEarning.
+      # Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEarning.
       request = Models::Operations::CreateHrisEarningRequest.new(
         hris_earning: hris_earning,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisEarningRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisEarningResponse) }
     def patch_hris_earning(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_earning - Update an earning
-      # Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+      # Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisEarningRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisEarningResponse) }
     def update_hris_earning(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_earning - Update an earning
-      # Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+      # Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

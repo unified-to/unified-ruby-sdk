@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ads_organization: Models::Shared::AdsOrganization, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsOrganizationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsOrganizationResponse) }
     def create_ads_organization(ads_organization:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_organization - Create an organization
-      # Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Returns the created AdsOrganization.
+      # Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsOrganization.
       request = Models::Operations::CreateAdsOrganizationRequest.new(
         ads_organization: ads_organization,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(genai_organization: Models::Shared::GenaiOrganization, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateGenaiOrganizationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateGenaiOrganizationResponse) }
     def create_genai_organization(genai_organization:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_genai_organization - Create an organization
-      # Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Returns the created GenaiOrganization.
+      # Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiOrganization.
       request = Models::Operations::CreateGenaiOrganizationRequest.new(
         genai_organization: genai_organization,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(repo_organization: Models::Shared::RepoOrganization, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateRepoOrganizationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateRepoOrganizationResponse) }
     def create_repo_organization(repo_organization:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_repo_organization - Create an organization
-      # Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Returns the created RepoOrganization.
+      # Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoOrganization.
       request = Models::Operations::CreateRepoOrganizationRequest.new(
         repo_organization: repo_organization,
         connection_id: connection_id,
@@ -1376,7 +1376,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsOrganizationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsOrganizationResponse) }
     def patch_ads_organization(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_organization - Update an organization
-      # Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+      # Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1502,7 +1502,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchGenaiOrganizationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchGenaiOrganizationResponse) }
     def patch_genai_organization(request:, timeout_ms: nil, http_headers: nil)
       # patch_genai_organization - Update an organization
-      # Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+      # Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1628,7 +1628,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchRepoOrganizationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchRepoOrganizationResponse) }
     def patch_repo_organization(request:, timeout_ms: nil, http_headers: nil)
       # patch_repo_organization - Update an organization
-      # Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+      # Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2117,7 +2117,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsOrganizationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsOrganizationResponse) }
     def update_ads_organization(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_organization - Update an organization
-      # Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+      # Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2243,7 +2243,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateGenaiOrganizationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateGenaiOrganizationResponse) }
     def update_genai_organization(request:, timeout_ms: nil, http_headers: nil)
       # update_genai_organization - Update an organization
-      # Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+      # Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2369,7 +2369,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateRepoOrganizationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateRepoOrganizationResponse) }
     def update_repo_organization(request:, timeout_ms: nil, http_headers: nil)
       # update_repo_organization - Update an organization
-      # Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+      # Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

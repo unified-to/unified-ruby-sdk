@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(property_listing: Models::Shared::PropertyListing, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyListingQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyListingResponse) }
     def create_property_listing(property_listing:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_listing - Create a listing
-      # Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Returns the created PropertyListing.
+      # Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyListing.
       request = Models::Operations::CreatePropertyListingRequest.new(
         property_listing: property_listing,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyListingRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyListingResponse) }
     def patch_property_listing(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_listing - Update a listing
-      # Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+      # Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyListingRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyListingResponse) }
     def update_property_listing(request:, timeout_ms: nil, http_headers: nil)
       # update_property_listing - Update a listing
-      # Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+      # Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

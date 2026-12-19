@@ -57,7 +57,7 @@
 
 ## create_ats_activity
 
-Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Returns the created AtsActivity.
+Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsActivity.
 
 ### Example Usage
 
@@ -74,7 +74,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.ats.create_ats_activity(ats_activity: Models::Shared::AtsActivity.new(
   created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
   description: 'Reprehenderit.',
-  id: '95e4838f-f9a7-4efd-8423-e544843c97c3',
+  id: 'ff61e7ff-8e6b-4bea-ade7-2f2c349c0d3b',
   is_private: false,
   metadata: [
     Models::Shared::AtsMetadata.new(
@@ -82,7 +82,7 @@ res = s.ats.create_ats_activity(ats_activity: Models::Shared::AtsActivity.new(
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '6d457b4f-59da-4510-a3ef-f9c1ba179443',
+      id: '6c70b033-5d77-49b3-9249-4a18017cf621',
       namespace: 'activity',
       slug: 'verto',
       value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -91,7 +91,7 @@ res = s.ats.create_ats_activity(ats_activity: Models::Shared::AtsActivity.new(
   sub_type: 'TASK',
   title: 'Amplus sapiente cimentarius.',
   type: Models::Shared::AtsActivityType::TASK,
-  updated_at: DateTime.iso8601('2026-05-24T16:51:51.865Z')
+  updated_at: DateTime.iso8601('2026-05-25T13:58:26.811Z')
 ), connection_id: '<id>')
 
 unless res.ats_activity.nil?
@@ -121,7 +121,7 @@ end
 
 ## create_ats_application
 
-Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Returns the created AtsApplication.
+Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsApplication.
 
 ### Example Usage
 
@@ -137,17 +137,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.ats.create_ats_application(ats_application: Models::Shared::AtsApplication.new(
   answers: [],
-  applied_at: DateTime.iso8601('2025-11-06T09:15:10.777Z'),
+  applied_at: DateTime.iso8601('2025-11-07T00:59:45.916Z'),
   created_at: DateTime.iso8601('2023-10-17T07:19:48.787Z'),
-  hired_at: DateTime.iso8601('2026-07-01T05:41:11.158Z'),
-  id: 'ec847cf2-dba4-4d82-bdaa-3be2e634d032',
+  hired_at: DateTime.iso8601('2026-07-02T02:23:38.672Z'),
+  id: 'bb5b7fa0-69fd-4c2b-9c63-c2c11d6d8a2c',
   metadata: [
     Models::Shared::AtsMetadata.new(
       extra_data: {
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: 'cdbf7ffc-ade7-43b1-b007-87ba3de8fe1b',
+      id: '40b6fa24-1f41-4b0b-92a7-160be6cac201',
       namespace: 'application',
       slug: 'arguo',
       value: 'Defessus occaecati adflicto caecus claustrum annus addo.'
@@ -156,12 +156,12 @@ res = s.ats.create_ats_application(ats_application: Models::Shared::AtsApplicati
   offers: [],
   original_status: 'caput',
   original_substatus: 'admiratio',
-  rejected_at: DateTime.iso8601('2026-12-08T00:17:36.467Z'),
+  rejected_at: DateTime.iso8601('2026-12-09T00:21:00.335Z'),
   rejected_reason: 'Talio credo vomica allatus stella.',
   source: 'alii',
   status: Models::Shared::AtsApplicationStatus::REVIEWING,
   summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-  updated_at: DateTime.iso8601('2026-12-15T05:11:17.381Z')
+  updated_at: DateTime.iso8601('2026-12-16T05:23:44.846Z')
 ), connection_id: '<id>')
 
 unless res.ats_application.nil?
@@ -191,7 +191,7 @@ end
 
 ## create_ats_candidate
 
-Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Returns the created AtsCandidate.
+Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCandidate.
 
 ### Example Usage
 
@@ -219,18 +219,18 @@ res = s.ats.create_ats_candidate(ats_candidate: Models::Shared::AtsCandidate.new
   date_of_birth: DateTime.iso8601('1994-07-05T19:48:57.631Z'),
   education: [
     Models::Shared::AtsCandidateEducation.new(
-      degree: 'wilt powerfully',
+      degree: 'decide wise',
       end_at: DateTime.iso8601('1978-04-14T07:58:36.326Z'),
-      field_of_study: 'totam',
-      institution: 'Wunsch - Grimes-Heller',
+      field_of_study: 'cui',
+      institution: 'Kutch, Flatley and Schumm',
       level: 'phd',
       start_at: DateTime.iso8601('1994-06-09T13:31:39.059Z')
     ),
     Models::Shared::AtsCandidateEducation.new(
-      degree: 'substantial yum',
+      degree: 'ironclad where',
       end_at: DateTime.iso8601('1989-09-06T03:32:39.901Z'),
-      field_of_study: 'commodi',
-      institution: 'Franecki and Sons',
+      field_of_study: 'admiratio',
+      institution: 'Hand Inc',
       level: 'highschool',
       start_at: DateTime.iso8601('1992-11-28T20:23:20.311Z')
     ),
@@ -245,22 +245,26 @@ res = s.ats.create_ats_candidate(ats_candidate: Models::Shared::AtsCandidate.new
   experiences: [
     Models::Shared::AtsCandidateExperience.new(
       company_name: 'Mayert - Rohan',
+      description: 'Demonstro surgo sperno ustulo usitas curtus tactus consequuntur carpo.',
       end_at: DateTime.iso8601('1974-03-01T17:02:58.824Z'),
+      is_current: false,
       start_at: DateTime.iso8601('1999-09-21T22:12:51.663Z'),
       title: 'Central Response Designer'
     ),
     Models::Shared::AtsCandidateExperience.new(
-      company_name: 'Padberg, Keeling and Franey',
+      company_name: 'Buckridge and Sons',
+      description: 'Conscendo ipsa ara avaritia amplus.',
       end_at: DateTime.iso8601('2004-10-14T14:01:00.717Z'),
+      is_current: true,
       start_at: DateTime.iso8601('1996-12-15T04:12:04.582Z'),
-      title: 'Central Communications Producer'
+      title: 'Principal Brand Strategist'
     ),
   ],
   first_name: 'Alyce',
-  has_do_not_contact: false,
-  id: '8e4e481b-9a30-4be6-87d1-623ce7e4ef10',
+  has_do_not_contact: true,
+  id: 'fd04c1f7-40bd-4b92-a59f-22324117286f',
   image_url: 'https://avatars.githubusercontent.com/u/99913246',
-  is_private: true,
+  is_private: false,
   job_ids: [],
   last_name: 'Rempel',
   link_urls: [
@@ -272,23 +276,23 @@ res = s.ats.create_ats_candidate(ats_candidate: Models::Shared::AtsCandidate.new
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '32b4d6d7-4d58-41e7-a903-1b304df1c8f9',
+      id: '2f0949b6-36e9-4878-844d-97c3ee3add4a',
       namespace: 'custom',
       slug: 'custom_field',
-      value: 'chirographum'
+      value: 'sperno'
     ),
   ],
   name: 'Alyce Rempel',
   origin: Models::Shared::Origin::AGENCY,
   skills: [
-    'curvo',
-    'voveo',
+    'vobis',
+    'acquiro',
   ],
   sources: [
     'tripudio',
     'volup',
   ],
-  summary: 'Spero nostrum damnatio averto pecus cervus aspicio. Stabilis thesis admiratio. Acquiro sperno voluptate laboriosam comitatus teres doloribus canonicus considero tersus.',
+  summary: 'Laboriosam comitatus teres doloribus canonicus considero tersus adsuesco toties clam. Vulgo vesco venio absorbeo attonbitus complectus amor admitto occaecati. Curo deorsum conspergo ultio considero.',
   tags: [
     'alo',
   ],
@@ -299,7 +303,7 @@ res = s.ats.create_ats_candidate(ats_candidate: Models::Shared::AtsCandidate.new
     ),
   ],
   title: 'Internal Paradigm Consultant',
-  updated_at: DateTime.iso8601('2024-05-09T00:52:03.773Z'),
+  updated_at: DateTime.iso8601('2024-05-09T05:10:38.615Z'),
   web_url: 'https://light-meander.com/'
 ), connection_id: '<id>')
 
@@ -330,7 +334,7 @@ end
 
 ## create_ats_company
 
-Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Returns the created AtsCompany.
+Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCompany.
 
 ### Example Usage
 
@@ -352,10 +356,10 @@ res = s.ats.create_ats_company(ats_company: Models::Shared::AtsCompany.new(
       type: Models::Shared::AtsFeeType::CONTINGENCY
     ),
   ],
-  id: '2f939906-ba6a-41c2-918d-a9d2104d2236',
+  id: '449858d3-6315-465a-8fdc-38cfe9d44d91',
   name: 'Streich, Mohr and Barton',
   phone: '245-586-5728 x0090',
-  updated_at: DateTime.iso8601('2020-10-12T08:23:54.548Z'),
+  updated_at: DateTime.iso8601('2020-10-12T13:04:35.377Z'),
   website_url: 'https://www.streichmohr.com'
 ), connection_id: '<id>')
 
@@ -386,7 +390,7 @@ end
 
 ## create_ats_document
 
-Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Returns the created AtsDocument.
+Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsDocument.
 
 ### Example Usage
 
@@ -404,10 +408,10 @@ res = s.ats.create_ats_document(ats_document: Models::Shared::AtsDocument.new(
   created_at: DateTime.iso8601('2021-08-20T08:00:27.437Z'),
   document_url: 'https://thin-video.org/',
   filename: 'reggie_langosh_resume.pdf',
-  id: '7748ed94-9e12-4b95-8363-c30119c9e442',
+  id: '96827015-0d11-4bb1-adfa-cc40fbd272d6',
   metadata: [],
   type: Models::Shared::AtsDocumentType::COVER_LETTER,
-  updated_at: DateTime.iso8601('2022-12-21T18:13:23.869Z')
+  updated_at: DateTime.iso8601('2022-12-22T00:18:53.067Z')
 ), connection_id: '<id>')
 
 unless res.ats_document.nil?
@@ -437,7 +441,7 @@ end
 
 ## create_ats_interview
 
-Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Returns the created AtsInterview.
+Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsInterview.
 
 ### Example Usage
 
@@ -454,13 +458,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.ats.create_ats_interview(ats_interview: Models::Shared::AtsInterview.new(
   created_at: DateTime.iso8601('2021-11-28T03:14:47.774Z'),
   end_at: DateTime.iso8601('2021-12-08T06:33:19.583Z'),
-  id: '890ed075-ff05-40a3-a649-def1ecb7a381',
+  id: 'a5f779bb-31c3-4be1-881c-66543ea7f6d8',
   location: '9604 S Pine Street',
   meeting_url: 'https://gummy-battle.name/',
   metadata: [],
   start_at: DateTime.iso8601('2021-12-08T06:03:19.583Z'),
   status: Models::Shared::AtsInterviewStatus::SCHEDULED,
-  updated_at: DateTime.iso8601('2023-10-15T05:44:32.891Z')
+  updated_at: DateTime.iso8601('2023-10-15T14:45:42.971Z')
 ), connection_id: '<id>')
 
 unless res.ats_interview.nil?
@@ -490,7 +494,7 @@ end
 
 ## create_ats_job
 
-Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Returns the created AtsJob.
+Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsJob.
 
 ### Example Usage
 
@@ -542,7 +546,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
     ),
   ],
   hiring_managers: [],
-  id: '37aef6b4-ca26-425f-baba-3df943b95e13',
+  id: '52a5ed31-b308-4f0c-8d9e-1c8448240ba6',
   industry: 'Refined Ceramic Keyboard',
   language_locale: 'en',
   metadata: [
@@ -551,7 +555,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '8602a864-61c2-49c2-b194-7c17e94e628b',
+      id: '6e808829-687a-4021-94d3-3c28fcfdfede',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'cursus'
@@ -564,7 +568,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
   openings: [
     Models::Shared::AtsJobOpening.new(
       close_reason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-      opened_at: DateTime.iso8601('2026-07-29T10:51:16.476Z'),
+      opened_at: DateTime.iso8601('2026-07-30T08:26:16.830Z'),
       status: Models::Shared::AtsJobOpeningStatus::OPEN
     ),
   ],
@@ -578,14 +582,14 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
         region: 'Utah',
         region_code: 'NE'
       ),
-      created_at: DateTime.iso8601('2026-09-25T04:36:29.429Z'),
+      created_at: DateTime.iso8601('2026-09-26T03:17:08.965Z'),
       description: 'Sublime.',
-      id: '245f81b4-1909-4421-967a-bc45bd8a1f59',
+      id: '4f16654c-20fa-40c8-ab6b-731983de6ed3',
       is_active: false,
       location: '5699 Purdy Motorway',
       name: 'Legacy Implementation Orchestrator',
       posting_url: 'https://elementary-privilege.com/',
-      updated_at: DateTime.iso8601('2026-10-22T17:55:43.588Z')
+      updated_at: DateTime.iso8601('2026-10-23T17:07:43.012Z')
     ),
   ],
   public_job_urls: [
@@ -595,7 +599,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
   questions: [
     Models::Shared::AtsJobQuestion.new(
       description: 'Capitulus.',
-      id: '52c2cb53-ad03-4dd1-935d-61b33e7d836a',
+      id: 'c84bf65f-26fc-4bac-85bf-43b88a2c718b',
       max_length: 214.0,
       min_length: 1.0,
       options: [
@@ -608,7 +612,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
       type: Models::Shared::AtsJobQuestionType::TEXT
     ),
     Models::Shared::AtsJobQuestion.new(
-      id: 'c8de2c7c-a04a-4490-b139-796e517c8b1c',
+      id: '99904416-7fc8-45e9-9081-dbeff756de2a',
       max_length: 309.0,
       min_length: 1.0,
       options: [
@@ -621,7 +625,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
     ),
     Models::Shared::AtsJobQuestion.new(
       description: 'Confero trepide.',
-      id: '5c2f1fa0-92c1-43d0-8aec-25244941b041',
+      id: 'b5f47e8d-ac02-4220-bba8-c21f2cdcbe0f',
       max_length: 428.0,
       min_length: 1.0,
       options: [
@@ -639,7 +643,7 @@ res = s.ats.create_ats_job(ats_job: Models::Shared::AtsJob.new(
   ],
   status: Models::Shared::AtsJobStatus::ARCHIVED,
   summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-  updated_at: DateTime.iso8601('2026-04-15T04:49:22.291Z')
+  updated_at: DateTime.iso8601('2026-04-16T00:24:42.078Z')
 ), connection_id: '<id>')
 
 unless res.ats_job.nil?
@@ -669,7 +673,7 @@ end
 
 ## create_ats_scorecard
 
-Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Returns the created AtsScorecard.
+Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsScorecard.
 
 ### Example Usage
 
@@ -686,7 +690,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.ats.create_ats_scorecard(ats_scorecard: Models::Shared::AtsScorecard.new(
   comment: 'Aliquam.',
   created_at: DateTime.iso8601('2022-02-20T17:09:45.498Z'),
-  id: 'f9778ce0-4c29-4f60-a2c3-2fdbdd1438fd',
+  id: '0ecf2401-a9a1-421d-811e-6b377365922c',
   metadata: [],
   questions: [
     Models::Shared::AtsScorecardQuestion.new(
@@ -700,7 +704,7 @@ res = s.ats.create_ats_scorecard(ats_scorecard: Models::Shared::AtsScorecard.new
     ),
   ],
   recommendation: Models::Shared::Recommendation::STRONG_YES,
-  updated_at: DateTime.iso8601('2023-06-21T13:24:47.255Z')
+  updated_at: DateTime.iso8601('2023-06-21T20:06:24.135Z')
 ), connection_id: '<id>')
 
 unless res.ats_scorecard.nil?
@@ -1513,7 +1517,7 @@ end
 
 ## patch_ats_activity
 
-Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1532,7 +1536,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
   ats_activity: Models::Shared::AtsActivity.new(
     created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
     description: 'Reprehenderit.',
-    id: 'c68d6af0-8e48-40c5-bece-f2d854d745fc',
+    id: 'd9c4613e-5127-42a1-a7ac-6829721fb613',
     is_private: false,
     metadata: [
       Models::Shared::AtsMetadata.new(
@@ -1540,7 +1544,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '86e04d60-7fff-4ba4-aeb8-1f6e8a9e3c32',
+        id: 'c0233cd8-0845-4451-9119-dd9d3b85ecf6',
         namespace: 'activity',
         slug: 'verto',
         value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -1549,7 +1553,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
     sub_type: 'TASK',
     title: 'Amplus sapiente cimentarius.',
     type: Models::Shared::AtsActivityType::TASK,
-    updated_at: DateTime.iso8601('2026-05-24T16:51:51.875Z')
+    updated_at: DateTime.iso8601('2026-05-25T13:58:26.820Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1580,7 +1584,7 @@ end
 
 ## patch_ats_application
 
-Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1598,17 +1602,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAtsApplicationRequest.new(
   ats_application: Models::Shared::AtsApplication.new(
     answers: [],
-    applied_at: DateTime.iso8601('2025-11-06T09:15:10.785Z'),
+    applied_at: DateTime.iso8601('2025-11-07T00:59:45.923Z'),
     created_at: DateTime.iso8601('2023-10-17T07:19:48.787Z'),
-    hired_at: DateTime.iso8601('2026-07-01T05:41:11.169Z'),
-    id: '6340f219-1ff1-417b-b04c-138921f6fd3e',
+    hired_at: DateTime.iso8601('2026-07-02T02:23:38.682Z'),
+    id: '3800ded8-adc6-4ec1-8aa6-750f1993dea1',
     metadata: [
       Models::Shared::AtsMetadata.new(
         extra_data: {
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '994eb94e-1888-4c89-a716-86e00ffb27af',
+        id: '5121b5ef-98ea-4ea5-b881-5d7052372f23',
         namespace: 'application',
         slug: 'arguo',
         value: 'Defessus occaecati adflicto caecus claustrum annus addo.'
@@ -1617,12 +1621,12 @@ req = Models::Operations::PatchAtsApplicationRequest.new(
     offers: [],
     original_status: 'caput',
     original_substatus: 'admiratio',
-    rejected_at: DateTime.iso8601('2026-12-08T00:17:36.480Z'),
+    rejected_at: DateTime.iso8601('2026-12-09T00:21:00.346Z'),
     rejected_reason: 'Talio credo vomica allatus stella.',
     source: 'alii',
     status: Models::Shared::AtsApplicationStatus::REVIEWING,
     summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-    updated_at: DateTime.iso8601('2026-12-15T05:11:17.394Z')
+    updated_at: DateTime.iso8601('2026-12-16T05:23:44.857Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1653,7 +1657,7 @@ end
 
 ## patch_ats_candidate
 
-Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1683,18 +1687,18 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
     date_of_birth: DateTime.iso8601('1994-07-05T19:48:57.631Z'),
     education: [
       Models::Shared::AtsCandidateEducation.new(
-        degree: 'wilt powerfully',
+        degree: 'decide wise',
         end_at: DateTime.iso8601('1978-04-14T07:58:36.326Z'),
-        field_of_study: 'totam',
-        institution: 'Wunsch - Grimes-Heller',
+        field_of_study: 'cui',
+        institution: 'Kutch, Flatley and Schumm',
         level: 'phd',
         start_at: DateTime.iso8601('1994-06-09T13:31:39.059Z')
       ),
       Models::Shared::AtsCandidateEducation.new(
-        degree: 'substantial yum',
+        degree: 'ironclad where',
         end_at: DateTime.iso8601('1989-09-06T03:32:39.901Z'),
-        field_of_study: 'commodi',
-        institution: 'Franecki and Sons',
+        field_of_study: 'admiratio',
+        institution: 'Hand Inc',
         level: 'highschool',
         start_at: DateTime.iso8601('1992-11-28T20:23:20.311Z')
       ),
@@ -1709,22 +1713,26 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
     experiences: [
       Models::Shared::AtsCandidateExperience.new(
         company_name: 'Mayert - Rohan',
+        description: 'Demonstro surgo sperno ustulo usitas curtus tactus consequuntur carpo.',
         end_at: DateTime.iso8601('1974-03-01T17:02:58.824Z'),
+        is_current: false,
         start_at: DateTime.iso8601('1999-09-21T22:12:51.663Z'),
         title: 'Central Response Designer'
       ),
       Models::Shared::AtsCandidateExperience.new(
-        company_name: 'Padberg, Keeling and Franey',
+        company_name: 'Buckridge and Sons',
+        description: 'Conscendo ipsa ara avaritia amplus.',
         end_at: DateTime.iso8601('2004-10-14T14:01:00.717Z'),
+        is_current: true,
         start_at: DateTime.iso8601('1996-12-15T04:12:04.582Z'),
-        title: 'Central Communications Producer'
+        title: 'Principal Brand Strategist'
       ),
     ],
     first_name: 'Alyce',
-    has_do_not_contact: false,
-    id: '00940937-e116-4eca-aec2-b85eb2f3a0c3',
+    has_do_not_contact: true,
+    id: '82c8335a-e630-44a1-a225-c82fc201f1fb',
     image_url: 'https://avatars.githubusercontent.com/u/99913246',
-    is_private: true,
+    is_private: false,
     job_ids: [],
     last_name: 'Rempel',
     link_urls: [
@@ -1736,23 +1744,23 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '8cb3b40a-331b-47db-9e6b-2e53bb7e6729',
+        id: 'da37287a-77e6-4e63-b355-c932cd3e16e2',
         namespace: 'custom',
         slug: 'custom_field',
-        value: 'chirographum'
+        value: 'sperno'
       ),
     ],
     name: 'Alyce Rempel',
     origin: Models::Shared::Origin::AGENCY,
     skills: [
-      'curvo',
-      'voveo',
+      'vobis',
+      'acquiro',
     ],
     sources: [
       'tripudio',
       'volup',
     ],
-    summary: 'Spero nostrum damnatio averto pecus cervus aspicio. Stabilis thesis admiratio. Acquiro sperno voluptate laboriosam comitatus teres doloribus canonicus considero tersus.',
+    summary: 'Laboriosam comitatus teres doloribus canonicus considero tersus adsuesco toties clam. Vulgo vesco venio absorbeo attonbitus complectus amor admitto occaecati. Curo deorsum conspergo ultio considero.',
     tags: [
       'alo',
     ],
@@ -1763,7 +1771,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
       ),
     ],
     title: 'Internal Paradigm Consultant',
-    updated_at: DateTime.iso8601('2024-05-09T00:52:03.776Z'),
+    updated_at: DateTime.iso8601('2024-05-09T05:10:38.619Z'),
     web_url: 'https://light-meander.com/'
   ),
   connection_id: '<id>',
@@ -1795,7 +1803,7 @@ end
 
 ## patch_ats_company
 
-Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1819,10 +1827,10 @@ req = Models::Operations::PatchAtsCompanyRequest.new(
         type: Models::Shared::AtsFeeType::CONTINGENCY
       ),
     ],
-    id: '5879f7f5-edb2-41da-95fb-b9b7980e236c',
+    id: 'ac67e0a0-acf3-4276-ab75-b207490746ed',
     name: 'Streich, Mohr and Barton',
     phone: '245-586-5728 x0090',
-    updated_at: DateTime.iso8601('2020-10-12T08:23:54.550Z'),
+    updated_at: DateTime.iso8601('2020-10-12T13:04:35.379Z'),
     website_url: 'https://www.streichmohr.com'
   ),
   connection_id: '<id>',
@@ -1854,7 +1862,7 @@ end
 
 ## patch_ats_document
 
-Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1874,10 +1882,10 @@ req = Models::Operations::PatchAtsDocumentRequest.new(
     created_at: DateTime.iso8601('2021-08-20T08:00:27.437Z'),
     document_url: 'https://thin-video.org/',
     filename: 'reggie_langosh_resume.pdf',
-    id: '203067a2-fd2a-45c9-a493-c2bed6f1e3ac',
+    id: '516fa5a5-35e4-4e52-9822-f71cf417511e',
     metadata: [],
     type: Models::Shared::AtsDocumentType::COVER_LETTER,
-    updated_at: DateTime.iso8601('2022-12-21T18:13:23.871Z')
+    updated_at: DateTime.iso8601('2022-12-22T00:18:53.069Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1908,7 +1916,7 @@ end
 
 ## patch_ats_interview
 
-Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1927,13 +1935,13 @@ req = Models::Operations::PatchAtsInterviewRequest.new(
   ats_interview: Models::Shared::AtsInterview.new(
     created_at: DateTime.iso8601('2021-11-28T03:14:47.774Z'),
     end_at: DateTime.iso8601('2021-12-08T06:33:19.583Z'),
-    id: '2b9deed9-2eb1-4f02-868b-00c727f39ac2',
+    id: 'c4f7110f-10f7-43a5-b3f2-41156f9f92ab',
     location: '9604 S Pine Street',
     meeting_url: 'https://gummy-battle.name/',
     metadata: [],
     start_at: DateTime.iso8601('2021-12-08T06:03:19.583Z'),
     status: Models::Shared::AtsInterviewStatus::SCHEDULED,
-    updated_at: DateTime.iso8601('2023-10-15T05:44:32.893Z')
+    updated_at: DateTime.iso8601('2023-10-15T14:45:42.972Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1964,7 +1972,7 @@ end
 
 ## patch_ats_job
 
-Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2018,7 +2026,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
       ),
     ],
     hiring_managers: [],
-    id: '6a981b9c-2bf4-4d82-980e-233f2689045a',
+    id: 'e1cf31b2-ad34-482d-a3ea-c87c72095c80',
     industry: 'Refined Ceramic Keyboard',
     language_locale: 'en',
     metadata: [
@@ -2027,7 +2035,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '661750a1-c349-4ba9-9a7c-efa290ea2451',
+        id: '2e471ab5-0a02-4a6a-9d9a-383bd8ed8b5d',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'cursus'
@@ -2040,7 +2048,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
     openings: [
       Models::Shared::AtsJobOpening.new(
         close_reason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-        opened_at: DateTime.iso8601('2026-07-29T10:51:16.499Z'),
+        opened_at: DateTime.iso8601('2026-07-30T08:26:16.852Z'),
         status: Models::Shared::AtsJobOpeningStatus::OPEN
       ),
     ],
@@ -2054,14 +2062,14 @@ req = Models::Operations::PatchAtsJobRequest.new(
           region: 'Utah',
           region_code: 'NE'
         ),
-        created_at: DateTime.iso8601('2026-09-25T04:36:29.454Z'),
+        created_at: DateTime.iso8601('2026-09-26T03:17:08.987Z'),
         description: 'Sublime.',
-        id: '3dc43061-e1f6-4a16-9ad4-1b2302075aa8',
+        id: '3c8c0079-f24b-4301-b188-3f07aa508018',
         is_active: false,
         location: '5699 Purdy Motorway',
         name: 'Legacy Implementation Orchestrator',
         posting_url: 'https://elementary-privilege.com/',
-        updated_at: DateTime.iso8601('2026-10-22T17:55:43.614Z')
+        updated_at: DateTime.iso8601('2026-10-23T17:07:43.035Z')
       ),
     ],
     public_job_urls: [
@@ -2071,7 +2079,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
     questions: [
       Models::Shared::AtsJobQuestion.new(
         description: 'Capitulus.',
-        id: '5bc74f1f-c876-4b39-97c6-4cf9a6717c94',
+        id: 'ec8a25ee-9e63-4b28-98ed-6afd66a9441f',
         max_length: 214.0,
         min_length: 1.0,
         options: [
@@ -2084,7 +2092,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
         type: Models::Shared::AtsJobQuestionType::TEXT
       ),
       Models::Shared::AtsJobQuestion.new(
-        id: '527e965d-5169-4a12-8fb4-7158885619c2',
+        id: '7e6c9f78-8b6f-4b77-9b19-c200421ee848',
         max_length: 309.0,
         min_length: 1.0,
         options: [
@@ -2097,7 +2105,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
       ),
       Models::Shared::AtsJobQuestion.new(
         description: 'Confero trepide.',
-        id: '6aec90e8-4470-4462-8e5b-f2df00ac9d7b',
+        id: '16547e42-e938-4b75-9ecb-fa34876f197c',
         max_length: 428.0,
         min_length: 1.0,
         options: [
@@ -2115,7 +2123,7 @@ req = Models::Operations::PatchAtsJobRequest.new(
     ],
     status: Models::Shared::AtsJobStatus::ARCHIVED,
     summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-    updated_at: DateTime.iso8601('2026-04-15T04:49:22.311Z')
+    updated_at: DateTime.iso8601('2026-04-16T00:24:42.097Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2146,7 +2154,7 @@ end
 
 ## patch_ats_scorecard
 
-Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2165,7 +2173,7 @@ req = Models::Operations::PatchAtsScorecardRequest.new(
   ats_scorecard: Models::Shared::AtsScorecard.new(
     comment: 'Aliquam.',
     created_at: DateTime.iso8601('2022-02-20T17:09:45.498Z'),
-    id: '4f6417e2-4296-450f-a606-6e34ab2cedc7',
+    id: '84afd93c-7cc7-44e7-a363-64194b2a19bb',
     metadata: [],
     questions: [
       Models::Shared::AtsScorecardQuestion.new(
@@ -2179,7 +2187,7 @@ req = Models::Operations::PatchAtsScorecardRequest.new(
       ),
     ],
     recommendation: Models::Shared::Recommendation::STRONG_YES,
-    updated_at: DateTime.iso8601('2023-06-21T13:24:47.258Z')
+    updated_at: DateTime.iso8601('2023-06-21T20:06:24.137Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2546,7 +2554,7 @@ end
 
 ## update_ats_activity
 
-Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2565,7 +2573,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
   ats_activity: Models::Shared::AtsActivity.new(
     created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
     description: 'Reprehenderit.',
-    id: 'c68d6af0-8e48-40c5-bece-f2d854d745fc',
+    id: 'd9c4613e-5127-42a1-a7ac-6829721fb613',
     is_private: false,
     metadata: [
       Models::Shared::AtsMetadata.new(
@@ -2573,7 +2581,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '86e04d60-7fff-4ba4-aeb8-1f6e8a9e3c32',
+        id: 'c0233cd8-0845-4451-9119-dd9d3b85ecf6',
         namespace: 'activity',
         slug: 'verto',
         value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -2582,7 +2590,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
     sub_type: 'TASK',
     title: 'Amplus sapiente cimentarius.',
     type: Models::Shared::AtsActivityType::TASK,
-    updated_at: DateTime.iso8601('2026-05-24T16:51:51.875Z')
+    updated_at: DateTime.iso8601('2026-05-25T13:58:26.820Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2613,7 +2621,7 @@ end
 
 ## update_ats_application
 
-Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2631,17 +2639,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAtsApplicationRequest.new(
   ats_application: Models::Shared::AtsApplication.new(
     answers: [],
-    applied_at: DateTime.iso8601('2025-11-06T09:15:10.785Z'),
+    applied_at: DateTime.iso8601('2025-11-07T00:59:45.923Z'),
     created_at: DateTime.iso8601('2023-10-17T07:19:48.787Z'),
-    hired_at: DateTime.iso8601('2026-07-01T05:41:11.169Z'),
-    id: '6340f219-1ff1-417b-b04c-138921f6fd3e',
+    hired_at: DateTime.iso8601('2026-07-02T02:23:38.682Z'),
+    id: '3800ded8-adc6-4ec1-8aa6-750f1993dea1',
     metadata: [
       Models::Shared::AtsMetadata.new(
         extra_data: {
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '994eb94e-1888-4c89-a716-86e00ffb27af',
+        id: '5121b5ef-98ea-4ea5-b881-5d7052372f23',
         namespace: 'application',
         slug: 'arguo',
         value: 'Defessus occaecati adflicto caecus claustrum annus addo.'
@@ -2650,12 +2658,12 @@ req = Models::Operations::UpdateAtsApplicationRequest.new(
     offers: [],
     original_status: 'caput',
     original_substatus: 'admiratio',
-    rejected_at: DateTime.iso8601('2026-12-08T00:17:36.480Z'),
+    rejected_at: DateTime.iso8601('2026-12-09T00:21:00.346Z'),
     rejected_reason: 'Talio credo vomica allatus stella.',
     source: 'alii',
     status: Models::Shared::AtsApplicationStatus::REVIEWING,
     summary: 'Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.',
-    updated_at: DateTime.iso8601('2026-12-15T05:11:17.394Z')
+    updated_at: DateTime.iso8601('2026-12-16T05:23:44.857Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2686,7 +2694,7 @@ end
 
 ## update_ats_candidate
 
-Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2716,18 +2724,18 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
     date_of_birth: DateTime.iso8601('1994-07-05T19:48:57.631Z'),
     education: [
       Models::Shared::AtsCandidateEducation.new(
-        degree: 'wilt powerfully',
+        degree: 'decide wise',
         end_at: DateTime.iso8601('1978-04-14T07:58:36.326Z'),
-        field_of_study: 'totam',
-        institution: 'Wunsch - Grimes-Heller',
+        field_of_study: 'cui',
+        institution: 'Kutch, Flatley and Schumm',
         level: 'phd',
         start_at: DateTime.iso8601('1994-06-09T13:31:39.059Z')
       ),
       Models::Shared::AtsCandidateEducation.new(
-        degree: 'substantial yum',
+        degree: 'ironclad where',
         end_at: DateTime.iso8601('1989-09-06T03:32:39.901Z'),
-        field_of_study: 'commodi',
-        institution: 'Franecki and Sons',
+        field_of_study: 'admiratio',
+        institution: 'Hand Inc',
         level: 'highschool',
         start_at: DateTime.iso8601('1992-11-28T20:23:20.311Z')
       ),
@@ -2742,22 +2750,26 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
     experiences: [
       Models::Shared::AtsCandidateExperience.new(
         company_name: 'Mayert - Rohan',
+        description: 'Demonstro surgo sperno ustulo usitas curtus tactus consequuntur carpo.',
         end_at: DateTime.iso8601('1974-03-01T17:02:58.824Z'),
+        is_current: false,
         start_at: DateTime.iso8601('1999-09-21T22:12:51.663Z'),
         title: 'Central Response Designer'
       ),
       Models::Shared::AtsCandidateExperience.new(
-        company_name: 'Padberg, Keeling and Franey',
+        company_name: 'Buckridge and Sons',
+        description: 'Conscendo ipsa ara avaritia amplus.',
         end_at: DateTime.iso8601('2004-10-14T14:01:00.717Z'),
+        is_current: true,
         start_at: DateTime.iso8601('1996-12-15T04:12:04.582Z'),
-        title: 'Central Communications Producer'
+        title: 'Principal Brand Strategist'
       ),
     ],
     first_name: 'Alyce',
-    has_do_not_contact: false,
-    id: '00940937-e116-4eca-aec2-b85eb2f3a0c3',
+    has_do_not_contact: true,
+    id: '82c8335a-e630-44a1-a225-c82fc201f1fb',
     image_url: 'https://avatars.githubusercontent.com/u/99913246',
-    is_private: true,
+    is_private: false,
     job_ids: [],
     last_name: 'Rempel',
     link_urls: [
@@ -2769,23 +2781,23 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '8cb3b40a-331b-47db-9e6b-2e53bb7e6729',
+        id: 'da37287a-77e6-4e63-b355-c932cd3e16e2',
         namespace: 'custom',
         slug: 'custom_field',
-        value: 'chirographum'
+        value: 'sperno'
       ),
     ],
     name: 'Alyce Rempel',
     origin: Models::Shared::Origin::AGENCY,
     skills: [
-      'curvo',
-      'voveo',
+      'vobis',
+      'acquiro',
     ],
     sources: [
       'tripudio',
       'volup',
     ],
-    summary: 'Spero nostrum damnatio averto pecus cervus aspicio. Stabilis thesis admiratio. Acquiro sperno voluptate laboriosam comitatus teres doloribus canonicus considero tersus.',
+    summary: 'Laboriosam comitatus teres doloribus canonicus considero tersus adsuesco toties clam. Vulgo vesco venio absorbeo attonbitus complectus amor admitto occaecati. Curo deorsum conspergo ultio considero.',
     tags: [
       'alo',
     ],
@@ -2796,7 +2808,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
       ),
     ],
     title: 'Internal Paradigm Consultant',
-    updated_at: DateTime.iso8601('2024-05-09T00:52:03.776Z'),
+    updated_at: DateTime.iso8601('2024-05-09T05:10:38.619Z'),
     web_url: 'https://light-meander.com/'
   ),
   connection_id: '<id>',
@@ -2828,7 +2840,7 @@ end
 
 ## update_ats_company
 
-Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2852,10 +2864,10 @@ req = Models::Operations::UpdateAtsCompanyRequest.new(
         type: Models::Shared::AtsFeeType::CONTINGENCY
       ),
     ],
-    id: '5879f7f5-edb2-41da-95fb-b9b7980e236c',
+    id: 'ac67e0a0-acf3-4276-ab75-b207490746ed',
     name: 'Streich, Mohr and Barton',
     phone: '245-586-5728 x0090',
-    updated_at: DateTime.iso8601('2020-10-12T08:23:54.550Z'),
+    updated_at: DateTime.iso8601('2020-10-12T13:04:35.379Z'),
     website_url: 'https://www.streichmohr.com'
   ),
   connection_id: '<id>',
@@ -2887,7 +2899,7 @@ end
 
 ## update_ats_document
 
-Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2907,10 +2919,10 @@ req = Models::Operations::UpdateAtsDocumentRequest.new(
     created_at: DateTime.iso8601('2021-08-20T08:00:27.437Z'),
     document_url: 'https://thin-video.org/',
     filename: 'reggie_langosh_resume.pdf',
-    id: '203067a2-fd2a-45c9-a493-c2bed6f1e3ac',
+    id: '516fa5a5-35e4-4e52-9822-f71cf417511e',
     metadata: [],
     type: Models::Shared::AtsDocumentType::COVER_LETTER,
-    updated_at: DateTime.iso8601('2022-12-21T18:13:23.871Z')
+    updated_at: DateTime.iso8601('2022-12-22T00:18:53.069Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2941,7 +2953,7 @@ end
 
 ## update_ats_interview
 
-Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2960,13 +2972,13 @@ req = Models::Operations::UpdateAtsInterviewRequest.new(
   ats_interview: Models::Shared::AtsInterview.new(
     created_at: DateTime.iso8601('2021-11-28T03:14:47.774Z'),
     end_at: DateTime.iso8601('2021-12-08T06:33:19.583Z'),
-    id: '2b9deed9-2eb1-4f02-868b-00c727f39ac2',
+    id: 'c4f7110f-10f7-43a5-b3f2-41156f9f92ab',
     location: '9604 S Pine Street',
     meeting_url: 'https://gummy-battle.name/',
     metadata: [],
     start_at: DateTime.iso8601('2021-12-08T06:03:19.583Z'),
     status: Models::Shared::AtsInterviewStatus::SCHEDULED,
-    updated_at: DateTime.iso8601('2023-10-15T05:44:32.893Z')
+    updated_at: DateTime.iso8601('2023-10-15T14:45:42.972Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2997,7 +3009,7 @@ end
 
 ## update_ats_job
 
-Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3051,7 +3063,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
       ),
     ],
     hiring_managers: [],
-    id: '6a981b9c-2bf4-4d82-980e-233f2689045a',
+    id: 'e1cf31b2-ad34-482d-a3ea-c87c72095c80',
     industry: 'Refined Ceramic Keyboard',
     language_locale: 'en',
     metadata: [
@@ -3060,7 +3072,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '661750a1-c349-4ba9-9a7c-efa290ea2451',
+        id: '2e471ab5-0a02-4a6a-9d9a-383bd8ed8b5d',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'cursus'
@@ -3073,7 +3085,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
     openings: [
       Models::Shared::AtsJobOpening.new(
         close_reason: 'Tolero aequus tamquam inflammatio asporto canis vinitor utrum.',
-        opened_at: DateTime.iso8601('2026-07-29T10:51:16.499Z'),
+        opened_at: DateTime.iso8601('2026-07-30T08:26:16.852Z'),
         status: Models::Shared::AtsJobOpeningStatus::OPEN
       ),
     ],
@@ -3087,14 +3099,14 @@ req = Models::Operations::UpdateAtsJobRequest.new(
           region: 'Utah',
           region_code: 'NE'
         ),
-        created_at: DateTime.iso8601('2026-09-25T04:36:29.454Z'),
+        created_at: DateTime.iso8601('2026-09-26T03:17:08.987Z'),
         description: 'Sublime.',
-        id: '3dc43061-e1f6-4a16-9ad4-1b2302075aa8',
+        id: '3c8c0079-f24b-4301-b188-3f07aa508018',
         is_active: false,
         location: '5699 Purdy Motorway',
         name: 'Legacy Implementation Orchestrator',
         posting_url: 'https://elementary-privilege.com/',
-        updated_at: DateTime.iso8601('2026-10-22T17:55:43.614Z')
+        updated_at: DateTime.iso8601('2026-10-23T17:07:43.035Z')
       ),
     ],
     public_job_urls: [
@@ -3104,7 +3116,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
     questions: [
       Models::Shared::AtsJobQuestion.new(
         description: 'Capitulus.',
-        id: '5bc74f1f-c876-4b39-97c6-4cf9a6717c94',
+        id: 'ec8a25ee-9e63-4b28-98ed-6afd66a9441f',
         max_length: 214.0,
         min_length: 1.0,
         options: [
@@ -3117,7 +3129,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
         type: Models::Shared::AtsJobQuestionType::TEXT
       ),
       Models::Shared::AtsJobQuestion.new(
-        id: '527e965d-5169-4a12-8fb4-7158885619c2',
+        id: '7e6c9f78-8b6f-4b77-9b19-c200421ee848',
         max_length: 309.0,
         min_length: 1.0,
         options: [
@@ -3130,7 +3142,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
       ),
       Models::Shared::AtsJobQuestion.new(
         description: 'Confero trepide.',
-        id: '6aec90e8-4470-4462-8e5b-f2df00ac9d7b',
+        id: '16547e42-e938-4b75-9ecb-fa34876f197c',
         max_length: 428.0,
         min_length: 1.0,
         options: [
@@ -3148,7 +3160,7 @@ req = Models::Operations::UpdateAtsJobRequest.new(
     ],
     status: Models::Shared::AtsJobStatus::ARCHIVED,
     summary: 'Contra damno desolo suadeo utrimque cresco aetas turpis.',
-    updated_at: DateTime.iso8601('2026-04-15T04:49:22.311Z')
+    updated_at: DateTime.iso8601('2026-04-16T00:24:42.097Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3179,7 +3191,7 @@ end
 
 ## update_ats_scorecard
 
-Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3198,7 +3210,7 @@ req = Models::Operations::UpdateAtsScorecardRequest.new(
   ats_scorecard: Models::Shared::AtsScorecard.new(
     comment: 'Aliquam.',
     created_at: DateTime.iso8601('2022-02-20T17:09:45.498Z'),
-    id: '4f6417e2-4296-450f-a606-6e34ab2cedc7',
+    id: '84afd93c-7cc7-44e7-a363-64194b2a19bb',
     metadata: [],
     questions: [
       Models::Shared::AtsScorecardQuestion.new(
@@ -3212,7 +3224,7 @@ req = Models::Operations::UpdateAtsScorecardRequest.new(
       ),
     ],
     recommendation: Models::Shared::Recommendation::STRONG_YES,
-    updated_at: DateTime.iso8601('2023-06-21T13:24:47.258Z')
+    updated_at: DateTime.iso8601('2023-06-21T20:06:24.137Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -13,7 +13,7 @@
 
 ## create_accounting_expensereport
 
-Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpensereport.
+Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpensereport.
 
 ### Example Usage
 
@@ -28,16 +28,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.expensereport.create_accounting_expensereport(accounting_expensereport: Models::Shared::AccountingExpensereport.new(
-  approved_at: DateTime.iso8601('2021-04-27T13:16:12.931Z'),
+  approved_at: DateTime.iso8601('2021-04-27T16:39:01.301Z'),
   attachments: [],
   category_ids: [],
   created_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
   currency: 'GBP',
   external_number: 'ER-31240',
-  id: '5c901876-39b4-42d9-a849-918b49c42ab4',
+  id: '53cd309b-fca2-46c2-993d-aeddffdf2603',
   lineitems: [
     Models::Shared::AccountingLineitem.new(
-      id: 'c50eabe2-86e0-4e07-bb71-e9b593eec1b7',
+      id: 'adff0ce8-1425-44e1-9c6e-cdcabeb6c992',
       item_name: 'Conference ticket',
       tax_amount: 0.0,
       total_amount: 39.9,
@@ -45,7 +45,7 @@ res = s.expensereport.create_accounting_expensereport(accounting_expensereport: 
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: 'f0a68e43-cff2-48a0-9421-37c511f957ff',
+      id: '63953f34-6e78-4e2a-83eb-7403931ed7ec',
       item_name: 'Flight',
       notes: 'Aliquam soluta omnis dolor.',
       tax_amount: 0.0,
@@ -54,7 +54,7 @@ res = s.expensereport.create_accounting_expensereport(accounting_expensereport: 
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: '2da8203b-1b29-40b3-881b-3d92555687d3',
+      id: 'e3b5e76b-cf89-4503-a679-20b7289253ab',
       item_name: 'Client dinner',
       notes: 'Altus caveo capio.',
       tax_amount: 0.0,
@@ -63,7 +63,7 @@ res = s.expensereport.create_accounting_expensereport(accounting_expensereport: 
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: 'f9f4952d-64c7-47af-80d5-51bf883b7458',
+      id: '0f4887bd-0ec8-42e9-ae71-56fdb410002a',
       item_name: 'Flight',
       tax_amount: 0.0,
       total_amount: 445.27,
@@ -75,11 +75,11 @@ res = s.expensereport.create_accounting_expensereport(accounting_expensereport: 
   name: 'Jamil Christiansen - October expenses',
   posted_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
   reimbursed_amount: 908.46,
-  reimbursed_at: DateTime.iso8601('2021-04-27T13:16:12.931Z'),
+  reimbursed_at: DateTime.iso8601('2021-04-27T16:39:01.301Z'),
   status: Models::Shared::AccountingExpensereportStatus::PAID,
   tax_amount: 0.0,
   total_amount: 908.46,
-  updated_at: DateTime.iso8601('2021-04-27T13:16:12.931Z')
+  updated_at: DateTime.iso8601('2021-04-27T16:39:01.301Z')
 ), connection_id: '<id>')
 
 unless res.accounting_expensereport.nil?
@@ -196,7 +196,7 @@ end
 
 ## patch_accounting_expensereport
 
-Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -213,16 +213,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchAccountingExpensereportRequest.new(
   accounting_expensereport: Models::Shared::AccountingExpensereport.new(
-    approved_at: DateTime.iso8601('2021-04-27T13:16:12.933Z'),
+    approved_at: DateTime.iso8601('2021-04-27T16:39:01.304Z'),
     attachments: [],
     category_ids: [],
     created_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     currency: 'GBP',
     external_number: 'ER-31240',
-    id: 'c276a852-2be3-45d3-8339-dcd6586cc5d8',
+    id: 'edfcd0c8-34b3-4a49-8121-d6df81904f57',
     lineitems: [
       Models::Shared::AccountingLineitem.new(
-        id: '446b423d-47da-44d6-bdb9-666037231b0f',
+        id: '1cbfcf81-6c13-4842-8d56-c97c778c3934',
         item_name: 'Conference ticket',
         tax_amount: 0.0,
         total_amount: 39.9,
@@ -230,7 +230,7 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '98cbac9a-8f46-4236-adb5-5e07c53ae7ac',
+        id: '1972c76b-94f5-4786-b6c5-325f31d417e2',
         item_name: 'Flight',
         notes: 'Aliquam soluta omnis dolor.',
         tax_amount: 0.0,
@@ -239,7 +239,7 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'dd369a83-28ca-4b91-b669-f5d0f921496b',
+        id: 'b4d0dbfe-1c07-4a5b-b65a-38407973c483',
         item_name: 'Client dinner',
         notes: 'Altus caveo capio.',
         tax_amount: 0.0,
@@ -248,7 +248,7 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '9cd1dc27-1304-4266-928f-6b1b469fb7a9',
+        id: 'e19029ab-e617-49b1-81a0-af7c99677bae',
         item_name: 'Flight',
         tax_amount: 0.0,
         total_amount: 445.27,
@@ -260,11 +260,11 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
     name: 'Jamil Christiansen - October expenses',
     posted_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     reimbursed_amount: 908.46,
-    reimbursed_at: DateTime.iso8601('2021-04-27T13:16:12.933Z'),
+    reimbursed_at: DateTime.iso8601('2021-04-27T16:39:01.304Z'),
     status: Models::Shared::AccountingExpensereportStatus::PAID,
     tax_amount: 0.0,
     total_amount: 908.46,
-    updated_at: DateTime.iso8601('2021-04-27T13:16:12.933Z')
+    updated_at: DateTime.iso8601('2021-04-27T16:39:01.304Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -337,7 +337,7 @@ end
 
 ## update_accounting_expensereport
 
-Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -354,16 +354,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateAccountingExpensereportRequest.new(
   accounting_expensereport: Models::Shared::AccountingExpensereport.new(
-    approved_at: DateTime.iso8601('2021-04-27T13:16:12.933Z'),
+    approved_at: DateTime.iso8601('2021-04-27T16:39:01.304Z'),
     attachments: [],
     category_ids: [],
     created_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     currency: 'GBP',
     external_number: 'ER-31240',
-    id: 'c276a852-2be3-45d3-8339-dcd6586cc5d8',
+    id: 'edfcd0c8-34b3-4a49-8121-d6df81904f57',
     lineitems: [
       Models::Shared::AccountingLineitem.new(
-        id: '446b423d-47da-44d6-bdb9-666037231b0f',
+        id: '1cbfcf81-6c13-4842-8d56-c97c778c3934',
         item_name: 'Conference ticket',
         tax_amount: 0.0,
         total_amount: 39.9,
@@ -371,7 +371,7 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '98cbac9a-8f46-4236-adb5-5e07c53ae7ac',
+        id: '1972c76b-94f5-4786-b6c5-325f31d417e2',
         item_name: 'Flight',
         notes: 'Aliquam soluta omnis dolor.',
         tax_amount: 0.0,
@@ -380,7 +380,7 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'dd369a83-28ca-4b91-b669-f5d0f921496b',
+        id: 'b4d0dbfe-1c07-4a5b-b65a-38407973c483',
         item_name: 'Client dinner',
         notes: 'Altus caveo capio.',
         tax_amount: 0.0,
@@ -389,7 +389,7 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '9cd1dc27-1304-4266-928f-6b1b469fb7a9',
+        id: 'e19029ab-e617-49b1-81a0-af7c99677bae',
         item_name: 'Flight',
         tax_amount: 0.0,
         total_amount: 445.27,
@@ -401,11 +401,11 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
     name: 'Jamil Christiansen - October expenses',
     posted_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     reimbursed_amount: 908.46,
-    reimbursed_at: DateTime.iso8601('2021-04-27T13:16:12.933Z'),
+    reimbursed_at: DateTime.iso8601('2021-04-27T16:39:01.304Z'),
     status: Models::Shared::AccountingExpensereportStatus::PAID,
     tax_amount: 0.0,
     total_amount: 908.46,
-    updated_at: DateTime.iso8601('2021-04-27T13:16:12.933Z')
+    updated_at: DateTime.iso8601('2021-04-27T16:39:01.304Z')
   ),
   connection_id: '<id>',
   id: '<id>'

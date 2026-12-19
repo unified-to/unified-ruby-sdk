@@ -27,7 +27,7 @@
 
 ## create_qms_action
 
-Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Returns the created QmsAction.
+Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAction.
 
 ### Example Usage
 
@@ -47,7 +47,7 @@ res = s.qms.create_qms_action(qms_action: Models::Shared::QmsAction.new(
   description: 'Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.',
   due_at: DateTime.iso8601('2022-04-25T11:37:43.155Z'),
   file_ids: [],
-  id: 'f6a561c7-eecc-42c1-9d8d-e2a13babcff2',
+  id: 'e7d79ce4-9ef9-4768-9518-7805424615bc',
   issue_ids: [],
   lifecycle_state: 'Cancelled',
   metadata: [],
@@ -58,7 +58,7 @@ res = s.qms.create_qms_action(qms_action: Models::Shared::QmsAction.new(
   root_cause: 'Worn tooling',
   status: Models::Shared::QmsActionStatus::CANCELLED,
   type: Models::Shared::QmsActionType::CORRECTIVE,
-  updated_at: DateTime.iso8601('2025-03-10T09:34:19.241Z'),
+  updated_at: DateTime.iso8601('2025-03-11T00:50:30.101Z'),
   url: 'https://scientific-kiss.biz'
 ), connection_id: '<id>')
 
@@ -89,7 +89,7 @@ end
 
 ## create_qms_audit
 
-Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Returns the created QmsAudit.
+Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAudit.
 
 ### Example Usage
 
@@ -105,9 +105,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.qms.create_qms_audit(qms_audit: Models::Shared::QmsAudit.new(
   created_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
-  end_at: DateTime.iso8601('2026-04-26T16:43:32.066Z'),
+  end_at: DateTime.iso8601('2026-04-27T14:18:18.645Z'),
   file_ids: [],
-  id: 'd23599cf-9e46-40b3-917f-2e2853672788',
+  id: 'a014aae7-b3b1-40ba-9198-c9febe8c1924',
   issue_ids: [],
   lifecycle_state: 'In Review',
   metadata: [],
@@ -116,10 +116,10 @@ res = s.qms.create_qms_audit(qms_audit: Models::Shared::QmsAudit.new(
   scheduled_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
   scope: 'Calibration',
   standard: 'ISO 9001:2015',
-  start_at: DateTime.iso8601('2023-02-05T11:32:21.527Z'),
+  start_at: DateTime.iso8601('2023-02-05T19:41:39.747Z'),
   status: Models::Shared::QmsAuditStatus::IN_REVIEW,
   type: Models::Shared::QmsAuditType::CERTIFICATION,
-  updated_at: DateTime.iso8601('2024-02-26T04:36:27.470Z'),
+  updated_at: DateTime.iso8601('2024-02-26T17:09:53.787Z'),
   url: 'https://mushy-obesity.name/'
 ), connection_id: '<id>')
 
@@ -150,7 +150,7 @@ end
 
 ## create_qms_inspection
 
-Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Returns the created QmsInspection.
+Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsInspection.
 
 ### Example Usage
 
@@ -196,8 +196,8 @@ res = s.qms.create_qms_inspection(qms_inspection: Models::Shared::QmsInspection.
   ],
   created_at: DateTime.iso8601('2020-04-18T21:23:54.000Z'),
   file_ids: [],
-  id: 'f925aa57-d9c7-4d03-991e-caa46ada4075',
-  inspected_at: DateTime.iso8601('2021-02-11T13:00:39.555Z'),
+  id: '962e18bc-e74e-49e9-b7e2-bb7343e2b185',
+  inspected_at: DateTime.iso8601('2021-02-11T15:59:17.423Z'),
   issue_ids: [],
   lifecycle_state: 'Complete',
   metadata: [],
@@ -212,7 +212,7 @@ res = s.qms.create_qms_inspection(qms_inspection: Models::Shared::QmsInspection.
   status: Models::Shared::QmsInspectionStatus::CLOSED,
   supplier_name: 'Lehner Inc',
   type: Models::Shared::QmsInspectionType::SOURCE,
-  updated_at: DateTime.iso8601('2026-06-08T22:43:11.091Z'),
+  updated_at: DateTime.iso8601('2026-06-09T21:04:13.198Z'),
   url: 'https://willing-petal.name/'
 ), connection_id: '<id>')
 
@@ -243,7 +243,7 @@ end
 
 ## create_qms_issue
 
-Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Returns the created QmsIssue.
+Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsIssue.
 
 ### Example Usage
 
@@ -270,20 +270,20 @@ res = s.qms.create_qms_issue(qms_issue: Models::Shared::QmsIssue.new(
   change_ids: [],
   created_at: DateTime.iso8601('2020-06-10T05:10:42.904Z'),
   description: 'Contabesco convoco uxor avaritia volaticus dens casso.',
-  due_at: DateTime.iso8601('2024-08-09T18:45:43.866Z'),
+  due_at: DateTime.iso8601('2024-08-10T10:09:33.981Z'),
   file_ids: [],
-  id: 'b15b7430-5ea7-4575-b7dc-35784cde21c3',
+  id: '24a94a59-9be6-4f71-b30c-dd5310ca19ec',
   lifecycle_state: 'In Progress',
   metadata: [],
   name: 'Labeling error on individual',
   number: 'CMP-5154',
-  opened_at: DateTime.iso8601('2024-07-30T13:23:53.837Z'),
+  opened_at: DateTime.iso8601('2024-07-31T04:47:43.952Z'),
   original_type: 'Customer Complaint',
   severity: Models::Shared::Severity::MEDIUM,
   source: Models::Shared::QmsIssueSource::CUSTOMER,
   status: Models::Shared::QmsIssueStatus::IN_PROGRESS,
   type: Models::Shared::QmsIssueType::COMPLAINT,
-  updated_at: DateTime.iso8601('2021-03-17T04:44:03.456Z'),
+  updated_at: DateTime.iso8601('2021-03-17T07:35:12.078Z'),
   url: 'https://edible-vicinity.com/'
 ), connection_id: '<id>')
 
@@ -662,7 +662,7 @@ end
 
 ## patch_qms_action
 
-Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -684,7 +684,7 @@ req = Models::Operations::PatchQmsActionRequest.new(
     description: 'Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.',
     due_at: DateTime.iso8601('2022-04-25T11:37:43.155Z'),
     file_ids: [],
-    id: '5315589b-3f4d-4adc-971b-5d1b3a468ab2',
+    id: 'a614b8f0-8fab-4fcd-8685-41fcb3d2d98c',
     issue_ids: [],
     lifecycle_state: 'Cancelled',
     metadata: [],
@@ -695,7 +695,7 @@ req = Models::Operations::PatchQmsActionRequest.new(
     root_cause: 'Worn tooling',
     status: Models::Shared::QmsActionStatus::CANCELLED,
     type: Models::Shared::QmsActionType::CORRECTIVE,
-    updated_at: DateTime.iso8601('2025-03-10T09:34:19.248Z'),
+    updated_at: DateTime.iso8601('2025-03-11T00:50:30.107Z'),
     url: 'https://scientific-kiss.biz'
   ),
   connection_id: '<id>',
@@ -727,7 +727,7 @@ end
 
 ## patch_qms_audit
 
-Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -745,9 +745,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchQmsAuditRequest.new(
   qms_audit: Models::Shared::QmsAudit.new(
     created_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
-    end_at: DateTime.iso8601('2026-04-26T16:43:32.074Z'),
+    end_at: DateTime.iso8601('2026-04-27T14:18:18.651Z'),
     file_ids: [],
-    id: '131c2d8b-3f45-416c-9a40-174d4c5e911d',
+    id: '18c4dac6-e242-49e4-9f8d-a2124e935ac3',
     issue_ids: [],
     lifecycle_state: 'In Review',
     metadata: [],
@@ -756,10 +756,10 @@ req = Models::Operations::PatchQmsAuditRequest.new(
     scheduled_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
     scope: 'Calibration',
     standard: 'ISO 9001:2015',
-    start_at: DateTime.iso8601('2023-02-05T11:32:21.530Z'),
+    start_at: DateTime.iso8601('2023-02-05T19:41:39.749Z'),
     status: Models::Shared::QmsAuditStatus::IN_REVIEW,
     type: Models::Shared::QmsAuditType::CERTIFICATION,
-    updated_at: DateTime.iso8601('2024-02-26T04:36:27.474Z'),
+    updated_at: DateTime.iso8601('2024-02-26T17:09:53.791Z'),
     url: 'https://mushy-obesity.name/'
   ),
   connection_id: '<id>',
@@ -791,7 +791,7 @@ end
 
 ## patch_qms_inspection
 
-Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -839,8 +839,8 @@ req = Models::Operations::PatchQmsInspectionRequest.new(
     ],
     created_at: DateTime.iso8601('2020-04-18T21:23:54.000Z'),
     file_ids: [],
-    id: '1f6d70b7-7dde-4100-81f1-bc96fe2a3471',
-    inspected_at: DateTime.iso8601('2021-02-11T13:00:39.556Z'),
+    id: 'c2a03d98-2bee-41aa-8b68-633d4966e944',
+    inspected_at: DateTime.iso8601('2021-02-11T15:59:17.424Z'),
     issue_ids: [],
     lifecycle_state: 'Complete',
     metadata: [],
@@ -855,7 +855,7 @@ req = Models::Operations::PatchQmsInspectionRequest.new(
     status: Models::Shared::QmsInspectionStatus::CLOSED,
     supplier_name: 'Lehner Inc',
     type: Models::Shared::QmsInspectionType::SOURCE,
-    updated_at: DateTime.iso8601('2026-06-08T22:43:11.102Z'),
+    updated_at: DateTime.iso8601('2026-06-09T21:04:13.206Z'),
     url: 'https://willing-petal.name/'
   ),
   connection_id: '<id>',
@@ -887,7 +887,7 @@ end
 
 ## patch_qms_issue
 
-Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -916,20 +916,20 @@ req = Models::Operations::PatchQmsIssueRequest.new(
     change_ids: [],
     created_at: DateTime.iso8601('2020-06-10T05:10:42.904Z'),
     description: 'Contabesco convoco uxor avaritia volaticus dens casso.',
-    due_at: DateTime.iso8601('2024-08-09T18:45:43.875Z'),
+    due_at: DateTime.iso8601('2024-08-10T10:09:33.987Z'),
     file_ids: [],
-    id: '03ff17b1-75d6-432a-9015-005f58063fd8',
+    id: '8e0a3069-c4a3-4245-a9c4-c786af2b6be2',
     lifecycle_state: 'In Progress',
     metadata: [],
     name: 'Labeling error on individual',
     number: 'CMP-5154',
-    opened_at: DateTime.iso8601('2024-07-30T13:23:53.846Z'),
+    opened_at: DateTime.iso8601('2024-07-31T04:47:43.958Z'),
     original_type: 'Customer Complaint',
     severity: Models::Shared::Severity::MEDIUM,
     source: Models::Shared::QmsIssueSource::CUSTOMER,
     status: Models::Shared::QmsIssueStatus::IN_PROGRESS,
     type: Models::Shared::QmsIssueType::COMPLAINT,
-    updated_at: DateTime.iso8601('2021-03-17T04:44:03.457Z'),
+    updated_at: DateTime.iso8601('2021-03-17T07:35:12.080Z'),
     url: 'https://edible-vicinity.com/'
   ),
   connection_id: '<id>',
@@ -961,7 +961,7 @@ end
 
 ## update_qms_action
 
-Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -983,7 +983,7 @@ req = Models::Operations::UpdateQmsActionRequest.new(
     description: 'Apparatus aegre ascisco color fugit cunctatio attollo vestrum amaritudo.',
     due_at: DateTime.iso8601('2022-04-25T11:37:43.155Z'),
     file_ids: [],
-    id: '5315589b-3f4d-4adc-971b-5d1b3a468ab2',
+    id: 'a614b8f0-8fab-4fcd-8685-41fcb3d2d98c',
     issue_ids: [],
     lifecycle_state: 'Cancelled',
     metadata: [],
@@ -994,7 +994,7 @@ req = Models::Operations::UpdateQmsActionRequest.new(
     root_cause: 'Worn tooling',
     status: Models::Shared::QmsActionStatus::CANCELLED,
     type: Models::Shared::QmsActionType::CORRECTIVE,
-    updated_at: DateTime.iso8601('2025-03-10T09:34:19.248Z'),
+    updated_at: DateTime.iso8601('2025-03-11T00:50:30.107Z'),
     url: 'https://scientific-kiss.biz'
   ),
   connection_id: '<id>',
@@ -1026,7 +1026,7 @@ end
 
 ## update_qms_audit
 
-Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1044,9 +1044,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateQmsAuditRequest.new(
   qms_audit: Models::Shared::QmsAudit.new(
     created_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
-    end_at: DateTime.iso8601('2026-04-26T16:43:32.074Z'),
+    end_at: DateTime.iso8601('2026-04-27T14:18:18.651Z'),
     file_ids: [],
-    id: '131c2d8b-3f45-416c-9a40-174d4c5e911d',
+    id: '18c4dac6-e242-49e4-9f8d-a2124e935ac3',
     issue_ids: [],
     lifecycle_state: 'In Review',
     metadata: [],
@@ -1055,10 +1055,10 @@ req = Models::Operations::UpdateQmsAuditRequest.new(
     scheduled_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
     scope: 'Calibration',
     standard: 'ISO 9001:2015',
-    start_at: DateTime.iso8601('2023-02-05T11:32:21.530Z'),
+    start_at: DateTime.iso8601('2023-02-05T19:41:39.749Z'),
     status: Models::Shared::QmsAuditStatus::IN_REVIEW,
     type: Models::Shared::QmsAuditType::CERTIFICATION,
-    updated_at: DateTime.iso8601('2024-02-26T04:36:27.474Z'),
+    updated_at: DateTime.iso8601('2024-02-26T17:09:53.791Z'),
     url: 'https://mushy-obesity.name/'
   ),
   connection_id: '<id>',
@@ -1090,7 +1090,7 @@ end
 
 ## update_qms_inspection
 
-Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1138,8 +1138,8 @@ req = Models::Operations::UpdateQmsInspectionRequest.new(
     ],
     created_at: DateTime.iso8601('2020-04-18T21:23:54.000Z'),
     file_ids: [],
-    id: '1f6d70b7-7dde-4100-81f1-bc96fe2a3471',
-    inspected_at: DateTime.iso8601('2021-02-11T13:00:39.556Z'),
+    id: 'c2a03d98-2bee-41aa-8b68-633d4966e944',
+    inspected_at: DateTime.iso8601('2021-02-11T15:59:17.424Z'),
     issue_ids: [],
     lifecycle_state: 'Complete',
     metadata: [],
@@ -1154,7 +1154,7 @@ req = Models::Operations::UpdateQmsInspectionRequest.new(
     status: Models::Shared::QmsInspectionStatus::CLOSED,
     supplier_name: 'Lehner Inc',
     type: Models::Shared::QmsInspectionType::SOURCE,
-    updated_at: DateTime.iso8601('2026-06-08T22:43:11.102Z'),
+    updated_at: DateTime.iso8601('2026-06-09T21:04:13.206Z'),
     url: 'https://willing-petal.name/'
   ),
   connection_id: '<id>',
@@ -1186,7 +1186,7 @@ end
 
 ## update_qms_issue
 
-Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1215,20 +1215,20 @@ req = Models::Operations::UpdateQmsIssueRequest.new(
     change_ids: [],
     created_at: DateTime.iso8601('2020-06-10T05:10:42.904Z'),
     description: 'Contabesco convoco uxor avaritia volaticus dens casso.',
-    due_at: DateTime.iso8601('2024-08-09T18:45:43.875Z'),
+    due_at: DateTime.iso8601('2024-08-10T10:09:33.987Z'),
     file_ids: [],
-    id: '03ff17b1-75d6-432a-9015-005f58063fd8',
+    id: '8e0a3069-c4a3-4245-a9c4-c786af2b6be2',
     lifecycle_state: 'In Progress',
     metadata: [],
     name: 'Labeling error on individual',
     number: 'CMP-5154',
-    opened_at: DateTime.iso8601('2024-07-30T13:23:53.846Z'),
+    opened_at: DateTime.iso8601('2024-07-31T04:47:43.958Z'),
     original_type: 'Customer Complaint',
     severity: Models::Shared::Severity::MEDIUM,
     source: Models::Shared::QmsIssueSource::CUSTOMER,
     status: Models::Shared::QmsIssueStatus::IN_PROGRESS,
     type: Models::Shared::QmsIssueType::COMPLAINT,
-    updated_at: DateTime.iso8601('2021-03-17T04:44:03.457Z'),
+    updated_at: DateTime.iso8601('2021-03-17T07:35:12.080Z'),
     url: 'https://edible-vicinity.com/'
   ),
   connection_id: '<id>',

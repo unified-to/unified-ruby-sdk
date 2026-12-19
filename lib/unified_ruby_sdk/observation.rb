@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(healthcare_observation: Models::Shared::HealthcareObservation, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHealthcareObservationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHealthcareObservationResponse) }
     def create_healthcare_observation(healthcare_observation:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_healthcare_observation - Create an observation
-      # Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Returns the created HealthcareObservation.
+      # Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareObservation.
       request = Models::Operations::CreateHealthcareObservationRequest.new(
         healthcare_observation: healthcare_observation,
         connection_id: connection_id,

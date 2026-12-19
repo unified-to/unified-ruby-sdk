@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(kms_comment: Models::Shared::KmsComment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateKmsCommentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateKmsCommentResponse) }
     def create_kms_comment(kms_comment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_kms_comment - Create a comment
-      # Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Returns the created KmsComment.
+      # Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsComment.
       request = Models::Operations::CreateKmsCommentRequest.new(
         kms_comment: kms_comment,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(social_comment: Models::Shared::SocialComment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateSocialCommentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateSocialCommentResponse) }
     def create_social_comment(social_comment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_social_comment - Create a comment
-      # Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Returns the created SocialComment.
+      # Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialComment.
       request = Models::Operations::CreateSocialCommentRequest.new(
         social_comment: social_comment,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(task_comment: Models::Shared::TaskComment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateTaskCommentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateTaskCommentResponse) }
     def create_task_comment(task_comment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_task_comment - Create a comment
-      # Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Returns the created TaskComment.
+      # Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskComment.
       request = Models::Operations::CreateTaskCommentRequest.new(
         task_comment: task_comment,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(uc_comment: Models::Shared::UcComment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateUcCommentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateUcCommentResponse) }
     def create_uc_comment(uc_comment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_uc_comment - Create a comment
-      # Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+      # Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
       request = Models::Operations::CreateUcCommentRequest.new(
         uc_comment: uc_comment,
         connection_id: connection_id,
@@ -1508,7 +1508,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchKmsCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchKmsCommentResponse) }
     def patch_kms_comment(request:, timeout_ms: nil, http_headers: nil)
       # patch_kms_comment - Update a comment
-      # Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+      # Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1634,7 +1634,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchSocialCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchSocialCommentResponse) }
     def patch_social_comment(request:, timeout_ms: nil, http_headers: nil)
       # patch_social_comment - Update a comment
-      # Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+      # Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1760,7 +1760,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchTaskCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchTaskCommentResponse) }
     def patch_task_comment(request:, timeout_ms: nil, http_headers: nil)
       # patch_task_comment - Update a comment
-      # Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+      # Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1886,7 +1886,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchUcCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchUcCommentResponse) }
     def patch_uc_comment(request:, timeout_ms: nil, http_headers: nil)
       # patch_uc_comment - Update a comment
-      # Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+      # Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2496,7 +2496,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateKmsCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateKmsCommentResponse) }
     def update_kms_comment(request:, timeout_ms: nil, http_headers: nil)
       # update_kms_comment - Update a comment
-      # Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+      # Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2622,7 +2622,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateSocialCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateSocialCommentResponse) }
     def update_social_comment(request:, timeout_ms: nil, http_headers: nil)
       # update_social_comment - Update a comment
-      # Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+      # Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2748,7 +2748,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateTaskCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateTaskCommentResponse) }
     def update_task_comment(request:, timeout_ms: nil, http_headers: nil)
       # update_task_comment - Update a comment
-      # Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+      # Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2874,7 +2874,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateUcCommentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateUcCommentResponse) }
     def update_uc_comment(request:, timeout_ms: nil, http_headers: nil)
       # update_uc_comment - Update a comment
-      # Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+      # Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

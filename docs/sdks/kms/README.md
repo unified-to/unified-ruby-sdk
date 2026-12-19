@@ -25,7 +25,7 @@
 
 ## create_kms_comment
 
-Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Returns the created KmsComment.
+Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsComment.
 
 ### Example Usage
 
@@ -43,10 +43,10 @@ res = s.kms.create_kms_comment(kms_comment: Models::Shared::KmsComment.new(
   content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
   content_type: Models::Shared::KmsCommentContentType::HTML,
   created_at: DateTime.iso8601('2022-08-26T14:40:49.732Z'),
-  id: '667cdfae-731a-4798-a38a-92027f0f4925',
+  id: '7c30f828-adcf-4c02-8441-ba93beb1f914',
   metadata: [],
   type: Models::Shared::KmsCommentType::PAGE,
-  updated_at: DateTime.iso8601('2023-12-13T17:44:34.668Z')
+  updated_at: DateTime.iso8601('2023-12-14T01:03:01.981Z')
 ), connection_id: '<id>')
 
 unless res.kms_comment.nil?
@@ -76,7 +76,7 @@ end
 
 ## create_kms_page
 
-Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Returns the created KmsPage.
+Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsPage.
 
 ### Example Usage
 
@@ -94,12 +94,12 @@ res = s.kms.create_kms_page(kms_page: Models::Shared::KmsPage.new(
   created_at: DateTime.iso8601('2019-05-20T18:06:50.749Z'),
   download_url: 'https://rusty-amnesty.name/',
   has_children: true,
-  id: '2800d46c-bcc6-4b3a-8b77-0ae96a510317',
+  id: '86d816ff-f77f-4570-b6d9-dc1d410348a9',
   is_active: true,
   metadata: [],
   title: 'unbearably phooey validity',
   type: Models::Shared::KmsPageType::HTML,
-  updated_at: DateTime.iso8601('2025-11-28T02:05:09.027Z'),
+  updated_at: DateTime.iso8601('2025-11-28T22:58:37.551Z'),
   web_url: 'https://spiffy-bend.org/'
 ), connection_id: '<id>')
 
@@ -130,7 +130,7 @@ end
 
 ## create_kms_space
 
-Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the provider's API. Returns the created KmsSpace.
+Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsSpace.
 
 ### Example Usage
 
@@ -147,11 +147,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.kms.create_kms_space(kms_space: Models::Shared::KmsSpace.new(
   created_at: DateTime.iso8601('2022-10-31T00:56:54.246Z'),
   description: 'Ante statua defluo virga autem.',
-  id: 'acf5f36d-27cf-4f02-9c91-abb3d0b89f7c',
+  id: '83b58a90-ed26-4f23-88f4-50bf4b47e214',
   is_active: false,
   metadata: [],
   name: 'remark',
-  updated_at: DateTime.iso8601('2026-02-14T03:07:28.757Z')
+  updated_at: DateTime.iso8601('2026-02-14T22:27:19.751Z')
 ), connection_id: '<id>')
 
 unless res.kms_space.nil?
@@ -442,7 +442,7 @@ end
 
 ## patch_kms_comment
 
-Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -462,10 +462,10 @@ req = Models::Operations::PatchKmsCommentRequest.new(
     content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
     content_type: Models::Shared::KmsCommentContentType::HTML,
     created_at: DateTime.iso8601('2022-08-26T14:40:49.732Z'),
-    id: 'f1b18f2c-a1dc-4204-ac62-65ca6b81961c',
+    id: '35f2d10a-e22b-49bf-8fc2-6d7822e7a1a1',
     metadata: [],
     type: Models::Shared::KmsCommentType::PAGE,
-    updated_at: DateTime.iso8601('2023-12-13T17:44:34.671Z')
+    updated_at: DateTime.iso8601('2023-12-14T01:03:01.983Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -496,7 +496,7 @@ end
 
 ## patch_kms_page
 
-Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -516,12 +516,12 @@ req = Models::Operations::PatchKmsPageRequest.new(
     created_at: DateTime.iso8601('2019-05-20T18:06:50.749Z'),
     download_url: 'https://rusty-amnesty.name/',
     has_children: true,
-    id: '9571a19c-a34c-4f81-9fd6-c4566401cbaf',
+    id: '26fb7322-d827-46fd-951b-61bbe63ba245',
     is_active: true,
     metadata: [],
     title: 'unbearably phooey validity',
     type: Models::Shared::KmsPageType::HTML,
-    updated_at: DateTime.iso8601('2025-11-28T02:05:09.032Z'),
+    updated_at: DateTime.iso8601('2025-11-28T22:58:37.559Z'),
     web_url: 'https://spiffy-bend.org/'
   ),
   connection_id: '<id>',
@@ -553,7 +553,7 @@ end
 
 ## patch_kms_space
 
-Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body.
+Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -572,11 +572,11 @@ req = Models::Operations::PatchKmsSpaceRequest.new(
   kms_space: Models::Shared::KmsSpace.new(
     created_at: DateTime.iso8601('2022-10-31T00:56:54.246Z'),
     description: 'Ante statua defluo virga autem.',
-    id: '2650bcc7-2634-4773-a8a4-bc97e081f8c3',
+    id: 'd94aff5e-f2dc-4a61-98c8-3758eb0cfd9f',
     is_active: false,
     metadata: [],
     name: 'remark',
-    updated_at: DateTime.iso8601('2026-02-14T03:07:28.763Z')
+    updated_at: DateTime.iso8601('2026-02-14T22:27:19.757Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -733,7 +733,7 @@ end
 
 ## update_kms_comment
 
-Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -753,10 +753,10 @@ req = Models::Operations::UpdateKmsCommentRequest.new(
     content: 'Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.',
     content_type: Models::Shared::KmsCommentContentType::HTML,
     created_at: DateTime.iso8601('2022-08-26T14:40:49.732Z'),
-    id: 'f1b18f2c-a1dc-4204-ac62-65ca6b81961c',
+    id: '35f2d10a-e22b-49bf-8fc2-6d7822e7a1a1',
     metadata: [],
     type: Models::Shared::KmsCommentType::PAGE,
-    updated_at: DateTime.iso8601('2023-12-13T17:44:34.671Z')
+    updated_at: DateTime.iso8601('2023-12-14T01:03:01.983Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -787,7 +787,7 @@ end
 
 ## update_kms_page
 
-Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -807,12 +807,12 @@ req = Models::Operations::UpdateKmsPageRequest.new(
     created_at: DateTime.iso8601('2019-05-20T18:06:50.749Z'),
     download_url: 'https://rusty-amnesty.name/',
     has_children: true,
-    id: '9571a19c-a34c-4f81-9fd6-c4566401cbaf',
+    id: '26fb7322-d827-46fd-951b-61bbe63ba245',
     is_active: true,
     metadata: [],
     title: 'unbearably phooey validity',
     type: Models::Shared::KmsPageType::HTML,
-    updated_at: DateTime.iso8601('2025-11-28T02:05:09.032Z'),
+    updated_at: DateTime.iso8601('2025-11-28T22:58:37.559Z'),
     web_url: 'https://spiffy-bend.org/'
   ),
   connection_id: '<id>',
@@ -844,7 +844,7 @@ end
 
 ## update_kms_space
 
-Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body.
+Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -863,11 +863,11 @@ req = Models::Operations::UpdateKmsSpaceRequest.new(
   kms_space: Models::Shared::KmsSpace.new(
     created_at: DateTime.iso8601('2022-10-31T00:56:54.246Z'),
     description: 'Ante statua defluo virga autem.',
-    id: '2650bcc7-2634-4773-a8a4-bc97e081f8c3',
+    id: 'd94aff5e-f2dc-4a61-98c8-3758eb0cfd9f',
     is_active: false,
     metadata: [],
     name: 'remark',
-    updated_at: DateTime.iso8601('2026-02-14T03:07:28.763Z')
+    updated_at: DateTime.iso8601('2026-02-14T22:27:19.757Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(qms_action: Models::Shared::QmsAction, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateQmsActionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateQmsActionResponse) }
     def create_qms_action(qms_action:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_qms_action - Create an action
-      # Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Returns the created QmsAction.
+      # Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAction.
       request = Models::Operations::CreateQmsActionRequest.new(
         qms_action: qms_action,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(qms_audit: Models::Shared::QmsAudit, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateQmsAuditQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateQmsAuditResponse) }
     def create_qms_audit(qms_audit:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_qms_audit - Create an audit
-      # Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Returns the created QmsAudit.
+      # Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAudit.
       request = Models::Operations::CreateQmsAuditRequest.new(
         qms_audit: qms_audit,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(qms_inspection: Models::Shared::QmsInspection, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateQmsInspectionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateQmsInspectionResponse) }
     def create_qms_inspection(qms_inspection:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_qms_inspection - Create an inspection
-      # Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Returns the created QmsInspection.
+      # Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsInspection.
       request = Models::Operations::CreateQmsInspectionRequest.new(
         qms_inspection: qms_inspection,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(qms_issue: Models::Shared::QmsIssue, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateQmsIssueQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateQmsIssueResponse) }
     def create_qms_issue(qms_issue:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_qms_issue - Create an issue
-      # Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Returns the created QmsIssue.
+      # Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsIssue.
       request = Models::Operations::CreateQmsIssueRequest.new(
         qms_issue: qms_issue,
         connection_id: connection_id,
@@ -1508,7 +1508,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchQmsActionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchQmsActionResponse) }
     def patch_qms_action(request:, timeout_ms: nil, http_headers: nil)
       # patch_qms_action - Update an action
-      # Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+      # Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1634,7 +1634,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchQmsAuditRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchQmsAuditResponse) }
     def patch_qms_audit(request:, timeout_ms: nil, http_headers: nil)
       # patch_qms_audit - Update an audit
-      # Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+      # Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1760,7 +1760,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchQmsInspectionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchQmsInspectionResponse) }
     def patch_qms_inspection(request:, timeout_ms: nil, http_headers: nil)
       # patch_qms_inspection - Update an inspection
-      # Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+      # Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1886,7 +1886,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchQmsIssueRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchQmsIssueResponse) }
     def patch_qms_issue(request:, timeout_ms: nil, http_headers: nil)
       # patch_qms_issue - Update an issue
-      # Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+      # Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2012,7 +2012,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateQmsActionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateQmsActionResponse) }
     def update_qms_action(request:, timeout_ms: nil, http_headers: nil)
       # update_qms_action - Update an action
-      # Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+      # Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2138,7 +2138,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateQmsAuditRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateQmsAuditResponse) }
     def update_qms_audit(request:, timeout_ms: nil, http_headers: nil)
       # update_qms_audit - Update an audit
-      # Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+      # Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2264,7 +2264,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateQmsInspectionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateQmsInspectionResponse) }
     def update_qms_inspection(request:, timeout_ms: nil, http_headers: nil)
       # update_qms_inspection - Update an inspection
-      # Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+      # Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2390,7 +2390,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateQmsIssueRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateQmsIssueResponse) }
     def update_qms_issue(request:, timeout_ms: nil, http_headers: nil)
       # update_qms_issue - Update an issue
-      # Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+      # Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(property_conversation: Models::Shared::PropertyConversation, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyConversationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyConversationResponse) }
     def create_property_conversation(property_conversation:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_conversation - Create a conversation
-      # Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Returns the created PropertyConversation.
+      # Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyConversation.
       request = Models::Operations::CreatePropertyConversationRequest.new(
         property_conversation: property_conversation,
         connection_id: connection_id,

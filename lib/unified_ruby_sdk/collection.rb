@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(commerce_collection: Models::Shared::CommerceCollection, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCommerceCollectionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCommerceCollectionResponse) }
     def create_commerce_collection(commerce_collection:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_commerce_collection - Create a collection
-      # Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Returns the created CommerceCollection.
+      # Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
       request = Models::Operations::CreateCommerceCollectionRequest.new(
         commerce_collection: commerce_collection,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(lms_collection: Models::Shared::LmsCollection, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLmsCollectionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLmsCollectionResponse) }
     def create_lms_collection(lms_collection:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_lms_collection - Create a collection
-      # Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Returns the created LmsCollection.
+      # Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCollection.
       request = Models::Operations::CreateLmsCollectionRequest.new(
         lms_collection: lms_collection,
         connection_id: connection_id,
@@ -776,7 +776,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCommerceCollectionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCommerceCollectionResponse) }
     def patch_commerce_collection(request:, timeout_ms: nil, http_headers: nil)
       # patch_commerce_collection - Update a collection
-      # Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+      # Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -902,7 +902,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLmsCollectionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLmsCollectionResponse) }
     def patch_lms_collection(request:, timeout_ms: nil, http_headers: nil)
       # patch_lms_collection - Update a collection
-      # Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+      # Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1270,7 +1270,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCommerceCollectionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCommerceCollectionResponse) }
     def update_commerce_collection(request:, timeout_ms: nil, http_headers: nil)
       # update_commerce_collection - Update a collection
-      # Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+      # Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1396,7 +1396,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLmsCollectionRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLmsCollectionResponse) }
     def update_lms_collection(request:, timeout_ms: nil, http_headers: nil)
       # update_lms_collection - Update a collection
-      # Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+      # Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

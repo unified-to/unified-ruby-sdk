@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(compute_key: Models::Shared::ComputeKey, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateComputeKeyQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateComputeKeyResponse) }
     def create_compute_key(compute_key:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_compute_key - Create a key
-      # Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Returns the created ComputeKey.
+      # Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeKey.
       request = Models::Operations::CreateComputeKeyRequest.new(
         compute_key: compute_key,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchComputeKeyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchComputeKeyResponse) }
     def patch_compute_key(request:, timeout_ms: nil, http_headers: nil)
       # patch_compute_key - Update a key
-      # Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+      # Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateComputeKeyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateComputeKeyResponse) }
     def update_compute_key(request:, timeout_ms: nil, http_headers: nil)
       # update_compute_key - Update a key
-      # Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+      # Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

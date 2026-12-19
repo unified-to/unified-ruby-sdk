@@ -13,7 +13,7 @@
 
 ## create_lms_instructor
 
-Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Returns the created LmsInstructor.
+Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsInstructor.
 
 ### Example Usage
 
@@ -33,7 +33,7 @@ res = s.instructor.create_lms_instructor(lms_instructor: Models::Shared::LmsInst
     Models::Shared::LmsEmail.new,
   ],
   first_name: 'Miranda',
-  id: 'd9e6c942-108e-4963-9578-a7918c28f8a2',
+  id: '88150744-a6bb-4f1f-9ceb-eb631a10dd6b',
   image_url: 'https://avatars.githubusercontent.com/u/96902788',
   last_name: 'Turcotte',
   metadata: [],
@@ -49,7 +49,7 @@ res = s.instructor.create_lms_instructor(lms_instructor: Models::Shared::LmsInst
     ),
   ],
   title: 'Customer Brand Planner',
-  updated_at: DateTime.iso8601('2025-09-06T01:28:21.334Z')
+  updated_at: DateTime.iso8601('2025-09-06T19:44:15.036Z')
 ), connection_id: '<id>')
 
 unless res.lms_instructor.nil?
@@ -166,7 +166,7 @@ end
 
 ## patch_lms_instructor
 
-Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -188,7 +188,7 @@ req = Models::Operations::PatchLmsInstructorRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Miranda',
-    id: '49ee0ad5-ae82-4044-aeeb-8c5b964e774e',
+    id: 'cf6afc3e-44eb-42af-8e1a-fd8299ab91e0',
     image_url: 'https://avatars.githubusercontent.com/u/96902788',
     last_name: 'Turcotte',
     metadata: [],
@@ -204,7 +204,7 @@ req = Models::Operations::PatchLmsInstructorRequest.new(
       ),
     ],
     title: 'Customer Brand Planner',
-    updated_at: DateTime.iso8601('2025-09-06T01:28:21.339Z')
+    updated_at: DateTime.iso8601('2025-09-06T19:44:15.040Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -277,7 +277,7 @@ end
 
 ## update_lms_instructor
 
-Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -299,7 +299,7 @@ req = Models::Operations::UpdateLmsInstructorRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Miranda',
-    id: '49ee0ad5-ae82-4044-aeeb-8c5b964e774e',
+    id: 'cf6afc3e-44eb-42af-8e1a-fd8299ab91e0',
     image_url: 'https://avatars.githubusercontent.com/u/96902788',
     last_name: 'Turcotte',
     metadata: [],
@@ -315,7 +315,7 @@ req = Models::Operations::UpdateLmsInstructorRequest.new(
       ),
     ],
     title: 'Customer Brand Planner',
-    updated_at: DateTime.iso8601('2025-09-06T01:28:21.339Z')
+    updated_at: DateTime.iso8601('2025-09-06T19:44:15.040Z')
   ),
   connection_id: '<id>',
   id: '<id>'

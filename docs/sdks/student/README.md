@@ -13,7 +13,7 @@
 
 ## create_lms_student
 
-Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Returns the created LmsStudent.
+Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsStudent.
 
 ### Example Usage
 
@@ -41,7 +41,7 @@ res = s.student.create_lms_student(lms_student: Models::Shared::LmsStudent.new(
     Models::Shared::LmsEmail.new,
   ],
   first_name: 'Lazaro',
-  id: 'f1817ccf-bf9b-460b-a21f-161fa50695ff',
+  id: '9026add9-0fcf-4336-956d-10e5b4813f4e',
   image_url: 'https://avatars.githubusercontent.com/u/3245424',
   last_name: 'Zulauf-Schowalter',
   metadata: [],
@@ -60,7 +60,7 @@ res = s.student.create_lms_student(lms_student: Models::Shared::LmsStudent.new(
       type: Models::Shared::LmsTelephoneType::FAX
     ),
   ],
-  updated_at: DateTime.iso8601('2022-07-20T23:49:09.538Z')
+  updated_at: DateTime.iso8601('2022-07-21T08:11:53.811Z')
 ), connection_id: '<id>')
 
 unless res.lms_student.nil?
@@ -177,7 +177,7 @@ end
 
 ## patch_lms_student
 
-Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -207,7 +207,7 @@ req = Models::Operations::PatchLmsStudentRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Lazaro',
-    id: 'c6270e9d-4ae3-4f99-8cd5-cfc3b8ff0168',
+    id: 'acb7f9d4-b851-4b4e-a645-f925281bdba9',
     image_url: 'https://avatars.githubusercontent.com/u/3245424',
     last_name: 'Zulauf-Schowalter',
     metadata: [],
@@ -226,7 +226,7 @@ req = Models::Operations::PatchLmsStudentRequest.new(
         type: Models::Shared::LmsTelephoneType::FAX
       ),
     ],
-    updated_at: DateTime.iso8601('2022-07-20T23:49:09.541Z')
+    updated_at: DateTime.iso8601('2022-07-21T08:11:53.814Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -299,7 +299,7 @@ end
 
 ## update_lms_student
 
-Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -329,7 +329,7 @@ req = Models::Operations::UpdateLmsStudentRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Lazaro',
-    id: 'c6270e9d-4ae3-4f99-8cd5-cfc3b8ff0168',
+    id: 'acb7f9d4-b851-4b4e-a645-f925281bdba9',
     image_url: 'https://avatars.githubusercontent.com/u/3245424',
     last_name: 'Zulauf-Schowalter',
     metadata: [],
@@ -348,7 +348,7 @@ req = Models::Operations::UpdateLmsStudentRequest.new(
         type: Models::Shared::LmsTelephoneType::FAX
       ),
     ],
-    updated_at: DateTime.iso8601('2022-07-20T23:49:09.541Z')
+    updated_at: DateTime.iso8601('2022-07-21T08:11:53.814Z')
   ),
   connection_id: '<id>',
   id: '<id>'

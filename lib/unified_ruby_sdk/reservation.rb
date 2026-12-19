@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(commerce_reservation: Models::Shared::CommerceReservation, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCommerceReservationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCommerceReservationResponse) }
     def create_commerce_reservation(commerce_reservation:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_commerce_reservation - Create a reservation
-      # Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Returns the created CommerceReservation.
+      # Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReservation.
       request = Models::Operations::CreateCommerceReservationRequest.new(
         commerce_reservation: commerce_reservation,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(property_reservation: Models::Shared::PropertyReservation, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyReservationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyReservationResponse) }
     def create_property_reservation(property_reservation:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_reservation - Create a reservation
-      # Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Returns the created PropertyReservation.
+      # Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyReservation.
       request = Models::Operations::CreatePropertyReservationRequest.new(
         property_reservation: property_reservation,
         connection_id: connection_id,
@@ -776,7 +776,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCommerceReservationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCommerceReservationResponse) }
     def patch_commerce_reservation(request:, timeout_ms: nil, http_headers: nil)
       # patch_commerce_reservation - Update a reservation
-      # Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+      # Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -902,7 +902,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyReservationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyReservationResponse) }
     def patch_property_reservation(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_reservation - Update a reservation
-      # Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+      # Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1270,7 +1270,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCommerceReservationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCommerceReservationResponse) }
     def update_commerce_reservation(request:, timeout_ms: nil, http_headers: nil)
       # update_commerce_reservation - Update a reservation
-      # Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+      # Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1396,7 +1396,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyReservationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyReservationResponse) }
     def update_property_reservation(request:, timeout_ms: nil, http_headers: nil)
       # update_property_reservation - Update a reservation
-      # Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+      # Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

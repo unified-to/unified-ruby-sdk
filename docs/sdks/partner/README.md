@@ -13,7 +13,7 @@
 
 ## create_affiliate_partner
 
-Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Returns the created AffiliatePartner.
+Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliatePartner.
 
 ### Example Usage
 
@@ -32,7 +32,7 @@ res = s.partner.create_affiliate_partner(affiliate_partner: Models::Shared::Affi
   created_at: DateTime.iso8601('2020-05-07T10:20:02.883Z'),
   description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
   has_collaborated: false,
-  id: 'f25e14e7-1a38-4e45-b0b9-80440d04bc05',
+  id: '127e5422-55c8-487e-8bc7-dc480ac2cd57',
   metadata: [],
   metrics: [
     Models::Shared::AffiliateMetric.new(
@@ -55,7 +55,7 @@ res = s.partner.create_affiliate_partner(affiliate_partner: Models::Shared::Affi
   ],
   name: 'Harry Schumm',
   region: 'VN',
-  updated_at: DateTime.iso8601('2024-09-01T14:11:44.809Z'),
+  updated_at: DateTime.iso8601('2024-09-02T06:02:55.943Z'),
   username: 'harry.grant'
 ), connection_id: '<id>')
 
@@ -173,7 +173,7 @@ end
 
 ## patch_affiliate_partner
 
-Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -194,7 +194,7 @@ req = Models::Operations::PatchAffiliatePartnerRequest.new(
     created_at: DateTime.iso8601('2020-05-07T10:20:02.883Z'),
     description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
     has_collaborated: false,
-    id: '9bcbae1d-d68b-40f0-a951-af1954b0c257',
+    id: '51d16c21-7cdb-44df-bb2b-442985581d2a',
     metadata: [],
     metrics: [
       Models::Shared::AffiliateMetric.new(
@@ -217,7 +217,7 @@ req = Models::Operations::PatchAffiliatePartnerRequest.new(
     ],
     name: 'Harry Schumm',
     region: 'VN',
-    updated_at: DateTime.iso8601('2024-09-01T14:11:44.814Z'),
+    updated_at: DateTime.iso8601('2024-09-02T06:02:55.947Z'),
     username: 'harry.grant'
   ),
   connection_id: '<id>',
@@ -291,7 +291,7 @@ end
 
 ## update_affiliate_partner
 
-Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -312,7 +312,7 @@ req = Models::Operations::UpdateAffiliatePartnerRequest.new(
     created_at: DateTime.iso8601('2020-05-07T10:20:02.883Z'),
     description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
     has_collaborated: false,
-    id: '9bcbae1d-d68b-40f0-a951-af1954b0c257',
+    id: '51d16c21-7cdb-44df-bb2b-442985581d2a',
     metadata: [],
     metrics: [
       Models::Shared::AffiliateMetric.new(
@@ -335,7 +335,7 @@ req = Models::Operations::UpdateAffiliatePartnerRequest.new(
     ],
     name: 'Harry Schumm',
     region: 'VN',
-    updated_at: DateTime.iso8601('2024-09-01T14:11:44.814Z'),
+    updated_at: DateTime.iso8601('2024-09-02T06:02:55.947Z'),
     username: 'harry.grant'
   ),
   connection_id: '<id>',

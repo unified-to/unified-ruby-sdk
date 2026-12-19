@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(property_charge: Models::Shared::PropertyCharge, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyChargeQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyChargeResponse) }
     def create_property_charge(property_charge:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_charge - Create a charge
-      # Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Returns the created PropertyCharge.
+      # Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyCharge.
       request = Models::Operations::CreatePropertyChargeRequest.new(
         property_charge: property_charge,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyChargeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyChargeResponse) }
     def patch_property_charge(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_charge - Update a charge
-      # Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+      # Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyChargeRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyChargeResponse) }
     def update_property_charge(request:, timeout_ms: nil, http_headers: nil)
       # update_property_charge - Update a charge
-      # Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+      # Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

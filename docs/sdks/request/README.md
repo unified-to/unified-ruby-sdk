@@ -13,7 +13,7 @@
 
 ## create_verification_request
 
-Creates a VerificationRequest. Provide the unified VerificationRequest fields in the request body; they are mapped to the provider's API. Returns the created VerificationRequest.
+Creates a VerificationRequest. Provide the unified VerificationRequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created VerificationRequest.
 
 ### Example Usage
 
@@ -29,7 +29,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.request.create_verification_request(verification_request: Models::Shared::VerificationRequest.new(
   created_at: DateTime.iso8601('2023-11-20T08:17:29.950Z'),
-  id: 'dbe1964c-f892-4e40-8b35-eebf72a2ce4f',
+  id: 'f585dfc6-9cf7-466f-8326-7e908b77427c',
   metadata: [],
   parameters: [],
   profile_addresses: [],
@@ -39,7 +39,7 @@ res = s.request.create_verification_request(verification_request: Models::Shared
   response_download_urls: [],
   response_source: 'Centralized value-added infrastructure',
   response_status: Models::Shared::VerificationRequestResponseStatus::PENDING,
-  updated_at: DateTime.iso8601('2023-12-29T07:15:01.886Z')
+  updated_at: DateTime.iso8601('2023-12-29T08:05:30.533Z')
 ), connection_id: '<id>')
 
 unless res.verification_request.nil?
@@ -156,7 +156,7 @@ end
 
 ## patch_verification_request
 
-Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body.
+Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -174,7 +174,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchVerificationRequestRequest.new(
   verification_request: Models::Shared::VerificationRequest.new(
     created_at: DateTime.iso8601('2023-11-20T08:17:29.950Z'),
-    id: 'ffe52d6d-27fc-4e9a-b33e-cfe6dd002c61',
+    id: '41429484-64c9-4833-9775-a4ea27e7c3bd',
     metadata: [],
     parameters: [],
     profile_addresses: [],
@@ -184,7 +184,7 @@ req = Models::Operations::PatchVerificationRequestRequest.new(
     response_download_urls: [],
     response_source: 'Centralized value-added infrastructure',
     response_status: Models::Shared::VerificationRequestResponseStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-12-29T07:15:01.887Z')
+    updated_at: DateTime.iso8601('2023-12-29T08:05:30.533Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -257,7 +257,7 @@ end
 
 ## update_verification_request
 
-Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body.
+Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -275,7 +275,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateVerificationRequestRequest.new(
   verification_request: Models::Shared::VerificationRequest.new(
     created_at: DateTime.iso8601('2023-11-20T08:17:29.950Z'),
-    id: 'ffe52d6d-27fc-4e9a-b33e-cfe6dd002c61',
+    id: '41429484-64c9-4833-9775-a4ea27e7c3bd',
     metadata: [],
     parameters: [],
     profile_addresses: [],
@@ -285,7 +285,7 @@ req = Models::Operations::UpdateVerificationRequestRequest.new(
     response_download_urls: [],
     response_source: 'Centralized value-added infrastructure',
     response_status: Models::Shared::VerificationRequestResponseStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-12-29T07:15:01.887Z')
+    updated_at: DateTime.iso8601('2023-12-29T08:05:30.533Z')
   ),
   connection_id: '<id>',
   id: '<id>'

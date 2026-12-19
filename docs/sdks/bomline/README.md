@@ -13,7 +13,7 @@
 
 ## create_plm_bomline
 
-Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Returns the created PlmBomline.
+Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmBomline.
 
 ### Example Usage
 
@@ -30,11 +30,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.bomline.create_plm_bomline(plm_bomline: Models::Shared::PlmBomline.new(
   created_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
   effective_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
-  id: '74fc1fbc-498f-4a5d-9d6f-d80b222f291f',
+  id: '9c16be40-584e-4e64-a01b-e09274bcbab8',
   quantity: 7.0,
   reference_designators: [],
   unit_of_measure: 'EA',
-  updated_at: DateTime.iso8601('2023-04-27T16:15:08.846Z')
+  updated_at: DateTime.iso8601('2023-04-27T21:45:27.296Z')
 ), connection_id: '<id>')
 
 unless res.plm_bomline.nil?
@@ -151,7 +151,7 @@ end
 
 ## patch_plm_bomline
 
-Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -170,11 +170,11 @@ req = Models::Operations::PatchPlmBomlineRequest.new(
   plm_bomline: Models::Shared::PlmBomline.new(
     created_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
     effective_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
-    id: 'f98d6c3f-d9ed-445a-8ac6-5d20d3a244d8',
+    id: '6d4531d0-1508-476b-911d-eeac1c311119',
     quantity: 7.0,
     reference_designators: [],
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2023-04-27T16:15:08.847Z')
+    updated_at: DateTime.iso8601('2023-04-27T21:45:27.297Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -247,7 +247,7 @@ end
 
 ## update_plm_bomline
 
-Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -266,11 +266,11 @@ req = Models::Operations::UpdatePlmBomlineRequest.new(
   plm_bomline: Models::Shared::PlmBomline.new(
     created_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
     effective_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
-    id: 'f98d6c3f-d9ed-445a-8ac6-5d20d3a244d8',
+    id: '6d4531d0-1508-476b-911d-eeac1c311119',
     quantity: 7.0,
     reference_designators: [],
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2023-04-27T16:15:08.847Z')
+    updated_at: DateTime.iso8601('2023-04-27T21:45:27.297Z')
   ),
   connection_id: '<id>',
   id: '<id>'

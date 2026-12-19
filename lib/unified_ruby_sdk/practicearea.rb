@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(legal_practicearea: Models::Shared::LegalPracticearea, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateLegalPracticeareaQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateLegalPracticeareaResponse) }
     def create_legal_practicearea(legal_practicearea:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_legal_practicearea - Create a practicearea
-      # Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Returns the created LegalPracticearea.
+      # Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalPracticearea.
       request = Models::Operations::CreateLegalPracticeareaRequest.new(
         legal_practicearea: legal_practicearea,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchLegalPracticeareaRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchLegalPracticeareaResponse) }
     def patch_legal_practicearea(request:, timeout_ms: nil, http_headers: nil)
       # patch_legal_practicearea - Update a practicearea
-      # Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+      # Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateLegalPracticeareaRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateLegalPracticeareaResponse) }
     def update_legal_practicearea(request:, timeout_ms: nil, http_headers: nil)
       # update_legal_practicearea - Update a practicearea
-      # Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+      # Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

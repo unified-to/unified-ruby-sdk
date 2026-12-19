@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(accounting_contact: Models::Shared::AccountingContact, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAccountingContactQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAccountingContactResponse) }
     def create_accounting_contact(accounting_contact:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_accounting_contact - Create a contact
-      # Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Returns the created AccountingContact.
+      # Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingContact.
       request = Models::Operations::CreateAccountingContactRequest.new(
         accounting_contact: accounting_contact,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(crm_contact: Models::Shared::CrmContact, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCrmContactQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCrmContactResponse) }
     def create_crm_contact(crm_contact:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_crm_contact - Create a contact
-      # Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Returns the created CrmContact.
+      # Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmContact.
       request = Models::Operations::CreateCrmContactRequest.new(
         crm_contact: crm_contact,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(uc_contact: Models::Shared::UcContact, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateUcContactQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateUcContactResponse) }
     def create_uc_contact(uc_contact:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_uc_contact - Create a contact
-      # Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Returns the created UcContact.
+      # Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcContact.
       request = Models::Operations::CreateUcContactRequest.new(
         uc_contact: uc_contact,
         connection_id: connection_id,
@@ -1142,7 +1142,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAccountingContactRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAccountingContactResponse) }
     def patch_accounting_contact(request:, timeout_ms: nil, http_headers: nil)
       # patch_accounting_contact - Update a contact
-      # Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+      # Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1268,7 +1268,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCrmContactRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCrmContactResponse) }
     def patch_crm_contact(request:, timeout_ms: nil, http_headers: nil)
       # patch_crm_contact - Update a contact
-      # Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+      # Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1394,7 +1394,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchUcContactRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchUcContactResponse) }
     def patch_uc_contact(request:, timeout_ms: nil, http_headers: nil)
       # patch_uc_contact - Update a contact
-      # Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+      # Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1883,7 +1883,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAccountingContactRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAccountingContactResponse) }
     def update_accounting_contact(request:, timeout_ms: nil, http_headers: nil)
       # update_accounting_contact - Update a contact
-      # Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+      # Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2009,7 +2009,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCrmContactRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCrmContactResponse) }
     def update_crm_contact(request:, timeout_ms: nil, http_headers: nil)
       # update_crm_contact - Update a contact
-      # Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+      # Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2135,7 +2135,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateUcContactRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateUcContactResponse) }
     def update_uc_contact(request:, timeout_ms: nil, http_headers: nil)
       # update_uc_contact - Update a contact
-      # Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+      # Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(property_resident: Models::Shared::PropertyResident, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePropertyResidentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePropertyResidentResponse) }
     def create_property_resident(property_resident:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_property_resident - Create a resident
-      # Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Returns the created PropertyResident.
+      # Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyResident.
       request = Models::Operations::CreatePropertyResidentRequest.new(
         property_resident: property_resident,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPropertyResidentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPropertyResidentResponse) }
     def patch_property_resident(request:, timeout_ms: nil, http_headers: nil)
       # patch_property_resident - Update a resident
-      # Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+      # Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePropertyResidentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePropertyResidentResponse) }
     def update_property_resident(request:, timeout_ms: nil, http_headers: nil)
       # update_property_resident - Update a resident
-      # Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+      # Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

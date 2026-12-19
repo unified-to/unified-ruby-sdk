@@ -26,7 +26,7 @@
 
 ## create_martech_campaign
 
-Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Returns the created MarketingCampaign.
+Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingCampaign.
 
 ### Example Usage
 
@@ -44,7 +44,7 @@ res = s.martech.create_martech_campaign(marketing_campaign: Models::Shared::Mark
   created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
   from_email: 'liana.dare@gmail.com',
   from_name: 'Liana Dare',
-  id: '76f0c5db-6fb3-43e5-9543-32ce9db7bc57',
+  id: 'fad858b1-f574-4aa6-95bc-7cb4cae2da64',
   metadata: [],
   name: 'Sumo trepide utpote conculco tibi solio supplanto.',
   preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -53,7 +53,7 @@ res = s.martech.create_martech_campaign(marketing_campaign: Models::Shared::Mark
   status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
   subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
   type: 'absplit',
-  updated_at: DateTime.iso8601('2022-07-16T06:23:40.218Z')
+  updated_at: DateTime.iso8601('2022-07-16T16:30:12.767Z')
 ), connection_id: '<id>')
 
 unless res.marketing_campaign.nil?
@@ -83,7 +83,7 @@ end
 
 ## create_martech_list
 
-Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are mapped to the provider's API. Returns the created MarketingList.
+Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingList.
 
 ### Example Usage
 
@@ -108,7 +108,7 @@ res = s.martech.create_martech_list(marketing_list: Models::Shared::MarketingLis
   ),
   created_at: DateTime.iso8601('2019-09-18T02:01:36.950Z'),
   description: 'Adamo currus at tutamen cubo.',
-  id: 'd00d1e62-e44a-4c80-93ba-20092221bd55',
+  id: '6f22e448-df40-4fad-81bd-3ec149fa3f0f',
   is_active: true,
   language: 'pl',
   metadata: [],
@@ -118,7 +118,7 @@ res = s.martech.create_martech_list(marketing_list: Models::Shared::MarketingLis
   sender_name: 'Kaci Weissnat',
   sender_phone: '595.823.3882 x724',
   subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-  updated_at: DateTime.iso8601('2022-10-07T20:20:13.205Z')
+  updated_at: DateTime.iso8601('2022-10-08T06:33:42.523Z')
 ), connection_id: '<id>')
 
 unless res.marketing_list.nil?
@@ -148,7 +148,7 @@ end
 
 ## create_martech_member
 
-Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Returns the created MarketingMember.
+Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingMember.
 
 ### Example Usage
 
@@ -172,7 +172,7 @@ res = s.martech.create_martech_member(marketing_member: Models::Shared::Marketin
     ),
   ],
   first_name: 'Jeremy',
-  id: '720e3ec0-739b-49ad-87ff-8df0733ab38f',
+  id: '20e9157a-c129-408e-a5cb-a58713d45ded',
   last_name: 'Franecki',
   metadata: [],
   name: 'Jeremy Franecki',
@@ -181,7 +181,7 @@ res = s.martech.create_martech_member(marketing_member: Models::Shared::Marketin
     'deleniti',
     'subvenio',
   ],
-  updated_at: DateTime.iso8601('2025-08-19T07:17:04.965Z')
+  updated_at: DateTime.iso8601('2025-08-20T00:38:50.757Z')
 ), connection_id: '<id>')
 
 unless res.marketing_member.nil?
@@ -516,7 +516,7 @@ end
 
 ## patch_martech_campaign
 
-Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -536,7 +536,7 @@ req = Models::Operations::PatchMartechCampaignRequest.new(
     created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
     from_email: 'liana.dare@gmail.com',
     from_name: 'Liana Dare',
-    id: 'b19a725d-1df1-439d-8cbd-ccce0a06a419',
+    id: '9d03324d-c94c-48ed-944b-825fcd218c8a',
     metadata: [],
     name: 'Sumo trepide utpote conculco tibi solio supplanto.',
     preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -545,7 +545,7 @@ req = Models::Operations::PatchMartechCampaignRequest.new(
     status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
     subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
     type: 'absplit',
-    updated_at: DateTime.iso8601('2022-07-16T06:23:40.221Z')
+    updated_at: DateTime.iso8601('2022-07-16T16:30:12.769Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -576,7 +576,7 @@ end
 
 ## patch_martech_list
 
-Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body.
+Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -603,7 +603,7 @@ req = Models::Operations::PatchMartechListRequest.new(
     ),
     created_at: DateTime.iso8601('2019-09-18T02:01:36.950Z'),
     description: 'Adamo currus at tutamen cubo.',
-    id: 'e9c75db1-aa7b-41a9-b0fe-0e5955d853ac',
+    id: '4287deeb-e04a-4788-907a-1172d0990dbf',
     is_active: true,
     language: 'pl',
     metadata: [],
@@ -613,7 +613,7 @@ req = Models::Operations::PatchMartechListRequest.new(
     sender_name: 'Kaci Weissnat',
     sender_phone: '595.823.3882 x724',
     subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-    updated_at: DateTime.iso8601('2022-10-07T20:20:13.209Z')
+    updated_at: DateTime.iso8601('2022-10-08T06:33:42.526Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -644,7 +644,7 @@ end
 
 ## patch_martech_member
 
-Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -670,7 +670,7 @@ req = Models::Operations::PatchMartechMemberRequest.new(
       ),
     ],
     first_name: 'Jeremy',
-    id: 'c489ce30-7a9c-47af-ba11-4c0d38919a8a',
+    id: '62f5d558-de6a-42ef-87b1-eeeea97cca7d',
     last_name: 'Franecki',
     metadata: [],
     name: 'Jeremy Franecki',
@@ -679,7 +679,7 @@ req = Models::Operations::PatchMartechMemberRequest.new(
       'deleniti',
       'subvenio',
     ],
-    updated_at: DateTime.iso8601('2025-08-19T07:17:04.971Z')
+    updated_at: DateTime.iso8601('2025-08-20T00:38:50.762Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -836,7 +836,7 @@ end
 
 ## update_martech_campaign
 
-Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -856,7 +856,7 @@ req = Models::Operations::UpdateMartechCampaignRequest.new(
     created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
     from_email: 'liana.dare@gmail.com',
     from_name: 'Liana Dare',
-    id: 'b19a725d-1df1-439d-8cbd-ccce0a06a419',
+    id: '9d03324d-c94c-48ed-944b-825fcd218c8a',
     metadata: [],
     name: 'Sumo trepide utpote conculco tibi solio supplanto.',
     preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -865,7 +865,7 @@ req = Models::Operations::UpdateMartechCampaignRequest.new(
     status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
     subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
     type: 'absplit',
-    updated_at: DateTime.iso8601('2022-07-16T06:23:40.221Z')
+    updated_at: DateTime.iso8601('2022-07-16T16:30:12.769Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -896,7 +896,7 @@ end
 
 ## update_martech_list
 
-Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body.
+Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -923,7 +923,7 @@ req = Models::Operations::UpdateMartechListRequest.new(
     ),
     created_at: DateTime.iso8601('2019-09-18T02:01:36.950Z'),
     description: 'Adamo currus at tutamen cubo.',
-    id: 'e9c75db1-aa7b-41a9-b0fe-0e5955d853ac',
+    id: '4287deeb-e04a-4788-907a-1172d0990dbf',
     is_active: true,
     language: 'pl',
     metadata: [],
@@ -933,7 +933,7 @@ req = Models::Operations::UpdateMartechListRequest.new(
     sender_name: 'Kaci Weissnat',
     sender_phone: '595.823.3882 x724',
     subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-    updated_at: DateTime.iso8601('2022-10-07T20:20:13.209Z')
+    updated_at: DateTime.iso8601('2022-10-08T06:33:42.526Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -964,7 +964,7 @@ end
 
 ## update_martech_member
 
-Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -990,7 +990,7 @@ req = Models::Operations::UpdateMartechMemberRequest.new(
       ),
     ],
     first_name: 'Jeremy',
-    id: 'c489ce30-7a9c-47af-ba11-4c0d38919a8a',
+    id: '62f5d558-de6a-42ef-87b1-eeeea97cca7d',
     last_name: 'Franecki',
     metadata: [],
     name: 'Jeremy Franecki',
@@ -999,7 +999,7 @@ req = Models::Operations::UpdateMartechMemberRequest.new(
       'deleniti',
       'subvenio',
     ],
-    updated_at: DateTime.iso8601('2025-08-19T07:17:04.971Z')
+    updated_at: DateTime.iso8601('2025-08-20T00:38:50.762Z')
   ),
   connection_id: '<id>',
   id: '<id>'

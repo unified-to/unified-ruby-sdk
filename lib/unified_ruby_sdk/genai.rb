@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(genai_agent: Models::Shared::GenaiAgent, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateGenaiAgentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateGenaiAgentResponse) }
     def create_genai_agent(genai_agent:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_genai_agent - Create an agent
-      # Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Returns the created GenaiAgent.
+      # Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiAgent.
       request = Models::Operations::CreateGenaiAgentRequest.new(
         genai_agent: genai_agent,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(genai_decision: Models::Shared::GenaiDecision, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateGenaiDecisionQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateGenaiDecisionResponse) }
     def create_genai_decision(genai_decision:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_genai_decision - Create a decision
-      # Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Returns the created GenaiDecision.
+      # Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiDecision.
       request = Models::Operations::CreateGenaiDecisionRequest.new(
         genai_decision: genai_decision,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(genai_embedding: Models::Shared::GenaiEmbedding, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateGenaiEmbeddingQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateGenaiEmbeddingResponse) }
     def create_genai_embedding(genai_embedding:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_genai_embedding - Create an embedding
-      # Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Returns the created GenaiEmbedding.
+      # Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiEmbedding.
       request = Models::Operations::CreateGenaiEmbeddingRequest.new(
         genai_embedding: genai_embedding,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(genai_memory: Models::Shared::GenaiMemory, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateGenaiMemoryQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateGenaiMemoryResponse) }
     def create_genai_memory(genai_memory:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_genai_memory - Create a memory
-      # Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Returns the created GenaiMemory.
+      # Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiMemory.
       request = Models::Operations::CreateGenaiMemoryRequest.new(
         genai_memory: genai_memory,
         connection_id: connection_id,
@@ -572,7 +572,7 @@ module UnifiedRubySDK
     sig { params(genai_organization: Models::Shared::GenaiOrganization, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateGenaiOrganizationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateGenaiOrganizationResponse) }
     def create_genai_organization(genai_organization:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_genai_organization - Create an organization
-      # Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Returns the created GenaiOrganization.
+      # Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiOrganization.
       request = Models::Operations::CreateGenaiOrganizationRequest.new(
         genai_organization: genai_organization,
         connection_id: connection_id,
@@ -704,7 +704,7 @@ module UnifiedRubySDK
     sig { params(genai_prompt: Models::Shared::GenaiPrompt, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateGenaiPromptQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateGenaiPromptResponse) }
     def create_genai_prompt(genai_prompt:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_genai_prompt - Create a prompt
-      # Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Returns the created GenaiPrompt.
+      # Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiPrompt.
       request = Models::Operations::CreateGenaiPromptRequest.new(
         genai_prompt: genai_prompt,
         connection_id: connection_id,
@@ -836,7 +836,7 @@ module UnifiedRubySDK
     sig { params(genai_task: Models::Shared::GenaiTask, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateGenaiTaskQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateGenaiTaskResponse) }
     def create_genai_task(genai_task:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_genai_task - Create a task
-      # Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Returns the created GenaiTask.
+      # Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiTask.
       request = Models::Operations::CreateGenaiTaskRequest.new(
         genai_task: genai_task,
         connection_id: connection_id,
@@ -2372,7 +2372,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchGenaiAgentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchGenaiAgentResponse) }
     def patch_genai_agent(request:, timeout_ms: nil, http_headers: nil)
       # patch_genai_agent - Update an agent
-      # Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+      # Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2498,7 +2498,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchGenaiMemoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchGenaiMemoryResponse) }
     def patch_genai_memory(request:, timeout_ms: nil, http_headers: nil)
       # patch_genai_memory - Update a memory
-      # Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+      # Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2624,7 +2624,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchGenaiOrganizationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchGenaiOrganizationResponse) }
     def patch_genai_organization(request:, timeout_ms: nil, http_headers: nil)
       # patch_genai_organization - Update an organization
-      # Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+      # Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2750,7 +2750,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchGenaiTaskRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchGenaiTaskResponse) }
     def patch_genai_task(request:, timeout_ms: nil, http_headers: nil)
       # patch_genai_task - Update a task
-      # Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+      # Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3481,7 +3481,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateGenaiAgentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateGenaiAgentResponse) }
     def update_genai_agent(request:, timeout_ms: nil, http_headers: nil)
       # update_genai_agent - Update an agent
-      # Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+      # Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3607,7 +3607,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateGenaiMemoryRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateGenaiMemoryResponse) }
     def update_genai_memory(request:, timeout_ms: nil, http_headers: nil)
       # update_genai_memory - Update a memory
-      # Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+      # Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3733,7 +3733,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateGenaiOrganizationRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateGenaiOrganizationResponse) }
     def update_genai_organization(request:, timeout_ms: nil, http_headers: nil)
       # update_genai_organization - Update an organization
-      # Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+      # Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -3859,7 +3859,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateGenaiTaskRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateGenaiTaskResponse) }
     def update_genai_task(request:, timeout_ms: nil, http_headers: nil)
       # update_genai_task - Update a task
-      # Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+      # Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

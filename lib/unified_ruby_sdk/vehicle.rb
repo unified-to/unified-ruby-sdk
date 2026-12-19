@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(dms_vehicle: Models::Shared::DmsVehicle, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateDmsVehicleQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateDmsVehicleResponse) }
     def create_dms_vehicle(dms_vehicle:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_dms_vehicle - Create a vehicle
-      # Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Returns the created DmsVehicle.
+      # Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehicle.
       request = Models::Operations::CreateDmsVehicleRequest.new(
         dms_vehicle: dms_vehicle,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchDmsVehicleRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchDmsVehicleResponse) }
     def patch_dms_vehicle(request:, timeout_ms: nil, http_headers: nil)
       # patch_dms_vehicle - Update a vehicle
-      # Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+      # Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -536,7 +536,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateDmsVehicleRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateDmsVehicleResponse) }
     def update_dms_vehicle(request:, timeout_ms: nil, http_headers: nil)
       # update_dms_vehicle - Update a vehicle
-      # Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+      # Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

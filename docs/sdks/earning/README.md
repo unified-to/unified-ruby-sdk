@@ -13,7 +13,7 @@
 
 ## create_hris_earning
 
-Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Returns the created HrisEarning.
+Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEarning.
 
 ### Example Usage
 
@@ -32,12 +32,12 @@ res = s.earning.create_hris_earning(hris_earning: Models::Shared::HrisEarning.ne
   created_at: DateTime.iso8601('2019-01-26T12:44:52.326Z'),
   currency: 'USD',
   frequency: Models::Shared::HrisEarningFrequency::SEMIMONTHLY,
-  id: 'b875b177-d291-4036-abde-7e33bf45a67e',
+  id: '8f6f59a0-0fd2-4e46-83dd-fe8b50d76c4a',
   metadata: [],
   notes: 'Beatae degusto decipio volo sum.',
-  start_at: DateTime.iso8601('2022-08-20T16:15:24.819Z'),
+  start_at: DateTime.iso8601('2022-08-21T03:13:07.211Z'),
   status: Models::Shared::HrisEarningStatus::ENDED,
-  updated_at: DateTime.iso8601('2020-02-16T14:52:57.392Z')
+  updated_at: DateTime.iso8601('2020-02-16T18:07:58.070Z')
 ), connection_id: '<id>')
 
 unless res.hris_earning.nil?
@@ -154,7 +154,7 @@ end
 
 ## patch_hris_earning
 
-Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -175,12 +175,12 @@ req = Models::Operations::PatchHrisEarningRequest.new(
     created_at: DateTime.iso8601('2019-01-26T12:44:52.326Z'),
     currency: 'USD',
     frequency: Models::Shared::HrisEarningFrequency::SEMIMONTHLY,
-    id: '23e62679-4b0d-4f1d-9f98-93df8fbf4a0e',
+    id: '4c22e959-efed-4a0d-b06b-ae36e032e64c',
     metadata: [],
     notes: 'Beatae degusto decipio volo sum.',
-    start_at: DateTime.iso8601('2022-08-20T16:15:24.824Z'),
+    start_at: DateTime.iso8601('2022-08-21T03:13:07.214Z'),
     status: Models::Shared::HrisEarningStatus::ENDED,
-    updated_at: DateTime.iso8601('2020-02-16T14:52:57.394Z')
+    updated_at: DateTime.iso8601('2020-02-16T18:07:58.071Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -253,7 +253,7 @@ end
 
 ## update_hris_earning
 
-Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -274,12 +274,12 @@ req = Models::Operations::UpdateHrisEarningRequest.new(
     created_at: DateTime.iso8601('2019-01-26T12:44:52.326Z'),
     currency: 'USD',
     frequency: Models::Shared::HrisEarningFrequency::SEMIMONTHLY,
-    id: '23e62679-4b0d-4f1d-9f98-93df8fbf4a0e',
+    id: '4c22e959-efed-4a0d-b06b-ae36e032e64c',
     metadata: [],
     notes: 'Beatae degusto decipio volo sum.',
-    start_at: DateTime.iso8601('2022-08-20T16:15:24.824Z'),
+    start_at: DateTime.iso8601('2022-08-21T03:13:07.214Z'),
     status: Models::Shared::HrisEarningStatus::ENDED,
-    updated_at: DateTime.iso8601('2020-02-16T14:52:57.394Z')
+    updated_at: DateTime.iso8601('2020-02-16T18:07:58.071Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(dms_part: Models::Shared::DmsPart, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateDmsPartQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateDmsPartResponse) }
     def create_dms_part(dms_part:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_dms_part - Create a part
-      # Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Returns the created DmsPart.
+      # Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
       request = Models::Operations::CreateDmsPartRequest.new(
         dms_part: dms_part,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(plm_part: Models::Shared::PlmPart, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePlmPartQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePlmPartResponse) }
     def create_plm_part(plm_part:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_plm_part - Create a part
-      # Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Returns the created PlmPart.
+      # Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmPart.
       request = Models::Operations::CreatePlmPartRequest.new(
         plm_part: plm_part,
         connection_id: connection_id,
@@ -776,7 +776,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchDmsPartRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchDmsPartResponse) }
     def patch_dms_part(request:, timeout_ms: nil, http_headers: nil)
       # patch_dms_part - Update a part
-      # Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+      # Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -902,7 +902,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchPlmPartRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchPlmPartResponse) }
     def patch_plm_part(request:, timeout_ms: nil, http_headers: nil)
       # patch_plm_part - Update a part
-      # Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+      # Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1149,7 +1149,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateDmsPartRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateDmsPartResponse) }
     def update_dms_part(request:, timeout_ms: nil, http_headers: nil)
       # update_dms_part - Update a part
-      # Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+      # Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1275,7 +1275,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdatePlmPartRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdatePlmPartResponse) }
     def update_plm_part(request:, timeout_ms: nil, http_headers: nil)
       # update_plm_part - Update a part
-      # Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+      # Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

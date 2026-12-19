@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ats_company: Models::Shared::AtsCompany, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAtsCompanyQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAtsCompanyResponse) }
     def create_ats_company(ats_company:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ats_company - Create a company
-      # Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Returns the created AtsCompany.
+      # Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCompany.
       request = Models::Operations::CreateAtsCompanyRequest.new(
         ats_company: ats_company,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(crm_company: Models::Shared::CrmCompany, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateCrmCompanyQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateCrmCompanyResponse) }
     def create_crm_company(crm_company:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_crm_company - Create a company
-      # Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Returns the created CrmCompany.
+      # Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
       request = Models::Operations::CreateCrmCompanyRequest.new(
         crm_company: crm_company,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(hris_company: Models::Shared::HrisCompany, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHrisCompanyQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHrisCompanyResponse) }
     def create_hris_company(hris_company:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_hris_company - Create a company
-      # Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Returns the created HrisCompany.
+      # Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
       request = Models::Operations::CreateHrisCompanyRequest.new(
         hris_company: hris_company,
         connection_id: connection_id,
@@ -1025,11 +1025,12 @@ module UnifiedRubySDK
     end
 
 
-    sig { params(connection_id: ::String, domain: T.nilable(::String), name: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::ListEnrichCompaniesResponse) }
-    def list_enrich_companies(connection_id:, domain: nil, name: nil, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, country: T.nilable(::String), domain: T.nilable(::String), name: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::ListEnrichCompaniesResponse) }
+    def list_enrich_companies(connection_id:, country: nil, domain: nil, name: nil, timeout_ms: nil, http_headers: nil)
       # list_enrich_companies - Retrieve enrichment information for a company
       request = Models::Operations::ListEnrichCompaniesRequest.new(
         connection_id: connection_id,
+        country: country,
         domain: domain,
         name: name
       )
@@ -1260,7 +1261,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAtsCompanyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAtsCompanyResponse) }
     def patch_ats_company(request:, timeout_ms: nil, http_headers: nil)
       # patch_ats_company - Update a company
-      # Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+      # Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1386,7 +1387,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchCrmCompanyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchCrmCompanyResponse) }
     def patch_crm_company(request:, timeout_ms: nil, http_headers: nil)
       # patch_crm_company - Update a company
-      # Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+      # Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1512,7 +1513,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHrisCompanyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHrisCompanyResponse) }
     def patch_hris_company(request:, timeout_ms: nil, http_headers: nil)
       # patch_hris_company - Update a company
-      # Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+      # Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2115,7 +2116,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAtsCompanyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAtsCompanyResponse) }
     def update_ats_company(request:, timeout_ms: nil, http_headers: nil)
       # update_ats_company - Update a company
-      # Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+      # Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2241,7 +2242,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateCrmCompanyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateCrmCompanyResponse) }
     def update_crm_company(request:, timeout_ms: nil, http_headers: nil)
       # update_crm_company - Update a company
-      # Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+      # Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -2367,7 +2368,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHrisCompanyRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHrisCompanyResponse) }
     def update_hris_company(request:, timeout_ms: nil, http_headers: nil)
       # update_hris_company - Update a company
-      # Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+      # Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

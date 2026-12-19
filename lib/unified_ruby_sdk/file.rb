@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(printing_file: Models::Shared::PrintingFile, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreatePrintingFileQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreatePrintingFileResponse) }
     def create_printing_file(printing_file:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_printing_file - Create a file
-      # Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Returns the created PrintingFile.
+      # Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingFile.
       request = Models::Operations::CreatePrintingFileRequest.new(
         printing_file: printing_file,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(storage_file: Models::Shared::StorageFile, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateStorageFileQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateStorageFileResponse) }
     def create_storage_file(storage_file:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_storage_file - Create a file
-      # Creates a StorageFile. Provide the unified StorageFile fields in the request body; they are mapped to the provider's API. Returns the created StorageFile.
+      # Creates a StorageFile. Provide the unified StorageFile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created StorageFile.
       request = Models::Operations::CreateStorageFileRequest.new(
         storage_file: storage_file,
         connection_id: connection_id,
@@ -776,7 +776,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchStorageFileRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchStorageFileResponse) }
     def patch_storage_file(request:, timeout_ms: nil, http_headers: nil)
       # patch_storage_file - Update a file
-      # Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body.
+      # Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -1023,7 +1023,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateStorageFileRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateStorageFileResponse) }
     def update_storage_file(request:, timeout_ms: nil, http_headers: nil)
       # update_storage_file - Update a file
-      # Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body.
+      # Updates the StorageFile identified by `id`. Provide the unified StorageFile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

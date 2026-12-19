@@ -41,11 +41,12 @@ module UnifiedRubySDK
 
 
 
-    sig { params(connection_id: ::String, domain: T.nilable(::String), name: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::ListEnrichCompaniesResponse) }
-    def list_enrich_companies(connection_id:, domain: nil, name: nil, timeout_ms: nil, http_headers: nil)
+    sig { params(connection_id: ::String, country: T.nilable(::String), domain: T.nilable(::String), name: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::ListEnrichCompaniesResponse) }
+    def list_enrich_companies(connection_id:, country: nil, domain: nil, name: nil, timeout_ms: nil, http_headers: nil)
       # list_enrich_companies - Retrieve enrichment information for a company
       request = Models::Operations::ListEnrichCompaniesRequest.new(
         connection_id: connection_id,
+        country: country,
         domain: domain,
         name: name
       )

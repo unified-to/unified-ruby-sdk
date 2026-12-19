@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(healthcare_appointment: Models::Shared::HealthcareAppointment, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHealthcareAppointmentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHealthcareAppointmentResponse) }
     def create_healthcare_appointment(healthcare_appointment:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_healthcare_appointment - Create an appointment
-      # Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+      # Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareAppointment.
       request = Models::Operations::CreateHealthcareAppointmentRequest.new(
         healthcare_appointment: healthcare_appointment,
         connection_id: connection_id,
@@ -176,7 +176,7 @@ module UnifiedRubySDK
     sig { params(healthcare_document: Models::Shared::HealthcareDocument, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHealthcareDocumentQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHealthcareDocumentResponse) }
     def create_healthcare_document(healthcare_document:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_healthcare_document - Create a document
-      # Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Returns the created HealthcareDocument.
+      # Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareDocument.
       request = Models::Operations::CreateHealthcareDocumentRequest.new(
         healthcare_document: healthcare_document,
         connection_id: connection_id,
@@ -308,7 +308,7 @@ module UnifiedRubySDK
     sig { params(healthcare_observation: Models::Shared::HealthcareObservation, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHealthcareObservationQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHealthcareObservationResponse) }
     def create_healthcare_observation(healthcare_observation:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_healthcare_observation - Create an observation
-      # Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Returns the created HealthcareObservation.
+      # Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareObservation.
       request = Models::Operations::CreateHealthcareObservationRequest.new(
         healthcare_observation: healthcare_observation,
         connection_id: connection_id,
@@ -440,7 +440,7 @@ module UnifiedRubySDK
     sig { params(healthcare_patient: Models::Shared::HealthcarePatient, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateHealthcarePatientQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateHealthcarePatientResponse) }
     def create_healthcare_patient(healthcare_patient:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_healthcare_patient - Create a patient
-      # Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Returns the created HealthcarePatient.
+      # Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcarePatient.
       request = Models::Operations::CreateHealthcarePatientRequest.new(
         healthcare_patient: healthcare_patient,
         connection_id: connection_id,
@@ -4664,7 +4664,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHealthcareAppointmentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHealthcareAppointmentResponse) }
     def patch_healthcare_appointment(request:, timeout_ms: nil, http_headers: nil)
       # patch_healthcare_appointment - Update an appointment
-      # Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+      # Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -4790,7 +4790,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchHealthcarePatientRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchHealthcarePatientResponse) }
     def patch_healthcare_patient(request:, timeout_ms: nil, http_headers: nil)
       # patch_healthcare_patient - Update a patient
-      # Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+      # Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5037,7 +5037,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHealthcareAppointmentRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHealthcareAppointmentResponse) }
     def update_healthcare_appointment(request:, timeout_ms: nil, http_headers: nil)
       # update_healthcare_appointment - Update an appointment
-      # Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+      # Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -5163,7 +5163,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateHealthcarePatientRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateHealthcarePatientResponse) }
     def update_healthcare_patient(request:, timeout_ms: nil, http_headers: nil)
       # update_healthcare_patient - Update a patient
-      # Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+      # Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

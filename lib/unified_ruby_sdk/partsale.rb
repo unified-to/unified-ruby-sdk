@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(dms_partsale: Models::Shared::DmsPartsale, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateDmsPartsaleQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateDmsPartsaleResponse) }
     def create_dms_partsale(dms_partsale:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_dms_partsale - Create a partsale
-      # Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Returns the created DmsPartsale.
+      # Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPartsale.
       request = Models::Operations::CreateDmsPartsaleRequest.new(
         dms_partsale: dms_partsale,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchDmsPartsaleRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchDmsPartsaleResponse) }
     def patch_dms_partsale(request:, timeout_ms: nil, http_headers: nil)
       # patch_dms_partsale - Update a partsale
-      # Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+      # Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -536,7 +536,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateDmsPartsaleRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateDmsPartsaleResponse) }
     def update_dms_partsale(request:, timeout_ms: nil, http_headers: nil)
       # update_dms_partsale - Update a partsale
-      # Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+      # Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

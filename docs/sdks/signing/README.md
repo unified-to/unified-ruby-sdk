@@ -21,7 +21,7 @@
 
 ## create_signing_document
 
-Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Returns the created SigningDocument.
+Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
 
 ### Example Usage
 
@@ -39,12 +39,12 @@ res = s.signing.create_signing_document(signing_document: Models::Shared::Signin
   created_at: DateTime.iso8601('2021-05-02T09:35:23.679Z'),
   description: 'Unus ventosus caries vito spiritus patria ver.',
   expires_at: DateTime.iso8601('2021-06-04T01:21:34.949Z'),
-  id: '330ddf64-0f41-4978-ac13-45d7d93a790d',
+  id: 'fb156697-50f6-4a0b-83e3-f235ba10000a',
   metadata: [],
   name: 'Friesen, Casper and Blanda NDA',
-  sent_at: DateTime.iso8601('2022-07-11T18:44:55.868Z'),
+  sent_at: DateTime.iso8601('2022-07-11T23:53:17.906Z'),
   status: Models::Shared::SigningDocumentStatus::DRAFT,
-  updated_at: DateTime.iso8601('2025-10-18T21:56:55.998Z')
+  updated_at: DateTime.iso8601('2025-10-19T17:11:46.589Z')
 ), connection_id: '<id>')
 
 unless res.signing_document.nil?
@@ -74,7 +74,7 @@ end
 
 ## create_signing_signatory
 
-Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Returns the created SigningSignatory.
+Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningSignatory.
 
 ### Example Usage
 
@@ -91,12 +91,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.signing.create_signing_signatory(signing_signatory: Models::Shared::SigningSignatory.new(
   created_at: DateTime.iso8601('2022-04-16T19:25:01.966Z'),
   email: 'karli.fisher@icloud.com',
-  id: 'd17ab6d6-6a41-4a8e-9e33-c3bfffb84dc0',
+  id: 'c921180b-a6e6-43ff-9138-61ce6687eaca',
   metadata: [],
   name: 'Karli Fisher',
   role: Models::Shared::SigningSignatoryRole::SIGNER,
   status: Models::Shared::SigningSignatoryStatus::ERROR,
-  updated_at: DateTime.iso8601('2024-06-13T15:08:09.358Z')
+  updated_at: DateTime.iso8601('2024-06-14T02:21:16.349Z')
 ), connection_id: '<id>')
 
 unless res.signing_signatory.nil?
@@ -387,7 +387,7 @@ end
 
 ## patch_signing_document
 
-Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -407,12 +407,12 @@ req = Models::Operations::PatchSigningDocumentRequest.new(
     created_at: DateTime.iso8601('2021-05-02T09:35:23.679Z'),
     description: 'Unus ventosus caries vito spiritus patria ver.',
     expires_at: DateTime.iso8601('2021-06-04T01:21:34.949Z'),
-    id: '3183eff0-8b0b-446b-999f-f78cf303dc33',
+    id: 'bee7dc8f-a33e-48c4-901a-a97163b6765f',
     metadata: [],
     name: 'Friesen, Casper and Blanda NDA',
-    sent_at: DateTime.iso8601('2022-07-11T18:44:55.870Z'),
+    sent_at: DateTime.iso8601('2022-07-11T23:53:17.908Z'),
     status: Models::Shared::SigningDocumentStatus::DRAFT,
-    updated_at: DateTime.iso8601('2025-10-18T21:56:56.005Z')
+    updated_at: DateTime.iso8601('2025-10-19T17:11:46.594Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -443,7 +443,7 @@ end
 
 ## patch_signing_signatory
 
-Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -462,12 +462,12 @@ req = Models::Operations::PatchSigningSignatoryRequest.new(
   signing_signatory: Models::Shared::SigningSignatory.new(
     created_at: DateTime.iso8601('2022-04-16T19:25:01.966Z'),
     email: 'karli.fisher@icloud.com',
-    id: '712bc491-db0a-4c5e-a521-6d8edc0720a5',
+    id: '5f5f6fbb-a291-4dfa-9065-c0b78738cdf4',
     metadata: [],
     name: 'Karli Fisher',
     role: Models::Shared::SigningSignatoryRole::SIGNER,
     status: Models::Shared::SigningSignatoryStatus::ERROR,
-    updated_at: DateTime.iso8601('2024-06-13T15:08:09.361Z')
+    updated_at: DateTime.iso8601('2024-06-14T02:21:16.351Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -582,7 +582,7 @@ end
 
 ## update_signing_document
 
-Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -602,12 +602,12 @@ req = Models::Operations::UpdateSigningDocumentRequest.new(
     created_at: DateTime.iso8601('2021-05-02T09:35:23.679Z'),
     description: 'Unus ventosus caries vito spiritus patria ver.',
     expires_at: DateTime.iso8601('2021-06-04T01:21:34.949Z'),
-    id: '3183eff0-8b0b-446b-999f-f78cf303dc33',
+    id: 'bee7dc8f-a33e-48c4-901a-a97163b6765f',
     metadata: [],
     name: 'Friesen, Casper and Blanda NDA',
-    sent_at: DateTime.iso8601('2022-07-11T18:44:55.870Z'),
+    sent_at: DateTime.iso8601('2022-07-11T23:53:17.908Z'),
     status: Models::Shared::SigningDocumentStatus::DRAFT,
-    updated_at: DateTime.iso8601('2025-10-18T21:56:56.005Z')
+    updated_at: DateTime.iso8601('2025-10-19T17:11:46.594Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -638,7 +638,7 @@ end
 
 ## update_signing_signatory
 
-Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -657,12 +657,12 @@ req = Models::Operations::UpdateSigningSignatoryRequest.new(
   signing_signatory: Models::Shared::SigningSignatory.new(
     created_at: DateTime.iso8601('2022-04-16T19:25:01.966Z'),
     email: 'karli.fisher@icloud.com',
-    id: '712bc491-db0a-4c5e-a521-6d8edc0720a5',
+    id: '5f5f6fbb-a291-4dfa-9065-c0b78738cdf4',
     metadata: [],
     name: 'Karli Fisher',
     role: Models::Shared::SigningSignatoryRole::SIGNER,
     status: Models::Shared::SigningSignatoryStatus::ERROR,
-    updated_at: DateTime.iso8601('2024-06-13T15:08:09.361Z')
+    updated_at: DateTime.iso8601('2024-06-14T02:21:16.351Z')
   ),
   connection_id: '<id>',
   id: '<id>'

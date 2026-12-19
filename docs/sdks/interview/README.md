@@ -13,7 +13,7 @@
 
 ## create_ats_interview
 
-Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Returns the created AtsInterview.
+Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsInterview.
 
 ### Example Usage
 
@@ -30,13 +30,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.interview.create_ats_interview(ats_interview: Models::Shared::AtsInterview.new(
   created_at: DateTime.iso8601('2021-11-28T03:14:47.774Z'),
   end_at: DateTime.iso8601('2021-12-08T06:33:19.583Z'),
-  id: '890ed075-ff05-40a3-a649-def1ecb7a381',
+  id: 'a5f779bb-31c3-4be1-881c-66543ea7f6d8',
   location: '9604 S Pine Street',
   meeting_url: 'https://gummy-battle.name/',
   metadata: [],
   start_at: DateTime.iso8601('2021-12-08T06:03:19.583Z'),
   status: Models::Shared::AtsInterviewStatus::SCHEDULED,
-  updated_at: DateTime.iso8601('2023-10-15T05:44:32.891Z')
+  updated_at: DateTime.iso8601('2023-10-15T14:45:42.971Z')
 ), connection_id: '<id>')
 
 unless res.ats_interview.nil?
@@ -153,7 +153,7 @@ end
 
 ## patch_ats_interview
 
-Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -172,13 +172,13 @@ req = Models::Operations::PatchAtsInterviewRequest.new(
   ats_interview: Models::Shared::AtsInterview.new(
     created_at: DateTime.iso8601('2021-11-28T03:14:47.774Z'),
     end_at: DateTime.iso8601('2021-12-08T06:33:19.583Z'),
-    id: '2b9deed9-2eb1-4f02-868b-00c727f39ac2',
+    id: 'c4f7110f-10f7-43a5-b3f2-41156f9f92ab',
     location: '9604 S Pine Street',
     meeting_url: 'https://gummy-battle.name/',
     metadata: [],
     start_at: DateTime.iso8601('2021-12-08T06:03:19.583Z'),
     status: Models::Shared::AtsInterviewStatus::SCHEDULED,
-    updated_at: DateTime.iso8601('2023-10-15T05:44:32.893Z')
+    updated_at: DateTime.iso8601('2023-10-15T14:45:42.972Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -251,7 +251,7 @@ end
 
 ## update_ats_interview
 
-Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -270,13 +270,13 @@ req = Models::Operations::UpdateAtsInterviewRequest.new(
   ats_interview: Models::Shared::AtsInterview.new(
     created_at: DateTime.iso8601('2021-11-28T03:14:47.774Z'),
     end_at: DateTime.iso8601('2021-12-08T06:33:19.583Z'),
-    id: '2b9deed9-2eb1-4f02-868b-00c727f39ac2',
+    id: 'c4f7110f-10f7-43a5-b3f2-41156f9f92ab',
     location: '9604 S Pine Street',
     meeting_url: 'https://gummy-battle.name/',
     metadata: [],
     start_at: DateTime.iso8601('2021-12-08T06:03:19.583Z'),
     status: Models::Shared::AtsInterviewStatus::SCHEDULED,
-    updated_at: DateTime.iso8601('2023-10-15T05:44:32.893Z')
+    updated_at: DateTime.iso8601('2023-10-15T14:45:42.972Z')
   ),
   connection_id: '<id>',
   id: '<id>'

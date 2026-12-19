@@ -13,7 +13,7 @@
 
 ## create_ats_candidate
 
-Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Returns the created AtsCandidate.
+Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCandidate.
 
 ### Example Usage
 
@@ -41,18 +41,18 @@ res = s.candidate.create_ats_candidate(ats_candidate: Models::Shared::AtsCandida
   date_of_birth: DateTime.iso8601('1994-07-05T19:48:57.631Z'),
   education: [
     Models::Shared::AtsCandidateEducation.new(
-      degree: 'wilt powerfully',
+      degree: 'decide wise',
       end_at: DateTime.iso8601('1978-04-14T07:58:36.326Z'),
-      field_of_study: 'totam',
-      institution: 'Wunsch - Grimes-Heller',
+      field_of_study: 'cui',
+      institution: 'Kutch, Flatley and Schumm',
       level: 'phd',
       start_at: DateTime.iso8601('1994-06-09T13:31:39.059Z')
     ),
     Models::Shared::AtsCandidateEducation.new(
-      degree: 'substantial yum',
+      degree: 'ironclad where',
       end_at: DateTime.iso8601('1989-09-06T03:32:39.901Z'),
-      field_of_study: 'commodi',
-      institution: 'Franecki and Sons',
+      field_of_study: 'admiratio',
+      institution: 'Hand Inc',
       level: 'highschool',
       start_at: DateTime.iso8601('1992-11-28T20:23:20.311Z')
     ),
@@ -67,22 +67,26 @@ res = s.candidate.create_ats_candidate(ats_candidate: Models::Shared::AtsCandida
   experiences: [
     Models::Shared::AtsCandidateExperience.new(
       company_name: 'Mayert - Rohan',
+      description: 'Demonstro surgo sperno ustulo usitas curtus tactus consequuntur carpo.',
       end_at: DateTime.iso8601('1974-03-01T17:02:58.824Z'),
+      is_current: false,
       start_at: DateTime.iso8601('1999-09-21T22:12:51.663Z'),
       title: 'Central Response Designer'
     ),
     Models::Shared::AtsCandidateExperience.new(
-      company_name: 'Padberg, Keeling and Franey',
+      company_name: 'Buckridge and Sons',
+      description: 'Conscendo ipsa ara avaritia amplus.',
       end_at: DateTime.iso8601('2004-10-14T14:01:00.717Z'),
+      is_current: true,
       start_at: DateTime.iso8601('1996-12-15T04:12:04.582Z'),
-      title: 'Central Communications Producer'
+      title: 'Principal Brand Strategist'
     ),
   ],
   first_name: 'Alyce',
-  has_do_not_contact: false,
-  id: '8e4e481b-9a30-4be6-87d1-623ce7e4ef10',
+  has_do_not_contact: true,
+  id: 'fd04c1f7-40bd-4b92-a59f-22324117286f',
   image_url: 'https://avatars.githubusercontent.com/u/99913246',
-  is_private: true,
+  is_private: false,
   job_ids: [],
   last_name: 'Rempel',
   link_urls: [
@@ -94,23 +98,23 @@ res = s.candidate.create_ats_candidate(ats_candidate: Models::Shared::AtsCandida
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '32b4d6d7-4d58-41e7-a903-1b304df1c8f9',
+      id: '2f0949b6-36e9-4878-844d-97c3ee3add4a',
       namespace: 'custom',
       slug: 'custom_field',
-      value: 'chirographum'
+      value: 'sperno'
     ),
   ],
   name: 'Alyce Rempel',
   origin: Models::Shared::Origin::AGENCY,
   skills: [
-    'curvo',
-    'voveo',
+    'vobis',
+    'acquiro',
   ],
   sources: [
     'tripudio',
     'volup',
   ],
-  summary: 'Spero nostrum damnatio averto pecus cervus aspicio. Stabilis thesis admiratio. Acquiro sperno voluptate laboriosam comitatus teres doloribus canonicus considero tersus.',
+  summary: 'Laboriosam comitatus teres doloribus canonicus considero tersus adsuesco toties clam. Vulgo vesco venio absorbeo attonbitus complectus amor admitto occaecati. Curo deorsum conspergo ultio considero.',
   tags: [
     'alo',
   ],
@@ -121,7 +125,7 @@ res = s.candidate.create_ats_candidate(ats_candidate: Models::Shared::AtsCandida
     ),
   ],
   title: 'Internal Paradigm Consultant',
-  updated_at: DateTime.iso8601('2024-05-09T00:52:03.773Z'),
+  updated_at: DateTime.iso8601('2024-05-09T05:10:38.615Z'),
   web_url: 'https://light-meander.com/'
 ), connection_id: '<id>')
 
@@ -239,7 +243,7 @@ end
 
 ## patch_ats_candidate
 
-Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -269,18 +273,18 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
     date_of_birth: DateTime.iso8601('1994-07-05T19:48:57.631Z'),
     education: [
       Models::Shared::AtsCandidateEducation.new(
-        degree: 'wilt powerfully',
+        degree: 'decide wise',
         end_at: DateTime.iso8601('1978-04-14T07:58:36.326Z'),
-        field_of_study: 'totam',
-        institution: 'Wunsch - Grimes-Heller',
+        field_of_study: 'cui',
+        institution: 'Kutch, Flatley and Schumm',
         level: 'phd',
         start_at: DateTime.iso8601('1994-06-09T13:31:39.059Z')
       ),
       Models::Shared::AtsCandidateEducation.new(
-        degree: 'substantial yum',
+        degree: 'ironclad where',
         end_at: DateTime.iso8601('1989-09-06T03:32:39.901Z'),
-        field_of_study: 'commodi',
-        institution: 'Franecki and Sons',
+        field_of_study: 'admiratio',
+        institution: 'Hand Inc',
         level: 'highschool',
         start_at: DateTime.iso8601('1992-11-28T20:23:20.311Z')
       ),
@@ -295,22 +299,26 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
     experiences: [
       Models::Shared::AtsCandidateExperience.new(
         company_name: 'Mayert - Rohan',
+        description: 'Demonstro surgo sperno ustulo usitas curtus tactus consequuntur carpo.',
         end_at: DateTime.iso8601('1974-03-01T17:02:58.824Z'),
+        is_current: false,
         start_at: DateTime.iso8601('1999-09-21T22:12:51.663Z'),
         title: 'Central Response Designer'
       ),
       Models::Shared::AtsCandidateExperience.new(
-        company_name: 'Padberg, Keeling and Franey',
+        company_name: 'Buckridge and Sons',
+        description: 'Conscendo ipsa ara avaritia amplus.',
         end_at: DateTime.iso8601('2004-10-14T14:01:00.717Z'),
+        is_current: true,
         start_at: DateTime.iso8601('1996-12-15T04:12:04.582Z'),
-        title: 'Central Communications Producer'
+        title: 'Principal Brand Strategist'
       ),
     ],
     first_name: 'Alyce',
-    has_do_not_contact: false,
-    id: '00940937-e116-4eca-aec2-b85eb2f3a0c3',
+    has_do_not_contact: true,
+    id: '82c8335a-e630-44a1-a225-c82fc201f1fb',
     image_url: 'https://avatars.githubusercontent.com/u/99913246',
-    is_private: true,
+    is_private: false,
     job_ids: [],
     last_name: 'Rempel',
     link_urls: [
@@ -322,23 +330,23 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '8cb3b40a-331b-47db-9e6b-2e53bb7e6729',
+        id: 'da37287a-77e6-4e63-b355-c932cd3e16e2',
         namespace: 'custom',
         slug: 'custom_field',
-        value: 'chirographum'
+        value: 'sperno'
       ),
     ],
     name: 'Alyce Rempel',
     origin: Models::Shared::Origin::AGENCY,
     skills: [
-      'curvo',
-      'voveo',
+      'vobis',
+      'acquiro',
     ],
     sources: [
       'tripudio',
       'volup',
     ],
-    summary: 'Spero nostrum damnatio averto pecus cervus aspicio. Stabilis thesis admiratio. Acquiro sperno voluptate laboriosam comitatus teres doloribus canonicus considero tersus.',
+    summary: 'Laboriosam comitatus teres doloribus canonicus considero tersus adsuesco toties clam. Vulgo vesco venio absorbeo attonbitus complectus amor admitto occaecati. Curo deorsum conspergo ultio considero.',
     tags: [
       'alo',
     ],
@@ -349,7 +357,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
       ),
     ],
     title: 'Internal Paradigm Consultant',
-    updated_at: DateTime.iso8601('2024-05-09T00:52:03.776Z'),
+    updated_at: DateTime.iso8601('2024-05-09T05:10:38.619Z'),
     web_url: 'https://light-meander.com/'
   ),
   connection_id: '<id>',
@@ -423,7 +431,7 @@ end
 
 ## update_ats_candidate
 
-Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -453,18 +461,18 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
     date_of_birth: DateTime.iso8601('1994-07-05T19:48:57.631Z'),
     education: [
       Models::Shared::AtsCandidateEducation.new(
-        degree: 'wilt powerfully',
+        degree: 'decide wise',
         end_at: DateTime.iso8601('1978-04-14T07:58:36.326Z'),
-        field_of_study: 'totam',
-        institution: 'Wunsch - Grimes-Heller',
+        field_of_study: 'cui',
+        institution: 'Kutch, Flatley and Schumm',
         level: 'phd',
         start_at: DateTime.iso8601('1994-06-09T13:31:39.059Z')
       ),
       Models::Shared::AtsCandidateEducation.new(
-        degree: 'substantial yum',
+        degree: 'ironclad where',
         end_at: DateTime.iso8601('1989-09-06T03:32:39.901Z'),
-        field_of_study: 'commodi',
-        institution: 'Franecki and Sons',
+        field_of_study: 'admiratio',
+        institution: 'Hand Inc',
         level: 'highschool',
         start_at: DateTime.iso8601('1992-11-28T20:23:20.311Z')
       ),
@@ -479,22 +487,26 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
     experiences: [
       Models::Shared::AtsCandidateExperience.new(
         company_name: 'Mayert - Rohan',
+        description: 'Demonstro surgo sperno ustulo usitas curtus tactus consequuntur carpo.',
         end_at: DateTime.iso8601('1974-03-01T17:02:58.824Z'),
+        is_current: false,
         start_at: DateTime.iso8601('1999-09-21T22:12:51.663Z'),
         title: 'Central Response Designer'
       ),
       Models::Shared::AtsCandidateExperience.new(
-        company_name: 'Padberg, Keeling and Franey',
+        company_name: 'Buckridge and Sons',
+        description: 'Conscendo ipsa ara avaritia amplus.',
         end_at: DateTime.iso8601('2004-10-14T14:01:00.717Z'),
+        is_current: true,
         start_at: DateTime.iso8601('1996-12-15T04:12:04.582Z'),
-        title: 'Central Communications Producer'
+        title: 'Principal Brand Strategist'
       ),
     ],
     first_name: 'Alyce',
-    has_do_not_contact: false,
-    id: '00940937-e116-4eca-aec2-b85eb2f3a0c3',
+    has_do_not_contact: true,
+    id: '82c8335a-e630-44a1-a225-c82fc201f1fb',
     image_url: 'https://avatars.githubusercontent.com/u/99913246',
-    is_private: true,
+    is_private: false,
     job_ids: [],
     last_name: 'Rempel',
     link_urls: [
@@ -506,23 +518,23 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '8cb3b40a-331b-47db-9e6b-2e53bb7e6729',
+        id: 'da37287a-77e6-4e63-b355-c932cd3e16e2',
         namespace: 'custom',
         slug: 'custom_field',
-        value: 'chirographum'
+        value: 'sperno'
       ),
     ],
     name: 'Alyce Rempel',
     origin: Models::Shared::Origin::AGENCY,
     skills: [
-      'curvo',
-      'voveo',
+      'vobis',
+      'acquiro',
     ],
     sources: [
       'tripudio',
       'volup',
     ],
-    summary: 'Spero nostrum damnatio averto pecus cervus aspicio. Stabilis thesis admiratio. Acquiro sperno voluptate laboriosam comitatus teres doloribus canonicus considero tersus.',
+    summary: 'Laboriosam comitatus teres doloribus canonicus considero tersus adsuesco toties clam. Vulgo vesco venio absorbeo attonbitus complectus amor admitto occaecati. Curo deorsum conspergo ultio considero.',
     tags: [
       'alo',
     ],
@@ -533,7 +545,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
       ),
     ],
     title: 'Internal Paradigm Consultant',
-    updated_at: DateTime.iso8601('2024-05-09T00:52:03.776Z'),
+    updated_at: DateTime.iso8601('2024-05-09T05:10:38.619Z'),
     web_url: 'https://light-meander.com/'
   ),
   connection_id: '<id>',

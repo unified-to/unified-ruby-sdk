@@ -13,7 +13,7 @@
 
 ## create_crm_deal
 
-Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Returns the created CrmDeal.
+Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmDeal.
 
 ### Example Usage
 
@@ -29,19 +29,19 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.deal.create_crm_deal(crm_deal: Models::Shared::CrmDeal.new(
   amount: 98_162.0,
-  closed_at: DateTime.iso8601('2024-03-22T10:43:28.441Z'),
-  closing_at: DateTime.iso8601('2025-10-08T11:54:04.399Z'),
+  closed_at: DateTime.iso8601('2024-03-22T15:45:31.709Z'),
+  closing_at: DateTime.iso8601('2025-10-09T03:47:46.667Z'),
   created_at: DateTime.iso8601('2023-07-04T12:48:48.470Z'),
   currency: 'USD',
   description: 'Trans tubineus adfectus cubo causa suus.',
-  id: '7857c75e-f4ad-49c1-ba84-179c44d64cbc',
+  id: '66ad2a00-5858-462e-9dcc-919122e6b59b',
   metadata: [
     Models::Shared::CrmMetadata.new(
       extra_data: {
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CrmMetadataFormat::TEXT,
-      id: 'd99a844c-4eb3-4112-bf5e-dedde803680b',
+      id: '9b58ad5c-cf48-4489-971a-61a532fa3b53',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'tandem'
@@ -54,7 +54,7 @@ res = s.deal.create_crm_deal(crm_deal: Models::Shared::CrmDeal.new(
     'sol',
     'odit',
   ],
-  updated_at: DateTime.iso8601('2024-11-03T06:41:08.958Z'),
+  updated_at: DateTime.iso8601('2024-11-03T16:03:38.824Z'),
   won_reason: 'Libero soleo cetera unus caterva.'
 ), connection_id: '<id>')
 
@@ -172,7 +172,7 @@ end
 
 ## patch_crm_deal
 
-Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -190,19 +190,19 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchCrmDealRequest.new(
   crm_deal: Models::Shared::CrmDeal.new(
     amount: 98_162.0,
-    closed_at: DateTime.iso8601('2024-03-22T10:43:28.443Z'),
-    closing_at: DateTime.iso8601('2025-10-08T11:54:04.406Z'),
+    closed_at: DateTime.iso8601('2024-03-22T15:45:31.711Z'),
+    closing_at: DateTime.iso8601('2025-10-09T03:47:46.673Z'),
     created_at: DateTime.iso8601('2023-07-04T12:48:48.470Z'),
     currency: 'USD',
     description: 'Trans tubineus adfectus cubo causa suus.',
-    id: '1dc9daa1-eb78-462c-be02-77f518ac9e52',
+    id: 'a4cc1a0d-d828-44a7-972d-b4b88efa43a8',
     metadata: [
       Models::Shared::CrmMetadata.new(
         extra_data: {
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '5f2d9ce5-53bc-48e9-bd89-91395a0be221',
+        id: '524b2f4f-57b3-4dc2-9d28-cfd317d8d4af',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'tandem'
@@ -215,7 +215,7 @@ req = Models::Operations::PatchCrmDealRequest.new(
       'sol',
       'odit',
     ],
-    updated_at: DateTime.iso8601('2024-11-03T06:41:08.961Z'),
+    updated_at: DateTime.iso8601('2024-11-03T16:03:38.828Z'),
     won_reason: 'Libero soleo cetera unus caterva.'
   ),
   connection_id: '<id>',
@@ -289,7 +289,7 @@ end
 
 ## update_crm_deal
 
-Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -307,19 +307,19 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateCrmDealRequest.new(
   crm_deal: Models::Shared::CrmDeal.new(
     amount: 98_162.0,
-    closed_at: DateTime.iso8601('2024-03-22T10:43:28.443Z'),
-    closing_at: DateTime.iso8601('2025-10-08T11:54:04.406Z'),
+    closed_at: DateTime.iso8601('2024-03-22T15:45:31.711Z'),
+    closing_at: DateTime.iso8601('2025-10-09T03:47:46.673Z'),
     created_at: DateTime.iso8601('2023-07-04T12:48:48.470Z'),
     currency: 'USD',
     description: 'Trans tubineus adfectus cubo causa suus.',
-    id: '1dc9daa1-eb78-462c-be02-77f518ac9e52',
+    id: 'a4cc1a0d-d828-44a7-972d-b4b88efa43a8',
     metadata: [
       Models::Shared::CrmMetadata.new(
         extra_data: {
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '5f2d9ce5-53bc-48e9-bd89-91395a0be221',
+        id: '524b2f4f-57b3-4dc2-9d28-cfd317d8d4af',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'tandem'
@@ -332,7 +332,7 @@ req = Models::Operations::UpdateCrmDealRequest.new(
       'sol',
       'odit',
     ],
-    updated_at: DateTime.iso8601('2024-11-03T06:41:08.961Z'),
+    updated_at: DateTime.iso8601('2024-11-03T16:03:38.828Z'),
     won_reason: 'Libero soleo cetera unus caterva.'
   ),
   connection_id: '<id>',

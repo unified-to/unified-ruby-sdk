@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ads_audience: Models::Shared::AdsAudience, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsAudienceQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsAudienceResponse) }
     def create_ads_audience(ads_audience:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_audience - Create an audience
-      # Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Returns the created AdsAudience.
+      # Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudience.
       request = Models::Operations::CreateAdsAudienceRequest.new(
         ads_audience: ads_audience,
         connection_id: connection_id,
@@ -410,7 +410,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchAdsAudienceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchAdsAudienceResponse) }
     def patch_ads_audience(request:, timeout_ms: nil, http_headers: nil)
       # patch_ads_audience - Update an audience
-      # Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+      # Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -657,7 +657,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateAdsAudienceRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateAdsAudienceResponse) }
     def update_ads_audience(request:, timeout_ms: nil, http_headers: nil)
       # update_ads_audience - Update an audience
-      # Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+      # Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

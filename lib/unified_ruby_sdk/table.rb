@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(datastore_table: Models::Shared::DatastoreTable, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateDatastoreTableQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateDatastoreTableResponse) }
     def create_datastore_table(datastore_table:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_datastore_table - Create a table
-      # Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider's API. Returns the created DatastoreTable.
+      # Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreTable.
       request = Models::Operations::CreateDatastoreTableRequest.new(
         datastore_table: datastore_table,
         connection_id: connection_id,
@@ -644,7 +644,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::PatchDatastoreTableRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::PatchDatastoreTableResponse) }
     def patch_datastore_table(request:, timeout_ms: nil, http_headers: nil)
       # patch_datastore_table - Update a table
-      # Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body.
+      # Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(
@@ -891,7 +891,7 @@ module UnifiedRubySDK
     sig { params(request: Models::Operations::UpdateDatastoreTableRequest, timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::UpdateDatastoreTableResponse) }
     def update_datastore_table(request:, timeout_ms: nil, http_headers: nil)
       # update_datastore_table - Update a table
-      # Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body.
+      # Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
       url, params = @sdk_configuration.get_server_details
       base_url = Utils.template_url(url, params)
       url = Utils.generate_url(

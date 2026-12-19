@@ -44,7 +44,7 @@ module UnifiedRubySDK
     sig { params(ads_audiencemember: Models::Shared::AdsAudiencemember, connection_id: ::String, fields_: T.nilable(T::Array[Models::Operations::CreateAdsAudiencememberQueryParamFields]), raw: T.nilable(::String), timeout_ms: T.nilable(::Integer), http_headers: T.nilable(T::Hash[T.any(::String, ::Symbol), ::String])).returns(Models::Operations::CreateAdsAudiencememberResponse) }
     def create_ads_audiencemember(ads_audiencemember:, connection_id:, fields_: nil, raw: nil, timeout_ms: nil, http_headers: nil)
       # create_ads_audiencemember - Create an audiencemember
-      # Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+      # Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudiencemember.
       request = Models::Operations::CreateAdsAudiencememberRequest.new(
         ads_audiencemember: ads_audiencemember,
         connection_id: connection_id,
