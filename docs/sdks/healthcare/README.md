@@ -69,7 +69,7 @@ res = s.healthcare.create_healthcare_appointment(healthcare_appointment: Models:
   created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
   description: 'cubicularis caput viriliter',
   end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-  id: '3c649e88-220b-4543-9789-58d10dbfaccf',
+  id: 'f2199c30-5b62-40b9-86c2-d8d482696d85',
   is_virtual: true,
   meeting_url: 'https://cautious-cannon.com/',
   metadata: [],
@@ -85,7 +85,7 @@ res = s.healthcare.create_healthcare_appointment(healthcare_appointment: Models:
   slot_ids: [],
   start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
   status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-  updated_at: DateTime.iso8601('2026-11-18T21:19:15.486Z')
+  updated_at: DateTime.iso8601('2026-11-19T00:59:42.683Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_appointment.nil?
@@ -141,7 +141,7 @@ res = s.healthcare.create_healthcare_document(healthcare_document: Models::Share
   created_at: DateTime.iso8601('2023-07-16T04:00:25.853Z'),
   document_url: 'https://noxious-abacus.biz/',
   filename: 'quip.eot',
-  id: '110c25e0-0919-4619-a1d7-71f4029bb7d0',
+  id: 'dcdf4cfe-ac30-4a75-9aa1-fd2134a187d4',
   is_ai_generated: false,
   is_draft: false,
   metadata: [],
@@ -149,7 +149,7 @@ res = s.healthcare.create_healthcare_document(healthcare_document: Models::Share
   name: 'History and physical',
   status: Models::Shared::HealthcareDocumentStatus::SUPERSEDED,
   type: Models::Shared::HealthcareDocumentType::CONSULTATION_NOTE,
-  updated_at: DateTime.iso8601('2025-01-21T22:56:09.056Z')
+  updated_at: DateTime.iso8601('2025-01-22T00:36:15.893Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_document.nil?
@@ -226,15 +226,15 @@ res = s.healthcare.create_healthcare_observation(healthcare_observation: Models:
     ),
   ],
   created_at: DateTime.iso8601('2022-12-06T21:34:04.293Z'),
-  id: '4189e92c-37f0-436f-a984-524fcfd032d2',
+  id: '24151b22-3387-4a0d-8a72-c49ca9943a2a',
   interpretation: Models::Shared::Interpretation::CRITICAL_HIGH,
-  issued_at: DateTime.iso8601('2025-06-17T09:50:28.290Z'),
+  issued_at: DateTime.iso8601('2025-06-17T12:11:50.131Z'),
   metadata: [],
   name: 'Blood pressure panel',
-  observed_at: DateTime.iso8601('2025-02-21T11:58:56.774Z'),
+  observed_at: DateTime.iso8601('2025-02-21T14:02:34.051Z'),
   status: Models::Shared::HealthcareObservationStatus::CORRECTED,
   type: Models::Shared::HealthcareObservationType::VITAL_SIGNS,
-  updated_at: DateTime.iso8601('2026-05-13T10:52:49.633Z')
+  updated_at: DateTime.iso8601('2026-05-13T14:04:42.703Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_observation.nil?
@@ -309,7 +309,7 @@ res = s.healthcare.create_healthcare_patient(healthcare_patient: Models::Shared:
   ],
   first_name: 'Monroe',
   gender: Models::Shared::HealthcarePatientGender::FEMALE,
-  id: '8beadb0a-0792-4a1b-9ee8-11d3c85b92a5',
+  id: '4bb96743-b6b6-40d7-9297-7a1f037e4a34',
   identifiers: [
     Models::Shared::HealthcareIdentifier.new(
       type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -329,7 +329,7 @@ res = s.healthcare.create_healthcare_patient(healthcare_patient: Models::Shared:
       type: Models::Shared::HealthcareTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2026-08-17T05:04:11.439Z')
+  updated_at: DateTime.iso8601('2026-08-17T08:35:52.575Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_patient.nil?
@@ -1903,7 +1903,7 @@ req = Models::Operations::PatchHealthcareAppointmentRequest.new(
     created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
     description: 'cubicularis caput viriliter',
     end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-    id: '32c222c4-c2f8-4e78-9c2b-eb48edfca441',
+    id: 'd1704bdc-7260-4fd0-8174-41b7cf2c430b',
     is_virtual: true,
     meeting_url: 'https://cautious-cannon.com/',
     metadata: [],
@@ -1919,7 +1919,7 @@ req = Models::Operations::PatchHealthcareAppointmentRequest.new(
     slot_ids: [],
     start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
     status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-    updated_at: DateTime.iso8601('2026-11-18T21:19:15.494Z')
+    updated_at: DateTime.iso8601('2026-11-19T00:59:42.693Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1997,7 +1997,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: '074f9703-f9bc-4a5f-ae77-3cc2674c494b',
+    id: '8f715ec1-6097-4aef-bc0a-b92257732774',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -2017,7 +2017,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-17T05:04:11.456Z')
+    updated_at: DateTime.iso8601('2026-08-17T08:35:52.589Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2110,7 +2110,7 @@ req = Models::Operations::UpdateHealthcareAppointmentRequest.new(
     created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
     description: 'cubicularis caput viriliter',
     end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-    id: '32c222c4-c2f8-4e78-9c2b-eb48edfca441',
+    id: 'd1704bdc-7260-4fd0-8174-41b7cf2c430b',
     is_virtual: true,
     meeting_url: 'https://cautious-cannon.com/',
     metadata: [],
@@ -2126,7 +2126,7 @@ req = Models::Operations::UpdateHealthcareAppointmentRequest.new(
     slot_ids: [],
     start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
     status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-    updated_at: DateTime.iso8601('2026-11-18T21:19:15.494Z')
+    updated_at: DateTime.iso8601('2026-11-19T00:59:42.693Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2204,7 +2204,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: '074f9703-f9bc-4a5f-ae77-3cc2674c494b',
+    id: '8f715ec1-6097-4aef-bc0a-b92257732774',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -2224,7 +2224,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-17T05:04:11.456Z')
+    updated_at: DateTime.iso8601('2026-08-17T08:35:52.589Z')
   ),
   connection_id: '<id>',
   id: '<id>'

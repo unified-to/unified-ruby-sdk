@@ -30,11 +30,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.space.create_kms_space(kms_space: Models::Shared::KmsSpace.new(
   created_at: DateTime.iso8601('2022-10-31T00:56:54.246Z'),
   description: 'Ante statua defluo virga autem.',
-  id: '83b58a90-ed26-4f23-88f4-50bf4b47e214',
+  id: '33cb08a7-8a9e-406f-b108-30add2bd44d2',
   is_active: false,
   metadata: [],
   name: 'remark',
-  updated_at: DateTime.iso8601('2026-02-14T22:27:19.751Z')
+  updated_at: DateTime.iso8601('2026-02-15T01:26:57.846Z')
 ), connection_id: '<id>')
 
 unless res.kms_space.nil?
@@ -170,11 +170,11 @@ req = Models::Operations::PatchKmsSpaceRequest.new(
   kms_space: Models::Shared::KmsSpace.new(
     created_at: DateTime.iso8601('2022-10-31T00:56:54.246Z'),
     description: 'Ante statua defluo virga autem.',
-    id: 'd94aff5e-f2dc-4a61-98c8-3758eb0cfd9f',
+    id: '1425abae-2989-40de-b8e4-2b43e5717030',
     is_active: false,
     metadata: [],
     name: 'remark',
-    updated_at: DateTime.iso8601('2026-02-14T22:27:19.757Z')
+    updated_at: DateTime.iso8601('2026-02-15T01:26:57.851Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -266,11 +266,11 @@ req = Models::Operations::UpdateKmsSpaceRequest.new(
   kms_space: Models::Shared::KmsSpace.new(
     created_at: DateTime.iso8601('2022-10-31T00:56:54.246Z'),
     description: 'Ante statua defluo virga autem.',
-    id: 'd94aff5e-f2dc-4a61-98c8-3758eb0cfd9f',
+    id: '1425abae-2989-40de-b8e4-2b43e5717030',
     is_active: false,
     metadata: [],
     name: 'remark',
-    updated_at: DateTime.iso8601('2026-02-14T22:27:19.757Z')
+    updated_at: DateTime.iso8601('2026-02-15T01:26:57.851Z')
   ),
   connection_id: '<id>',
   id: '<id>'

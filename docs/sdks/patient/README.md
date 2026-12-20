@@ -61,7 +61,7 @@ res = s.patient.create_healthcare_patient(healthcare_patient: Models::Shared::He
   ],
   first_name: 'Monroe',
   gender: Models::Shared::HealthcarePatientGender::FEMALE,
-  id: '8beadb0a-0792-4a1b-9ee8-11d3c85b92a5',
+  id: '4bb96743-b6b6-40d7-9297-7a1f037e4a34',
   identifiers: [
     Models::Shared::HealthcareIdentifier.new(
       type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -81,7 +81,7 @@ res = s.patient.create_healthcare_patient(healthcare_patient: Models::Shared::He
       type: Models::Shared::HealthcareTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2026-08-17T05:04:11.439Z')
+  updated_at: DateTime.iso8601('2026-08-17T08:35:52.575Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_patient.nil?
@@ -420,7 +420,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: '074f9703-f9bc-4a5f-ae77-3cc2674c494b',
+    id: '8f715ec1-6097-4aef-bc0a-b92257732774',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -440,7 +440,7 @@ req = Models::Operations::PatchHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-17T05:04:11.456Z')
+    updated_at: DateTime.iso8601('2026-08-17T08:35:52.589Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -518,7 +518,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
     ],
     first_name: 'Monroe',
     gender: Models::Shared::HealthcarePatientGender::FEMALE,
-    id: '074f9703-f9bc-4a5f-ae77-3cc2674c494b',
+    id: '8f715ec1-6097-4aef-bc0a-b92257732774',
     identifiers: [
       Models::Shared::HealthcareIdentifier.new(
         type: Models::Shared::HealthcareIdentifierType::MRN,
@@ -538,7 +538,7 @@ req = Models::Operations::UpdateHealthcarePatientRequest.new(
         type: Models::Shared::HealthcareTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-17T05:04:11.456Z')
+    updated_at: DateTime.iso8601('2026-08-17T08:35:52.589Z')
   ),
   connection_id: '<id>',
   id: '<id>'

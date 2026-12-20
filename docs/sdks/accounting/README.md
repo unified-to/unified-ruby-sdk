@@ -165,7 +165,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '2aa6723a-d41e-40fd-a7f6-ddd19bd53417',
+  id: 'ecb9e710-1b06-4620-8c3d-c63688ae1c87',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -178,7 +178,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-21T21:28:20.465Z')
+  updated_at: DateTime.iso8601('2023-08-21T22:25:39.546Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -231,12 +231,12 @@ res = s.accounting.create_accounting_bankfeedaccount(accounting_bankfeedaccount:
   created_at: DateTime.iso8601('2022-10-31T16:42:19.277Z'),
   currency: 'AUD',
   feed_start_at: DateTime.iso8601('2022-10-31T16:42:19.277Z'),
-  id: '3752c9ec-9bd9-4b84-9de9-849b6574e83a',
+  id: '04fedb73-cb23-4b0e-a16c-81932fba1d49',
   metadata: [],
   name: 'Kirlin - Rowe Checking',
   routing_number: '104153154',
   status: Models::Shared::AccountingBankfeedaccountStatus::ACTIVE,
-  updated_at: DateTime.iso8601('2024-05-15T19:04:22.645Z')
+  updated_at: DateTime.iso8601('2024-05-15T20:28:21.306Z')
 ), connection_id: '<id>')
 
 unless res.accounting_bankfeedaccount.nil?
@@ -287,15 +287,15 @@ res = s.accounting.create_accounting_bankfeedtransaction(accounting_bankfeedtran
   created_at: DateTime.iso8601('2022-03-24T23:41:08.374Z'),
   currency: 'CAD',
   description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-  id: '0ea28d20-0eec-48a9-9b7d-9fb61931639b',
+  id: '2b68ff43-4ff8-4d3d-b4ee-404f1f2bb283',
   is_pending: true,
   merchant_name: 'McKenzie Inc',
   metadata: [],
-  posted_at: DateTime.iso8601('2025-05-24T05:57:51.023Z'),
+  posted_at: DateTime.iso8601('2025-05-24T08:28:33.442Z'),
   reference: '09339705',
-  transaction_at: DateTime.iso8601('2022-08-03T20:02:30.676Z'),
+  transaction_at: DateTime.iso8601('2022-08-03T20:19:41.781Z'),
   type: Models::Shared::AccountingBankfeedtransactionType::CREDIT,
-  updated_at: DateTime.iso8601('2022-05-27T05:29:07.600Z')
+  updated_at: DateTime.iso8601('2022-05-27T05:37:22.174Z')
 ), connection_id: '<id>')
 
 unless res.accounting_bankfeedtransaction.nil?
@@ -343,13 +343,13 @@ res = s.accounting.create_accounting_bill(accounting_bill: Models::Shared::Accou
   attachments: [
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://mixed-flame.biz',
-      id: '69273fc0-1a91-4712-bfdd-627b9df6436e',
+      id: '8cf86607-979f-4dfc-8b8c-756a4dd57489',
       mime_type: 'application/pdf',
       name: 'BILL-2466.pdf'
     ),
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://minor-testimonial.biz',
-      id: '91455165-e509-432c-a067-9ef06a4e25af',
+      id: '31ba3b4e-ba7a-468c-925b-92080e1c58fd',
       mime_type: 'application/pdf',
       name: 'BILL-2466-1.pdf'
     ),
@@ -362,7 +362,7 @@ res = s.accounting.create_accounting_bill(accounting_bill: Models::Shared::Accou
   discount_amount: 0.0,
   due_at: DateTime.iso8601('2019-09-07T23:03:14.104Z'),
   extended_notes: [],
-  id: '10e08911-26b2-42a8-acdc-0d9fca43f86d',
+  id: 'cc1fac84-859f-48bd-9f21-3150872027d9',
   issued_at: DateTime.iso8601('2019-08-08T23:03:14.104Z'),
   lineitems: [],
   metadata: [],
@@ -379,7 +379,7 @@ res = s.accounting.create_accounting_bill(accounting_bill: Models::Shared::Accou
   tax_amount: 0.0,
   term: Models::Shared::Term::NET_90,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2020-06-07T18:33:04.255Z'),
+  updated_at: DateTime.iso8601('2020-06-07T18:58:02.550Z'),
   url: 'https://utilized-partridge.info/bills/BILL-2466'
 ), connection_id: '<id>')
 
@@ -427,11 +427,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.accounting.create_accounting_category(accounting_category: Models::Shared::AccountingCategory.new(
   created_at: DateTime.iso8601('2023-05-30T12:29:04.257Z'),
   description: 'Labore basium corrumpo crinis ars subito pecto.',
-  id: 'cb1fbbdb-2aa9-4fe1-b476-2a64287771a5',
+  id: '4cf92bdd-a551-4408-a291-8e7c738c8687',
   is_active: false,
   metadata: [],
   name: 'Automotive',
-  updated_at: DateTime.iso8601('2025-10-21T05:40:46.773Z')
+  updated_at: DateTime.iso8601('2025-10-21T08:12:40.864Z')
 ), connection_id: '<id>')
 
 unless res.accounting_category.nil?
@@ -500,7 +500,7 @@ res = s.accounting.create_accounting_contact(accounting_contact: Models::Shared:
     ),
   ],
   first_name: 'Michele',
-  id: '48172bd4-bad8-4512-9520-52bd0d4f357d',
+  id: '7e29ae5f-429e-4ce9-8b50-5714f48c5dcd',
   identification: '508720595',
   is_active: true,
   is_customer: true,
@@ -511,7 +511,7 @@ res = s.accounting.create_accounting_contact(accounting_contact: Models::Shared:
   payment_methods: [
     Models::Shared::AccountingContactPaymentMethod.new(
       default: true,
-      id: 'a51d5aea-1e43-4bdc-b780-e27b059d4488',
+      id: 'af2438f6-73f8-48ad-be75-aa285da0c334',
       name: 'Visa 5318',
       type: Models::Shared::AccountingContactPaymentMethodType::CARD
     ),
@@ -534,7 +534,7 @@ res = s.accounting.create_accounting_contact(accounting_contact: Models::Shared:
       type: Models::Shared::AccountingTelephoneType::FAX
     ),
   ],
-  updated_at: DateTime.iso8601('2024-01-15T13:16:51.437Z'),
+  updated_at: DateTime.iso8601('2024-01-15T14:58:52.989Z'),
   website: 'https://ricellc.com'
 ), connection_id: '<id>')
 
@@ -587,7 +587,7 @@ res = s.accounting.create_accounting_creditmemo(accounting_creditmemo: Models::S
   creditmemo_number: 'CM-99537',
   currency: 'AUD',
   discount_amount: 0.0,
-  id: '10cd44c0-8904-4948-a56e-c5ce3c1da54d',
+  id: 'aa479817-ce50-45af-aa54-d44867ca67b7',
   issued_at: DateTime.iso8601('2023-09-20T01:47:01.571Z'),
   lineitems: [],
   metadata: [],
@@ -597,7 +597,7 @@ res = s.accounting.create_accounting_creditmemo(accounting_creditmemo: Models::S
   status: Models::Shared::AccountingCreditmemoStatus::AUTHORIZED,
   tax_amount: 0.0,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2025-10-19T03:05:54.306Z')
+  updated_at: DateTime.iso8601('2025-10-19T05:30:25.318Z')
 ), connection_id: '<id>')
 
 unless res.accounting_creditmemo.nil?
@@ -645,13 +645,13 @@ res = s.accounting.create_accounting_expense(accounting_expense: Models::Shared:
   attachments: [
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://avaricious-larva.biz',
-      id: '9b6f55b4-738c-44b7-a82a-bbf8d9be8abd',
+      id: 'caf74dd3-28b6-47ae-a400-ed999a3731f7',
       mime_type: 'application/pdf',
       name: 'receipt-9696.pdf'
     ),
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://precious-comparison.net/',
-      id: '161c7aed-b933-4b00-88a6-909c9eafa32c',
+      id: '6b4c11d0-12a2-4464-bad3-480031824d0a',
       mime_type: 'application/pdf',
       name: 'receipt-9696-1.pdf'
     ),
@@ -660,10 +660,10 @@ res = s.accounting.create_accounting_expense(accounting_expense: Models::Shared:
   created_at: DateTime.iso8601('2020-06-11T03:39:37.305Z'),
   currency: 'GBP',
   external_number: 'EXP-38303',
-  id: '442ba87e-a45c-4865-ac90-b388d49e338a',
+  id: '73079dff-cb92-4b33-9a76-536f78f1ed90',
   lineitems: [
     Models::Shared::AccountingLineitem.new(
-      id: 'eb3e0ebb-1bac-44bd-b97d-8b6e4a2593a0',
+      id: '1b55330a-5b66-4529-9908-620c03fef5bd',
       item_name: 'Client dinner',
       tax_amount: 0.0,
       total_amount: 364.74,
@@ -671,7 +671,7 @@ res = s.accounting.create_accounting_expense(accounting_expense: Models::Shared:
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: 'aa70bee5-4125-4537-9491-4b890da79d89',
+      id: 'd8ed63e2-5224-4c82-ba84-39f1aa5ca15f',
       item_name: 'Client dinner',
       tax_amount: 0.0,
       total_amount: 258.35,
@@ -679,7 +679,7 @@ res = s.accounting.create_accounting_expense(accounting_expense: Models::Shared:
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: '381fda44-41e2-4c0f-b5fd-ec75ddd1963d',
+      id: '5c4df084-4b9c-48b5-b034-f9acee2d9bb8',
       item_name: 'Conference ticket',
       notes: 'Sint spiculum carcer ago charisma.',
       tax_amount: 0.0,
@@ -688,7 +688,7 @@ res = s.accounting.create_accounting_expense(accounting_expense: Models::Shared:
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: '5cb2832f-db79-4b79-aa0a-6dc7ad5963cc',
+      id: '5a7712bf-93f9-444d-b8e6-9e1928f526f5',
       item_name: 'Hotel',
       tax_amount: 0.0,
       total_amount: 157.04,
@@ -696,7 +696,7 @@ res = s.accounting.create_accounting_expense(accounting_expense: Models::Shared:
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: '64d7dba0-601d-4339-8b59-5eaa7d734942',
+      id: 'c360412c-1b96-4852-9081-6a3c70746e7f',
       item_name: 'Hotel',
       tax_amount: 0.0,
       total_amount: 164.02,
@@ -712,7 +712,7 @@ res = s.accounting.create_accounting_expense(accounting_expense: Models::Shared:
   tax_amount: 0.0,
   total_amount: 972.29,
   type: Models::Shared::AccountingExpenseType::COMPANY,
-  updated_at: DateTime.iso8601('2020-09-04T09:57:12.506Z')
+  updated_at: DateTime.iso8601('2020-09-04T10:05:16.810Z')
 ), connection_id: '<id>')
 
 unless res.accounting_expense.nil?
@@ -757,16 +757,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.accounting.create_accounting_expensereport(accounting_expensereport: Models::Shared::AccountingExpensereport.new(
-  approved_at: DateTime.iso8601('2021-04-27T16:39:01.301Z'),
+  approved_at: DateTime.iso8601('2021-04-27T17:10:25.907Z'),
   attachments: [],
   category_ids: [],
   created_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
   currency: 'GBP',
   external_number: 'ER-31240',
-  id: '53cd309b-fca2-46c2-993d-aeddffdf2603',
+  id: 'e2563052-cae7-4c94-98ce-d35d09d48e2f',
   lineitems: [
     Models::Shared::AccountingLineitem.new(
-      id: 'adff0ce8-1425-44e1-9c6e-cdcabeb6c992',
+      id: '694cff1e-a45c-452c-ae43-e3dc9bc8159a',
       item_name: 'Conference ticket',
       tax_amount: 0.0,
       total_amount: 39.9,
@@ -774,7 +774,7 @@ res = s.accounting.create_accounting_expensereport(accounting_expensereport: Mod
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: '63953f34-6e78-4e2a-83eb-7403931ed7ec',
+      id: '4c093455-732e-489b-8e51-0df43580e7a5',
       item_name: 'Flight',
       notes: 'Aliquam soluta omnis dolor.',
       tax_amount: 0.0,
@@ -783,7 +783,7 @@ res = s.accounting.create_accounting_expensereport(accounting_expensereport: Mod
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: 'e3b5e76b-cf89-4503-a679-20b7289253ab',
+      id: 'ee597289-42c8-489c-b6c2-9227515ab0d0',
       item_name: 'Client dinner',
       notes: 'Altus caveo capio.',
       tax_amount: 0.0,
@@ -792,7 +792,7 @@ res = s.accounting.create_accounting_expensereport(accounting_expensereport: Mod
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: '0f4887bd-0ec8-42e9-ae71-56fdb410002a',
+      id: '7f88e90d-36e7-4e25-aa32-5d01f6d2ed63',
       item_name: 'Flight',
       tax_amount: 0.0,
       total_amount: 445.27,
@@ -804,11 +804,11 @@ res = s.accounting.create_accounting_expensereport(accounting_expensereport: Mod
   name: 'Jamil Christiansen - October expenses',
   posted_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
   reimbursed_amount: 908.46,
-  reimbursed_at: DateTime.iso8601('2021-04-27T16:39:01.301Z'),
+  reimbursed_at: DateTime.iso8601('2021-04-27T17:10:25.907Z'),
   status: Models::Shared::AccountingExpensereportStatus::PAID,
   tax_amount: 0.0,
   total_amount: 908.46,
-  updated_at: DateTime.iso8601('2021-04-27T16:39:01.301Z')
+  updated_at: DateTime.iso8601('2021-04-27T17:10:25.907Z')
 ), connection_id: '<id>')
 
 unless res.accounting_expensereport.nil?
@@ -856,13 +856,13 @@ res = s.accounting.create_accounting_invoice(accounting_invoice: Models::Shared:
   attachments: [
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://simplistic-translation.com',
-      id: '75dba407-8ba4-4123-93d3-a27e8f762cb9',
+      id: '6ecc66f5-7f5a-487c-bb93-3a26d1a82570',
       mime_type: 'application/pdf',
       name: 'INV-77705.pdf'
     ),
     Models::Shared::AccountingAttachment.new(
       download_url: 'https://squiggly-amnesty.name/',
-      id: '8f550599-077f-42b6-9bd6-9240ea258f2b',
+      id: '12c583fa-a15d-4ec4-b36f-0a1deeed2d9b',
       mime_type: 'application/pdf',
       name: 'INV-77705-1.pdf'
     ),
@@ -874,7 +874,7 @@ res = s.accounting.create_accounting_invoice(accounting_invoice: Models::Shared:
   discount_amount: 0.0,
   due_at: DateTime.iso8601('2022-12-07T14:17:29.587Z'),
   extended_notes: [],
-  id: 'd6e513fb-19b6-4c11-896c-2c1205105679',
+  id: '64a30b6e-11a4-45ec-a82a-ed6909541a80',
   invoice_number: 'INV-77705',
   is_inclusive_of_tax: false,
   issued_at: DateTime.iso8601('2022-11-07T14:17:29.587Z'),
@@ -893,7 +893,7 @@ res = s.accounting.create_accounting_invoice(accounting_invoice: Models::Shared:
   term: Models::Shared::AccountingInvoiceTerm::NET_25,
   total_amount: 0.0,
   type: Models::Shared::AccountingInvoiceType::INVOICE,
-  updated_at: DateTime.iso8601('2026-06-14T03:30:09.305Z'),
+  updated_at: DateTime.iso8601('2026-06-14T06:47:27.072Z'),
   url: 'https://helpful-exterior.com/invoices/INV-77705'
 ), connection_id: '<id>')
 
@@ -944,16 +944,16 @@ res = s.accounting.create_accounting_journal(accounting_journal: Models::Shared:
   created_at: DateTime.iso8601('2020-02-20T15:14:55.881Z'),
   currency: 'CAD',
   description: 'Constans adipisci.',
-  id: '997cc0c9-b7a1-4496-9ede-2544db09b1f0',
+  id: '1533cd66-c206-4710-9c44-16a44b12849d',
   is_inclusive_of_tax: true,
   lineitems: [],
   metadata: [],
-  posted_at: DateTime.iso8601('2023-12-09T06:23:42.982Z'),
+  posted_at: DateTime.iso8601('2023-12-09T08:29:12.396Z'),
   reference: 'JE-78884',
   source: 'crustulum',
   status: Models::Shared::AccountingJournalStatus::VOID,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2022-01-27T13:00:09.756Z')
+  updated_at: DateTime.iso8601('2022-01-27T14:04:05.495Z')
 ), connection_id: '<id>')
 
 unless res.accounting_journal.nil?
@@ -1010,7 +1010,7 @@ res = s.accounting.create_accounting_order(accounting_order: Models::Shared::Acc
   ),
   created_at: DateTime.iso8601('2020-11-20T03:46:49.837Z'),
   currency: 'GBP',
-  id: '453471f3-815b-468c-b9c1-cee5ac3279e1',
+  id: '5577754c-4109-4aa2-a863-16368bcfb893',
   lineitems: [],
   metadata: [],
   posted_at: DateTime.iso8601('2020-11-20T03:46:49.837Z'),
@@ -1025,7 +1025,7 @@ res = s.accounting.create_accounting_order(accounting_order: Models::Shared::Acc
   status: Models::Shared::AccountingOrderStatus::AUTHORIZED,
   total_amount: 0.0,
   type: Models::Shared::AccountingOrderType::SALES,
-  updated_at: DateTime.iso8601('2022-02-20T10:53:38.365Z')
+  updated_at: DateTime.iso8601('2022-02-20T11:40:05.456Z')
 ), connection_id: '<id>')
 
 unless res.accounting_order.nil?
@@ -1079,12 +1079,12 @@ res = s.accounting.create_accounting_paymentterm(accounting_paymentterm: Models:
   discount_percent: 5.0,
   due_days: 57.0,
   due_next_month_days: 9.0,
-  id: '302a195b-aafb-4dbf-b4ea-0b9c8d7c32fd',
+  id: '01bf39e1-f9fc-4948-aa82-b13d39c53ab2',
   is_active: false,
   metadata: [],
   name: 'Net 30',
   type: Models::Shared::AccountingPaymenttermType::NET_15,
-  updated_at: DateTime.iso8601('2026-02-27T12:12:43.483Z')
+  updated_at: DateTime.iso8601('2026-02-27T15:24:03.362Z')
 ), connection_id: '<id>')
 
 unless res.accounting_paymentterm.nil?
@@ -1185,7 +1185,7 @@ res = s.accounting.create_accounting_purchaseorder(accounting_purchaseorder: Mod
   category_ids: [],
   created_at: DateTime.iso8601('2020-12-12T07:17:47.021Z'),
   currency: 'EUR',
-  id: '854d1be2-86ec-4dc9-bf77-22409a4ae730',
+  id: '26464fc0-6799-4227-b0f9-050f2e352616',
   lineitems: [],
   metadata: [],
   posted_at: DateTime.iso8601('2020-12-12T07:17:47.021Z'),
@@ -1199,7 +1199,7 @@ res = s.accounting.create_accounting_purchaseorder(accounting_purchaseorder: Mod
   ),
   status: Models::Shared::AccountingPurchaseorderStatus::SUBMITTED,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2021-08-17T22:07:36.487Z')
+  updated_at: DateTime.iso8601('2021-08-17T22:33:07.013Z')
 ), connection_id: '<id>')
 
 unless res.accounting_purchaseorder.nil?
@@ -1298,13 +1298,13 @@ res = s.accounting.create_accounting_salesorder(accounting_salesorder: Models::S
     region_code: 'MT'
   ),
   category_ids: [],
-  closed_at: DateTime.iso8601('2023-04-09T04:47:42.690Z'),
+  closed_at: DateTime.iso8601('2023-04-09T05:43:45.778Z'),
   created_at: DateTime.iso8601('2022-01-17T16:11:50.310Z'),
   currency: 'USD',
   discount_amount: 0.0,
   fees: [],
   fulfillment_type: Models::Shared::FulfillmentType::OTHER,
-  id: 'eab6bf68-d694-4b53-8ed8-2570a3ccfcc0',
+  id: 'ec3823eb-9ccb-493c-8bab-395d587a9aa3',
   lineitems: [],
   metadata: [],
   order_number: '832663',
@@ -1327,7 +1327,7 @@ res = s.accounting.create_accounting_salesorder(accounting_salesorder: Models::S
   tax_amount: 0.0,
   tip_amount: 0.0,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2023-04-09T04:47:42.690Z')
+  updated_at: DateTime.iso8601('2023-04-09T05:43:45.778Z')
 ), connection_id: '<id>')
 
 unless res.accounting_salesorder.nil?
@@ -1383,7 +1383,7 @@ res = s.accounting.create_accounting_taxrate(accounting_taxrate: Models::Shared:
   created_at: DateTime.iso8601('2020-01-04T10:37:56.894Z'),
   description: 'Exempt (0%)',
   effective_rate: 0.0,
-  id: 'fc0c7deb-c10e-43e5-9028-5d7f2a762488',
+  id: '1e5fa230-efdb-42e6-8bcf-3733a12416f8',
   is_active: false,
   is_compound: false,
   metadata: [],
@@ -1392,7 +1392,7 @@ res = s.accounting.create_accounting_taxrate(accounting_taxrate: Models::Shared:
   region: 'FL',
   total_rate: 0.0,
   type: Models::Shared::AccountingTaxrateType::SALES,
-  updated_at: DateTime.iso8601('2020-02-14T03:50:55.647Z')
+  updated_at: DateTime.iso8601('2020-02-14T03:54:32.480Z')
 ), connection_id: '<id>')
 
 unless res.accounting_taxrate.nil?
@@ -1438,12 +1438,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.accounting.create_accounting_transaction(accounting_transaction: Models::Shared::AccountingTransaction.new(
   created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-  id: '937bce07-a6fb-47ab-8e5f-f4a4600b401b',
+  id: '8bc761d2-a39e-4722-8bc9-0bfdd6f1ae26',
   lineitems: [
     Models::Shared::AccountingTransactionLineItem.new(
       category_ids: [],
       description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-      id: 'e173091d-2921-485b-aa27-6c5a96467d2e',
+      id: '53f1e622-d10a-4067-94fc-efa0a6cce87a',
       name: 'Table',
       total_amount: 10_184.0,
       unit_amount: 536.0,
@@ -1456,7 +1456,7 @@ res = s.accounting.create_accounting_transaction(accounting_transaction: Models:
   tax_amount: 0.0,
   total_amount: 10_184.0,
   transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-  updated_at: DateTime.iso8601('2019-10-14T16:25:41.953Z')
+  updated_at: DateTime.iso8601('2019-10-14T16:27:20.281Z')
 ), connection_id: '<id>')
 
 unless res.accounting_transaction.nil?
@@ -1505,7 +1505,7 @@ res = s.accounting.create_accounting_vendorcredit(accounting_vendorcredit: Model
   balance_amount: 0.0,
   created_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
   currency: 'USD',
-  id: 'b5de45f5-ca0c-4889-a69f-0d0c47a639d4',
+  id: '68dcd507-0962-4005-93ed-783f65d7d5c0',
   issued_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
   lineitems: [],
   metadata: [],
@@ -1513,7 +1513,7 @@ res = s.accounting.create_accounting_vendorcredit(accounting_vendorcredit: Model
   posted_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
   status: Models::Shared::AccountingVendorcreditStatus::AUTHORIZED,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2023-10-10T21:17:18.714Z')
+  updated_at: DateTime.iso8601('2023-10-10T21:47:11.765Z')
 ), connection_id: '<id>')
 
 unless res.accounting_vendorcredit.nil?
@@ -4092,7 +4092,7 @@ req = Models::Operations::PatchAccountingAccountRequest.new(
     currency: 'CAD',
     customer_defined_code: '6170',
     description: 'Comedo vilitas harum cupiditate animus quo iste.',
-    id: '720d433b-27d0-4bb0-aa44-9e98514050bc',
+    id: '076227fe-b42d-4f4f-bd74-4535658894a2',
     is_payable: false,
     metadata: [],
     name: 'Savings Account',
@@ -4105,7 +4105,7 @@ req = Models::Operations::PatchAccountingAccountRequest.new(
       ),
     ],
     type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-    updated_at: DateTime.iso8601('2023-08-21T21:28:20.466Z')
+    updated_at: DateTime.iso8601('2023-08-21T22:25:39.548Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4161,12 +4161,12 @@ req = Models::Operations::PatchAccountingBankfeedaccountRequest.new(
     created_at: DateTime.iso8601('2022-10-31T16:42:19.277Z'),
     currency: 'AUD',
     feed_start_at: DateTime.iso8601('2022-10-31T16:42:19.277Z'),
-    id: '619dccb9-7d0b-49bd-a75c-7686c377c335',
+    id: '40d683c5-1fc6-4299-9712-dc9c585ba0dc',
     metadata: [],
     name: 'Kirlin - Rowe Checking',
     routing_number: '104153154',
     status: Models::Shared::AccountingBankfeedaccountStatus::ACTIVE,
-    updated_at: DateTime.iso8601('2024-05-15T19:04:22.647Z')
+    updated_at: DateTime.iso8601('2024-05-15T20:28:21.308Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4220,15 +4220,15 @@ req = Models::Operations::PatchAccountingBankfeedtransactionRequest.new(
     created_at: DateTime.iso8601('2022-03-24T23:41:08.374Z'),
     currency: 'CAD',
     description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-    id: '49536c37-fba1-45e3-bef1-cf1bb9df036d',
+    id: '413e49ae-e8eb-465d-92e5-d8a5a07ed391',
     is_pending: true,
     merchant_name: 'McKenzie Inc',
     metadata: [],
-    posted_at: DateTime.iso8601('2025-05-24T05:57:51.028Z'),
+    posted_at: DateTime.iso8601('2025-05-24T08:28:33.446Z'),
     reference: '09339705',
-    transaction_at: DateTime.iso8601('2022-08-03T20:02:30.677Z'),
+    transaction_at: DateTime.iso8601('2022-08-03T20:19:41.781Z'),
     type: Models::Shared::AccountingBankfeedtransactionType::CREDIT,
-    updated_at: DateTime.iso8601('2022-05-27T05:29:07.600Z')
+    updated_at: DateTime.iso8601('2022-05-27T05:37:22.175Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4279,13 +4279,13 @@ req = Models::Operations::PatchAccountingBillRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://mixed-flame.biz',
-        id: '09f4807c-8bdd-4a65-aaed-5f00e4f18ad5',
+        id: '7298f845-57c5-48b4-bcab-9750cc54895c',
         mime_type: 'application/pdf',
         name: 'BILL-2466.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://minor-testimonial.biz',
-        id: 'c461c8c1-2388-4817-9a71-e9675ede4cf0',
+        id: 'b421956f-5227-4dad-b1da-bed4237dfea6',
         mime_type: 'application/pdf',
         name: 'BILL-2466-1.pdf'
       ),
@@ -4298,7 +4298,7 @@ req = Models::Operations::PatchAccountingBillRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2019-09-07T23:03:14.104Z'),
     extended_notes: [],
-    id: '16cb08e1-4eb3-412f-9ac7-25b3403f95c2',
+    id: '41533fe2-6489-4fb5-a56e-98684ef0234e',
     issued_at: DateTime.iso8601('2019-08-08T23:03:14.104Z'),
     lineitems: [],
     metadata: [],
@@ -4315,7 +4315,7 @@ req = Models::Operations::PatchAccountingBillRequest.new(
     tax_amount: 0.0,
     term: Models::Shared::Term::NET_90,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2020-06-07T18:33:04.257Z'),
+    updated_at: DateTime.iso8601('2020-06-07T18:58:02.552Z'),
     url: 'https://utilized-partridge.info/bills/BILL-2466'
   ),
   connection_id: '<id>',
@@ -4366,11 +4366,11 @@ req = Models::Operations::PatchAccountingCategoryRequest.new(
   accounting_category: Models::Shared::AccountingCategory.new(
     created_at: DateTime.iso8601('2023-05-30T12:29:04.257Z'),
     description: 'Labore basium corrumpo crinis ars subito pecto.',
-    id: '18fbd069-17c3-4aeb-8ef4-ca8338c0cafe',
+    id: '1050445e-b46f-4dc1-9831-0ea88341a8eb',
     is_active: false,
     metadata: [],
     name: 'Automotive',
-    updated_at: DateTime.iso8601('2025-10-21T05:40:46.777Z')
+    updated_at: DateTime.iso8601('2025-10-21T08:12:40.868Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4442,7 +4442,7 @@ req = Models::Operations::PatchAccountingContactRequest.new(
       ),
     ],
     first_name: 'Michele',
-    id: '987900b7-3a66-4d98-8b04-3d21ee949e4e',
+    id: 'd8d21495-be17-4e40-a598-6b766219fdb3',
     identification: '508720595',
     is_active: true,
     is_customer: true,
@@ -4453,7 +4453,7 @@ req = Models::Operations::PatchAccountingContactRequest.new(
     payment_methods: [
       Models::Shared::AccountingContactPaymentMethod.new(
         default: true,
-        id: '1b8c19f9-5320-4b25-852b-b402ed889a25',
+        id: '31563802-bc00-4f52-b73a-24d29201d31e',
         name: 'Visa 5318',
         type: Models::Shared::AccountingContactPaymentMethodType::CARD
       ),
@@ -4476,7 +4476,7 @@ req = Models::Operations::PatchAccountingContactRequest.new(
         type: Models::Shared::AccountingTelephoneType::FAX
       ),
     ],
-    updated_at: DateTime.iso8601('2024-01-15T13:16:51.444Z'),
+    updated_at: DateTime.iso8601('2024-01-15T14:58:53.004Z'),
     website: 'https://ricellc.com'
   ),
   connection_id: '<id>',
@@ -4532,7 +4532,7 @@ req = Models::Operations::PatchAccountingCreditmemoRequest.new(
     creditmemo_number: 'CM-99537',
     currency: 'AUD',
     discount_amount: 0.0,
-    id: 'd2fa2b8c-a693-48ff-a246-a3096dd19335',
+    id: 'f14fb9c8-2a96-42e2-aacf-86f3a01e5db9',
     issued_at: DateTime.iso8601('2023-09-20T01:47:01.571Z'),
     lineitems: [],
     metadata: [],
@@ -4542,7 +4542,7 @@ req = Models::Operations::PatchAccountingCreditmemoRequest.new(
     status: Models::Shared::AccountingCreditmemoStatus::AUTHORIZED,
     tax_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2025-10-19T03:05:54.316Z')
+    updated_at: DateTime.iso8601('2025-10-19T05:30:25.330Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4593,13 +4593,13 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://avaricious-larva.biz',
-        id: '19771ab8-c9ed-44d4-89d2-1c3fd52046e5',
+        id: 'f34b562c-9ced-480d-ae04-18d33f460439',
         mime_type: 'application/pdf',
         name: 'receipt-9696.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://precious-comparison.net/',
-        id: '362a3ea2-d69f-4e35-98a3-05053f1ff3d9',
+        id: 'e467a094-1937-452a-bc98-46a9c9b7fd2c',
         mime_type: 'application/pdf',
         name: 'receipt-9696-1.pdf'
       ),
@@ -4608,10 +4608,10 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
     created_at: DateTime.iso8601('2020-06-11T03:39:37.305Z'),
     currency: 'GBP',
     external_number: 'EXP-38303',
-    id: '651b5ed0-566a-4e56-8077-1d915733ddfb',
+    id: '74580c6d-6f5c-4afd-a40e-2e089a193d22',
     lineitems: [
       Models::Shared::AccountingLineitem.new(
-        id: '187c2415-a0c2-45f5-ac84-2adca4ef5e7a',
+        id: '67687e43-5b4f-49eb-95ed-85b5be6644d5',
         item_name: 'Client dinner',
         tax_amount: 0.0,
         total_amount: 364.74,
@@ -4619,7 +4619,7 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '7ab0face-78d0-497d-8088-71dab4e1102d',
+        id: '285c662d-ed7f-46a8-a824-05f45b903520',
         item_name: 'Client dinner',
         tax_amount: 0.0,
         total_amount: 258.35,
@@ -4627,7 +4627,7 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '5f6d3b8b-89b4-42be-9a4e-c5d0cda0929f',
+        id: 'd0a05f4c-fbab-4e64-9d77-76f892a1cb0f',
         item_name: 'Conference ticket',
         notes: 'Sint spiculum carcer ago charisma.',
         tax_amount: 0.0,
@@ -4636,7 +4636,7 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'feec5ab0-40d5-4d5b-a2d6-3f704d3b1e55',
+        id: '7636446c-1566-4560-b20d-fc700b261bef',
         item_name: 'Hotel',
         tax_amount: 0.0,
         total_amount: 157.04,
@@ -4644,7 +4644,7 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '1ca7d707-c4b3-46ef-9e1e-a028b7205896',
+        id: '36c65df6-f485-493a-b7e6-e0bf9f7dcf73',
         item_name: 'Hotel',
         tax_amount: 0.0,
         total_amount: 164.02,
@@ -4660,7 +4660,7 @@ req = Models::Operations::PatchAccountingExpenseRequest.new(
     tax_amount: 0.0,
     total_amount: 972.29,
     type: Models::Shared::AccountingExpenseType::COMPANY,
-    updated_at: DateTime.iso8601('2020-09-04T09:57:12.506Z')
+    updated_at: DateTime.iso8601('2020-09-04T10:05:16.810Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4708,16 +4708,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchAccountingExpensereportRequest.new(
   accounting_expensereport: Models::Shared::AccountingExpensereport.new(
-    approved_at: DateTime.iso8601('2021-04-27T16:39:01.304Z'),
+    approved_at: DateTime.iso8601('2021-04-27T17:10:25.910Z'),
     attachments: [],
     category_ids: [],
     created_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     currency: 'GBP',
     external_number: 'ER-31240',
-    id: 'edfcd0c8-34b3-4a49-8121-d6df81904f57',
+    id: '8ef39662-c7da-46dd-a3ee-afe3a99093a9',
     lineitems: [
       Models::Shared::AccountingLineitem.new(
-        id: '1cbfcf81-6c13-4842-8d56-c97c778c3934',
+        id: '9e38eed8-de82-4314-ab23-4547d8116a0a',
         item_name: 'Conference ticket',
         tax_amount: 0.0,
         total_amount: 39.9,
@@ -4725,7 +4725,7 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '1972c76b-94f5-4786-b6c5-325f31d417e2',
+        id: '4fc204fb-18f5-4572-a109-be47eefd98c9',
         item_name: 'Flight',
         notes: 'Aliquam soluta omnis dolor.',
         tax_amount: 0.0,
@@ -4734,7 +4734,7 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'b4d0dbfe-1c07-4a5b-b65a-38407973c483',
+        id: 'fa1ad968-5369-4834-be05-e7285b19a1d6',
         item_name: 'Client dinner',
         notes: 'Altus caveo capio.',
         tax_amount: 0.0,
@@ -4743,7 +4743,7 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'e19029ab-e617-49b1-81a0-af7c99677bae',
+        id: '3a93040a-fb04-422b-9108-371718ec4f31',
         item_name: 'Flight',
         tax_amount: 0.0,
         total_amount: 445.27,
@@ -4755,11 +4755,11 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
     name: 'Jamil Christiansen - October expenses',
     posted_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     reimbursed_amount: 908.46,
-    reimbursed_at: DateTime.iso8601('2021-04-27T16:39:01.304Z'),
+    reimbursed_at: DateTime.iso8601('2021-04-27T17:10:25.910Z'),
     status: Models::Shared::AccountingExpensereportStatus::PAID,
     tax_amount: 0.0,
     total_amount: 908.46,
-    updated_at: DateTime.iso8601('2021-04-27T16:39:01.304Z')
+    updated_at: DateTime.iso8601('2021-04-27T17:10:25.910Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4810,13 +4810,13 @@ req = Models::Operations::PatchAccountingInvoiceRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://simplistic-translation.com',
-        id: 'abb9eee3-4d42-4899-9e51-1da47644b080',
+        id: '75f60d55-18c2-4266-8759-b45d6f740b23',
         mime_type: 'application/pdf',
         name: 'INV-77705.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://squiggly-amnesty.name/',
-        id: '63f4743f-f054-4a88-a340-8cdcdb325e85',
+        id: '5f8ef8a5-a2d7-410e-99be-6aeea9e5d238',
         mime_type: 'application/pdf',
         name: 'INV-77705-1.pdf'
       ),
@@ -4828,7 +4828,7 @@ req = Models::Operations::PatchAccountingInvoiceRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2022-12-07T14:17:29.587Z'),
     extended_notes: [],
-    id: '94927a58-cfaa-4288-9c9c-2a3a1caff777',
+    id: '6a607bcf-46a5-4bb6-9e70-18e44fdd242d',
     invoice_number: 'INV-77705',
     is_inclusive_of_tax: false,
     issued_at: DateTime.iso8601('2022-11-07T14:17:29.587Z'),
@@ -4847,7 +4847,7 @@ req = Models::Operations::PatchAccountingInvoiceRequest.new(
     term: Models::Shared::AccountingInvoiceTerm::NET_25,
     total_amount: 0.0,
     type: Models::Shared::AccountingInvoiceType::INVOICE,
-    updated_at: DateTime.iso8601('2026-06-14T03:30:09.325Z'),
+    updated_at: DateTime.iso8601('2026-06-14T06:47:27.089Z'),
     url: 'https://helpful-exterior.com/invoices/INV-77705'
   ),
   connection_id: '<id>',
@@ -4901,16 +4901,16 @@ req = Models::Operations::PatchAccountingJournalRequest.new(
     created_at: DateTime.iso8601('2020-02-20T15:14:55.881Z'),
     currency: 'CAD',
     description: 'Constans adipisci.',
-    id: '20a36a17-b037-4576-bb51-f191eca474ae',
+    id: 'e87e91e5-a40c-4795-8744-3d53cbb5cf80',
     is_inclusive_of_tax: true,
     lineitems: [],
     metadata: [],
-    posted_at: DateTime.iso8601('2023-12-09T06:23:42.989Z'),
+    posted_at: DateTime.iso8601('2023-12-09T08:29:12.401Z'),
     reference: 'JE-78884',
     source: 'crustulum',
     status: Models::Shared::AccountingJournalStatus::VOID,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2022-01-27T13:00:09.760Z')
+    updated_at: DateTime.iso8601('2022-01-27T14:04:05.498Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -4970,7 +4970,7 @@ req = Models::Operations::PatchAccountingOrderRequest.new(
     ),
     created_at: DateTime.iso8601('2020-11-20T03:46:49.837Z'),
     currency: 'GBP',
-    id: 'd4d060dc-0084-4625-a7b7-4601f9721788',
+    id: '4148d8c5-3351-4f4f-9db7-8a192df3dc6c',
     lineitems: [],
     metadata: [],
     posted_at: DateTime.iso8601('2020-11-20T03:46:49.837Z'),
@@ -4985,7 +4985,7 @@ req = Models::Operations::PatchAccountingOrderRequest.new(
     status: Models::Shared::AccountingOrderStatus::AUTHORIZED,
     total_amount: 0.0,
     type: Models::Shared::AccountingOrderType::SALES,
-    updated_at: DateTime.iso8601('2022-02-20T10:53:38.368Z')
+    updated_at: DateTime.iso8601('2022-02-20T11:40:05.460Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -5042,12 +5042,12 @@ req = Models::Operations::PatchAccountingPaymenttermRequest.new(
     discount_percent: 5.0,
     due_days: 57.0,
     due_next_month_days: 9.0,
-    id: 'aace5e8f-44b6-4a37-8e28-c94363020d72',
+    id: 'ce243689-b994-451e-a480-991c78e82020',
     is_active: false,
     metadata: [],
     name: 'Net 30',
     type: Models::Shared::AccountingPaymenttermType::NET_15,
-    updated_at: DateTime.iso8601('2026-02-27T12:12:43.488Z')
+    updated_at: DateTime.iso8601('2026-02-27T15:24:03.366Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -5154,7 +5154,7 @@ req = Models::Operations::PatchAccountingPurchaseorderRequest.new(
     category_ids: [],
     created_at: DateTime.iso8601('2020-12-12T07:17:47.021Z'),
     currency: 'EUR',
-    id: '036b4671-b73e-4817-9f68-daa5203a82d9',
+    id: 'de73db6a-67e6-4eb4-8943-b9ab7d64b2b1',
     lineitems: [],
     metadata: [],
     posted_at: DateTime.iso8601('2020-12-12T07:17:47.021Z'),
@@ -5168,7 +5168,7 @@ req = Models::Operations::PatchAccountingPurchaseorderRequest.new(
     ),
     status: Models::Shared::AccountingPurchaseorderStatus::SUBMITTED,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2021-08-17T22:07:36.489Z')
+    updated_at: DateTime.iso8601('2021-08-17T22:33:07.015Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -5273,13 +5273,13 @@ req = Models::Operations::PatchAccountingSalesorderRequest.new(
       region_code: 'MT'
     ),
     category_ids: [],
-    closed_at: DateTime.iso8601('2023-04-09T04:47:42.696Z'),
+    closed_at: DateTime.iso8601('2023-04-09T05:43:45.785Z'),
     created_at: DateTime.iso8601('2022-01-17T16:11:50.310Z'),
     currency: 'USD',
     discount_amount: 0.0,
     fees: [],
     fulfillment_type: Models::Shared::FulfillmentType::OTHER,
-    id: '44d50acf-e69c-4b21-bccf-934047ded0b5',
+    id: 'e9f0beb5-918c-4a0d-9c29-60d641cccd9d',
     lineitems: [],
     metadata: [],
     order_number: '832663',
@@ -5302,7 +5302,7 @@ req = Models::Operations::PatchAccountingSalesorderRequest.new(
     tax_amount: 0.0,
     tip_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-04-09T04:47:42.696Z')
+    updated_at: DateTime.iso8601('2023-04-09T05:43:45.785Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -5361,7 +5361,7 @@ req = Models::Operations::PatchAccountingTaxrateRequest.new(
     created_at: DateTime.iso8601('2020-01-04T10:37:56.894Z'),
     description: 'Exempt (0%)',
     effective_rate: 0.0,
-    id: '762249da-35a6-4f32-8fe5-fba142931953',
+    id: '23175e51-1c89-4001-98b2-a6ca5254646d',
     is_active: false,
     is_compound: false,
     metadata: [],
@@ -5370,7 +5370,7 @@ req = Models::Operations::PatchAccountingTaxrateRequest.new(
     region: 'FL',
     total_rate: 0.0,
     type: Models::Shared::AccountingTaxrateType::SALES,
-    updated_at: DateTime.iso8601('2020-02-14T03:50:55.647Z')
+    updated_at: DateTime.iso8601('2020-02-14T03:54:32.480Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -5419,12 +5419,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAccountingTransactionRequest.new(
   accounting_transaction: Models::Shared::AccountingTransaction.new(
     created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    id: 'a92046cd-ddd2-4ba0-895f-a354fd643024',
+    id: 'c8f6d583-ba7c-4a9d-8b63-2b2b61774133',
     lineitems: [
       Models::Shared::AccountingTransactionLineItem.new(
         category_ids: [],
         description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-        id: '212ff512-32e3-4d6d-abf5-512d92459d6b',
+        id: '15f4927c-946c-48d8-b544-a6927225d59c',
         name: 'Table',
         total_amount: 10_184.0,
         unit_amount: 536.0,
@@ -5437,7 +5437,7 @@ req = Models::Operations::PatchAccountingTransactionRequest.new(
     tax_amount: 0.0,
     total_amount: 10_184.0,
     transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    updated_at: DateTime.iso8601('2019-10-14T16:25:41.953Z')
+    updated_at: DateTime.iso8601('2019-10-14T16:27:20.281Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -5489,7 +5489,7 @@ req = Models::Operations::PatchAccountingVendorcreditRequest.new(
     balance_amount: 0.0,
     created_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     currency: 'USD',
-    id: '719b2c4f-3ee2-41bf-bd99-d20d8fe1a13d',
+    id: '0076e05b-5aaf-4a2a-a27e-ca4c71db5c11',
     issued_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     lineitems: [],
     metadata: [],
@@ -5497,7 +5497,7 @@ req = Models::Operations::PatchAccountingVendorcreditRequest.new(
     posted_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     status: Models::Shared::AccountingVendorcreditStatus::AUTHORIZED,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-10T21:17:18.716Z')
+    updated_at: DateTime.iso8601('2023-10-10T21:47:11.767Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -6392,7 +6392,7 @@ req = Models::Operations::UpdateAccountingAccountRequest.new(
     currency: 'CAD',
     customer_defined_code: '6170',
     description: 'Comedo vilitas harum cupiditate animus quo iste.',
-    id: '720d433b-27d0-4bb0-aa44-9e98514050bc',
+    id: '076227fe-b42d-4f4f-bd74-4535658894a2',
     is_payable: false,
     metadata: [],
     name: 'Savings Account',
@@ -6405,7 +6405,7 @@ req = Models::Operations::UpdateAccountingAccountRequest.new(
       ),
     ],
     type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-    updated_at: DateTime.iso8601('2023-08-21T21:28:20.466Z')
+    updated_at: DateTime.iso8601('2023-08-21T22:25:39.548Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -6461,12 +6461,12 @@ req = Models::Operations::UpdateAccountingBankfeedaccountRequest.new(
     created_at: DateTime.iso8601('2022-10-31T16:42:19.277Z'),
     currency: 'AUD',
     feed_start_at: DateTime.iso8601('2022-10-31T16:42:19.277Z'),
-    id: '619dccb9-7d0b-49bd-a75c-7686c377c335',
+    id: '40d683c5-1fc6-4299-9712-dc9c585ba0dc',
     metadata: [],
     name: 'Kirlin - Rowe Checking',
     routing_number: '104153154',
     status: Models::Shared::AccountingBankfeedaccountStatus::ACTIVE,
-    updated_at: DateTime.iso8601('2024-05-15T19:04:22.647Z')
+    updated_at: DateTime.iso8601('2024-05-15T20:28:21.308Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -6520,15 +6520,15 @@ req = Models::Operations::UpdateAccountingBankfeedtransactionRequest.new(
     created_at: DateTime.iso8601('2022-03-24T23:41:08.374Z'),
     currency: 'CAD',
     description: 'deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.',
-    id: '49536c37-fba1-45e3-bef1-cf1bb9df036d',
+    id: '413e49ae-e8eb-465d-92e5-d8a5a07ed391',
     is_pending: true,
     merchant_name: 'McKenzie Inc',
     metadata: [],
-    posted_at: DateTime.iso8601('2025-05-24T05:57:51.028Z'),
+    posted_at: DateTime.iso8601('2025-05-24T08:28:33.446Z'),
     reference: '09339705',
-    transaction_at: DateTime.iso8601('2022-08-03T20:02:30.677Z'),
+    transaction_at: DateTime.iso8601('2022-08-03T20:19:41.781Z'),
     type: Models::Shared::AccountingBankfeedtransactionType::CREDIT,
-    updated_at: DateTime.iso8601('2022-05-27T05:29:07.600Z')
+    updated_at: DateTime.iso8601('2022-05-27T05:37:22.175Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -6579,13 +6579,13 @@ req = Models::Operations::UpdateAccountingBillRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://mixed-flame.biz',
-        id: '09f4807c-8bdd-4a65-aaed-5f00e4f18ad5',
+        id: '7298f845-57c5-48b4-bcab-9750cc54895c',
         mime_type: 'application/pdf',
         name: 'BILL-2466.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://minor-testimonial.biz',
-        id: 'c461c8c1-2388-4817-9a71-e9675ede4cf0',
+        id: 'b421956f-5227-4dad-b1da-bed4237dfea6',
         mime_type: 'application/pdf',
         name: 'BILL-2466-1.pdf'
       ),
@@ -6598,7 +6598,7 @@ req = Models::Operations::UpdateAccountingBillRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2019-09-07T23:03:14.104Z'),
     extended_notes: [],
-    id: '16cb08e1-4eb3-412f-9ac7-25b3403f95c2',
+    id: '41533fe2-6489-4fb5-a56e-98684ef0234e',
     issued_at: DateTime.iso8601('2019-08-08T23:03:14.104Z'),
     lineitems: [],
     metadata: [],
@@ -6615,7 +6615,7 @@ req = Models::Operations::UpdateAccountingBillRequest.new(
     tax_amount: 0.0,
     term: Models::Shared::Term::NET_90,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2020-06-07T18:33:04.257Z'),
+    updated_at: DateTime.iso8601('2020-06-07T18:58:02.552Z'),
     url: 'https://utilized-partridge.info/bills/BILL-2466'
   ),
   connection_id: '<id>',
@@ -6666,11 +6666,11 @@ req = Models::Operations::UpdateAccountingCategoryRequest.new(
   accounting_category: Models::Shared::AccountingCategory.new(
     created_at: DateTime.iso8601('2023-05-30T12:29:04.257Z'),
     description: 'Labore basium corrumpo crinis ars subito pecto.',
-    id: '18fbd069-17c3-4aeb-8ef4-ca8338c0cafe',
+    id: '1050445e-b46f-4dc1-9831-0ea88341a8eb',
     is_active: false,
     metadata: [],
     name: 'Automotive',
-    updated_at: DateTime.iso8601('2025-10-21T05:40:46.777Z')
+    updated_at: DateTime.iso8601('2025-10-21T08:12:40.868Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -6742,7 +6742,7 @@ req = Models::Operations::UpdateAccountingContactRequest.new(
       ),
     ],
     first_name: 'Michele',
-    id: '987900b7-3a66-4d98-8b04-3d21ee949e4e',
+    id: 'd8d21495-be17-4e40-a598-6b766219fdb3',
     identification: '508720595',
     is_active: true,
     is_customer: true,
@@ -6753,7 +6753,7 @@ req = Models::Operations::UpdateAccountingContactRequest.new(
     payment_methods: [
       Models::Shared::AccountingContactPaymentMethod.new(
         default: true,
-        id: '1b8c19f9-5320-4b25-852b-b402ed889a25',
+        id: '31563802-bc00-4f52-b73a-24d29201d31e',
         name: 'Visa 5318',
         type: Models::Shared::AccountingContactPaymentMethodType::CARD
       ),
@@ -6776,7 +6776,7 @@ req = Models::Operations::UpdateAccountingContactRequest.new(
         type: Models::Shared::AccountingTelephoneType::FAX
       ),
     ],
-    updated_at: DateTime.iso8601('2024-01-15T13:16:51.444Z'),
+    updated_at: DateTime.iso8601('2024-01-15T14:58:53.004Z'),
     website: 'https://ricellc.com'
   ),
   connection_id: '<id>',
@@ -6832,7 +6832,7 @@ req = Models::Operations::UpdateAccountingCreditmemoRequest.new(
     creditmemo_number: 'CM-99537',
     currency: 'AUD',
     discount_amount: 0.0,
-    id: 'd2fa2b8c-a693-48ff-a246-a3096dd19335',
+    id: 'f14fb9c8-2a96-42e2-aacf-86f3a01e5db9',
     issued_at: DateTime.iso8601('2023-09-20T01:47:01.571Z'),
     lineitems: [],
     metadata: [],
@@ -6842,7 +6842,7 @@ req = Models::Operations::UpdateAccountingCreditmemoRequest.new(
     status: Models::Shared::AccountingCreditmemoStatus::AUTHORIZED,
     tax_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2025-10-19T03:05:54.316Z')
+    updated_at: DateTime.iso8601('2025-10-19T05:30:25.330Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -6893,13 +6893,13 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://avaricious-larva.biz',
-        id: '19771ab8-c9ed-44d4-89d2-1c3fd52046e5',
+        id: 'f34b562c-9ced-480d-ae04-18d33f460439',
         mime_type: 'application/pdf',
         name: 'receipt-9696.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://precious-comparison.net/',
-        id: '362a3ea2-d69f-4e35-98a3-05053f1ff3d9',
+        id: 'e467a094-1937-452a-bc98-46a9c9b7fd2c',
         mime_type: 'application/pdf',
         name: 'receipt-9696-1.pdf'
       ),
@@ -6908,10 +6908,10 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
     created_at: DateTime.iso8601('2020-06-11T03:39:37.305Z'),
     currency: 'GBP',
     external_number: 'EXP-38303',
-    id: '651b5ed0-566a-4e56-8077-1d915733ddfb',
+    id: '74580c6d-6f5c-4afd-a40e-2e089a193d22',
     lineitems: [
       Models::Shared::AccountingLineitem.new(
-        id: '187c2415-a0c2-45f5-ac84-2adca4ef5e7a',
+        id: '67687e43-5b4f-49eb-95ed-85b5be6644d5',
         item_name: 'Client dinner',
         tax_amount: 0.0,
         total_amount: 364.74,
@@ -6919,7 +6919,7 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '7ab0face-78d0-497d-8088-71dab4e1102d',
+        id: '285c662d-ed7f-46a8-a824-05f45b903520',
         item_name: 'Client dinner',
         tax_amount: 0.0,
         total_amount: 258.35,
@@ -6927,7 +6927,7 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '5f6d3b8b-89b4-42be-9a4e-c5d0cda0929f',
+        id: 'd0a05f4c-fbab-4e64-9d77-76f892a1cb0f',
         item_name: 'Conference ticket',
         notes: 'Sint spiculum carcer ago charisma.',
         tax_amount: 0.0,
@@ -6936,7 +6936,7 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'feec5ab0-40d5-4d5b-a2d6-3f704d3b1e55',
+        id: '7636446c-1566-4560-b20d-fc700b261bef',
         item_name: 'Hotel',
         tax_amount: 0.0,
         total_amount: 157.04,
@@ -6944,7 +6944,7 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '1ca7d707-c4b3-46ef-9e1e-a028b7205896',
+        id: '36c65df6-f485-493a-b7e6-e0bf9f7dcf73',
         item_name: 'Hotel',
         tax_amount: 0.0,
         total_amount: 164.02,
@@ -6960,7 +6960,7 @@ req = Models::Operations::UpdateAccountingExpenseRequest.new(
     tax_amount: 0.0,
     total_amount: 972.29,
     type: Models::Shared::AccountingExpenseType::COMPANY,
-    updated_at: DateTime.iso8601('2020-09-04T09:57:12.506Z')
+    updated_at: DateTime.iso8601('2020-09-04T10:05:16.810Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -7008,16 +7008,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateAccountingExpensereportRequest.new(
   accounting_expensereport: Models::Shared::AccountingExpensereport.new(
-    approved_at: DateTime.iso8601('2021-04-27T16:39:01.304Z'),
+    approved_at: DateTime.iso8601('2021-04-27T17:10:25.910Z'),
     attachments: [],
     category_ids: [],
     created_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     currency: 'GBP',
     external_number: 'ER-31240',
-    id: 'edfcd0c8-34b3-4a49-8121-d6df81904f57',
+    id: '8ef39662-c7da-46dd-a3ee-afe3a99093a9',
     lineitems: [
       Models::Shared::AccountingLineitem.new(
-        id: '1cbfcf81-6c13-4842-8d56-c97c778c3934',
+        id: '9e38eed8-de82-4314-ab23-4547d8116a0a',
         item_name: 'Conference ticket',
         tax_amount: 0.0,
         total_amount: 39.9,
@@ -7025,7 +7025,7 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '1972c76b-94f5-4786-b6c5-325f31d417e2',
+        id: '4fc204fb-18f5-4572-a109-be47eefd98c9',
         item_name: 'Flight',
         notes: 'Aliquam soluta omnis dolor.',
         tax_amount: 0.0,
@@ -7034,7 +7034,7 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'b4d0dbfe-1c07-4a5b-b65a-38407973c483',
+        id: 'fa1ad968-5369-4834-be05-e7285b19a1d6',
         item_name: 'Client dinner',
         notes: 'Altus caveo capio.',
         tax_amount: 0.0,
@@ -7043,7 +7043,7 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'e19029ab-e617-49b1-81a0-af7c99677bae',
+        id: '3a93040a-fb04-422b-9108-371718ec4f31',
         item_name: 'Flight',
         tax_amount: 0.0,
         total_amount: 445.27,
@@ -7055,11 +7055,11 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
     name: 'Jamil Christiansen - October expenses',
     posted_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     reimbursed_amount: 908.46,
-    reimbursed_at: DateTime.iso8601('2021-04-27T16:39:01.304Z'),
+    reimbursed_at: DateTime.iso8601('2021-04-27T17:10:25.910Z'),
     status: Models::Shared::AccountingExpensereportStatus::PAID,
     tax_amount: 0.0,
     total_amount: 908.46,
-    updated_at: DateTime.iso8601('2021-04-27T16:39:01.304Z')
+    updated_at: DateTime.iso8601('2021-04-27T17:10:25.910Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -7110,13 +7110,13 @@ req = Models::Operations::UpdateAccountingInvoiceRequest.new(
     attachments: [
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://simplistic-translation.com',
-        id: 'abb9eee3-4d42-4899-9e51-1da47644b080',
+        id: '75f60d55-18c2-4266-8759-b45d6f740b23',
         mime_type: 'application/pdf',
         name: 'INV-77705.pdf'
       ),
       Models::Shared::AccountingAttachment.new(
         download_url: 'https://squiggly-amnesty.name/',
-        id: '63f4743f-f054-4a88-a340-8cdcdb325e85',
+        id: '5f8ef8a5-a2d7-410e-99be-6aeea9e5d238',
         mime_type: 'application/pdf',
         name: 'INV-77705-1.pdf'
       ),
@@ -7128,7 +7128,7 @@ req = Models::Operations::UpdateAccountingInvoiceRequest.new(
     discount_amount: 0.0,
     due_at: DateTime.iso8601('2022-12-07T14:17:29.587Z'),
     extended_notes: [],
-    id: '94927a58-cfaa-4288-9c9c-2a3a1caff777',
+    id: '6a607bcf-46a5-4bb6-9e70-18e44fdd242d',
     invoice_number: 'INV-77705',
     is_inclusive_of_tax: false,
     issued_at: DateTime.iso8601('2022-11-07T14:17:29.587Z'),
@@ -7147,7 +7147,7 @@ req = Models::Operations::UpdateAccountingInvoiceRequest.new(
     term: Models::Shared::AccountingInvoiceTerm::NET_25,
     total_amount: 0.0,
     type: Models::Shared::AccountingInvoiceType::INVOICE,
-    updated_at: DateTime.iso8601('2026-06-14T03:30:09.325Z'),
+    updated_at: DateTime.iso8601('2026-06-14T06:47:27.089Z'),
     url: 'https://helpful-exterior.com/invoices/INV-77705'
   ),
   connection_id: '<id>',
@@ -7201,16 +7201,16 @@ req = Models::Operations::UpdateAccountingJournalRequest.new(
     created_at: DateTime.iso8601('2020-02-20T15:14:55.881Z'),
     currency: 'CAD',
     description: 'Constans adipisci.',
-    id: '20a36a17-b037-4576-bb51-f191eca474ae',
+    id: 'e87e91e5-a40c-4795-8744-3d53cbb5cf80',
     is_inclusive_of_tax: true,
     lineitems: [],
     metadata: [],
-    posted_at: DateTime.iso8601('2023-12-09T06:23:42.989Z'),
+    posted_at: DateTime.iso8601('2023-12-09T08:29:12.401Z'),
     reference: 'JE-78884',
     source: 'crustulum',
     status: Models::Shared::AccountingJournalStatus::VOID,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2022-01-27T13:00:09.760Z')
+    updated_at: DateTime.iso8601('2022-01-27T14:04:05.498Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -7270,7 +7270,7 @@ req = Models::Operations::UpdateAccountingOrderRequest.new(
     ),
     created_at: DateTime.iso8601('2020-11-20T03:46:49.837Z'),
     currency: 'GBP',
-    id: 'd4d060dc-0084-4625-a7b7-4601f9721788',
+    id: '4148d8c5-3351-4f4f-9db7-8a192df3dc6c',
     lineitems: [],
     metadata: [],
     posted_at: DateTime.iso8601('2020-11-20T03:46:49.837Z'),
@@ -7285,7 +7285,7 @@ req = Models::Operations::UpdateAccountingOrderRequest.new(
     status: Models::Shared::AccountingOrderStatus::AUTHORIZED,
     total_amount: 0.0,
     type: Models::Shared::AccountingOrderType::SALES,
-    updated_at: DateTime.iso8601('2022-02-20T10:53:38.368Z')
+    updated_at: DateTime.iso8601('2022-02-20T11:40:05.460Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -7342,12 +7342,12 @@ req = Models::Operations::UpdateAccountingPaymenttermRequest.new(
     discount_percent: 5.0,
     due_days: 57.0,
     due_next_month_days: 9.0,
-    id: 'aace5e8f-44b6-4a37-8e28-c94363020d72',
+    id: 'ce243689-b994-451e-a480-991c78e82020',
     is_active: false,
     metadata: [],
     name: 'Net 30',
     type: Models::Shared::AccountingPaymenttermType::NET_15,
-    updated_at: DateTime.iso8601('2026-02-27T12:12:43.488Z')
+    updated_at: DateTime.iso8601('2026-02-27T15:24:03.366Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -7454,7 +7454,7 @@ req = Models::Operations::UpdateAccountingPurchaseorderRequest.new(
     category_ids: [],
     created_at: DateTime.iso8601('2020-12-12T07:17:47.021Z'),
     currency: 'EUR',
-    id: '036b4671-b73e-4817-9f68-daa5203a82d9',
+    id: 'de73db6a-67e6-4eb4-8943-b9ab7d64b2b1',
     lineitems: [],
     metadata: [],
     posted_at: DateTime.iso8601('2020-12-12T07:17:47.021Z'),
@@ -7468,7 +7468,7 @@ req = Models::Operations::UpdateAccountingPurchaseorderRequest.new(
     ),
     status: Models::Shared::AccountingPurchaseorderStatus::SUBMITTED,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2021-08-17T22:07:36.489Z')
+    updated_at: DateTime.iso8601('2021-08-17T22:33:07.015Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -7573,13 +7573,13 @@ req = Models::Operations::UpdateAccountingSalesorderRequest.new(
       region_code: 'MT'
     ),
     category_ids: [],
-    closed_at: DateTime.iso8601('2023-04-09T04:47:42.696Z'),
+    closed_at: DateTime.iso8601('2023-04-09T05:43:45.785Z'),
     created_at: DateTime.iso8601('2022-01-17T16:11:50.310Z'),
     currency: 'USD',
     discount_amount: 0.0,
     fees: [],
     fulfillment_type: Models::Shared::FulfillmentType::OTHER,
-    id: '44d50acf-e69c-4b21-bccf-934047ded0b5',
+    id: 'e9f0beb5-918c-4a0d-9c29-60d641cccd9d',
     lineitems: [],
     metadata: [],
     order_number: '832663',
@@ -7602,7 +7602,7 @@ req = Models::Operations::UpdateAccountingSalesorderRequest.new(
     tax_amount: 0.0,
     tip_amount: 0.0,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-04-09T04:47:42.696Z')
+    updated_at: DateTime.iso8601('2023-04-09T05:43:45.785Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -7661,7 +7661,7 @@ req = Models::Operations::UpdateAccountingTaxrateRequest.new(
     created_at: DateTime.iso8601('2020-01-04T10:37:56.894Z'),
     description: 'Exempt (0%)',
     effective_rate: 0.0,
-    id: '762249da-35a6-4f32-8fe5-fba142931953',
+    id: '23175e51-1c89-4001-98b2-a6ca5254646d',
     is_active: false,
     is_compound: false,
     metadata: [],
@@ -7670,7 +7670,7 @@ req = Models::Operations::UpdateAccountingTaxrateRequest.new(
     region: 'FL',
     total_rate: 0.0,
     type: Models::Shared::AccountingTaxrateType::SALES,
-    updated_at: DateTime.iso8601('2020-02-14T03:50:55.647Z')
+    updated_at: DateTime.iso8601('2020-02-14T03:54:32.480Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -7719,12 +7719,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAccountingTransactionRequest.new(
   accounting_transaction: Models::Shared::AccountingTransaction.new(
     created_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    id: 'a92046cd-ddd2-4ba0-895f-a354fd643024',
+    id: 'c8f6d583-ba7c-4a9d-8b63-2b2b61774133',
     lineitems: [
       Models::Shared::AccountingTransactionLineItem.new(
         category_ids: [],
         description: 'The Wilma Car is the latest in a series of beneficial products from Fritsch Group',
-        id: '212ff512-32e3-4d6d-abf5-512d92459d6b',
+        id: '15f4927c-946c-48d8-b544-a6927225d59c',
         name: 'Table',
         total_amount: 10_184.0,
         unit_amount: 536.0,
@@ -7737,7 +7737,7 @@ req = Models::Operations::UpdateAccountingTransactionRequest.new(
     tax_amount: 0.0,
     total_amount: 10_184.0,
     transaction_at: DateTime.iso8601('2019-09-25T11:40:42.574Z'),
-    updated_at: DateTime.iso8601('2019-10-14T16:25:41.953Z')
+    updated_at: DateTime.iso8601('2019-10-14T16:27:20.281Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -7789,7 +7789,7 @@ req = Models::Operations::UpdateAccountingVendorcreditRequest.new(
     balance_amount: 0.0,
     created_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     currency: 'USD',
-    id: '719b2c4f-3ee2-41bf-bd99-d20d8fe1a13d',
+    id: '0076e05b-5aaf-4a2a-a27e-ca4c71db5c11',
     issued_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     lineitems: [],
     metadata: [],
@@ -7797,7 +7797,7 @@ req = Models::Operations::UpdateAccountingVendorcreditRequest.new(
     posted_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     status: Models::Shared::AccountingVendorcreditStatus::AUTHORIZED,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-10T21:17:18.716Z')
+    updated_at: DateTime.iso8601('2023-10-10T21:47:11.767Z')
   ),
   connection_id: '<id>',
   id: '<id>'

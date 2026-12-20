@@ -37,7 +37,7 @@ res = s.package.create_assessment_package(assessment_package: Models::Shared::As
   description: 'Urbs tergiversatio admitto summa accusator.',
   has_redirect_url: true,
   has_target_url: false,
-  id: '61910f10-a5dc-4786-848a-ba2d145a852a',
+  id: 'bdc6492f-47b8-4096-8ef4-4dfca5be8ded',
   info_url: 'https://unkempt-habit.net',
   integration_types: [
     'tabesco',
@@ -52,7 +52,7 @@ res = s.package.create_assessment_package(assessment_package: Models::Shared::As
     'eos',
   ],
   type: Models::Shared::AssessmentPackageType::VIDEO_INTERVIEW,
-  updated_at: DateTime.iso8601('2023-10-08T04:09:49.930Z')
+  updated_at: DateTime.iso8601('2023-10-08T04:58:43.662Z')
 ), connection_id: '<id>')
 
 unless res.assessment_package.nil?
@@ -272,7 +272,7 @@ res = s.package.patch_assessment_package(assessment_package: Models::Shared::Ass
   description: 'Urbs tergiversatio admitto summa accusator.',
   has_redirect_url: true,
   has_target_url: false,
-  id: '4c14e5d8-f1a0-42f5-bf41-1ee753d360d1',
+  id: '103e5558-90f4-43d6-b2c1-7324a55b9c8a',
   info_url: 'https://unkempt-habit.net',
   integration_types: [
     'tabesco',
@@ -287,7 +287,7 @@ res = s.package.patch_assessment_package(assessment_package: Models::Shared::Ass
     'eos',
   ],
   type: Models::Shared::AssessmentPackageType::VIDEO_INTERVIEW,
-  updated_at: DateTime.iso8601('2023-10-08T04:09:49.933Z')
+  updated_at: DateTime.iso8601('2023-10-08T04:58:43.663Z')
 ), connection_id: '<id>', id: '<id>')
 
 unless res.assessment_package.nil?
@@ -379,7 +379,7 @@ res = s.package.update_assessment_package(assessment_package: Models::Shared::As
   description: 'Urbs tergiversatio admitto summa accusator.',
   has_redirect_url: true,
   has_target_url: false,
-  id: '4c14e5d8-f1a0-42f5-bf41-1ee753d360d1',
+  id: '103e5558-90f4-43d6-b2c1-7324a55b9c8a',
   info_url: 'https://unkempt-habit.net',
   integration_types: [
     'tabesco',
@@ -394,7 +394,7 @@ res = s.package.update_assessment_package(assessment_package: Models::Shared::As
     'eos',
   ],
   type: Models::Shared::AssessmentPackageType::VIDEO_INTERVIEW,
-  updated_at: DateTime.iso8601('2023-10-08T04:09:49.933Z')
+  updated_at: DateTime.iso8601('2023-10-08T04:58:43.663Z')
 ), connection_id: '<id>', id: '<id>')
 
 unless res.assessment_package.nil?

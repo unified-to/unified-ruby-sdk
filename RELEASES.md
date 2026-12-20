@@ -3799,3 +3799,11 @@ Based on:
 - Speakeasy CLI 1.814.7 (2.973.8) https://github.com/speakeasy-api/speakeasy
 ### Generated
 - [ruby v0.69.30] .
+
+## 2026-12-20 00:17:04
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.7 (2.973.8) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [ruby v0.69.31] .
