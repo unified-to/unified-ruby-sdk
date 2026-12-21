@@ -29,7 +29,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.shipment.create_shipping_shipment(shipping_shipment: Models::Shared::ShippingShipment.new(
   created_at: DateTime.iso8601('2022-09-12T03:11:28.960Z'),
-  id: 'fc8d6959-702f-4d0a-a20c-62980443793e',
+  id: '5c3643a8-87a4-423b-815c-7b6b1df2e743',
   is_return: false,
   lineitems: [],
   metadata: [],
@@ -39,7 +39,7 @@ res = s.shipment.create_shipping_shipment(shipping_shipment: Models::Shared::Shi
   service_code: 'OVERNIGHT',
   shipped_at: DateTime.iso8601('2022-09-12T07:26:48.479Z'),
   status: Models::Shared::ShippingShipmentStatus::DELIVERED,
-  updated_at: DateTime.iso8601('2022-11-17T19:28:10.150Z')
+  updated_at: DateTime.iso8601('2022-11-17T20:24:54.980Z')
 ), connection_id: '<id>')
 
 unless res.shipping_shipment.nil?
@@ -174,7 +174,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchShippingShipmentRequest.new(
   shipping_shipment: Models::Shared::ShippingShipment.new(
     created_at: DateTime.iso8601('2022-09-12T03:11:28.960Z'),
-    id: 'e95ceaee-aec8-4f1b-9cf5-e39e79d57a6e',
+    id: '3b5b1719-f95d-457c-8658-f4e64684d867',
     is_return: false,
     lineitems: [],
     metadata: [],
@@ -184,7 +184,7 @@ req = Models::Operations::PatchShippingShipmentRequest.new(
     service_code: 'OVERNIGHT',
     shipped_at: DateTime.iso8601('2022-09-12T07:26:48.479Z'),
     status: Models::Shared::ShippingShipmentStatus::DELIVERED,
-    updated_at: DateTime.iso8601('2022-11-17T19:28:10.151Z')
+    updated_at: DateTime.iso8601('2022-11-17T20:24:54.981Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -275,7 +275,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateShippingShipmentRequest.new(
   shipping_shipment: Models::Shared::ShippingShipment.new(
     created_at: DateTime.iso8601('2022-09-12T03:11:28.960Z'),
-    id: 'e95ceaee-aec8-4f1b-9cf5-e39e79d57a6e',
+    id: '3b5b1719-f95d-457c-8658-f4e64684d867',
     is_return: false,
     lineitems: [],
     metadata: [],
@@ -285,7 +285,7 @@ req = Models::Operations::UpdateShippingShipmentRequest.new(
     service_code: 'OVERNIGHT',
     shipped_at: DateTime.iso8601('2022-09-12T07:26:48.479Z'),
     status: Models::Shared::ShippingShipmentStatus::DELIVERED,
-    updated_at: DateTime.iso8601('2022-11-17T19:28:10.151Z')
+    updated_at: DateTime.iso8601('2022-11-17T20:24:54.981Z')
   ),
   connection_id: '<id>',
   id: '<id>'

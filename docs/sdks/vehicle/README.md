@@ -35,7 +35,7 @@ res = s.vehicle.create_dms_vehicle(dms_vehicle: Models::Shared::DmsVehicle.new(
   description: '2023 Citroën Silverado',
   exterior_color: 'lavender',
   fuel_type: Models::Shared::FuelType::ELECTRIC,
-  id: '2e7c95ce-7cc6-48e8-8e5f-504dcd752372',
+  id: 'e1cec040-aeb9-4981-83d9-5cb7e8b4edbb',
   image_urls: [
     'https://picsum.photos/seed/tOUr5K/1358/1877',
   ],
@@ -75,7 +75,7 @@ res = s.vehicle.create_dms_vehicle(dms_vehicle: Models::Shared::DmsVehicle.new(
   transmission: 'Manual',
   trim: 'Base',
   type: Models::Shared::DmsVehicleType::SUV,
-  updated_at: DateTime.iso8601('2023-11-14T00:41:06.087Z'),
+  updated_at: DateTime.iso8601('2023-11-14T11:08:11.025Z'),
   vin: 'C29ZDU474DDR70955',
   warranty_expires_at: DateTime.iso8601('2022-03-28T09:10:09.889Z'),
   year: 2023.0
@@ -220,7 +220,7 @@ req = Models::Operations::PatchDmsVehicleRequest.new(
     description: '2023 Citroën Silverado',
     exterior_color: 'lavender',
     fuel_type: Models::Shared::FuelType::ELECTRIC,
-    id: 'd36e9eb6-15cd-4326-93bd-f98352c380cf',
+    id: '18579e6e-7e0f-4899-9433-72c829c170b0',
     image_urls: [
       'https://picsum.photos/seed/tOUr5K/1358/1877',
     ],
@@ -260,7 +260,7 @@ req = Models::Operations::PatchDmsVehicleRequest.new(
     transmission: 'Manual',
     trim: 'Base',
     type: Models::Shared::DmsVehicleType::SUV,
-    updated_at: DateTime.iso8601('2023-11-14T00:41:06.095Z'),
+    updated_at: DateTime.iso8601('2023-11-14T11:08:11.032Z'),
     vin: 'C29ZDU474DDR70955',
     warranty_expires_at: DateTime.iso8601('2022-03-28T09:10:09.889Z'),
     year: 2023.0
@@ -319,7 +319,7 @@ req = Models::Operations::UpdateDmsVehicleRequest.new(
     description: '2023 Citroën Silverado',
     exterior_color: 'lavender',
     fuel_type: Models::Shared::FuelType::ELECTRIC,
-    id: 'd36e9eb6-15cd-4326-93bd-f98352c380cf',
+    id: '18579e6e-7e0f-4899-9433-72c829c170b0',
     image_urls: [
       'https://picsum.photos/seed/tOUr5K/1358/1877',
     ],
@@ -359,7 +359,7 @@ req = Models::Operations::UpdateDmsVehicleRequest.new(
     transmission: 'Manual',
     trim: 'Base',
     type: Models::Shared::DmsVehicleType::SUV,
-    updated_at: DateTime.iso8601('2023-11-14T00:41:06.095Z'),
+    updated_at: DateTime.iso8601('2023-11-14T11:08:11.032Z'),
     vin: 'C29ZDU474DDR70955',
     warranty_expires_at: DateTime.iso8601('2022-03-28T09:10:09.889Z'),
     year: 2023.0

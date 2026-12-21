@@ -45,7 +45,7 @@ res = s.building.create_property_building(property_building: Models::Shared::Pro
       type: Models::Shared::PropertyEmailType::WORK
     ),
   ],
-  id: 'e6717b5f-e73c-4089-99a8-52bb126cb7f7',
+  id: '9860d1f6-bc18-4a7b-8de5-e987bbaf0bf8',
   image_urls: [
     'https://picsum.photos/seed/iKwTH/3933/54',
   ],
@@ -63,7 +63,7 @@ res = s.building.create_property_building(property_building: Models::Shared::Pro
   timezone: 'America/Los_Angeles',
   type: Models::Shared::PropertyBuildingType::STUDENT,
   unit_count: 132.0,
-  updated_at: DateTime.iso8601('2026-10-04T00:40:53.851Z'),
+  updated_at: DateTime.iso8601('2026-10-04T21:31:16.876Z'),
   year_built: 1963.0
 ), connection_id: '<id>')
 
@@ -215,7 +215,7 @@ req = Models::Operations::PatchPropertyBuildingRequest.new(
         type: Models::Shared::PropertyEmailType::WORK
       ),
     ],
-    id: '357bec1a-b59b-46bc-8bf4-f00e55077c3a',
+    id: 'adad23a5-09e3-4da9-9710-aa3eaa622310',
     image_urls: [
       'https://picsum.photos/seed/iKwTH/3933/54',
     ],
@@ -233,7 +233,7 @@ req = Models::Operations::PatchPropertyBuildingRequest.new(
     timezone: 'America/Los_Angeles',
     type: Models::Shared::PropertyBuildingType::STUDENT,
     unit_count: 132.0,
-    updated_at: DateTime.iso8601('2026-10-04T00:40:53.862Z'),
+    updated_at: DateTime.iso8601('2026-10-04T21:31:16.887Z'),
     year_built: 1963.0
   ),
   connection_id: '<id>',
@@ -341,7 +341,7 @@ req = Models::Operations::UpdatePropertyBuildingRequest.new(
         type: Models::Shared::PropertyEmailType::WORK
       ),
     ],
-    id: '357bec1a-b59b-46bc-8bf4-f00e55077c3a',
+    id: 'adad23a5-09e3-4da9-9710-aa3eaa622310',
     image_urls: [
       'https://picsum.photos/seed/iKwTH/3933/54',
     ],
@@ -359,7 +359,7 @@ req = Models::Operations::UpdatePropertyBuildingRequest.new(
     timezone: 'America/Los_Angeles',
     type: Models::Shared::PropertyBuildingType::STUDENT,
     unit_count: 132.0,
-    updated_at: DateTime.iso8601('2026-10-04T00:40:53.862Z'),
+    updated_at: DateTime.iso8601('2026-10-04T21:31:16.887Z'),
     year_built: 1963.0
   ),
   connection_id: '<id>',

@@ -37,37 +37,37 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.appointment.create_dms_appointment(dms_appointment: Models::Shared::DmsAppointment.new(
   created_at: DateTime.iso8601('2023-10-16T02:56:45.127Z'),
-  end_at: DateTime.iso8601('2026-05-26T06:37:41.840Z'),
-  id: 'b527fae4-bcb4-4bcc-b045-e3d0af8987f4',
+  end_at: DateTime.iso8601('2026-05-27T00:47:34.078Z'),
+  id: '66fa56c7-3f55-4e28-a7b7-a0c4ae7cc16a',
   metadata: [],
   notes: 'Soluta conitor timidus confero.',
   number: 'A541909',
   services: [
     Models::Shared::DmsAppointmentService.new(
-      id: '49945afd-e355-4b0a-bde0-31a02726b313',
+      id: '5ba65d9e-1d8e-4732-be04-720f2a36d028',
       name: 'Customer concern',
       pay_type: Models::Shared::PayType::WARRANTY,
       technician_user_ids: []
     ),
     Models::Shared::DmsAppointmentService.new(
       complaint: 'Check engine light on',
-      id: 'dfccab9f-39be-4af9-b856-71c0d9cf1912',
+      id: '18164857-cc91-403f-9ed1-b2d787907c9e',
       name: 'Customer concern',
       pay_type: Models::Shared::PayType::CUSTOMER,
       technician_user_ids: []
     ),
     Models::Shared::DmsAppointmentService.new(
       complaint: 'Due for service',
-      id: '561a3974-bf3e-450d-a979-1da5a689157d',
+      id: '96e374a6-db3b-4541-adc2-f5266d8a604a',
       name: 'Customer concern',
       pay_type: Models::Shared::PayType::CUSTOMER,
       technician_user_ids: []
     ),
   ],
-  start_at: DateTime.iso8601('2026-05-25T23:37:41.840Z'),
+  start_at: DateTime.iso8601('2026-05-26T17:47:34.078Z'),
   status: Models::Shared::DmsAppointmentStatus::CANCELLED,
   transport_type: Models::Shared::TransportType::LOANER,
-  updated_at: DateTime.iso8601('2025-04-17T03:42:17.233Z')
+  updated_at: DateTime.iso8601('2025-04-17T14:10:15.738Z')
 ), connection_id: '<id>')
 
 unless res.dms_appointment.nil?
@@ -115,7 +115,7 @@ res = s.appointment.create_healthcare_appointment(healthcare_appointment: Models
   created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
   description: 'cubicularis caput viriliter',
   end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-  id: 'f2199c30-5b62-40b9-86c2-d8d482696d85',
+  id: '2f2970c1-b82c-4314-98f5-cda3c64cacc3',
   is_virtual: true,
   meeting_url: 'https://cautious-cannon.com/',
   metadata: [],
@@ -131,7 +131,7 @@ res = s.appointment.create_healthcare_appointment(healthcare_appointment: Models
   slot_ids: [],
   start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
   status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-  updated_at: DateTime.iso8601('2026-11-19T00:59:42.683Z')
+  updated_at: DateTime.iso8601('2026-11-19T22:36:53.509Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_appointment.nil?
@@ -438,37 +438,37 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchDmsAppointmentRequest.new(
   dms_appointment: Models::Shared::DmsAppointment.new(
     created_at: DateTime.iso8601('2023-10-16T02:56:45.127Z'),
-    end_at: DateTime.iso8601('2026-05-26T06:37:41.849Z'),
-    id: 'b05951bf-e332-484b-9ccb-54747a60b840',
+    end_at: DateTime.iso8601('2026-05-27T00:47:34.086Z'),
+    id: '3c839f8e-2744-406f-b343-53482aeaadfd',
     metadata: [],
     notes: 'Soluta conitor timidus confero.',
     number: 'A541909',
     services: [
       Models::Shared::DmsAppointmentService.new(
-        id: '59f8e153-08e9-4d61-8e46-c42821b883cd',
+        id: 'ef43a711-4fe1-478c-8d3b-d4fe06d42251',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::WARRANTY,
         technician_user_ids: []
       ),
       Models::Shared::DmsAppointmentService.new(
         complaint: 'Check engine light on',
-        id: 'bca58367-9211-4840-bb56-77f134c914a7',
+        id: '2f07eecc-46b1-4bfd-a846-1a9412d14e7c',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::CUSTOMER,
         technician_user_ids: []
       ),
       Models::Shared::DmsAppointmentService.new(
         complaint: 'Due for service',
-        id: '5945ba2b-ac31-4278-ac1a-4a8f5103bbe7',
+        id: 'dfc08372-c3c9-44af-9c13-2c96f252022f',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::CUSTOMER,
         technician_user_ids: []
       ),
     ],
-    start_at: DateTime.iso8601('2026-05-25T23:37:41.849Z'),
+    start_at: DateTime.iso8601('2026-05-26T17:47:34.086Z'),
     status: Models::Shared::DmsAppointmentStatus::CANCELLED,
     transport_type: Models::Shared::TransportType::LOANER,
-    updated_at: DateTime.iso8601('2025-04-17T03:42:17.239Z')
+    updated_at: DateTime.iso8601('2025-04-17T14:10:15.742Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -519,7 +519,7 @@ req = Models::Operations::PatchHealthcareAppointmentRequest.new(
     created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
     description: 'cubicularis caput viriliter',
     end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-    id: 'd1704bdc-7260-4fd0-8174-41b7cf2c430b',
+    id: '4326fb19-9ff3-4f52-b13e-b35a512a4a16',
     is_virtual: true,
     meeting_url: 'https://cautious-cannon.com/',
     metadata: [],
@@ -535,7 +535,7 @@ req = Models::Operations::PatchHealthcareAppointmentRequest.new(
     slot_ids: [],
     start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
     status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-    updated_at: DateTime.iso8601('2026-11-19T00:59:42.693Z')
+    updated_at: DateTime.iso8601('2026-11-19T22:36:53.517Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -668,37 +668,37 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateDmsAppointmentRequest.new(
   dms_appointment: Models::Shared::DmsAppointment.new(
     created_at: DateTime.iso8601('2023-10-16T02:56:45.127Z'),
-    end_at: DateTime.iso8601('2026-05-26T06:37:41.849Z'),
-    id: 'b05951bf-e332-484b-9ccb-54747a60b840',
+    end_at: DateTime.iso8601('2026-05-27T00:47:34.086Z'),
+    id: '3c839f8e-2744-406f-b343-53482aeaadfd',
     metadata: [],
     notes: 'Soluta conitor timidus confero.',
     number: 'A541909',
     services: [
       Models::Shared::DmsAppointmentService.new(
-        id: '59f8e153-08e9-4d61-8e46-c42821b883cd',
+        id: 'ef43a711-4fe1-478c-8d3b-d4fe06d42251',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::WARRANTY,
         technician_user_ids: []
       ),
       Models::Shared::DmsAppointmentService.new(
         complaint: 'Check engine light on',
-        id: 'bca58367-9211-4840-bb56-77f134c914a7',
+        id: '2f07eecc-46b1-4bfd-a846-1a9412d14e7c',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::CUSTOMER,
         technician_user_ids: []
       ),
       Models::Shared::DmsAppointmentService.new(
         complaint: 'Due for service',
-        id: '5945ba2b-ac31-4278-ac1a-4a8f5103bbe7',
+        id: 'dfc08372-c3c9-44af-9c13-2c96f252022f',
         name: 'Customer concern',
         pay_type: Models::Shared::PayType::CUSTOMER,
         technician_user_ids: []
       ),
     ],
-    start_at: DateTime.iso8601('2026-05-25T23:37:41.849Z'),
+    start_at: DateTime.iso8601('2026-05-26T17:47:34.086Z'),
     status: Models::Shared::DmsAppointmentStatus::CANCELLED,
     transport_type: Models::Shared::TransportType::LOANER,
-    updated_at: DateTime.iso8601('2025-04-17T03:42:17.239Z')
+    updated_at: DateTime.iso8601('2025-04-17T14:10:15.742Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -749,7 +749,7 @@ req = Models::Operations::UpdateHealthcareAppointmentRequest.new(
     created_at: DateTime.iso8601('2023-04-11T08:16:20.874Z'),
     description: 'cubicularis caput viriliter',
     end_at: DateTime.iso8601('2023-12-12T13:04:41.451Z'),
-    id: 'd1704bdc-7260-4fd0-8174-41b7cf2c430b',
+    id: '4326fb19-9ff3-4f52-b13e-b35a512a4a16',
     is_virtual: true,
     meeting_url: 'https://cautious-cannon.com/',
     metadata: [],
@@ -765,7 +765,7 @@ req = Models::Operations::UpdateHealthcareAppointmentRequest.new(
     slot_ids: [],
     start_at: DateTime.iso8601('2023-12-12T12:34:41.451Z'),
     status: Models::Shared::HealthcareAppointmentStatus::BOOKED,
-    updated_at: DateTime.iso8601('2026-11-19T00:59:42.693Z')
+    updated_at: DateTime.iso8601('2026-11-19T22:36:53.517Z')
   ),
   connection_id: '<id>',
   id: '<id>'

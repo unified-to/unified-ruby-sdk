@@ -36,11 +36,11 @@ res = s.ad.create_ads_ad(ads_ad: Models::Shared::AdsAd.new(
   description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
   effective_status: Models::Shared::EffectiveStatus::REMOVED,
   final_url: 'https://tight-horde.biz',
-  id: 'aaf74867-0e8f-4729-aabc-20f8f783989f',
+  id: 'fb97fbb7-c4ac-4215-82f8-2345b929e3fc',
   metadata: [],
   name: 'Rau, Runolfsson and Leannon',
   status: Models::Shared::AdsAdStatus::ARCHIVED,
-  updated_at: DateTime.iso8601('2024-07-12T16:24:51.538Z')
+  updated_at: DateTime.iso8601('2024-07-13T01:25:57.061Z')
 ), connection_id: '<id>')
 
 unless res.ads_ad.nil?
@@ -182,11 +182,11 @@ req = Models::Operations::PatchAdsAdRequest.new(
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
     effective_status: Models::Shared::EffectiveStatus::REMOVED,
     final_url: 'https://tight-horde.biz',
-    id: '553f10dc-b5a1-4b92-95aa-9fb95409bcd6',
+    id: 'e4b3fa2b-723c-4904-9ff7-153f02dda77d',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-12T16:24:51.544Z')
+    updated_at: DateTime.iso8601('2024-07-13T01:25:57.067Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -284,11 +284,11 @@ req = Models::Operations::UpdateAdsAdRequest.new(
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
     effective_status: Models::Shared::EffectiveStatus::REMOVED,
     final_url: 'https://tight-horde.biz',
-    id: '553f10dc-b5a1-4b92-95aa-9fb95409bcd6',
+    id: 'e4b3fa2b-723c-4904-9ff7-153f02dda77d',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-12T16:24:51.544Z')
+    updated_at: DateTime.iso8601('2024-07-13T01:25:57.067Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -38,11 +38,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.category.create_accounting_category(accounting_category: Models::Shared::AccountingCategory.new(
   created_at: DateTime.iso8601('2023-05-30T12:29:04.257Z'),
   description: 'Labore basium corrumpo crinis ars subito pecto.',
-  id: '4cf92bdd-a551-4408-a291-8e7c738c8687',
+  id: '6a6d5e37-d2be-4389-8b19-932f9f557a24',
   is_active: false,
   metadata: [],
   name: 'Automotive',
-  updated_at: DateTime.iso8601('2025-10-21T08:12:40.864Z')
+  updated_at: DateTime.iso8601('2025-10-21T23:06:29.827Z')
 ), connection_id: '<id>')
 
 unless res.accounting_category.nil?
@@ -89,11 +89,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.category.create_ticketing_category(ticketing_category: Models::Shared::TicketingCategory.new(
   created_at: DateTime.iso8601('2019-10-19T22:02:51.067Z'),
   description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-  id: '9c8912d8-62e6-4f35-8f99-9ac7a51191a7',
+  id: '2e5e36bb-e4c3-4da5-82b3-76c1bec318c8',
   is_active: true,
   metadata: [],
   name: 'tempus',
-  updated_at: DateTime.iso8601('2026-03-07T16:23:31.428Z')
+  updated_at: DateTime.iso8601('2026-03-08T12:05:06.574Z')
 ), connection_id: '<id>')
 
 unless res.ticketing_category.nil?
@@ -403,11 +403,11 @@ req = Models::Operations::PatchAccountingCategoryRequest.new(
   accounting_category: Models::Shared::AccountingCategory.new(
     created_at: DateTime.iso8601('2023-05-30T12:29:04.257Z'),
     description: 'Labore basium corrumpo crinis ars subito pecto.',
-    id: '1050445e-b46f-4dc1-9831-0ea88341a8eb',
+    id: '72686142-76cf-4b8c-b5cb-adde8a234510',
     is_active: false,
     metadata: [],
     name: 'Automotive',
-    updated_at: DateTime.iso8601('2025-10-21T08:12:40.868Z')
+    updated_at: DateTime.iso8601('2025-10-21T23:06:29.830Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -457,11 +457,11 @@ req = Models::Operations::PatchTicketingCategoryRequest.new(
   ticketing_category: Models::Shared::TicketingCategory.new(
     created_at: DateTime.iso8601('2019-10-19T22:02:51.067Z'),
     description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-    id: '11ce142a-70a2-4944-9b1e-1328be12d9c5',
+    id: 'a9c50ae4-4900-4449-a0fa-90d22d1b6059',
     is_active: true,
     metadata: [],
     name: 'tempus',
-    updated_at: DateTime.iso8601('2026-03-07T16:23:31.432Z')
+    updated_at: DateTime.iso8601('2026-03-08T12:05:06.578Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -595,11 +595,11 @@ req = Models::Operations::UpdateAccountingCategoryRequest.new(
   accounting_category: Models::Shared::AccountingCategory.new(
     created_at: DateTime.iso8601('2023-05-30T12:29:04.257Z'),
     description: 'Labore basium corrumpo crinis ars subito pecto.',
-    id: '1050445e-b46f-4dc1-9831-0ea88341a8eb',
+    id: '72686142-76cf-4b8c-b5cb-adde8a234510',
     is_active: false,
     metadata: [],
     name: 'Automotive',
-    updated_at: DateTime.iso8601('2025-10-21T08:12:40.868Z')
+    updated_at: DateTime.iso8601('2025-10-21T23:06:29.830Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -649,11 +649,11 @@ req = Models::Operations::UpdateTicketingCategoryRequest.new(
   ticketing_category: Models::Shared::TicketingCategory.new(
     created_at: DateTime.iso8601('2019-10-19T22:02:51.067Z'),
     description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-    id: '11ce142a-70a2-4944-9b1e-1328be12d9c5',
+    id: 'a9c50ae4-4900-4449-a0fa-90d22d1b6059',
     is_active: true,
     metadata: [],
     name: 'tempus',
-    updated_at: DateTime.iso8601('2026-03-07T16:23:31.432Z')
+    updated_at: DateTime.iso8601('2026-03-08T12:05:06.578Z')
   ),
   connection_id: '<id>',
   id: '<id>'

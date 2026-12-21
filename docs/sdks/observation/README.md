@@ -59,15 +59,15 @@ res = s.observation.create_healthcare_observation(healthcare_observation: Models
     ),
   ],
   created_at: DateTime.iso8601('2022-12-06T21:34:04.293Z'),
-  id: '24151b22-3387-4a0d-8a72-c49ca9943a2a',
+  id: 'd9f2924e-01ef-450a-b90c-a2dc87f14aee',
   interpretation: Models::Shared::Interpretation::CRITICAL_HIGH,
-  issued_at: DateTime.iso8601('2025-06-17T12:11:50.131Z'),
+  issued_at: DateTime.iso8601('2025-06-18T02:03:38.565Z'),
   metadata: [],
   name: 'Blood pressure panel',
-  observed_at: DateTime.iso8601('2025-02-21T14:02:34.051Z'),
+  observed_at: DateTime.iso8601('2025-02-22T02:09:58.431Z'),
   status: Models::Shared::HealthcareObservationStatus::CORRECTED,
   type: Models::Shared::HealthcareObservationType::VITAL_SIGNS,
-  updated_at: DateTime.iso8601('2026-05-13T14:04:42.703Z')
+  updated_at: DateTime.iso8601('2026-05-14T08:53:47.349Z')
 ), connection_id: '<id>')
 
 unless res.healthcare_observation.nil?

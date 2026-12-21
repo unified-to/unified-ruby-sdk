@@ -49,13 +49,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.event.create_analytics_event(analytics_event: Models::Shared::AnalyticsEvent.new(
   created_at: DateTime.iso8601('2023-06-21T03:13:22.954Z'),
   event_type: Models::Shared::EventType::SCREEN_VIEW,
-  id: '105ef3ef-f146-470d-9f9c-e7bcdfa80a62',
+  id: '8b29fdb2-a7ac-43c8-a244-1603f335c22a',
   metadata: {
     'key' => Models::Shared::PropertyAnalyticsEventMetadata.new,
   },
   name: 'page_view',
   page_url: 'https://colossal-intellect.info/',
-  updated_at: DateTime.iso8601('2023-09-29T07:43:30.009Z')
+  updated_at: DateTime.iso8601('2023-09-29T09:27:35.719Z')
 ), connection_id: '<id>')
 
 unless res.analytics_event.nil?
@@ -103,9 +103,9 @@ res = s.event.create_calendar_event(calendar_event: Models::Shared::CalendarEven
   attachments: [],
   conference: [],
   created_at: '2019-08-04T14:33:51.814Z',
-  end_at: '2020-05-30T21:13:39.084Z',
+  end_at: '2020-05-30T23:41:33.875Z',
   has_conference: false,
-  id: 'ee935a2a-7556-45c1-bc9f-4affceb419c9',
+  id: '02d5b487-9c3e-42dc-934e-876a996b8453',
   is_all_day: false,
   is_free: false,
   is_private: false,
@@ -115,15 +115,15 @@ res = s.event.create_calendar_event(calendar_event: Models::Shared::CalendarEven
   recurrence: [
     Models::Shared::CalendarEventRecurrence.new(
       count: 4.0,
-      end_at: DateTime.iso8601('2025-05-09T20:53:31.672Z'),
+      end_at: DateTime.iso8601('2025-05-10T14:10:33.336Z'),
       excluded_dates: [
-        '2024-03-10T15:56:16.017Z',
+        '2024-03-11T05:43:50.584Z',
       ],
       frequency: Models::Shared::CalendarEventRecurrenceFrequency::YEARLY,
       included_dates: [
-        '2023-08-08T05:07:54.671Z',
-        '2025-03-09T18:41:37.265Z',
-        '2024-05-10T04:45:29.684Z',
+        '2023-08-08T17:09:21.546Z',
+        '2025-03-10T11:28:33.349Z',
+        '2024-05-10T19:02:53.357Z',
       ],
       interval: 7.0,
       on_days: [
@@ -460,11 +460,11 @@ res = s.event.create_calendar_event(calendar_event: Models::Shared::CalendarEven
       week_start: Models::Shared::WeekStart::TU
     ),
   ],
-  start_at: '2020-05-30T11:47:36.269Z',
+  start_at: '2020-05-30T14:15:19.442Z',
   status: Models::Shared::CalendarEventStatus::CONFIRMED,
   subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
   timezone: 'Europe/Moscow',
-  updated_at: '2020-07-07T15:29:59.197Z',
+  updated_at: '2020-07-07T18:16:30.035Z',
   web_url: 'https://good-natured-numeracy.net'
 ), connection_id: '<id>')
 
@@ -556,13 +556,13 @@ res = s.event.create_crm_event(crm_event: Models::Shared::CrmEvent.new(
   call: Models::Shared::PropertyCrmEventCall.new(
     description: 'Accusantium attero deludo.',
     duration: 64.0,
-    start_at: DateTime.iso8601('2025-01-21T15:09:02.280Z')
+    start_at: DateTime.iso8601('2025-01-22T06:42:25.142Z')
   ),
   created_at: DateTime.iso8601('2020-07-14T04:53:23.784Z'),
-  id: '9958397f-1e67-4df2-b70d-16093f3c8bf6',
+  id: 'c32b521f-581a-4f4f-88f5-c2777dba9a7a',
   metadata: [],
   type: Models::Shared::CrmEventType::CALL,
-  updated_at: DateTime.iso8601('2026-12-09T10:12:48.890Z')
+  updated_at: DateTime.iso8601('2026-12-10T08:14:08.080Z')
 ), connection_id: '<id>')
 
 unless res.crm_event.nil?
@@ -1047,9 +1047,9 @@ req = Models::Operations::PatchCalendarEventRequest.new(
     attachments: [],
     conference: [],
     created_at: '2019-08-04T14:33:51.814Z',
-    end_at: '2020-05-30T21:13:39.088Z',
+    end_at: '2020-05-30T23:41:33.877Z',
     has_conference: false,
-    id: 'a9c8e431-7d25-49e8-89af-33093eeb3bfd',
+    id: '7b657d52-eb9d-4533-b192-1a0feded0c2e',
     is_all_day: false,
     is_free: false,
     is_private: false,
@@ -1059,15 +1059,15 @@ req = Models::Operations::PatchCalendarEventRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 4.0,
-        end_at: DateTime.iso8601('2025-05-09T20:53:31.701Z'),
+        end_at: DateTime.iso8601('2025-05-10T14:10:33.350Z'),
         excluded_dates: [
-          '2024-03-10T15:56:16.040Z',
+          '2024-03-11T05:43:50.595Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::YEARLY,
         included_dates: [
-          '2023-08-08T05:07:54.691Z',
-          '2025-03-09T18:41:37.293Z',
-          '2024-05-10T04:45:29.708Z',
+          '2023-08-08T17:09:21.555Z',
+          '2025-03-10T11:28:33.362Z',
+          '2024-05-10T19:02:53.368Z',
         ],
         interval: 7.0,
         on_days: [
@@ -1404,11 +1404,11 @@ req = Models::Operations::PatchCalendarEventRequest.new(
         week_start: Models::Shared::WeekStart::TU
       ),
     ],
-    start_at: '2020-05-30T11:47:36.273Z',
+    start_at: '2020-05-30T14:15:19.444Z',
     status: Models::Shared::CalendarEventStatus::CONFIRMED,
     subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
     timezone: 'Europe/Moscow',
-    updated_at: '2020-07-07T15:29:59.202Z',
+    updated_at: '2020-07-07T18:16:30.037Z',
     web_url: 'https://good-natured-numeracy.net'
   ),
   connection_id: '<id>',
@@ -1506,13 +1506,13 @@ req = Models::Operations::PatchCrmEventRequest.new(
     call: Models::Shared::PropertyCrmEventCall.new(
       description: 'Accusantium attero deludo.',
       duration: 64.0,
-      start_at: DateTime.iso8601('2025-01-21T15:09:02.291Z')
+      start_at: DateTime.iso8601('2025-01-22T06:42:25.155Z')
     ),
     created_at: DateTime.iso8601('2020-07-14T04:53:23.784Z'),
-    id: 'a1b9202e-a194-457a-8c94-d7b68cd1b855',
+    id: '4197d8bb-a2cc-4dab-99cb-162a67d71092',
     metadata: [],
     type: Models::Shared::CrmEventType::CALL,
-    updated_at: DateTime.iso8601('2026-12-09T10:12:48.905Z')
+    updated_at: DateTime.iso8601('2026-12-10T08:14:08.098Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1565,7 +1565,7 @@ req = Models::Operations::PatchMessagingEventRequest.new(
       name: ''
     ),
     created_at: DateTime.iso8601('2019-05-30T19:44:46.461Z'),
-    id: '6f230e72-b6dd-4782-b0d8-f57f0fd38ba8',
+    id: 'fcb95fd1-5c5d-463b-bb48-cd623748aec8',
     is_replacing_original: false,
     metadata: [],
     type: Models::Shared::MessagingEventType::BUTTON_CLICK
@@ -1745,9 +1745,9 @@ req = Models::Operations::UpdateCalendarEventRequest.new(
     attachments: [],
     conference: [],
     created_at: '2019-08-04T14:33:51.814Z',
-    end_at: '2020-05-30T21:13:39.088Z',
+    end_at: '2020-05-30T23:41:33.877Z',
     has_conference: false,
-    id: 'a9c8e431-7d25-49e8-89af-33093eeb3bfd',
+    id: '7b657d52-eb9d-4533-b192-1a0feded0c2e',
     is_all_day: false,
     is_free: false,
     is_private: false,
@@ -1757,15 +1757,15 @@ req = Models::Operations::UpdateCalendarEventRequest.new(
     recurrence: [
       Models::Shared::CalendarEventRecurrence.new(
         count: 4.0,
-        end_at: DateTime.iso8601('2025-05-09T20:53:31.701Z'),
+        end_at: DateTime.iso8601('2025-05-10T14:10:33.350Z'),
         excluded_dates: [
-          '2024-03-10T15:56:16.040Z',
+          '2024-03-11T05:43:50.595Z',
         ],
         frequency: Models::Shared::CalendarEventRecurrenceFrequency::YEARLY,
         included_dates: [
-          '2023-08-08T05:07:54.691Z',
-          '2025-03-09T18:41:37.293Z',
-          '2024-05-10T04:45:29.708Z',
+          '2023-08-08T17:09:21.555Z',
+          '2025-03-10T11:28:33.362Z',
+          '2024-05-10T19:02:53.368Z',
         ],
         interval: 7.0,
         on_days: [
@@ -2102,11 +2102,11 @@ req = Models::Operations::UpdateCalendarEventRequest.new(
         week_start: Models::Shared::WeekStart::TU
       ),
     ],
-    start_at: '2020-05-30T11:47:36.273Z',
+    start_at: '2020-05-30T14:15:19.444Z',
     status: Models::Shared::CalendarEventStatus::CONFIRMED,
     subject: 'Bestia vigor credo coadunatio appello error centum aegre.',
     timezone: 'Europe/Moscow',
-    updated_at: '2020-07-07T15:29:59.202Z',
+    updated_at: '2020-07-07T18:16:30.037Z',
     web_url: 'https://good-natured-numeracy.net'
   ),
   connection_id: '<id>',
@@ -2204,13 +2204,13 @@ req = Models::Operations::UpdateCrmEventRequest.new(
     call: Models::Shared::PropertyCrmEventCall.new(
       description: 'Accusantium attero deludo.',
       duration: 64.0,
-      start_at: DateTime.iso8601('2025-01-21T15:09:02.291Z')
+      start_at: DateTime.iso8601('2025-01-22T06:42:25.155Z')
     ),
     created_at: DateTime.iso8601('2020-07-14T04:53:23.784Z'),
-    id: 'a1b9202e-a194-457a-8c94-d7b68cd1b855',
+    id: '4197d8bb-a2cc-4dab-99cb-162a67d71092',
     metadata: [],
     type: Models::Shared::CrmEventType::CALL,
-    updated_at: DateTime.iso8601('2026-12-09T10:12:48.905Z')
+    updated_at: DateTime.iso8601('2026-12-10T08:14:08.098Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2263,7 +2263,7 @@ req = Models::Operations::UpdateMessagingEventRequest.new(
       name: ''
     ),
     created_at: DateTime.iso8601('2019-05-30T19:44:46.461Z'),
-    id: '6f230e72-b6dd-4782-b0d8-f57f0fd38ba8',
+    id: 'fcb95fd1-5c5d-463b-bb48-cd623748aec8',
     is_replacing_original: false,
     metadata: [],
     type: Models::Shared::MessagingEventType::BUTTON_CLICK

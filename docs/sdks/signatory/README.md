@@ -30,12 +30,12 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.signatory.create_signing_signatory(signing_signatory: Models::Shared::SigningSignatory.new(
   created_at: DateTime.iso8601('2022-04-16T19:25:01.966Z'),
   email: 'karli.fisher@icloud.com',
-  id: 'f8d50ba1-473a-4325-bb40-ddec7134d43d',
+  id: '3cbcdde3-c7e8-4b1b-8dcb-89078797dd0c',
   metadata: [],
   name: 'Karli Fisher',
   role: Models::Shared::SigningSignatoryRole::SIGNER,
   status: Models::Shared::SigningSignatoryStatus::ERROR,
-  updated_at: DateTime.iso8601('2024-06-14T04:05:31.431Z')
+  updated_at: DateTime.iso8601('2024-06-14T14:18:57.291Z')
 ), connection_id: '<id>')
 
 unless res.signing_signatory.nil?
@@ -171,12 +171,12 @@ req = Models::Operations::PatchSigningSignatoryRequest.new(
   signing_signatory: Models::Shared::SigningSignatory.new(
     created_at: DateTime.iso8601('2022-04-16T19:25:01.966Z'),
     email: 'karli.fisher@icloud.com',
-    id: '7e1a72e9-88b3-4108-a4c7-686e177c534a',
+    id: 'd704f6bf-2e63-4522-9676-6424d6dcb349',
     metadata: [],
     name: 'Karli Fisher',
     role: Models::Shared::SigningSignatoryRole::SIGNER,
     status: Models::Shared::SigningSignatoryStatus::ERROR,
-    updated_at: DateTime.iso8601('2024-06-14T04:05:31.433Z')
+    updated_at: DateTime.iso8601('2024-06-14T14:18:57.294Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -268,12 +268,12 @@ req = Models::Operations::UpdateSigningSignatoryRequest.new(
   signing_signatory: Models::Shared::SigningSignatory.new(
     created_at: DateTime.iso8601('2022-04-16T19:25:01.966Z'),
     email: 'karli.fisher@icloud.com',
-    id: '7e1a72e9-88b3-4108-a4c7-686e177c534a',
+    id: 'd704f6bf-2e63-4522-9676-6424d6dcb349',
     metadata: [],
     name: 'Karli Fisher',
     role: Models::Shared::SigningSignatoryRole::SIGNER,
     status: Models::Shared::SigningSignatoryStatus::ERROR,
-    updated_at: DateTime.iso8601('2024-06-14T04:05:31.433Z')
+    updated_at: DateTime.iso8601('2024-06-14T14:18:57.294Z')
   ),
   connection_id: '<id>',
   id: '<id>'

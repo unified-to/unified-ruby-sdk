@@ -38,7 +38,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.activity.create_ats_activity(ats_activity: Models::Shared::AtsActivity.new(
   created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
   description: 'Reprehenderit.',
-  id: 'a9e1c5bf-3982-4118-90b2-19c46aed9f47',
+  id: 'ed658956-2a09-4d74-959c-b50e3158ddd6',
   is_private: false,
   metadata: [
     Models::Shared::AtsMetadata.new(
@@ -46,7 +46,7 @@ res = s.activity.create_ats_activity(ats_activity: Models::Shared::AtsActivity.n
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: '4af334ec-e311-4a38-aeb9-206876cd18fa',
+      id: '9135d753-a4c9-4ba3-9e61-34af3dbc5687',
       namespace: 'activity',
       slug: 'verto',
       value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -55,7 +55,7 @@ res = s.activity.create_ats_activity(ats_activity: Models::Shared::AtsActivity.n
   sub_type: 'TASK',
   title: 'Amplus sapiente cimentarius.',
   type: Models::Shared::AtsActivityType::TASK,
-  updated_at: DateTime.iso8601('2026-05-25T17:14:36.640Z')
+  updated_at: DateTime.iso8601('2026-05-26T12:28:52.738Z')
 ), connection_id: '<id>')
 
 unless res.ats_activity.nil?
@@ -101,15 +101,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.activity.create_lms_activity(lms_activity: Models::Shared::LmsActivity.new(
   assigned_grade: 'deserunt',
-  completed_at: DateTime.iso8601('2024-01-05T19:56:06.934Z'),
+  completed_at: DateTime.iso8601('2024-01-06T07:28:12.065Z'),
   created_at: DateTime.iso8601('2020-10-17T01:25:21.745Z'),
   duration_minutes: 55.0,
-  id: 'a413e9d2-231c-4410-9847-b98ff160fbb6',
+  id: '40436ed3-2cce-4909-8cde-fd845db9eb20',
   is_completed: true,
   metadata: [],
   progress_percentage: 100.0,
-  started_at: DateTime.iso8601('2021-04-30T07:19:03.712Z'),
-  updated_at: DateTime.iso8601('2022-02-12T16:10:10.068Z')
+  started_at: DateTime.iso8601('2021-04-30T09:13:59.270Z'),
+  updated_at: DateTime.iso8601('2022-02-12T20:54:50.050Z')
 ), connection_id: '<id>')
 
 unless res.lms_activity.nil?
@@ -419,7 +419,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
   ats_activity: Models::Shared::AtsActivity.new(
     created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
     description: 'Reprehenderit.',
-    id: 'cff5ec04-98b2-486a-a2c2-79dc2ab1007a',
+    id: 'db6fb5dd-7d90-4a66-a54d-734967a4d05c',
     is_private: false,
     metadata: [
       Models::Shared::AtsMetadata.new(
@@ -427,7 +427,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '2f7c57da-0a22-4ddd-b0ef-e6b2b32406fc',
+        id: 'b73d8d47-3c94-46e0-b9b2-70f65c5d9d1d',
         namespace: 'activity',
         slug: 'verto',
         value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -436,7 +436,7 @@ req = Models::Operations::PatchAtsActivityRequest.new(
     sub_type: 'TASK',
     title: 'Amplus sapiente cimentarius.',
     type: Models::Shared::AtsActivityType::TASK,
-    updated_at: DateTime.iso8601('2026-05-25T17:14:36.647Z')
+    updated_at: DateTime.iso8601('2026-05-26T12:28:52.745Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -485,15 +485,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchLmsActivityRequest.new(
   lms_activity: Models::Shared::LmsActivity.new(
     assigned_grade: 'deserunt',
-    completed_at: DateTime.iso8601('2024-01-05T19:56:06.936Z'),
+    completed_at: DateTime.iso8601('2024-01-06T07:28:12.067Z'),
     created_at: DateTime.iso8601('2020-10-17T01:25:21.745Z'),
     duration_minutes: 55.0,
-    id: 'aa1e1a63-8c3c-4c4a-b6d7-c59f2d74ac6b',
+    id: '5a0acd77-8770-496c-a0ca-f434f6adfe95',
     is_completed: true,
     metadata: [],
     progress_percentage: 100.0,
-    started_at: DateTime.iso8601('2021-04-30T07:19:03.712Z'),
-    updated_at: DateTime.iso8601('2022-02-12T16:10:10.069Z')
+    started_at: DateTime.iso8601('2021-04-30T09:13:59.271Z'),
+    updated_at: DateTime.iso8601('2022-02-12T20:54:50.050Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -627,7 +627,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
   ats_activity: Models::Shared::AtsActivity.new(
     created_at: DateTime.iso8601('2022-08-07T03:16:43.865Z'),
     description: 'Reprehenderit.',
-    id: 'cff5ec04-98b2-486a-a2c2-79dc2ab1007a',
+    id: 'db6fb5dd-7d90-4a66-a54d-734967a4d05c',
     is_private: false,
     metadata: [
       Models::Shared::AtsMetadata.new(
@@ -635,7 +635,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '2f7c57da-0a22-4ddd-b0ef-e6b2b32406fc',
+        id: 'b73d8d47-3c94-46e0-b9b2-70f65c5d9d1d',
         namespace: 'activity',
         slug: 'verto',
         value: 'Sint varietas officia aequus stillicidium vereor victus tricesimus vester.'
@@ -644,7 +644,7 @@ req = Models::Operations::UpdateAtsActivityRequest.new(
     sub_type: 'TASK',
     title: 'Amplus sapiente cimentarius.',
     type: Models::Shared::AtsActivityType::TASK,
-    updated_at: DateTime.iso8601('2026-05-25T17:14:36.647Z')
+    updated_at: DateTime.iso8601('2026-05-26T12:28:52.745Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -693,15 +693,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateLmsActivityRequest.new(
   lms_activity: Models::Shared::LmsActivity.new(
     assigned_grade: 'deserunt',
-    completed_at: DateTime.iso8601('2024-01-05T19:56:06.936Z'),
+    completed_at: DateTime.iso8601('2024-01-06T07:28:12.067Z'),
     created_at: DateTime.iso8601('2020-10-17T01:25:21.745Z'),
     duration_minutes: 55.0,
-    id: 'aa1e1a63-8c3c-4c4a-b6d7-c59f2d74ac6b',
+    id: '5a0acd77-8770-496c-a0ca-f434f6adfe95',
     is_completed: true,
     metadata: [],
     progress_percentage: 100.0,
-    started_at: DateTime.iso8601('2021-04-30T07:19:03.712Z'),
-    updated_at: DateTime.iso8601('2022-02-12T16:10:10.069Z')
+    started_at: DateTime.iso8601('2021-04-30T09:13:59.271Z'),
+    updated_at: DateTime.iso8601('2022-02-12T20:54:50.050Z')
   ),
   connection_id: '<id>',
   id: '<id>'

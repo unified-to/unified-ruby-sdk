@@ -46,7 +46,7 @@ res = s.review.create_commerce_review(commerce_review: Models::Shared::CommerceR
   content: 'Vix taedium thymum adipiscor amicitia.',
   created_at: DateTime.iso8601('2019-12-12T18:10:22.988Z'),
   helpful_votes: 66.0,
-  id: '8bfc0891-b828-47fc-97d0-f6ba85a1fe1f',
+  id: 'dc48e0b3-77c4-4c37-8693-3ff8ddb46124',
   is_featured: false,
   is_public: true,
   is_verified: false,
@@ -54,10 +54,10 @@ res = s.review.create_commerce_review(commerce_review: Models::Shared::CommerceR
     Models::Shared::CommerceItemMedia.new(
       alt: 'Teneo.',
       height: 749.0,
-      id: '6a0b5d37-6114-4765-b11a-1a4bfea29ba5',
+      id: '8a834d65-2a2d-4484-b83d-c095d3e44ef1',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '4cf614d2-a2db-4fbf-929f-69383e5fdcac',
+          id: 'ab4941ff-f227-4f56-a0ba-95748593300a',
           slug: 'numquam',
           value: 'bos'
         ),
@@ -70,10 +70,10 @@ res = s.review.create_commerce_review(commerce_review: Models::Shared::CommerceR
     Models::Shared::CommerceItemMedia.new(
       alt: 'Ratione vulticulus arbitro ultio pauci.',
       height: 957.0,
-      id: 'd463b7d7-6585-4881-9ad8-a8dbb17cf2d2',
+      id: '6381cb45-830c-411f-a289-c95bb582d478',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: 'bb229b89-66a2-45f8-8b41-9ddae51e8f47',
+          id: '159fad8d-1e9f-4b59-8e85-e76fe52116ac',
           slug: 'timidus',
           value: 'sol'
         ),
@@ -89,7 +89,7 @@ res = s.review.create_commerce_review(commerce_review: Models::Shared::CommerceR
   status: Models::Shared::CommerceReviewStatus::APPROVED,
   title: 'Auxilium.',
   unhelpful_votes: 88.0,
-  updated_at: DateTime.iso8601('2025-10-09T10:38:58.845Z'),
+  updated_at: DateTime.iso8601('2025-10-10T05:00:16.104Z'),
   url: 'https://whispered-hawk.name',
   verified_purchase: true
 ), connection_id: '<id>')
@@ -494,7 +494,7 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
     content: 'Vix taedium thymum adipiscor amicitia.',
     created_at: DateTime.iso8601('2019-12-12T18:10:22.988Z'),
     helpful_votes: 66.0,
-    id: '7941def8-07b8-468a-997e-abe5a42b8d7b',
+    id: 'e0289005-7acc-4dc0-a5bb-df30d416c4df',
     is_featured: false,
     is_public: true,
     is_verified: false,
@@ -502,10 +502,10 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Teneo.',
         height: 749.0,
-        id: '4f14b9b4-0c0e-4254-9062-95dce71d7e4e',
+        id: '9ce5d6d4-8d53-460d-a038-8ee3511e3232',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'df58dae5-278a-4436-a39a-059fb60c4bb8',
+            id: 'f1a2c808-f3b6-4faa-8331-5d9c46feb961',
             slug: 'numquam',
             value: 'bos'
           ),
@@ -518,10 +518,10 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Ratione vulticulus arbitro ultio pauci.',
         height: 957.0,
-        id: '884fc6bd-d615-4e59-bc03-83eb2e81a0a0',
+        id: 'dbe1f77d-81b8-4a76-a28e-6b37876b3c94',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '951d5767-db6e-40bb-b20d-1244780742a3',
+            id: '9aa7bcd5-1b76-4343-b08c-7233e9b2603d',
             slug: 'timidus',
             value: 'sol'
           ),
@@ -537,7 +537,7 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
     status: Models::Shared::CommerceReviewStatus::APPROVED,
     title: 'Auxilium.',
     unhelpful_votes: 88.0,
-    updated_at: DateTime.iso8601('2025-10-09T10:38:58.861Z'),
+    updated_at: DateTime.iso8601('2025-10-10T05:00:16.115Z'),
     url: 'https://whispered-hawk.name',
     verified_purchase: true
   ),
@@ -619,13 +619,13 @@ req = Models::Operations::PatchPropertyReviewRequest.new(
     ],
     content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
     created_at: DateTime.iso8601('2022-10-17T11:17:07.682Z'),
-    id: '37762514-9934-4a36-8f1d-77937a5634e5',
+    id: '0fdda00e-219a-464f-ba90-b390336c2093',
     is_public: true,
     metadata: [],
     private_feedback: 'Patria stella magni.',
     rating: 3.0,
     source: 'Airbnb',
-    updated_at: DateTime.iso8601('2026-03-31T21:08:00.529Z')
+    updated_at: DateTime.iso8601('2026-04-01T15:26:26.484Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -769,7 +769,7 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
     content: 'Vix taedium thymum adipiscor amicitia.',
     created_at: DateTime.iso8601('2019-12-12T18:10:22.988Z'),
     helpful_votes: 66.0,
-    id: '7941def8-07b8-468a-997e-abe5a42b8d7b',
+    id: 'e0289005-7acc-4dc0-a5bb-df30d416c4df',
     is_featured: false,
     is_public: true,
     is_verified: false,
@@ -777,10 +777,10 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Teneo.',
         height: 749.0,
-        id: '4f14b9b4-0c0e-4254-9062-95dce71d7e4e',
+        id: '9ce5d6d4-8d53-460d-a038-8ee3511e3232',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'df58dae5-278a-4436-a39a-059fb60c4bb8',
+            id: 'f1a2c808-f3b6-4faa-8331-5d9c46feb961',
             slug: 'numquam',
             value: 'bos'
           ),
@@ -793,10 +793,10 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Ratione vulticulus arbitro ultio pauci.',
         height: 957.0,
-        id: '884fc6bd-d615-4e59-bc03-83eb2e81a0a0',
+        id: 'dbe1f77d-81b8-4a76-a28e-6b37876b3c94',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '951d5767-db6e-40bb-b20d-1244780742a3',
+            id: '9aa7bcd5-1b76-4343-b08c-7233e9b2603d',
             slug: 'timidus',
             value: 'sol'
           ),
@@ -812,7 +812,7 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
     status: Models::Shared::CommerceReviewStatus::APPROVED,
     title: 'Auxilium.',
     unhelpful_votes: 88.0,
-    updated_at: DateTime.iso8601('2025-10-09T10:38:58.861Z'),
+    updated_at: DateTime.iso8601('2025-10-10T05:00:16.115Z'),
     url: 'https://whispered-hawk.name',
     verified_purchase: true
   ),
@@ -894,13 +894,13 @@ req = Models::Operations::UpdatePropertyReviewRequest.new(
     ],
     content: 'Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.',
     created_at: DateTime.iso8601('2022-10-17T11:17:07.682Z'),
-    id: '37762514-9934-4a36-8f1d-77937a5634e5',
+    id: '0fdda00e-219a-464f-ba90-b390336c2093',
     is_public: true,
     metadata: [],
     private_feedback: 'Patria stella magni.',
     rating: 3.0,
     source: 'Airbnb',
-    updated_at: DateTime.iso8601('2026-03-31T21:08:00.529Z')
+    updated_at: DateTime.iso8601('2026-04-01T15:26:26.484Z')
   ),
   connection_id: '<id>',
   id: '<id>'

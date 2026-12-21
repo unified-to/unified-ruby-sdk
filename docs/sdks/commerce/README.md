@@ -77,7 +77,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.commerce.create_commerce_collection(commerce_collection: Models::Shared::CommerceCollection.new(
   created_at: DateTime.iso8601('2023-07-14T00:42:54.742Z'),
   description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-  id: 'd1ad9096-abff-45f8-828d-ffd832716cf3',
+  id: 'c402e7c4-36d5-4391-af16-795fd4b4d80c',
   is_active: true,
   is_featured: false,
   is_visible: false,
@@ -86,10 +86,10 @@ res = s.commerce.create_commerce_collection(commerce_collection: Models::Shared:
     Models::Shared::CommerceItemMedia.new(
       alt: 'Armarium amiculum amet defendo.',
       height: 759.0,
-      id: '39452191-4f50-4cb8-9f69-a0f56efa5745',
+      id: 'ea32e9b7-9d4b-42dc-a3af-7c8b8de82b18',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '76aefd80-42ae-44d7-9f2c-c94fb3c07e05',
+          id: '106eaf2b-4e2d-4c35-a9bf-f2ab93fdd683',
           slug: 'cernuus',
           value: 'torrens'
         ),
@@ -102,7 +102,7 @@ res = s.commerce.create_commerce_collection(commerce_collection: Models::Shared:
   ],
   metadata: [
     Models::Shared::CommerceMetadata.new(
-      id: '6ce4cbdd-5791-437d-a75b-b520016fdb29',
+      id: 'fd7ad8a1-995c-4d85-a8ce-bf05589c9578',
       slug: 'velit',
       value: 'aureus'
     ),
@@ -116,7 +116,7 @@ res = s.commerce.create_commerce_collection(commerce_collection: Models::Shared:
     'comparo',
   ],
   type: Models::Shared::CommerceCollectionType::COLLECTION,
-  updated_at: DateTime.iso8601('2025-04-14T05:46:32.314Z')
+  updated_at: DateTime.iso8601('2025-04-14T17:03:51.900Z')
 ), connection_id: '<id>')
 
 unless res.commerce_collection.nil?
@@ -162,9 +162,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.commerce.create_commerce_inventory(commerce_inventory: Models::Shared::CommerceInventory.new(
   available: 337.0,
-  id: '246e6e65-e88e-4488-83a6-eb76d77bdf4c',
+  id: 'aab1f9a0-d0fd-4351-9e4f-e20c2f697696',
   metadata: [],
-  updated_at: DateTime.iso8601('2026-01-07T01:16:01.773Z')
+  updated_at: DateTime.iso8601('2026-01-07T19:05:04.674Z')
 ), connection_id: '<id>')
 
 unless res.commerce_inventory.nil?
@@ -214,7 +214,7 @@ res = s.commerce.create_commerce_item(commerce_item: Models::Shared::CommerceIte
   description: 'Abeo surculus custodia ventus solio.',
   duration: 104.0,
   global_code: '978-0-85270-680-0',
-  id: '8815ad26-2716-45b5-a842-fbd433b05b9c',
+  id: '32bd2957-e788-4e3a-81f0-451e3e8cb8d0',
   is_active: false,
   is_featured: false,
   is_taxable: true,
@@ -223,10 +223,10 @@ res = s.commerce.create_commerce_item(commerce_item: Models::Shared::CommerceIte
     Models::Shared::CommerceItemMedia.new(
       alt: 'Eveniet acies.',
       height: 876.0,
-      id: '522dd58b-0809-4e80-8d5b-815380c265ce',
+      id: 'a83f13a1-b11c-47f4-b561-1fa3d396c918',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '5843003b-1b67-42c3-8ccd-cc190bce0fe8',
+          id: 'b5cec47d-f13d-425a-a373-35da77c8c4dd',
           slug: 'candidus',
           value: 'doloremque'
         ),
@@ -239,10 +239,10 @@ res = s.commerce.create_commerce_item(commerce_item: Models::Shared::CommerceIte
     Models::Shared::CommerceItemMedia.new(
       alt: 'Comedo.',
       height: 651.0,
-      id: '352bc26e-f60e-4219-9047-23f8b76a8305',
+      id: '4d867f8f-7f92-44e1-99bd-9e16e2a62b7a',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: 'edae3632-b93a-4191-9d38-363d9155886e',
+          id: '123719f2-5057-411c-902f-8b8c77772e76',
           slug: 'bis',
           value: 'somniculosus'
         ),
@@ -259,7 +259,7 @@ res = s.commerce.create_commerce_item(commerce_item: Models::Shared::CommerceIte
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CommerceMetadataFormat::TEXT,
-      id: '813547a7-a8bb-44cb-a21b-e21dad6b1fb1',
+      id: 'b3f5a140-59e7-42e9-b7b4-8cc3b1851c76',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'abstergo'
@@ -282,7 +282,7 @@ res = s.commerce.create_commerce_item(commerce_item: Models::Shared::CommerceIte
   ],
   total_stock: 682.0,
   type: 'SERVICE',
-  updated_at: DateTime.iso8601('2022-05-12T07:13:38.342Z'),
+  updated_at: DateTime.iso8601('2022-05-12T15:45:13.954Z'),
   vendor_name: 'Rohan - Pouros',
   weight: 37.0,
   weight_unit: Models::Shared::WeightUnit::OZ
@@ -334,7 +334,7 @@ res = s.commerce.create_commerce_itemvariant(commerce_itemvariant: Models::Share
   created_at: DateTime.iso8601('2022-01-20T13:49:12.968Z'),
   description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
   height: 54.0,
-  id: '3531c810-bdd0-4d4b-9d9f-e426cd8f35ec',
+  id: 'ae99e199-9069-4a77-858b-2a6b1d343dfc',
   is_active: true,
   is_featured: false,
   is_visible: false,
@@ -343,10 +343,10 @@ res = s.commerce.create_commerce_itemvariant(commerce_itemvariant: Models::Share
     Models::Shared::CommerceItemMedia.new(
       alt: 'Calcar delibero cursim summisse.',
       height: 961.0,
-      id: 'e6b60b5e-e5a3-4a7e-96a5-2d2c9874856e',
+      id: '735bca5e-9f8a-4999-b3f7-d697daec4a4b',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '9a29cc34-6f2b-43cb-ace2-050fa4ea8ff5',
+          id: '337b1ff4-2f85-4cc1-911a-d2bd3ee80bb7',
           slug: 'illo',
           value: 'quia'
         ),
@@ -363,7 +363,7 @@ res = s.commerce.create_commerce_itemvariant(commerce_itemvariant: Models::Share
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CommerceMetadataFormat::TEXT,
-      id: '90a2fb89-a002-436d-8559-49f1d4b6499f',
+      id: '0ca9f38f-5659-436e-aff5-cc28f3e09007',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'colligo'
@@ -372,7 +372,7 @@ res = s.commerce.create_commerce_itemvariant(commerce_itemvariant: Models::Share
   name: 'Table',
   options: [
     Models::Shared::CommerceItemOption.new(
-      id: '5f222306-b3e4-4cea-8162-46a424e35b1c',
+      id: 'aa14055c-6f9c-45af-8b9b-b2354ec01bda',
       name: 'Color',
       position: 1.0,
       values: [
@@ -380,7 +380,7 @@ res = s.commerce.create_commerce_itemvariant(commerce_itemvariant: Models::Share
       ]
     ),
     Models::Shared::CommerceItemOption.new(
-      id: '15fdc649-e8c3-4a6a-aefd-5a8ab8f0bb22',
+      id: '139fb503-e940-4eb6-95f5-7b64c4913463',
       name: 'Size',
       position: 2.0,
       values: [
@@ -403,7 +403,7 @@ res = s.commerce.create_commerce_itemvariant(commerce_itemvariant: Models::Share
     'labore',
   ],
   total_stock: 436.0,
-  updated_at: DateTime.iso8601('2026-04-30T03:08:02.595Z'),
+  updated_at: DateTime.iso8601('2026-04-30T22:22:28.824Z'),
   weight: 46.0,
   weight_unit: Models::Shared::CommerceItemvariantWeightUnit::OZ,
   width: 40.0
@@ -463,7 +463,7 @@ res = s.commerce.create_commerce_location(commerce_location: Models::Shared::Com
   created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
   currency: 'WST',
   description: 'Vulgaris cruciamentum hic numquam tutamen.',
-  id: '1a001daf-9dc2-4add-8d5e-b1101b7b0127',
+  id: 'b76ca9d2-a71f-4557-874f-dc9ffd99dbf6',
   image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
   is_active: false,
   language_locale: 'cibus',
@@ -474,10 +474,10 @@ res = s.commerce.create_commerce_location(commerce_location: Models::Shared::Com
     Models::Shared::CommerceItemMedia.new(
       alt: 'Amoveo cinis demulceo tutamen.',
       height: 283.0,
-      id: 'c610f04d-437f-4c02-95e5-acc835a5ccb7',
+      id: '52c358d6-f428-483e-9041-914f01af32de',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '0bbf7dfd-0562-477c-b8f8-f01e71f772f7',
+          id: '356465a8-8ccf-4ed5-a61c-e87d2f12e231',
           slug: 'taedium',
           value: 'censura'
         ),
@@ -503,7 +503,7 @@ res = s.commerce.create_commerce_location(commerce_location: Models::Shared::Com
       type: Models::Shared::CommerceTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2024-05-11T01:54:54.977Z'),
+  updated_at: DateTime.iso8601('2024-05-11T09:31:07.842Z'),
   web_url: 'https://formal-declaration.info/'
 ), connection_id: '<id>')
 
@@ -554,13 +554,13 @@ res = s.commerce.create_commerce_reservation(commerce_reservation: Models::Share
   guest_email: 'alford.schiller@icloud.com',
   guest_name: 'Alford Schiller',
   guest_phone: '(849) 626-2062',
-  id: '72268203-ee4a-4540-8359-51d4be65c4eb',
+  id: 'db9b20f5-69c5-40f7-87b4-a462b91d3bce',
   metadata: [],
   notes: 'Despecto stultus calculus.',
   size: 10.0,
   start_at: DateTime.iso8601('2021-12-18T00:40:25.125Z'),
   status: Models::Shared::CommerceReservationStatus::PENDING,
-  updated_at: DateTime.iso8601('2023-01-16T17:55:47.491Z'),
+  updated_at: DateTime.iso8601('2023-01-16T22:44:14.821Z'),
   url: 'https://wee-tuba.biz/'
 ), connection_id: '<id>')
 
@@ -614,7 +614,7 @@ res = s.commerce.create_commerce_review(commerce_review: Models::Shared::Commerc
   content: 'Vix taedium thymum adipiscor amicitia.',
   created_at: DateTime.iso8601('2019-12-12T18:10:22.988Z'),
   helpful_votes: 66.0,
-  id: '8bfc0891-b828-47fc-97d0-f6ba85a1fe1f',
+  id: 'dc48e0b3-77c4-4c37-8693-3ff8ddb46124',
   is_featured: false,
   is_public: true,
   is_verified: false,
@@ -622,10 +622,10 @@ res = s.commerce.create_commerce_review(commerce_review: Models::Shared::Commerc
     Models::Shared::CommerceItemMedia.new(
       alt: 'Teneo.',
       height: 749.0,
-      id: '6a0b5d37-6114-4765-b11a-1a4bfea29ba5',
+      id: '8a834d65-2a2d-4484-b83d-c095d3e44ef1',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '4cf614d2-a2db-4fbf-929f-69383e5fdcac',
+          id: 'ab4941ff-f227-4f56-a0ba-95748593300a',
           slug: 'numquam',
           value: 'bos'
         ),
@@ -638,10 +638,10 @@ res = s.commerce.create_commerce_review(commerce_review: Models::Shared::Commerc
     Models::Shared::CommerceItemMedia.new(
       alt: 'Ratione vulticulus arbitro ultio pauci.',
       height: 957.0,
-      id: 'd463b7d7-6585-4881-9ad8-a8dbb17cf2d2',
+      id: '6381cb45-830c-411f-a289-c95bb582d478',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: 'bb229b89-66a2-45f8-8b41-9ddae51e8f47',
+          id: '159fad8d-1e9f-4b59-8e85-e76fe52116ac',
           slug: 'timidus',
           value: 'sol'
         ),
@@ -657,7 +657,7 @@ res = s.commerce.create_commerce_review(commerce_review: Models::Shared::Commerc
   status: Models::Shared::CommerceReviewStatus::APPROVED,
   title: 'Auxilium.',
   unhelpful_votes: 88.0,
-  updated_at: DateTime.iso8601('2025-10-09T10:38:58.845Z'),
+  updated_at: DateTime.iso8601('2025-10-10T05:00:16.104Z'),
   url: 'https://whispered-hawk.name',
   verified_purchase: true
 ), connection_id: '<id>')
@@ -707,11 +707,11 @@ res = s.commerce.create_commerce_saleschannel(commerce_saleschannel: Models::Sha
   collections: [],
   created_at: DateTime.iso8601('2021-12-12T06:19:55.421Z'),
   description: 'Solus speciosus caveo aegrus.',
-  id: 'b0698ff6-9b89-4517-8826-353d558626ba',
+  id: '6e17eb29-bae9-4204-a57b-0414d0fde837',
   is_active: false,
   metadata: [],
   slug: 'dapifer-utroque-denuncio',
-  updated_at: DateTime.iso8601('2025-03-07T02:19:31.923Z')
+  updated_at: DateTime.iso8601('2025-03-07T16:34:19.801Z')
 ), connection_id: '<id>')
 
 unless res.commerce_saleschannel.nil?
@@ -1674,7 +1674,7 @@ req = Models::Operations::PatchCommerceCollectionRequest.new(
   commerce_collection: Models::Shared::CommerceCollection.new(
     created_at: DateTime.iso8601('2023-07-14T00:42:54.742Z'),
     description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-    id: '6a9383fc-e2bb-4932-825a-a67dc5d65bb8',
+    id: 'cef79448-ef2f-4cf1-865e-f44df8915a7d',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -1683,10 +1683,10 @@ req = Models::Operations::PatchCommerceCollectionRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Armarium amiculum amet defendo.',
         height: 759.0,
-        id: 'e74a91d8-b1e9-4a53-8a08-45b6e7d6f259',
+        id: 'd02ec27e-497b-4163-b1c0-4279061a8a2a',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'e271c62c-1ceb-4b19-b699-5a88fed73139',
+            id: '6e6118b1-65cf-4383-b1a6-80158c816fd0',
             slug: 'cernuus',
             value: 'torrens'
           ),
@@ -1699,7 +1699,7 @@ req = Models::Operations::PatchCommerceCollectionRequest.new(
     ],
     metadata: [
       Models::Shared::CommerceMetadata.new(
-        id: '0fbe44bb-4e7c-4606-8eed-ba4796bdc40a',
+        id: '0f71d858-5a3e-4c86-bcfc-b9e5f6ed3dd4',
         slug: 'velit',
         value: 'aureus'
       ),
@@ -1713,7 +1713,7 @@ req = Models::Operations::PatchCommerceCollectionRequest.new(
       'comparo',
     ],
     type: Models::Shared::CommerceCollectionType::COLLECTION,
-    updated_at: DateTime.iso8601('2025-04-14T05:46:32.321Z')
+    updated_at: DateTime.iso8601('2025-04-14T17:03:51.905Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1762,9 +1762,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchCommerceInventoryRequest.new(
   commerce_inventory: Models::Shared::CommerceInventory.new(
     available: 337.0,
-    id: 'bae19843-33e5-4f7d-8791-fd51039258cd',
+    id: 'eee61fba-e541-4c6e-9b6a-c4e45d35b01f',
     metadata: [],
-    updated_at: DateTime.iso8601('2026-01-07T01:16:01.777Z')
+    updated_at: DateTime.iso8601('2026-01-07T19:05:04.678Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1817,7 +1817,7 @@ req = Models::Operations::PatchCommerceItemRequest.new(
     description: 'Abeo surculus custodia ventus solio.',
     duration: 104.0,
     global_code: '978-0-85270-680-0',
-    id: 'e9bd3c57-4cde-439b-a405-e3f9f49dd547',
+    id: 'c04b53e3-5536-40ee-8953-454ce1ad86e1',
     is_active: false,
     is_featured: false,
     is_taxable: true,
@@ -1826,10 +1826,10 @@ req = Models::Operations::PatchCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Eveniet acies.',
         height: 876.0,
-        id: '1b465cf8-e560-4cf1-8578-c9e6f61b0d1b',
+        id: 'f7535d9c-95a9-47c1-98cb-aeea1549cadc',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '399fe53c-62a7-4269-b6f7-fea8db1aa79f',
+            id: '3b0b4339-dc96-4568-a1e6-bcdd590c2e4a',
             slug: 'candidus',
             value: 'doloremque'
           ),
@@ -1842,10 +1842,10 @@ req = Models::Operations::PatchCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Comedo.',
         height: 651.0,
-        id: 'a1d50c39-5cba-4085-b98c-a94b8c6f64e0',
+        id: '63688540-2101-4c3c-a79c-4c44b0ca1301',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'ab96ded7-e6e3-4d5c-9a68-33fdac6a7259',
+            id: '7982cea0-e112-4ab1-8460-aefb11b7d609',
             slug: 'bis',
             value: 'somniculosus'
           ),
@@ -1862,7 +1862,7 @@ req = Models::Operations::PatchCommerceItemRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: 'a060b9fc-719e-42e6-86b1-bd97fc4c2021',
+        id: '81d6cef6-b5fa-43e3-b629-ab2bc9a92233',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'abstergo'
@@ -1885,7 +1885,7 @@ req = Models::Operations::PatchCommerceItemRequest.new(
     ],
     total_stock: 682.0,
     type: 'SERVICE',
-    updated_at: DateTime.iso8601('2022-05-12T07:13:38.347Z'),
+    updated_at: DateTime.iso8601('2022-05-12T15:45:13.959Z'),
     vendor_name: 'Rohan - Pouros',
     weight: 37.0,
     weight_unit: Models::Shared::WeightUnit::OZ
@@ -1940,7 +1940,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
     created_at: DateTime.iso8601('2022-01-20T13:49:12.968Z'),
     description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
     height: 54.0,
-    id: '3c0b17b6-1a27-4a43-8949-66f472bf4ffb',
+    id: '086e6050-6b72-43b3-ad7d-da280821c7a2',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -1949,10 +1949,10 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Calcar delibero cursim summisse.',
         height: 961.0,
-        id: '4e65d75e-adf8-45b3-be7f-e8e141d87844',
+        id: '9ddb0289-43d8-41ec-891a-0eb30db1e183',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '59474ad6-e75f-4d6e-850a-4ffd980f4178',
+            id: 'ec22a919-cb9a-4e91-80bd-809b2b347f84',
             slug: 'illo',
             value: 'quia'
           ),
@@ -1969,7 +1969,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: 'a45bfb7d-5856-4377-bf91-7fe301a05989',
+        id: '95e92786-83da-4a31-a304-637be0cc6aec',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'colligo'
@@ -1978,7 +1978,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
     name: 'Table',
     options: [
       Models::Shared::CommerceItemOption.new(
-        id: 'ababa42d-62a0-4e0a-a9a6-409bda8b49ea',
+        id: '6f50e431-43ae-401e-a7b2-e86d0dbee661',
         name: 'Color',
         position: 1.0,
         values: [
@@ -1986,7 +1986,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
         ]
       ),
       Models::Shared::CommerceItemOption.new(
-        id: '5de4a739-ec19-46b6-9609-0e758ab327c5',
+        id: '14c36338-39cf-4540-a4bd-1abc508d820f',
         name: 'Size',
         position: 2.0,
         values: [
@@ -2009,7 +2009,7 @@ req = Models::Operations::PatchCommerceItemvariantRequest.new(
       'labore',
     ],
     total_stock: 436.0,
-    updated_at: DateTime.iso8601('2026-04-30T03:08:02.607Z'),
+    updated_at: DateTime.iso8601('2026-04-30T22:22:28.835Z'),
     weight: 46.0,
     weight_unit: Models::Shared::CommerceItemvariantWeightUnit::OZ,
     width: 40.0
@@ -2072,7 +2072,7 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
     created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
     currency: 'WST',
     description: 'Vulgaris cruciamentum hic numquam tutamen.',
-    id: 'bc64054e-d2fc-4324-a046-fc0011fc2786',
+    id: '12a7787f-fe67-4f35-b474-5ddcbf937c60',
     image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
     is_active: false,
     language_locale: 'cibus',
@@ -2083,10 +2083,10 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Amoveo cinis demulceo tutamen.',
         height: 283.0,
-        id: 'c6cdad7d-eccd-4252-a35b-5443d0e6af9e',
+        id: '2ecde894-c751-4ba9-a57d-4884cd329021',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'b46581af-d7f1-4b1c-a02c-28c496c0c49e',
+            id: 'feb57240-8e74-4e36-8422-3884375c0d1e',
             slug: 'taedium',
             value: 'censura'
           ),
@@ -2112,7 +2112,7 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
         type: Models::Shared::CommerceTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2024-05-11T01:54:54.983Z'),
+    updated_at: DateTime.iso8601('2024-05-11T09:31:07.846Z'),
     web_url: 'https://formal-declaration.info/'
   ),
   connection_id: '<id>',
@@ -2166,13 +2166,13 @@ req = Models::Operations::PatchCommerceReservationRequest.new(
     guest_email: 'alford.schiller@icloud.com',
     guest_name: 'Alford Schiller',
     guest_phone: '(849) 626-2062',
-    id: 'cac75f03-3e90-4510-ad03-5de9ed73f6df',
+    id: '23bb7296-1390-4da8-a00c-60e819bd4142',
     metadata: [],
     notes: 'Despecto stultus calculus.',
     size: 10.0,
     start_at: DateTime.iso8601('2021-12-18T00:40:25.125Z'),
     status: Models::Shared::CommerceReservationStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-01-16T17:55:47.493Z'),
+    updated_at: DateTime.iso8601('2023-01-16T22:44:14.822Z'),
     url: 'https://wee-tuba.biz/'
   ),
   connection_id: '<id>',
@@ -2229,7 +2229,7 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
     content: 'Vix taedium thymum adipiscor amicitia.',
     created_at: DateTime.iso8601('2019-12-12T18:10:22.988Z'),
     helpful_votes: 66.0,
-    id: '7941def8-07b8-468a-997e-abe5a42b8d7b',
+    id: 'e0289005-7acc-4dc0-a5bb-df30d416c4df',
     is_featured: false,
     is_public: true,
     is_verified: false,
@@ -2237,10 +2237,10 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Teneo.',
         height: 749.0,
-        id: '4f14b9b4-0c0e-4254-9062-95dce71d7e4e',
+        id: '9ce5d6d4-8d53-460d-a038-8ee3511e3232',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'df58dae5-278a-4436-a39a-059fb60c4bb8',
+            id: 'f1a2c808-f3b6-4faa-8331-5d9c46feb961',
             slug: 'numquam',
             value: 'bos'
           ),
@@ -2253,10 +2253,10 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Ratione vulticulus arbitro ultio pauci.',
         height: 957.0,
-        id: '884fc6bd-d615-4e59-bc03-83eb2e81a0a0',
+        id: 'dbe1f77d-81b8-4a76-a28e-6b37876b3c94',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '951d5767-db6e-40bb-b20d-1244780742a3',
+            id: '9aa7bcd5-1b76-4343-b08c-7233e9b2603d',
             slug: 'timidus',
             value: 'sol'
           ),
@@ -2272,7 +2272,7 @@ req = Models::Operations::PatchCommerceReviewRequest.new(
     status: Models::Shared::CommerceReviewStatus::APPROVED,
     title: 'Auxilium.',
     unhelpful_votes: 88.0,
-    updated_at: DateTime.iso8601('2025-10-09T10:38:58.861Z'),
+    updated_at: DateTime.iso8601('2025-10-10T05:00:16.115Z'),
     url: 'https://whispered-hawk.name',
     verified_purchase: true
   ),
@@ -2325,11 +2325,11 @@ req = Models::Operations::PatchCommerceSaleschannelRequest.new(
     collections: [],
     created_at: DateTime.iso8601('2021-12-12T06:19:55.421Z'),
     description: 'Solus speciosus caveo aegrus.',
-    id: '79c672b1-9a0b-40b8-bcf6-9c83158051e7',
+    id: '12f15189-d9b3-4b0b-9a0e-a25211f9621b',
     is_active: false,
     metadata: [],
     slug: 'dapifer-utroque-denuncio',
-    updated_at: DateTime.iso8601('2025-03-07T02:19:31.926Z')
+    updated_at: DateTime.iso8601('2025-03-07T16:34:19.804Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2715,7 +2715,7 @@ req = Models::Operations::UpdateCommerceCollectionRequest.new(
   commerce_collection: Models::Shared::CommerceCollection.new(
     created_at: DateTime.iso8601('2023-07-14T00:42:54.742Z'),
     description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-    id: '6a9383fc-e2bb-4932-825a-a67dc5d65bb8',
+    id: 'cef79448-ef2f-4cf1-865e-f44df8915a7d',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -2724,10 +2724,10 @@ req = Models::Operations::UpdateCommerceCollectionRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Armarium amiculum amet defendo.',
         height: 759.0,
-        id: 'e74a91d8-b1e9-4a53-8a08-45b6e7d6f259',
+        id: 'd02ec27e-497b-4163-b1c0-4279061a8a2a',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'e271c62c-1ceb-4b19-b699-5a88fed73139',
+            id: '6e6118b1-65cf-4383-b1a6-80158c816fd0',
             slug: 'cernuus',
             value: 'torrens'
           ),
@@ -2740,7 +2740,7 @@ req = Models::Operations::UpdateCommerceCollectionRequest.new(
     ],
     metadata: [
       Models::Shared::CommerceMetadata.new(
-        id: '0fbe44bb-4e7c-4606-8eed-ba4796bdc40a',
+        id: '0f71d858-5a3e-4c86-bcfc-b9e5f6ed3dd4',
         slug: 'velit',
         value: 'aureus'
       ),
@@ -2754,7 +2754,7 @@ req = Models::Operations::UpdateCommerceCollectionRequest.new(
       'comparo',
     ],
     type: Models::Shared::CommerceCollectionType::COLLECTION,
-    updated_at: DateTime.iso8601('2025-04-14T05:46:32.321Z')
+    updated_at: DateTime.iso8601('2025-04-14T17:03:51.905Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2803,9 +2803,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateCommerceInventoryRequest.new(
   commerce_inventory: Models::Shared::CommerceInventory.new(
     available: 337.0,
-    id: 'bae19843-33e5-4f7d-8791-fd51039258cd',
+    id: 'eee61fba-e541-4c6e-9b6a-c4e45d35b01f',
     metadata: [],
-    updated_at: DateTime.iso8601('2026-01-07T01:16:01.777Z')
+    updated_at: DateTime.iso8601('2026-01-07T19:05:04.678Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2858,7 +2858,7 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
     description: 'Abeo surculus custodia ventus solio.',
     duration: 104.0,
     global_code: '978-0-85270-680-0',
-    id: 'e9bd3c57-4cde-439b-a405-e3f9f49dd547',
+    id: 'c04b53e3-5536-40ee-8953-454ce1ad86e1',
     is_active: false,
     is_featured: false,
     is_taxable: true,
@@ -2867,10 +2867,10 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Eveniet acies.',
         height: 876.0,
-        id: '1b465cf8-e560-4cf1-8578-c9e6f61b0d1b',
+        id: 'f7535d9c-95a9-47c1-98cb-aeea1549cadc',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '399fe53c-62a7-4269-b6f7-fea8db1aa79f',
+            id: '3b0b4339-dc96-4568-a1e6-bcdd590c2e4a',
             slug: 'candidus',
             value: 'doloremque'
           ),
@@ -2883,10 +2883,10 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Comedo.',
         height: 651.0,
-        id: 'a1d50c39-5cba-4085-b98c-a94b8c6f64e0',
+        id: '63688540-2101-4c3c-a79c-4c44b0ca1301',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'ab96ded7-e6e3-4d5c-9a68-33fdac6a7259',
+            id: '7982cea0-e112-4ab1-8460-aefb11b7d609',
             slug: 'bis',
             value: 'somniculosus'
           ),
@@ -2903,7 +2903,7 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: 'a060b9fc-719e-42e6-86b1-bd97fc4c2021',
+        id: '81d6cef6-b5fa-43e3-b629-ab2bc9a92233',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'abstergo'
@@ -2926,7 +2926,7 @@ req = Models::Operations::UpdateCommerceItemRequest.new(
     ],
     total_stock: 682.0,
     type: 'SERVICE',
-    updated_at: DateTime.iso8601('2022-05-12T07:13:38.347Z'),
+    updated_at: DateTime.iso8601('2022-05-12T15:45:13.959Z'),
     vendor_name: 'Rohan - Pouros',
     weight: 37.0,
     weight_unit: Models::Shared::WeightUnit::OZ
@@ -2981,7 +2981,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
     created_at: DateTime.iso8601('2022-01-20T13:49:12.968Z'),
     description: 'Our dog-friendly Bacon ensures pessimistic comfort for your pets',
     height: 54.0,
-    id: '3c0b17b6-1a27-4a43-8949-66f472bf4ffb',
+    id: '086e6050-6b72-43b3-ad7d-da280821c7a2',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -2990,10 +2990,10 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Calcar delibero cursim summisse.',
         height: 961.0,
-        id: '4e65d75e-adf8-45b3-be7f-e8e141d87844',
+        id: '9ddb0289-43d8-41ec-891a-0eb30db1e183',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '59474ad6-e75f-4d6e-850a-4ffd980f4178',
+            id: 'ec22a919-cb9a-4e91-80bd-809b2b347f84',
             slug: 'illo',
             value: 'quia'
           ),
@@ -3010,7 +3010,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CommerceMetadataFormat::TEXT,
-        id: 'a45bfb7d-5856-4377-bf91-7fe301a05989',
+        id: '95e92786-83da-4a31-a304-637be0cc6aec',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'colligo'
@@ -3019,7 +3019,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
     name: 'Table',
     options: [
       Models::Shared::CommerceItemOption.new(
-        id: 'ababa42d-62a0-4e0a-a9a6-409bda8b49ea',
+        id: '6f50e431-43ae-401e-a7b2-e86d0dbee661',
         name: 'Color',
         position: 1.0,
         values: [
@@ -3027,7 +3027,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
         ]
       ),
       Models::Shared::CommerceItemOption.new(
-        id: '5de4a739-ec19-46b6-9609-0e758ab327c5',
+        id: '14c36338-39cf-4540-a4bd-1abc508d820f',
         name: 'Size',
         position: 2.0,
         values: [
@@ -3050,7 +3050,7 @@ req = Models::Operations::UpdateCommerceItemvariantRequest.new(
       'labore',
     ],
     total_stock: 436.0,
-    updated_at: DateTime.iso8601('2026-04-30T03:08:02.607Z'),
+    updated_at: DateTime.iso8601('2026-04-30T22:22:28.835Z'),
     weight: 46.0,
     weight_unit: Models::Shared::CommerceItemvariantWeightUnit::OZ,
     width: 40.0
@@ -3113,7 +3113,7 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
     created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
     currency: 'WST',
     description: 'Vulgaris cruciamentum hic numquam tutamen.',
-    id: 'bc64054e-d2fc-4324-a046-fc0011fc2786',
+    id: '12a7787f-fe67-4f35-b474-5ddcbf937c60',
     image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
     is_active: false,
     language_locale: 'cibus',
@@ -3124,10 +3124,10 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Amoveo cinis demulceo tutamen.',
         height: 283.0,
-        id: 'c6cdad7d-eccd-4252-a35b-5443d0e6af9e',
+        id: '2ecde894-c751-4ba9-a57d-4884cd329021',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'b46581af-d7f1-4b1c-a02c-28c496c0c49e',
+            id: 'feb57240-8e74-4e36-8422-3884375c0d1e',
             slug: 'taedium',
             value: 'censura'
           ),
@@ -3153,7 +3153,7 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
         type: Models::Shared::CommerceTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2024-05-11T01:54:54.983Z'),
+    updated_at: DateTime.iso8601('2024-05-11T09:31:07.846Z'),
     web_url: 'https://formal-declaration.info/'
   ),
   connection_id: '<id>',
@@ -3207,13 +3207,13 @@ req = Models::Operations::UpdateCommerceReservationRequest.new(
     guest_email: 'alford.schiller@icloud.com',
     guest_name: 'Alford Schiller',
     guest_phone: '(849) 626-2062',
-    id: 'cac75f03-3e90-4510-ad03-5de9ed73f6df',
+    id: '23bb7296-1390-4da8-a00c-60e819bd4142',
     metadata: [],
     notes: 'Despecto stultus calculus.',
     size: 10.0,
     start_at: DateTime.iso8601('2021-12-18T00:40:25.125Z'),
     status: Models::Shared::CommerceReservationStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-01-16T17:55:47.493Z'),
+    updated_at: DateTime.iso8601('2023-01-16T22:44:14.822Z'),
     url: 'https://wee-tuba.biz/'
   ),
   connection_id: '<id>',
@@ -3270,7 +3270,7 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
     content: 'Vix taedium thymum adipiscor amicitia.',
     created_at: DateTime.iso8601('2019-12-12T18:10:22.988Z'),
     helpful_votes: 66.0,
-    id: '7941def8-07b8-468a-997e-abe5a42b8d7b',
+    id: 'e0289005-7acc-4dc0-a5bb-df30d416c4df',
     is_featured: false,
     is_public: true,
     is_verified: false,
@@ -3278,10 +3278,10 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Teneo.',
         height: 749.0,
-        id: '4f14b9b4-0c0e-4254-9062-95dce71d7e4e',
+        id: '9ce5d6d4-8d53-460d-a038-8ee3511e3232',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'df58dae5-278a-4436-a39a-059fb60c4bb8',
+            id: 'f1a2c808-f3b6-4faa-8331-5d9c46feb961',
             slug: 'numquam',
             value: 'bos'
           ),
@@ -3294,10 +3294,10 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Ratione vulticulus arbitro ultio pauci.',
         height: 957.0,
-        id: '884fc6bd-d615-4e59-bc03-83eb2e81a0a0',
+        id: 'dbe1f77d-81b8-4a76-a28e-6b37876b3c94',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '951d5767-db6e-40bb-b20d-1244780742a3',
+            id: '9aa7bcd5-1b76-4343-b08c-7233e9b2603d',
             slug: 'timidus',
             value: 'sol'
           ),
@@ -3313,7 +3313,7 @@ req = Models::Operations::UpdateCommerceReviewRequest.new(
     status: Models::Shared::CommerceReviewStatus::APPROVED,
     title: 'Auxilium.',
     unhelpful_votes: 88.0,
-    updated_at: DateTime.iso8601('2025-10-09T10:38:58.861Z'),
+    updated_at: DateTime.iso8601('2025-10-10T05:00:16.115Z'),
     url: 'https://whispered-hawk.name',
     verified_purchase: true
   ),
@@ -3366,11 +3366,11 @@ req = Models::Operations::UpdateCommerceSaleschannelRequest.new(
     collections: [],
     created_at: DateTime.iso8601('2021-12-12T06:19:55.421Z'),
     description: 'Solus speciosus caveo aegrus.',
-    id: '79c672b1-9a0b-40b8-bcf6-9c83158051e7',
+    id: '12f15189-d9b3-4b0b-9a0e-a25211f9621b',
     is_active: false,
     metadata: [],
     slug: 'dapifer-utroque-denuncio',
-    updated_at: DateTime.iso8601('2025-03-07T02:19:31.926Z')
+    updated_at: DateTime.iso8601('2025-03-07T16:34:19.804Z')
   ),
   connection_id: '<id>',
   id: '<id>'

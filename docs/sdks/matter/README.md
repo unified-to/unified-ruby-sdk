@@ -35,11 +35,11 @@ res = s.matter.create_legal_matter(legal_matter: Models::Shared::LegalMatter.new
   created_at: DateTime.iso8601('2023-05-28T04:10:42.375Z'),
   currency: 'CRC',
   description: 'Arma currus curiositas utilis decor color summa peior occaecati.',
-  id: '662b0bb7-deb7-4db0-95db-91b2abb80a29',
+  id: '1f989429-b70b-425e-9b60-39299a863428',
   metadata: [],
   name: 'Spinka v. Dickinson Inc',
   number: '2023-3062',
-  opened_at: DateTime.iso8601('2023-07-07T01:50:23.918Z'),
+  opened_at: DateTime.iso8601('2023-07-07T02:31:05.635Z'),
   parties: [
     Models::Shared::LegalParty.new(
       description: 'Tremayne Spinka',
@@ -48,8 +48,8 @@ res = s.matter.create_legal_matter(legal_matter: Models::Shared::LegalMatter.new
   ],
   stage: 'recusandae',
   status: Models::Shared::LegalMatterStatus::OPEN,
-  statute_of_limitations_at: DateTime.iso8601('2029-10-08T10:35:38.684Z'),
-  updated_at: DateTime.iso8601('2023-07-19T19:30:41.004Z')
+  statute_of_limitations_at: DateTime.iso8601('2029-10-09T08:42:25.974Z'),
+  updated_at: DateTime.iso8601('2023-07-19T20:24:22.081Z')
 ), connection_id: '<id>')
 
 unless res.legal_matter.nil?
@@ -190,11 +190,11 @@ req = Models::Operations::PatchLegalMatterRequest.new(
     created_at: DateTime.iso8601('2023-05-28T04:10:42.375Z'),
     currency: 'CRC',
     description: 'Arma currus curiositas utilis decor color summa peior occaecati.',
-    id: '6ecbd95f-46b2-4057-a278-1eed31f06a00',
+    id: 'bbd7946e-9799-49e8-8620-e7fb386a0455',
     metadata: [],
     name: 'Spinka v. Dickinson Inc',
     number: '2023-3062',
-    opened_at: DateTime.iso8601('2023-07-07T01:50:23.918Z'),
+    opened_at: DateTime.iso8601('2023-07-07T02:31:05.636Z'),
     parties: [
       Models::Shared::LegalParty.new(
         description: 'Tremayne Spinka',
@@ -203,8 +203,8 @@ req = Models::Operations::PatchLegalMatterRequest.new(
     ],
     stage: 'recusandae',
     status: Models::Shared::LegalMatterStatus::OPEN,
-    statute_of_limitations_at: DateTime.iso8601('2029-10-08T10:35:38.696Z'),
-    updated_at: DateTime.iso8601('2023-07-19T19:30:41.004Z')
+    statute_of_limitations_at: DateTime.iso8601('2029-10-09T08:42:25.985Z'),
+    updated_at: DateTime.iso8601('2023-07-19T20:24:22.082Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -301,11 +301,11 @@ req = Models::Operations::UpdateLegalMatterRequest.new(
     created_at: DateTime.iso8601('2023-05-28T04:10:42.375Z'),
     currency: 'CRC',
     description: 'Arma currus curiositas utilis decor color summa peior occaecati.',
-    id: '6ecbd95f-46b2-4057-a278-1eed31f06a00',
+    id: 'bbd7946e-9799-49e8-8620-e7fb386a0455',
     metadata: [],
     name: 'Spinka v. Dickinson Inc',
     number: '2023-3062',
-    opened_at: DateTime.iso8601('2023-07-07T01:50:23.918Z'),
+    opened_at: DateTime.iso8601('2023-07-07T02:31:05.636Z'),
     parties: [
       Models::Shared::LegalParty.new(
         description: 'Tremayne Spinka',
@@ -314,8 +314,8 @@ req = Models::Operations::UpdateLegalMatterRequest.new(
     ],
     stage: 'recusandae',
     status: Models::Shared::LegalMatterStatus::OPEN,
-    statute_of_limitations_at: DateTime.iso8601('2029-10-08T10:35:38.696Z'),
-    updated_at: DateTime.iso8601('2023-07-19T19:30:41.004Z')
+    statute_of_limitations_at: DateTime.iso8601('2029-10-09T08:42:25.985Z'),
+    updated_at: DateTime.iso8601('2023-07-19T20:24:22.082Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -31,13 +31,13 @@ res = s.visitor.create_analytics_visitor(analytics_visitor: Models::Shared::Anal
   created_at: DateTime.iso8601('2020-04-16T20:29:48.281Z'),
   email: 'madisen.jenkins@icloud.com',
   first_seen_at: DateTime.iso8601('2020-04-16T20:29:48.281Z'),
-  id: '2a3c65b9-8772-42b5-9947-28c6bac5739f',
-  last_seen_at: DateTime.iso8601('2025-02-23T08:10:29.704Z'),
+  id: '65dce50c-640a-4afd-9d8b-182360ed9703',
+  last_seen_at: DateTime.iso8601('2025-02-24T00:15:56.355Z'),
   metadata: {
     'segment' => Models::Shared::PropertyAnalyticsVisitorMetadata.new,
   },
   total_events: 2916.0,
-  updated_at: DateTime.iso8601('2025-08-15T22:58:57.404Z')
+  updated_at: DateTime.iso8601('2025-08-16T16:38:54.833Z')
 ), connection_id: '<id>')
 
 unless res.analytics_visitor.nil?
@@ -174,13 +174,13 @@ req = Models::Operations::PatchAnalyticsVisitorRequest.new(
     created_at: DateTime.iso8601('2020-04-16T20:29:48.281Z'),
     email: 'madisen.jenkins@icloud.com',
     first_seen_at: DateTime.iso8601('2020-04-16T20:29:48.281Z'),
-    id: 'ac9768cb-abaf-40cc-a25c-ffac5c3fd782',
-    last_seen_at: DateTime.iso8601('2025-02-23T08:10:29.710Z'),
+    id: '4d8451c5-0e9a-45b4-aa81-d7079b21dfc9',
+    last_seen_at: DateTime.iso8601('2025-02-24T00:15:56.358Z'),
     metadata: {
       'segment' => Models::Shared::PropertyAnalyticsVisitorMetadata.new,
     },
     total_events: 2916.0,
-    updated_at: DateTime.iso8601('2025-08-15T22:58:57.410Z')
+    updated_at: DateTime.iso8601('2025-08-16T16:38:54.837Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -273,13 +273,13 @@ req = Models::Operations::UpdateAnalyticsVisitorRequest.new(
     created_at: DateTime.iso8601('2020-04-16T20:29:48.281Z'),
     email: 'madisen.jenkins@icloud.com',
     first_seen_at: DateTime.iso8601('2020-04-16T20:29:48.281Z'),
-    id: 'ac9768cb-abaf-40cc-a25c-ffac5c3fd782',
-    last_seen_at: DateTime.iso8601('2025-02-23T08:10:29.710Z'),
+    id: '4d8451c5-0e9a-45b4-aa81-d7079b21dfc9',
+    last_seen_at: DateTime.iso8601('2025-02-24T00:15:56.358Z'),
     metadata: {
       'segment' => Models::Shared::PropertyAnalyticsVisitorMetadata.new,
     },
     total_events: 2916.0,
-    updated_at: DateTime.iso8601('2025-08-15T22:58:57.410Z')
+    updated_at: DateTime.iso8601('2025-08-16T16:38:54.837Z')
   ),
   connection_id: '<id>',
   id: '<id>'

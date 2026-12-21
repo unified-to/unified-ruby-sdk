@@ -3807,3 +3807,11 @@ Based on:
 - Speakeasy CLI 1.814.7 (2.973.8) https://github.com/speakeasy-api/speakeasy
 ### Generated
 - [ruby v0.69.31] .
+
+## 2026-12-21 00:17:32
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.7 (2.973.8) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [ruby v0.69.32] .
