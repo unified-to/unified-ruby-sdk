@@ -36,7 +36,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.performance.create_performance_feedback(performance_feedback: Models::Shared::PerformanceFeedback.new(
   created_at: DateTime.iso8601('2023-04-11T16:21:53.862Z'),
-  id: '1b24d361-a131-4caf-80a9-1dd354c8e09e',
+  id: '980b01e5-dd65-467d-be24-5fd51d6fadae',
   is_visible: true,
   message: 'Aestus viscus curo iure cernuus contigo damno decor carpo succedo est tergiversatio.',
   metadata: [],
@@ -45,7 +45,7 @@ res = s.performance.create_performance_feedback(performance_feedback: Models::Sh
     'mathematics',
   ],
   type: Models::Shared::PerformanceFeedbackType::PRAISE,
-  updated_at: DateTime.iso8601('2025-10-14T22:56:13.279Z'),
+  updated_at: DateTime.iso8601('2025-10-16T04:46:30.475Z'),
   user_id: '<id>'
 ), connection_id: '<id>')
 
@@ -93,14 +93,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.performance.create_performance_goal(performance_goal: Models::Shared::PerformanceGoal.new(
   created_at: DateTime.iso8601('2020-01-09T20:43:07.380Z'),
   description: 'Vel facere valeo vallum degero vado thymum patruus.',
-  due_at: DateTime.iso8601('2026-09-25T19:13:34.575Z'),
-  id: '7cf9dcb1-2bcc-484b-ac71-83e70586cb50',
+  due_at: DateTime.iso8601('2026-09-27T13:36:46.871Z'),
+  id: 'e9d48b7e-3501-4a51-8bb5-36d258d9eaed',
   metadata: [],
   milestones: [
     Models::Shared::PerformanceGoalMilestone.new(
       current_value: 10.0,
-      due_at: DateTime.iso8601('2026-07-30T13:23:37.333Z'),
-      id: 'ce2c6274-c76c-49ab-b624-c224e4af8ca7',
+      due_at: DateTime.iso8601('2026-08-01T06:47:25.750Z'),
+      id: 'b910fff0-0b3d-4961-8d81-7428a3dd8639',
       is_completed: true,
       name: 'Balanced system-worthy collaboration',
       target_value: 32.0,
@@ -109,8 +109,8 @@ res = s.performance.create_performance_goal(performance_goal: Models::Shared::Pe
     ),
     Models::Shared::PerformanceGoalMilestone.new(
       current_value: 0.0,
-      due_at: DateTime.iso8601('2026-10-05T17:43:12.440Z'),
-      id: 'f9e75e58-95fa-4fbd-af5f-81ef3ba0d257',
+      due_at: DateTime.iso8601('2026-10-07T12:16:43.416Z'),
+      id: 'b76e1896-95b6-4286-801c-eb8b735b4f57',
       is_completed: true,
       name: 'Persevering zero tolerance forecast',
       target_value: 32.0,
@@ -119,8 +119,8 @@ res = s.performance.create_performance_goal(performance_goal: Models::Shared::Pe
     Models::Shared::PerformanceGoalMilestone.new(
       current_value: 31.0,
       description: 'Adiuvo ullus magnam eos cohors.',
-      due_at: DateTime.iso8601('2026-12-09T05:11:41.921Z'),
-      id: '3aee3c30-dc72-489f-93c2-392fd634bf12',
+      due_at: DateTime.iso8601('2026-12-11T00:52:07.224Z'),
+      id: '42e78145-bbb7-472f-8738-f569273f1a15',
       is_completed: true,
       name: 'Networked logistical toolset',
       target_value: 32.0,
@@ -129,10 +129,10 @@ res = s.performance.create_performance_goal(performance_goal: Models::Shared::Pe
   ],
   name: 'User-centric radical parallelism',
   progress: 3.0,
-  start_at: DateTime.iso8601('2025-09-10T09:50:37.791Z'),
+  start_at: DateTime.iso8601('2025-09-11T21:39:07.427Z'),
   status: Models::Shared::PerformanceGoalStatus::CLOSED,
   type: Models::Shared::PerformanceGoalSchemasType::COMPANY,
-  updated_at: DateTime.iso8601('2022-10-06T18:16:22.441Z'),
+  updated_at: DateTime.iso8601('2022-10-07T11:34:57.093Z'),
   weight: 5.0
 ), connection_id: '<id>')
 
@@ -530,14 +530,14 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
   performance_goal: Models::Shared::PerformanceGoal.new(
     created_at: DateTime.iso8601('2020-01-09T20:43:07.380Z'),
     description: 'Vel facere valeo vallum degero vado thymum patruus.',
-    due_at: DateTime.iso8601('2026-09-25T19:13:34.585Z'),
-    id: 'd6614b3c-892b-42db-b465-9ab9e6432450',
+    due_at: DateTime.iso8601('2026-09-27T13:36:46.878Z'),
+    id: '07010dc8-93a0-4a1e-8c3e-3a5acbf96f57',
     metadata: [],
     milestones: [
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 10.0,
-        due_at: DateTime.iso8601('2026-07-30T13:23:37.342Z'),
-        id: '1ed64888-c36b-4323-bfd1-b9e0cabfa605',
+        due_at: DateTime.iso8601('2026-08-01T06:47:25.757Z'),
+        id: 'cc54dd20-eed9-4bd8-924e-628b3eb77100',
         is_completed: true,
         name: 'Balanced system-worthy collaboration',
         target_value: 32.0,
@@ -546,8 +546,8 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
       ),
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 0.0,
-        due_at: DateTime.iso8601('2026-10-05T17:43:12.449Z'),
-        id: '8b9be57c-3aac-4730-afae-9aa2855d363c',
+        due_at: DateTime.iso8601('2026-10-07T12:16:43.423Z'),
+        id: '543471cf-e738-49b2-b645-4a1946d2411a',
         is_completed: true,
         name: 'Persevering zero tolerance forecast',
         target_value: 32.0,
@@ -556,8 +556,8 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 31.0,
         description: 'Adiuvo ullus magnam eos cohors.',
-        due_at: DateTime.iso8601('2026-12-09T05:11:41.931Z'),
-        id: '180db11b-87f8-41ae-8d3b-7c6d6d7bc2ce',
+        due_at: DateTime.iso8601('2026-12-11T00:52:07.230Z'),
+        id: '1e672932-8a96-4d97-84f6-3221456ea496',
         is_completed: true,
         name: 'Networked logistical toolset',
         target_value: 32.0,
@@ -566,10 +566,10 @@ req = Models::Operations::PatchPerformanceGoalRequest.new(
     ],
     name: 'User-centric radical parallelism',
     progress: 3.0,
-    start_at: DateTime.iso8601('2025-09-10T09:50:37.799Z'),
+    start_at: DateTime.iso8601('2025-09-11T21:39:07.433Z'),
     status: Models::Shared::PerformanceGoalStatus::CLOSED,
     type: Models::Shared::PerformanceGoalSchemasType::COMPANY,
-    updated_at: DateTime.iso8601('2022-10-06T18:16:22.445Z'),
+    updated_at: DateTime.iso8601('2022-10-07T11:34:57.096Z'),
     weight: 5.0
   ),
   connection_id: '<id>',
@@ -662,14 +662,14 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
   performance_goal: Models::Shared::PerformanceGoal.new(
     created_at: DateTime.iso8601('2020-01-09T20:43:07.380Z'),
     description: 'Vel facere valeo vallum degero vado thymum patruus.',
-    due_at: DateTime.iso8601('2026-09-25T19:13:34.585Z'),
-    id: 'd6614b3c-892b-42db-b465-9ab9e6432450',
+    due_at: DateTime.iso8601('2026-09-27T13:36:46.878Z'),
+    id: '07010dc8-93a0-4a1e-8c3e-3a5acbf96f57',
     metadata: [],
     milestones: [
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 10.0,
-        due_at: DateTime.iso8601('2026-07-30T13:23:37.342Z'),
-        id: '1ed64888-c36b-4323-bfd1-b9e0cabfa605',
+        due_at: DateTime.iso8601('2026-08-01T06:47:25.757Z'),
+        id: 'cc54dd20-eed9-4bd8-924e-628b3eb77100',
         is_completed: true,
         name: 'Balanced system-worthy collaboration',
         target_value: 32.0,
@@ -678,8 +678,8 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
       ),
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 0.0,
-        due_at: DateTime.iso8601('2026-10-05T17:43:12.449Z'),
-        id: '8b9be57c-3aac-4730-afae-9aa2855d363c',
+        due_at: DateTime.iso8601('2026-10-07T12:16:43.423Z'),
+        id: '543471cf-e738-49b2-b645-4a1946d2411a',
         is_completed: true,
         name: 'Persevering zero tolerance forecast',
         target_value: 32.0,
@@ -688,8 +688,8 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
       Models::Shared::PerformanceGoalMilestone.new(
         current_value: 31.0,
         description: 'Adiuvo ullus magnam eos cohors.',
-        due_at: DateTime.iso8601('2026-12-09T05:11:41.931Z'),
-        id: '180db11b-87f8-41ae-8d3b-7c6d6d7bc2ce',
+        due_at: DateTime.iso8601('2026-12-11T00:52:07.230Z'),
+        id: '1e672932-8a96-4d97-84f6-3221456ea496',
         is_completed: true,
         name: 'Networked logistical toolset',
         target_value: 32.0,
@@ -698,10 +698,10 @@ req = Models::Operations::UpdatePerformanceGoalRequest.new(
     ],
     name: 'User-centric radical parallelism',
     progress: 3.0,
-    start_at: DateTime.iso8601('2025-09-10T09:50:37.799Z'),
+    start_at: DateTime.iso8601('2025-09-11T21:39:07.433Z'),
     status: Models::Shared::PerformanceGoalStatus::CLOSED,
     type: Models::Shared::PerformanceGoalSchemasType::COMPANY,
-    updated_at: DateTime.iso8601('2022-10-06T18:16:22.445Z'),
+    updated_at: DateTime.iso8601('2022-10-07T11:34:57.096Z'),
     weight: 5.0
   ),
   connection_id: '<id>',

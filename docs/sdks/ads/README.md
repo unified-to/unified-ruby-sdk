@@ -98,11 +98,11 @@ res = s.ads.create_ads_ad(ads_ad: Models::Shared::AdsAd.new(
   description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
   effective_status: Models::Shared::EffectiveStatus::REMOVED,
   final_url: 'https://tight-horde.biz',
-  id: 'fb97fbb7-c4ac-4215-82f8-2345b929e3fc',
+  id: '0bda3a40-358e-438e-b847-63bffc542dea',
   metadata: [],
   name: 'Rau, Runolfsson and Leannon',
   status: Models::Shared::AdsAdStatus::ARCHIVED,
-  updated_at: DateTime.iso8601('2024-07-13T01:25:57.061Z')
+  updated_at: DateTime.iso8601('2024-07-13T19:19:11.601Z')
 ), connection_id: '<id>')
 
 unless res.ads_ad.nil?
@@ -153,13 +153,13 @@ res = s.ads.create_ads_asset(ads_asset: Models::Shared::AdsAsset.new(
     'talus coma alienus',
   ],
   final_url: 'https://distant-rosemary.org/',
-  id: '8ee6bc5c-c756-4b9a-9c53-6616d6326896',
+  id: '7eb6d716-003a-4a26-b9c5-f66054485a87',
   is_organization_level: false,
   metadata: [],
   name: 'Gibson and Sons',
   text: 'Shop now',
   type: Models::Shared::AdsAssetType::SITELINK,
-  updated_at: DateTime.iso8601('2020-07-11T14:10:03.860Z')
+  updated_at: DateTime.iso8601('2020-07-11T16:03:16.383Z')
 ), connection_id: '<id>')
 
 unless res.ads_asset.nil?
@@ -205,7 +205,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.ads.create_ads_audience(ads_audience: Models::Shared::AdsAudience.new(
   created_at: DateTime.iso8601('2023-11-10T10:18:59.315Z'),
-  id: 'b74be5a2-c6cf-4d48-bf29-7f614d0f1177',
+  id: 'b6fffa45-97e9-4d15-8278-b9c1c02952f2',
   is_read_only: false,
   match_rate_percent: 32.0,
   membership_duration_days: 30.0,
@@ -214,7 +214,7 @@ res = s.ads.create_ads_audience(ads_audience: Models::Shared::AdsAudience.new(
   size: 352_652.0,
   status: Models::Shared::AdsAudienceStatus::ACTIVE,
   type: Models::Shared::AdsAudienceType::LOOKALIKE,
-  updated_at: DateTime.iso8601('2024-09-21T04:44:47.933Z')
+  updated_at: DateTime.iso8601('2024-09-21T16:56:33.488Z')
 ), connection_id: '<id>')
 
 unless res.ads_audience.nil?
@@ -261,7 +261,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.ads.create_ads_audiencemember(ads_audiencemember: Models::Shared::AdsAudiencemember.new(
   action: Models::Shared::Action::ADD,
   created_at: DateTime.iso8601('2021-05-06T13:32:24.653Z'),
-  id: 'e75216f6-52d1-494e-9a8e-ce58445931d5',
+  id: '7750ba80-4838-4b6b-89b5-28357117c1c1',
   is_hashed: false,
   member_count: 4.0,
   members: [
@@ -315,7 +315,7 @@ res = s.ads.create_ads_audiencemember(ads_audiencemember: Models::Shared::AdsAud
     ),
   ],
   metadata: [],
-  updated_at: DateTime.iso8601('2025-07-07T02:10:14.090Z')
+  updated_at: DateTime.iso8601('2025-07-08T10:41:26.776Z')
 ), connection_id: '<id>')
 
 unless res.ads_audiencemember.nil?
@@ -366,18 +366,18 @@ res = s.ads.create_ads_campaign(ads_campaign: Models::Shared::AdsCampaign.new(
   created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
   currency: 'USD',
   effective_status: Models::Shared::AdsCampaignEffectiveStatus::NOT_ELIGIBLE,
-  end_at: DateTime.iso8601('2025-07-12T03:54:35.125Z'),
-  id: '5681540f-8ec5-4a4c-bc6b-ef73fa1f1d21',
+  end_at: DateTime.iso8601('2025-07-13T09:59:21.656Z'),
+  id: 'f42ce853-da4c-4c7b-af80-648f2b7f5849',
   labels: [
     'adsuesco',
   ],
   metadata: [],
   name: 'Davis-Ziemann - Gerhold',
-  start_at: DateTime.iso8601('2022-07-23T17:23:48.838Z'),
+  start_at: DateTime.iso8601('2022-07-23T19:03:26.011Z'),
   status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
   targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
   total_spend_amount: 2349.8_642_875_347_286,
-  updated_at: DateTime.iso8601('2026-02-19T18:13:07.283Z')
+  updated_at: DateTime.iso8601('2026-02-21T06:07:54.252Z')
 ), connection_id: '<id>')
 
 unless res.ads_campaign.nil?
@@ -427,14 +427,14 @@ res = s.ads.create_ads_conversion(ads_conversion: Models::Shared::AdsConversion.
   created_at: DateTime.iso8601('2023-01-11T01:33:27.791Z'),
   currency: 'USD',
   default_value_amount: 61.52_031_909_348_443,
-  id: '99474655-8c50-42c7-bfd5-9c2dd6c16c64',
+  id: 'a5e1b3e7-6d42-49db-9636-d434baf6b19d',
   metadata: [],
   name: 'Phone call',
   post_click_window_days: 30.0,
   post_view_window_days: 1.0,
   status: Models::Shared::AdsConversionStatus::ACTIVE,
   type: Models::Shared::AdsConversionType::OTHER,
-  updated_at: DateTime.iso8601('2026-10-25T19:51:02.699Z'),
+  updated_at: DateTime.iso8601('2026-10-27T14:01:43.614Z'),
   url_rules: [
     Models::Shared::AdsConversionUrlRule.new(
       match_type: Models::Shared::MatchType::CONTAINS,
@@ -495,7 +495,7 @@ res = s.ads.create_ads_conversionevent(ads_conversionevent: Models::Shared::AdsC
     'Giuseppe71@gmail.com',
   ],
   event_identifier: '43af85e4-db0e-4351-968f-8df92f480f7e',
-  id: '017d2f6d-df7f-4a95-bf6d-485d08af1254',
+  id: 'c915e2e0-c544-4130-8ee1-6ea0f7d90340',
   items: [
     Models::Shared::AdsConversioneventItem.new(
       identifier: 'uVc1e9Ay',
@@ -509,7 +509,7 @@ res = s.ads.create_ads_conversionevent(ads_conversionevent: Models::Shared::AdsC
   source: Models::Shared::Source::WEBSITE,
   source_url: 'https://circular-mixture.name/',
   type: Models::Shared::AdsConversioneventType::CONVERSION,
-  updated_at: DateTime.iso8601('2024-10-17T02:45:57.597Z'),
+  updated_at: DateTime.iso8601('2024-10-17T23:39:29.803Z'),
   user_agent: 'Mozilla/5.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0)',
   value_amount: 23.588_218_060_322_106
 ), connection_id: '<id>')
@@ -557,7 +557,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.ads.create_ads_creative(ads_creative: Models::Shared::AdsCreative.new(
   created_at: DateTime.iso8601('2020-02-17T11:24:51.093Z'),
-  id: 'b0629a0b-e23a-4946-8783-dc3e055966e7',
+  id: '1577d041-b173-40ce-9f7b-2d2a70d5bdee',
   labels: [
     'ventosus',
     'in',
@@ -566,7 +566,7 @@ res = s.ads.create_ads_creative(ads_creative: Models::Shared::AdsCreative.new(
   metadata: [],
   name: 'Sauer, Stiedemann and Bauch',
   status: Models::Shared::AdsCreativeStatus::PAUSED,
-  updated_at: DateTime.iso8601('2021-07-09T23:44:12.567Z')
+  updated_at: DateTime.iso8601('2021-07-10T08:40:01.471Z')
 ), connection_id: '<id>')
 
 unless res.ads_creative.nil?
@@ -618,16 +618,16 @@ res = s.ads.create_ads_group(ads_group: Models::Shared::AdsGroup.new(
   created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
   currency: 'USD',
   effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-  end_at: DateTime.iso8601('2026-08-21T09:41:52.760Z'),
+  end_at: DateTime.iso8601('2026-08-23T03:34:35.980Z'),
   final_url: 'https://extra-large-fort.info',
-  id: 'ea55fb7f-9eb7-40e7-a9a8-c6d29a1aac9f',
+  id: '0064bfba-0b2a-4bb5-81e4-8517b347dd41',
   language_locale: 'fr-FR',
   metadata: [],
   name: 'Shanahan, Schumm and Emard',
-  start_at: DateTime.iso8601('2026-03-03T18:48:44.078Z'),
+  start_at: DateTime.iso8601('2026-03-05T09:53:14.420Z'),
   status: Models::Shared::AdsGroupStatus::PROCESSING,
   targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-  updated_at: DateTime.iso8601('2022-02-02T15:38:46.679Z')
+  updated_at: DateTime.iso8601('2022-02-03T06:14:09.685Z')
 ), connection_id: '<id>')
 
 unless res.ads_group.nil?
@@ -673,11 +673,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.ads.create_ads_insertionorder(ads_insertionorder: Models::Shared::AdsInsertionorder.new(
   created_at: DateTime.iso8601('2021-04-10T06:57:36.611Z'),
-  id: 'f184ab84-15c5-4ab3-8c78-90c84114bf4b',
+  id: 'cbd81249-91cc-4fde-8d2f-8501034301ae',
   metadata: [],
   name: 'Barton, Gorczany and Marks',
   status: Models::Shared::AdsInsertionorderStatus::UNSPECIFIED,
-  updated_at: DateTime.iso8601('2021-04-29T09:01:04.276Z')
+  updated_at: DateTime.iso8601('2021-04-29T09:25:13.309Z')
 ), connection_id: '<id>')
 
 unless res.ads_insertionorder.nil?
@@ -726,14 +726,14 @@ res = s.ads.create_ads_keyword(ads_keyword: Models::Shared::AdsKeyword.new(
   bid_amount: 1.4_326_869_390_904_902,
   created_at: DateTime.iso8601('2019-02-09T06:31:13.682Z'),
   final_url: 'https://focused-utilization.info/',
-  id: '10b20846-c019-49a5-99d8-c64f0a156153',
+  id: '8eb3bd37-03e1-4a0b-b596-5289e190c9c3',
   is_negative: false,
   match_type: Models::Shared::AdsKeywordMatchType::PHRASE,
   metadata: [],
   quality_score: 10.0,
   status: Models::Shared::AdsKeywordStatus::PAUSED,
   text: 'trail running shoes',
-  updated_at: DateTime.iso8601('2020-12-17T09:03:28.009Z')
+  updated_at: DateTime.iso8601('2020-12-17T19:24:10.491Z')
 ), connection_id: '<id>')
 
 unless res.ads_keyword.nil?
@@ -781,13 +781,13 @@ res = s.ads.create_ads_organization(ads_organization: Models::Shared::AdsOrganiz
   account_number: 'TgWQyrQXzW',
   created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
   currency: 'USD',
-  id: '85650331-e94d-4192-8c03-188b733d3794',
+  id: '86a6dae2-62b7-4852-adb5-2fd5307f0dc7',
   managers: [],
   metadata: [],
   name: 'Ullrich, Collier and Metz',
   status: Models::Shared::AdsOrganizationStatus::PROCESSING,
   timezone: 'Pacific/Kanton',
-  updated_at: DateTime.iso8601('2026-05-22T18:12:27.612Z')
+  updated_at: DateTime.iso8601('2026-05-24T10:06:30.929Z')
 ), connection_id: '<id>')
 
 unless res.ads_organization.nil?
@@ -2017,11 +2017,11 @@ req = Models::Operations::PatchAdsAdRequest.new(
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
     effective_status: Models::Shared::EffectiveStatus::REMOVED,
     final_url: 'https://tight-horde.biz',
-    id: 'e4b3fa2b-723c-4904-9ff7-153f02dda77d',
+    id: '951ca079-4d1d-4c02-833e-3ff7b075bc81',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-13T01:25:57.067Z')
+    updated_at: DateTime.iso8601('2024-07-13T19:19:11.605Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2075,13 +2075,13 @@ req = Models::Operations::PatchAdsAssetRequest.new(
       'talus coma alienus',
     ],
     final_url: 'https://distant-rosemary.org/',
-    id: 'fe008845-613a-4292-849a-6b187e245917',
+    id: '53d7e8a2-3d19-459b-9169-45b73519c0b5',
     is_organization_level: false,
     metadata: [],
     name: 'Gibson and Sons',
     text: 'Shop now',
     type: Models::Shared::AdsAssetType::SITELINK,
-    updated_at: DateTime.iso8601('2020-07-11T14:10:03.861Z')
+    updated_at: DateTime.iso8601('2020-07-11T16:03:16.384Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2130,7 +2130,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAdsAudienceRequest.new(
   ads_audience: Models::Shared::AdsAudience.new(
     created_at: DateTime.iso8601('2023-11-10T10:18:59.315Z'),
-    id: 'e747a46a-7418-40a7-a957-33a4427b3412',
+    id: '9185b079-c0e4-4d63-9006-954f6def2919',
     is_read_only: false,
     match_rate_percent: 32.0,
     membership_duration_days: 30.0,
@@ -2139,7 +2139,7 @@ req = Models::Operations::PatchAdsAudienceRequest.new(
     size: 352_652.0,
     status: Models::Shared::AdsAudienceStatus::ACTIVE,
     type: Models::Shared::AdsAudienceType::LOOKALIKE,
-    updated_at: DateTime.iso8601('2024-09-21T04:44:47.951Z')
+    updated_at: DateTime.iso8601('2024-09-21T16:56:33.501Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2193,18 +2193,18 @@ req = Models::Operations::PatchAdsCampaignRequest.new(
     created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsCampaignEffectiveStatus::NOT_ELIGIBLE,
-    end_at: DateTime.iso8601('2025-07-12T03:54:35.173Z'),
-    id: '717dbcb9-e30c-46ab-96fa-34b9806b26d9',
+    end_at: DateTime.iso8601('2025-07-13T09:59:21.695Z'),
+    id: '328165ae-8dd8-4c42-8fc4-9dee9f0eb3db',
     labels: [
       'adsuesco',
     ],
     metadata: [],
     name: 'Davis-Ziemann - Gerhold',
-    start_at: DateTime.iso8601('2022-07-23T17:23:48.840Z'),
+    start_at: DateTime.iso8601('2022-07-23T19:03:26.013Z'),
     status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
     targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
     total_spend_amount: 2349.8_642_875_347_286,
-    updated_at: DateTime.iso8601('2026-02-19T18:13:07.340Z')
+    updated_at: DateTime.iso8601('2026-02-21T06:07:54.298Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2257,14 +2257,14 @@ req = Models::Operations::PatchAdsConversionRequest.new(
     created_at: DateTime.iso8601('2023-01-11T01:33:27.791Z'),
     currency: 'USD',
     default_value_amount: 61.52_031_909_348_443,
-    id: 'ac0f8182-fa80-4d0f-a8e3-0cbb0ea54b98',
+    id: 'f5c15c7a-6d6b-49d7-aaea-ca601914a6c5',
     metadata: [],
     name: 'Phone call',
     post_click_window_days: 30.0,
     post_view_window_days: 1.0,
     status: Models::Shared::AdsConversionStatus::ACTIVE,
     type: Models::Shared::AdsConversionType::OTHER,
-    updated_at: DateTime.iso8601('2026-10-25T19:51:02.708Z'),
+    updated_at: DateTime.iso8601('2026-10-27T14:01:43.619Z'),
     url_rules: [
       Models::Shared::AdsConversionUrlRule.new(
         match_type: Models::Shared::MatchType::CONTAINS,
@@ -2319,7 +2319,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAdsCreativeRequest.new(
   ads_creative: Models::Shared::AdsCreative.new(
     created_at: DateTime.iso8601('2020-02-17T11:24:51.093Z'),
-    id: '7626021a-a17e-403a-b25a-1496c2bcae9a',
+    id: '35a94e98-2c8f-4d38-918a-00e065cd88eb',
     labels: [
       'ventosus',
       'in',
@@ -2328,7 +2328,7 @@ req = Models::Operations::PatchAdsCreativeRequest.new(
     metadata: [],
     name: 'Sauer, Stiedemann and Bauch',
     status: Models::Shared::AdsCreativeStatus::PAUSED,
-    updated_at: DateTime.iso8601('2021-07-09T23:44:12.570Z')
+    updated_at: DateTime.iso8601('2021-07-10T08:40:01.474Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2383,16 +2383,16 @@ req = Models::Operations::PatchAdsGroupRequest.new(
     created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-    end_at: DateTime.iso8601('2026-08-21T09:41:52.835Z'),
+    end_at: DateTime.iso8601('2026-08-23T03:34:36.049Z'),
     final_url: 'https://extra-large-fort.info',
-    id: '973d9f97-5b37-4a7b-a97c-4bb6528dcf97',
+    id: '8bae0248-c3a2-47ef-8cf7-df405c473dbf',
     language_locale: 'fr-FR',
     metadata: [],
     name: 'Shanahan, Schumm and Emard',
-    start_at: DateTime.iso8601('2026-03-03T18:48:44.147Z'),
+    start_at: DateTime.iso8601('2026-03-05T09:53:14.485Z'),
     status: Models::Shared::AdsGroupStatus::PROCESSING,
     targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-    updated_at: DateTime.iso8601('2022-02-02T15:38:46.704Z')
+    updated_at: DateTime.iso8601('2022-02-03T06:14:09.710Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2441,11 +2441,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAdsInsertionorderRequest.new(
   ads_insertionorder: Models::Shared::AdsInsertionorder.new(
     created_at: DateTime.iso8601('2021-04-10T06:57:36.611Z'),
-    id: 'bc51dc1b-8dff-4b56-9ebe-eb080cd94927',
+    id: 'c20e527d-2b35-469d-a688-58076247b940',
     metadata: [],
     name: 'Barton, Gorczany and Marks',
     status: Models::Shared::AdsInsertionorderStatus::UNSPECIFIED,
-    updated_at: DateTime.iso8601('2021-04-29T09:01:04.277Z')
+    updated_at: DateTime.iso8601('2021-04-29T09:25:13.309Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2497,14 +2497,14 @@ req = Models::Operations::PatchAdsKeywordRequest.new(
     bid_amount: 1.4_326_869_390_904_902,
     created_at: DateTime.iso8601('2019-02-09T06:31:13.682Z'),
     final_url: 'https://focused-utilization.info/',
-    id: '1d3d2515-158d-4b69-998b-1ea701bec73d',
+    id: '591a6bcc-e4bc-4273-b04f-30b4ceaa7e21',
     is_negative: false,
     match_type: Models::Shared::AdsKeywordPatchMatchType::PHRASE,
     metadata: [],
     quality_score: 10.0,
     status: Models::Shared::AdsKeywordPatchStatus::PAUSED,
     text: 'trail running shoes',
-    updated_at: DateTime.iso8601('2020-12-17T09:03:28.011Z')
+    updated_at: DateTime.iso8601('2020-12-17T19:24:10.494Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2555,13 +2555,13 @@ req = Models::Operations::PatchAdsOrganizationRequest.new(
     account_number: 'TgWQyrQXzW',
     created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
     currency: 'USD',
-    id: '64dba2ea-99be-4ad5-a553-d70bf1573604',
+    id: 'f295620c-24ea-40f5-b9db-ac9f30d1d51f',
     managers: [],
     metadata: [],
     name: 'Ullrich, Collier and Metz',
     status: Models::Shared::AdsOrganizationStatus::PROCESSING,
     timezone: 'Pacific/Kanton',
-    updated_at: DateTime.iso8601('2026-05-22T18:12:27.619Z')
+    updated_at: DateTime.iso8601('2026-05-24T10:06:30.934Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2995,11 +2995,11 @@ req = Models::Operations::UpdateAdsAdRequest.new(
     description: 'Adulescens cursim clam vorago fugiat amitto tardus bibo.',
     effective_status: Models::Shared::EffectiveStatus::REMOVED,
     final_url: 'https://tight-horde.biz',
-    id: 'e4b3fa2b-723c-4904-9ff7-153f02dda77d',
+    id: '951ca079-4d1d-4c02-833e-3ff7b075bc81',
     metadata: [],
     name: 'Rau, Runolfsson and Leannon',
     status: Models::Shared::AdsAdStatus::ARCHIVED,
-    updated_at: DateTime.iso8601('2024-07-13T01:25:57.067Z')
+    updated_at: DateTime.iso8601('2024-07-13T19:19:11.605Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3053,13 +3053,13 @@ req = Models::Operations::UpdateAdsAssetRequest.new(
       'talus coma alienus',
     ],
     final_url: 'https://distant-rosemary.org/',
-    id: 'fe008845-613a-4292-849a-6b187e245917',
+    id: '53d7e8a2-3d19-459b-9169-45b73519c0b5',
     is_organization_level: false,
     metadata: [],
     name: 'Gibson and Sons',
     text: 'Shop now',
     type: Models::Shared::AdsAssetType::SITELINK,
-    updated_at: DateTime.iso8601('2020-07-11T14:10:03.861Z')
+    updated_at: DateTime.iso8601('2020-07-11T16:03:16.384Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3108,7 +3108,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAdsAudienceRequest.new(
   ads_audience: Models::Shared::AdsAudience.new(
     created_at: DateTime.iso8601('2023-11-10T10:18:59.315Z'),
-    id: 'e747a46a-7418-40a7-a957-33a4427b3412',
+    id: '9185b079-c0e4-4d63-9006-954f6def2919',
     is_read_only: false,
     match_rate_percent: 32.0,
     membership_duration_days: 30.0,
@@ -3117,7 +3117,7 @@ req = Models::Operations::UpdateAdsAudienceRequest.new(
     size: 352_652.0,
     status: Models::Shared::AdsAudienceStatus::ACTIVE,
     type: Models::Shared::AdsAudienceType::LOOKALIKE,
-    updated_at: DateTime.iso8601('2024-09-21T04:44:47.951Z')
+    updated_at: DateTime.iso8601('2024-09-21T16:56:33.501Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3171,18 +3171,18 @@ req = Models::Operations::UpdateAdsCampaignRequest.new(
     created_at: DateTime.iso8601('2022-05-21T08:51:41.868Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsCampaignEffectiveStatus::NOT_ELIGIBLE,
-    end_at: DateTime.iso8601('2025-07-12T03:54:35.173Z'),
-    id: '717dbcb9-e30c-46ab-96fa-34b9806b26d9',
+    end_at: DateTime.iso8601('2025-07-13T09:59:21.695Z'),
+    id: '328165ae-8dd8-4c42-8fc4-9dee9f0eb3db',
     labels: [
       'adsuesco',
     ],
     metadata: [],
     name: 'Davis-Ziemann - Gerhold',
-    start_at: DateTime.iso8601('2022-07-23T17:23:48.840Z'),
+    start_at: DateTime.iso8601('2022-07-23T19:03:26.013Z'),
     status: Models::Shared::AdsCampaignStatus::PROCESSING_FAILED,
     targeting: Models::Shared::PropertyAdsCampaignTargeting.new,
     total_spend_amount: 2349.8_642_875_347_286,
-    updated_at: DateTime.iso8601('2026-02-19T18:13:07.340Z')
+    updated_at: DateTime.iso8601('2026-02-21T06:07:54.298Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3235,14 +3235,14 @@ req = Models::Operations::UpdateAdsConversionRequest.new(
     created_at: DateTime.iso8601('2023-01-11T01:33:27.791Z'),
     currency: 'USD',
     default_value_amount: 61.52_031_909_348_443,
-    id: 'ac0f8182-fa80-4d0f-a8e3-0cbb0ea54b98',
+    id: 'f5c15c7a-6d6b-49d7-aaea-ca601914a6c5',
     metadata: [],
     name: 'Phone call',
     post_click_window_days: 30.0,
     post_view_window_days: 1.0,
     status: Models::Shared::AdsConversionStatus::ACTIVE,
     type: Models::Shared::AdsConversionType::OTHER,
-    updated_at: DateTime.iso8601('2026-10-25T19:51:02.708Z'),
+    updated_at: DateTime.iso8601('2026-10-27T14:01:43.619Z'),
     url_rules: [
       Models::Shared::AdsConversionUrlRule.new(
         match_type: Models::Shared::MatchType::CONTAINS,
@@ -3297,7 +3297,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAdsCreativeRequest.new(
   ads_creative: Models::Shared::AdsCreative.new(
     created_at: DateTime.iso8601('2020-02-17T11:24:51.093Z'),
-    id: '7626021a-a17e-403a-b25a-1496c2bcae9a',
+    id: '35a94e98-2c8f-4d38-918a-00e065cd88eb',
     labels: [
       'ventosus',
       'in',
@@ -3306,7 +3306,7 @@ req = Models::Operations::UpdateAdsCreativeRequest.new(
     metadata: [],
     name: 'Sauer, Stiedemann and Bauch',
     status: Models::Shared::AdsCreativeStatus::PAUSED,
-    updated_at: DateTime.iso8601('2021-07-09T23:44:12.570Z')
+    updated_at: DateTime.iso8601('2021-07-10T08:40:01.474Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3361,16 +3361,16 @@ req = Models::Operations::UpdateAdsGroupRequest.new(
     created_at: DateTime.iso8601('2019-08-29T17:59:41.045Z'),
     currency: 'USD',
     effective_status: Models::Shared::AdsGroupEffectiveStatus::PAUSED,
-    end_at: DateTime.iso8601('2026-08-21T09:41:52.835Z'),
+    end_at: DateTime.iso8601('2026-08-23T03:34:36.049Z'),
     final_url: 'https://extra-large-fort.info',
-    id: '973d9f97-5b37-4a7b-a97c-4bb6528dcf97',
+    id: '8bae0248-c3a2-47ef-8cf7-df405c473dbf',
     language_locale: 'fr-FR',
     metadata: [],
     name: 'Shanahan, Schumm and Emard',
-    start_at: DateTime.iso8601('2026-03-03T18:48:44.147Z'),
+    start_at: DateTime.iso8601('2026-03-05T09:53:14.485Z'),
     status: Models::Shared::AdsGroupStatus::PROCESSING,
     targeting: Models::Shared::PropertyAdsGroupTargeting.new,
-    updated_at: DateTime.iso8601('2022-02-02T15:38:46.704Z')
+    updated_at: DateTime.iso8601('2022-02-03T06:14:09.710Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3419,11 +3419,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAdsInsertionorderRequest.new(
   ads_insertionorder: Models::Shared::AdsInsertionorder.new(
     created_at: DateTime.iso8601('2021-04-10T06:57:36.611Z'),
-    id: 'bc51dc1b-8dff-4b56-9ebe-eb080cd94927',
+    id: 'c20e527d-2b35-469d-a688-58076247b940',
     metadata: [],
     name: 'Barton, Gorczany and Marks',
     status: Models::Shared::AdsInsertionorderStatus::UNSPECIFIED,
-    updated_at: DateTime.iso8601('2021-04-29T09:01:04.277Z')
+    updated_at: DateTime.iso8601('2021-04-29T09:25:13.309Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3475,14 +3475,14 @@ req = Models::Operations::UpdateAdsKeywordRequest.new(
     bid_amount: 1.4_326_869_390_904_902,
     created_at: DateTime.iso8601('2019-02-09T06:31:13.682Z'),
     final_url: 'https://focused-utilization.info/',
-    id: 'a6a4d496-6500-40f9-82d1-2f66176ac922',
+    id: 'c5380521-a64e-4c56-84cf-30c142f0c41c',
     is_negative: false,
     match_type: Models::Shared::AdsKeywordMatchType::PHRASE,
     metadata: [],
     quality_score: 10.0,
     status: Models::Shared::AdsKeywordStatus::PAUSED,
     text: 'trail running shoes',
-    updated_at: DateTime.iso8601('2020-12-17T09:03:28.010Z')
+    updated_at: DateTime.iso8601('2020-12-17T19:24:10.493Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -3533,13 +3533,13 @@ req = Models::Operations::UpdateAdsOrganizationRequest.new(
     account_number: 'TgWQyrQXzW',
     created_at: DateTime.iso8601('2020-07-23T21:47:11.440Z'),
     currency: 'USD',
-    id: '64dba2ea-99be-4ad5-a553-d70bf1573604',
+    id: 'f295620c-24ea-40f5-b9db-ac9f30d1d51f',
     managers: [],
     metadata: [],
     name: 'Ullrich, Collier and Metz',
     status: Models::Shared::AdsOrganizationStatus::PROCESSING,
     timezone: 'Pacific/Kanton',
-    updated_at: DateTime.iso8601('2026-05-22T18:12:27.619Z')
+    updated_at: DateTime.iso8601('2026-05-24T10:06:30.934Z')
   ),
   connection_id: '<id>',
   id: '<id>'

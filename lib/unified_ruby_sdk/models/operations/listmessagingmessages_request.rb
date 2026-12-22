@@ -16,6 +16,8 @@ module UnifiedRubySDK
         field :connection_id, ::String, { 'path_param': { 'field_name': 'connection_id', 'style': 'simple', 'explode': false } }
         # The channel ID to filter by. You can also use these aliases; INBOX, SENT or DRAFT (reference to MessagingChannel)
         field :channel_id, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'channel_id', 'style': 'form', 'explode': true } }
+        # Comma-separated conversation types to filter by: `public`, `private`, `direct` or `group`. Prefix a type with `!` to exclude it (e.g. `!public`).
+        field :channel_type, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'channel_type', 'style': 'form', 'explode': true } }
         # The end date to filter by (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :end_lt, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'end_lt', 'style': 'form', 'explode': true } }
         # Whether to flatten grouped or recurring items into individual entries.
@@ -47,10 +49,11 @@ module UnifiedRubySDK
         # The user/employee ID to filter by
         field :user_mentioned_id, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'user_mentioned_id', 'style': 'form', 'explode': true } }
 
-        sig { params(connection_id: ::String, channel_id: T.nilable(::String), end_lt: T.nilable(::String), expand: T.nilable(T::Boolean), fields_: T.nilable(T::Array[Models::Operations::ListMessagingMessagesQueryParamFields]), limit: T.nilable(::Float), offset: T.nilable(::Float), order: T.nilable(::String), parent_id: T.nilable(::String), query: T.nilable(::String), raw: T.nilable(::String), sort: T.nilable(::String), start_gte: T.nilable(::String), type: T.nilable(::String), updated_gte: T.nilable(::String), user_id: T.nilable(::String), user_mentioned_id: T.nilable(::String)).void }
-        def initialize(connection_id:, channel_id: nil, end_lt: nil, expand: nil, fields_: nil, limit: nil, offset: nil, order: nil, parent_id: nil, query: nil, raw: nil, sort: nil, start_gte: nil, type: nil, updated_gte: nil, user_id: nil, user_mentioned_id: nil)
+        sig { params(connection_id: ::String, channel_id: T.nilable(::String), channel_type: T.nilable(::String), end_lt: T.nilable(::String), expand: T.nilable(T::Boolean), fields_: T.nilable(T::Array[Models::Operations::ListMessagingMessagesQueryParamFields]), limit: T.nilable(::Float), offset: T.nilable(::Float), order: T.nilable(::String), parent_id: T.nilable(::String), query: T.nilable(::String), raw: T.nilable(::String), sort: T.nilable(::String), start_gte: T.nilable(::String), type: T.nilable(::String), updated_gte: T.nilable(::String), user_id: T.nilable(::String), user_mentioned_id: T.nilable(::String)).void }
+        def initialize(connection_id:, channel_id: nil, channel_type: nil, end_lt: nil, expand: nil, fields_: nil, limit: nil, offset: nil, order: nil, parent_id: nil, query: nil, raw: nil, sort: nil, start_gte: nil, type: nil, updated_gte: nil, user_id: nil, user_mentioned_id: nil)
           @connection_id = connection_id
           @channel_id = channel_id
+          @channel_type = channel_type
           @end_lt = end_lt
           @expand = expand
           @fields_ = fields_
@@ -73,6 +76,7 @@ module UnifiedRubySDK
           return false unless other.is_a? self.class
           return false unless @connection_id == other.connection_id
           return false unless @channel_id == other.channel_id
+          return false unless @channel_type == other.channel_type
           return false unless @end_lt == other.end_lt
           return false unless @expand == other.expand
           return false unless @fields_ == other.fields_

@@ -65,15 +65,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.lms.create_lms_activity(lms_activity: Models::Shared::LmsActivity.new(
   assigned_grade: 'deserunt',
-  completed_at: DateTime.iso8601('2024-01-06T07:28:12.065Z'),
+  completed_at: DateTime.iso8601('2024-01-07T06:20:56.118Z'),
   created_at: DateTime.iso8601('2020-10-17T01:25:21.745Z'),
   duration_minutes: 55.0,
-  id: '40436ed3-2cce-4909-8cde-fd845db9eb20',
+  id: '4f953128-4636-4116-8c91-147f73f3db84',
   is_completed: true,
   metadata: [],
   progress_percentage: 100.0,
-  started_at: DateTime.iso8601('2021-04-30T09:13:59.270Z'),
-  updated_at: DateTime.iso8601('2022-02-12T20:54:50.050Z')
+  started_at: DateTime.iso8601('2021-04-30T13:01:56.437Z'),
+  updated_at: DateTime.iso8601('2022-02-13T06:19:27.764Z')
 ), connection_id: '<id>')
 
 unless res.lms_activity.nil?
@@ -120,7 +120,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.lms.create_lms_class(lms_class: Models::Shared::LmsClass.new(
   created_at: DateTime.iso8601('2020-02-20T14:48:51.845Z'),
   description: 'Animus callide corpus.',
-  id: 'ce0f97c9-b63f-4ef9-aa43-b06f39aa0630',
+  id: '5404a435-9865-4123-8e53-8cbc89cff07f',
   instructors: [],
   languages: [
     'in',
@@ -142,7 +142,7 @@ res = s.lms.create_lms_class(lms_class: Models::Shared::LmsClass.new(
   metadata: [],
   name: 'sperno',
   students: [],
-  updated_at: DateTime.iso8601('2025-09-22T00:26:09.087Z')
+  updated_at: DateTime.iso8601('2025-09-23T12:18:48.372Z')
 ), connection_id: '<id>')
 
 unless res.lms_class.nil?
@@ -189,7 +189,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.lms.create_lms_collection(lms_collection: Models::Shared::LmsCollection.new(
   created_at: DateTime.iso8601('2019-08-19T14:40:29.227Z'),
   description: 'Defluo.',
-  id: '65dbe798-5c5f-4b70-9c22-71dcd0000f45',
+  id: '9ce7a8ca-408e-4564-965e-6cc194ab3361',
   is_active: true,
   media: [
     Models::Shared::LmsMedia.new(
@@ -206,7 +206,7 @@ res = s.lms.create_lms_collection(lms_collection: Models::Shared::LmsCollection.
   ],
   metadata: [],
   name: 'spargo',
-  updated_at: DateTime.iso8601('2026-09-26T10:50:08.646Z')
+  updated_at: DateTime.iso8601('2026-09-28T05:18:43.102Z')
 ), connection_id: '<id>')
 
 unless res.lms_collection.nil?
@@ -258,7 +258,7 @@ res = s.lms.create_lms_content(lms_content: Models::Shared::LmsContent.new(
   description: 'Adflicto despecto suppellex socius cresco.',
   difficulty: 'Beginner',
   duration_minutes: 19.0,
-  id: 'df40a3f5-0f93-4fdb-918a-d1ab9ad308bb',
+  id: 'e776c143-a139-4506-80ac-c45ebe520eeb',
   instructors: [],
   is_active: true,
   languages: [
@@ -318,7 +318,7 @@ res = s.lms.create_lms_content(lms_content: Models::Shared::LmsContent.new(
   metadata: [],
   name: 'laboriosam',
   provider_name: 'Mraz - Keeling',
-  published_at: DateTime.iso8601('2022-09-21T22:13:48.177Z'),
+  published_at: DateTime.iso8601('2022-09-22T11:51:40.981Z'),
   short_description: 'Videlicet pauci.',
   skills: [
     'soleo',
@@ -333,7 +333,7 @@ res = s.lms.create_lms_content(lms_content: Models::Shared::LmsContent.new(
   tags: [
     'audio',
   ],
-  updated_at: DateTime.iso8601('2022-10-23T16:51:53.197Z')
+  updated_at: DateTime.iso8601('2022-10-24T07:06:56.882Z')
 ), connection_id: '<id>')
 
 unless res.lms_content.nil?
@@ -386,7 +386,7 @@ res = s.lms.create_lms_course(lms_course: Models::Shared::LmsCourse.new(
   currency: 'DZD',
   description: 'Aut.',
   duration_minutes: 148.0,
-  id: '074bee5c-6e55-4fa4-bb52-8a93e7f47c96',
+  id: '032bed45-ea34-469f-85cf-f95f5fbeb14b',
   instructors: [],
   is_active: true,
   is_private: false,
@@ -413,14 +413,14 @@ res = s.lms.create_lms_course(lms_course: Models::Shared::LmsCourse.new(
   name: 'vinco',
   price_amount: 84.0,
   provider_name: 'Roberts Group',
-  published_at: DateTime.iso8601('2022-11-06T23:49:16.229Z'),
+  published_at: DateTime.iso8601('2022-11-07T00:43:23.074Z'),
   skills: [
     'aveho',
     'via',
   ],
   students: [],
   time_estimate_minutes: 100.0,
-  updated_at: DateTime.iso8601('2023-02-14T21:44:42.998Z')
+  updated_at: DateTime.iso8601('2023-02-15T01:30:03.371Z')
 ), connection_id: '<id>')
 
 unless res.lms_course.nil?
@@ -470,7 +470,7 @@ res = s.lms.create_lms_instructor(lms_instructor: Models::Shared::LmsInstructor.
     Models::Shared::LmsEmail.new,
   ],
   first_name: 'Miranda',
-  id: '17cbe3f7-891d-425f-9cd2-5543fd4d48bf',
+  id: 'b757f89a-12f9-46b6-ab3c-2b57244c5aa7',
   image_url: 'https://avatars.githubusercontent.com/u/96902788',
   last_name: 'Turcotte',
   metadata: [],
@@ -486,7 +486,7 @@ res = s.lms.create_lms_instructor(lms_instructor: Models::Shared::LmsInstructor.
     ),
   ],
   title: 'Customer Brand Planner',
-  updated_at: DateTime.iso8601('2025-09-07T15:12:42.131Z')
+  updated_at: DateTime.iso8601('2025-09-09T00:13:38.420Z')
 ), connection_id: '<id>')
 
 unless res.lms_instructor.nil?
@@ -544,7 +544,7 @@ res = s.lms.create_lms_student(lms_student: Models::Shared::LmsStudent.new(
     Models::Shared::LmsEmail.new,
   ],
   first_name: 'Lazaro',
-  id: '978c51b6-388c-4cc5-a9ff-720f347a914b',
+  id: '86f23300-9d09-49b2-9db1-da664a73d314',
   image_url: 'https://avatars.githubusercontent.com/u/3245424',
   last_name: 'Zulauf-Schowalter',
   metadata: [],
@@ -563,7 +563,7 @@ res = s.lms.create_lms_student(lms_student: Models::Shared::LmsStudent.new(
       type: Models::Shared::LmsTelephoneType::FAX
     ),
   ],
-  updated_at: DateTime.iso8601('2022-07-21T17:07:55.188Z')
+  updated_at: DateTime.iso8601('2022-07-22T08:16:40.082Z')
 ), connection_id: '<id>')
 
 unless res.lms_student.nil?
@@ -1220,15 +1220,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchLmsActivityRequest.new(
   lms_activity: Models::Shared::LmsActivity.new(
     assigned_grade: 'deserunt',
-    completed_at: DateTime.iso8601('2024-01-06T07:28:12.067Z'),
+    completed_at: DateTime.iso8601('2024-01-07T06:20:56.121Z'),
     created_at: DateTime.iso8601('2020-10-17T01:25:21.745Z'),
     duration_minutes: 55.0,
-    id: '5a0acd77-8770-496c-a0ca-f434f6adfe95',
+    id: '175cd6ea-0c85-4a87-a99d-cbe2cefcb3fc',
     is_completed: true,
     metadata: [],
     progress_percentage: 100.0,
-    started_at: DateTime.iso8601('2021-04-30T09:13:59.271Z'),
-    updated_at: DateTime.iso8601('2022-02-12T20:54:50.050Z')
+    started_at: DateTime.iso8601('2021-04-30T13:01:56.438Z'),
+    updated_at: DateTime.iso8601('2022-02-13T06:19:27.765Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1278,7 +1278,7 @@ req = Models::Operations::PatchLmsClassRequest.new(
   lms_class: Models::Shared::LmsClass.new(
     created_at: DateTime.iso8601('2020-02-20T14:48:51.845Z'),
     description: 'Animus callide corpus.',
-    id: '9630efaa-ee9e-4a86-9afd-6e848aaa987e',
+    id: '62faf9cc-f869-4941-8b9b-5ab4ddd2f9e0',
     instructors: [],
     languages: [
       'in',
@@ -1300,7 +1300,7 @@ req = Models::Operations::PatchLmsClassRequest.new(
     metadata: [],
     name: 'sperno',
     students: [],
-    updated_at: DateTime.iso8601('2025-09-22T00:26:09.093Z')
+    updated_at: DateTime.iso8601('2025-09-23T12:18:48.376Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1350,7 +1350,7 @@ req = Models::Operations::PatchLmsCollectionRequest.new(
   lms_collection: Models::Shared::LmsCollection.new(
     created_at: DateTime.iso8601('2019-08-19T14:40:29.227Z'),
     description: 'Defluo.',
-    id: '41fcfcd5-1102-4c09-80e5-ec989616a382',
+    id: '05afd1ae-b2ee-4385-831a-f1a57860af65',
     is_active: true,
     media: [
       Models::Shared::LmsMedia.new(
@@ -1367,7 +1367,7 @@ req = Models::Operations::PatchLmsCollectionRequest.new(
     ],
     metadata: [],
     name: 'spargo',
-    updated_at: DateTime.iso8601('2026-09-26T10:50:08.652Z')
+    updated_at: DateTime.iso8601('2026-09-28T05:18:43.106Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1422,7 +1422,7 @@ req = Models::Operations::PatchLmsContentRequest.new(
     description: 'Adflicto despecto suppellex socius cresco.',
     difficulty: 'Beginner',
     duration_minutes: 19.0,
-    id: '1cef9b30-18f3-47a7-8645-2f0976f168d6',
+    id: '68f9b9c4-1837-44cc-ab95-33341e4d6a24',
     instructors: [],
     is_active: true,
     languages: [
@@ -1482,7 +1482,7 @@ req = Models::Operations::PatchLmsContentRequest.new(
     metadata: [],
     name: 'laboriosam',
     provider_name: 'Mraz - Keeling',
-    published_at: DateTime.iso8601('2022-09-21T22:13:48.180Z'),
+    published_at: DateTime.iso8601('2022-09-22T11:51:40.984Z'),
     short_description: 'Videlicet pauci.',
     skills: [
       'soleo',
@@ -1497,7 +1497,7 @@ req = Models::Operations::PatchLmsContentRequest.new(
     tags: [
       'audio',
     ],
-    updated_at: DateTime.iso8601('2022-10-23T16:51:53.200Z')
+    updated_at: DateTime.iso8601('2022-10-24T07:06:56.885Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1553,7 +1553,7 @@ req = Models::Operations::PatchLmsCourseRequest.new(
     currency: 'DZD',
     description: 'Aut.',
     duration_minutes: 148.0,
-    id: '77b5fc33-1222-4cf9-90cd-b6bb5a7bd0ac',
+    id: '7251ae0c-284b-4c9e-b1ea-fb3543c3f4f4',
     instructors: [],
     is_active: true,
     is_private: false,
@@ -1580,14 +1580,14 @@ req = Models::Operations::PatchLmsCourseRequest.new(
     name: 'vinco',
     price_amount: 84.0,
     provider_name: 'Roberts Group',
-    published_at: DateTime.iso8601('2022-11-06T23:49:16.229Z'),
+    published_at: DateTime.iso8601('2022-11-07T00:43:23.074Z'),
     skills: [
       'aveho',
       'via',
     ],
     students: [],
     time_estimate_minutes: 100.0,
-    updated_at: DateTime.iso8601('2023-02-14T21:44:42.999Z')
+    updated_at: DateTime.iso8601('2023-02-15T01:30:03.372Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1640,7 +1640,7 @@ req = Models::Operations::PatchLmsInstructorRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Miranda',
-    id: '3b66c488-cf19-41a5-aff7-f3e2fd0cacbf',
+    id: '718b3298-2c55-4117-92ed-0148e63ded02',
     image_url: 'https://avatars.githubusercontent.com/u/96902788',
     last_name: 'Turcotte',
     metadata: [],
@@ -1656,7 +1656,7 @@ req = Models::Operations::PatchLmsInstructorRequest.new(
       ),
     ],
     title: 'Customer Brand Planner',
-    updated_at: DateTime.iso8601('2025-09-07T15:12:42.135Z')
+    updated_at: DateTime.iso8601('2025-09-09T00:13:38.424Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1717,7 +1717,7 @@ req = Models::Operations::PatchLmsStudentRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Lazaro',
-    id: 'd62a4c1e-fa53-4a03-96d7-25f2708bdc5a',
+    id: 'ae29ea9d-4304-4de3-ae36-5d7f2143541e',
     image_url: 'https://avatars.githubusercontent.com/u/3245424',
     last_name: 'Zulauf-Schowalter',
     metadata: [],
@@ -1736,7 +1736,7 @@ req = Models::Operations::PatchLmsStudentRequest.new(
         type: Models::Shared::LmsTelephoneType::FAX
       ),
     ],
-    updated_at: DateTime.iso8601('2022-07-21T17:07:55.191Z')
+    updated_at: DateTime.iso8601('2022-07-22T08:16:40.084Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2079,15 +2079,15 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateLmsActivityRequest.new(
   lms_activity: Models::Shared::LmsActivity.new(
     assigned_grade: 'deserunt',
-    completed_at: DateTime.iso8601('2024-01-06T07:28:12.067Z'),
+    completed_at: DateTime.iso8601('2024-01-07T06:20:56.121Z'),
     created_at: DateTime.iso8601('2020-10-17T01:25:21.745Z'),
     duration_minutes: 55.0,
-    id: '5a0acd77-8770-496c-a0ca-f434f6adfe95',
+    id: '175cd6ea-0c85-4a87-a99d-cbe2cefcb3fc',
     is_completed: true,
     metadata: [],
     progress_percentage: 100.0,
-    started_at: DateTime.iso8601('2021-04-30T09:13:59.271Z'),
-    updated_at: DateTime.iso8601('2022-02-12T20:54:50.050Z')
+    started_at: DateTime.iso8601('2021-04-30T13:01:56.438Z'),
+    updated_at: DateTime.iso8601('2022-02-13T06:19:27.765Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2137,7 +2137,7 @@ req = Models::Operations::UpdateLmsClassRequest.new(
   lms_class: Models::Shared::LmsClass.new(
     created_at: DateTime.iso8601('2020-02-20T14:48:51.845Z'),
     description: 'Animus callide corpus.',
-    id: '9630efaa-ee9e-4a86-9afd-6e848aaa987e',
+    id: '62faf9cc-f869-4941-8b9b-5ab4ddd2f9e0',
     instructors: [],
     languages: [
       'in',
@@ -2159,7 +2159,7 @@ req = Models::Operations::UpdateLmsClassRequest.new(
     metadata: [],
     name: 'sperno',
     students: [],
-    updated_at: DateTime.iso8601('2025-09-22T00:26:09.093Z')
+    updated_at: DateTime.iso8601('2025-09-23T12:18:48.376Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2209,7 +2209,7 @@ req = Models::Operations::UpdateLmsCollectionRequest.new(
   lms_collection: Models::Shared::LmsCollection.new(
     created_at: DateTime.iso8601('2019-08-19T14:40:29.227Z'),
     description: 'Defluo.',
-    id: '41fcfcd5-1102-4c09-80e5-ec989616a382',
+    id: '05afd1ae-b2ee-4385-831a-f1a57860af65',
     is_active: true,
     media: [
       Models::Shared::LmsMedia.new(
@@ -2226,7 +2226,7 @@ req = Models::Operations::UpdateLmsCollectionRequest.new(
     ],
     metadata: [],
     name: 'spargo',
-    updated_at: DateTime.iso8601('2026-09-26T10:50:08.652Z')
+    updated_at: DateTime.iso8601('2026-09-28T05:18:43.106Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2281,7 +2281,7 @@ req = Models::Operations::UpdateLmsContentRequest.new(
     description: 'Adflicto despecto suppellex socius cresco.',
     difficulty: 'Beginner',
     duration_minutes: 19.0,
-    id: '1cef9b30-18f3-47a7-8645-2f0976f168d6',
+    id: '68f9b9c4-1837-44cc-ab95-33341e4d6a24',
     instructors: [],
     is_active: true,
     languages: [
@@ -2341,7 +2341,7 @@ req = Models::Operations::UpdateLmsContentRequest.new(
     metadata: [],
     name: 'laboriosam',
     provider_name: 'Mraz - Keeling',
-    published_at: DateTime.iso8601('2022-09-21T22:13:48.180Z'),
+    published_at: DateTime.iso8601('2022-09-22T11:51:40.984Z'),
     short_description: 'Videlicet pauci.',
     skills: [
       'soleo',
@@ -2356,7 +2356,7 @@ req = Models::Operations::UpdateLmsContentRequest.new(
     tags: [
       'audio',
     ],
-    updated_at: DateTime.iso8601('2022-10-23T16:51:53.200Z')
+    updated_at: DateTime.iso8601('2022-10-24T07:06:56.885Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2412,7 +2412,7 @@ req = Models::Operations::UpdateLmsCourseRequest.new(
     currency: 'DZD',
     description: 'Aut.',
     duration_minutes: 148.0,
-    id: '77b5fc33-1222-4cf9-90cd-b6bb5a7bd0ac',
+    id: '7251ae0c-284b-4c9e-b1ea-fb3543c3f4f4',
     instructors: [],
     is_active: true,
     is_private: false,
@@ -2439,14 +2439,14 @@ req = Models::Operations::UpdateLmsCourseRequest.new(
     name: 'vinco',
     price_amount: 84.0,
     provider_name: 'Roberts Group',
-    published_at: DateTime.iso8601('2022-11-06T23:49:16.229Z'),
+    published_at: DateTime.iso8601('2022-11-07T00:43:23.074Z'),
     skills: [
       'aveho',
       'via',
     ],
     students: [],
     time_estimate_minutes: 100.0,
-    updated_at: DateTime.iso8601('2023-02-14T21:44:42.999Z')
+    updated_at: DateTime.iso8601('2023-02-15T01:30:03.372Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2499,7 +2499,7 @@ req = Models::Operations::UpdateLmsInstructorRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Miranda',
-    id: '3b66c488-cf19-41a5-aff7-f3e2fd0cacbf',
+    id: '718b3298-2c55-4117-92ed-0148e63ded02',
     image_url: 'https://avatars.githubusercontent.com/u/96902788',
     last_name: 'Turcotte',
     metadata: [],
@@ -2515,7 +2515,7 @@ req = Models::Operations::UpdateLmsInstructorRequest.new(
       ),
     ],
     title: 'Customer Brand Planner',
-    updated_at: DateTime.iso8601('2025-09-07T15:12:42.135Z')
+    updated_at: DateTime.iso8601('2025-09-09T00:13:38.424Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -2576,7 +2576,7 @@ req = Models::Operations::UpdateLmsStudentRequest.new(
       Models::Shared::LmsEmail.new,
     ],
     first_name: 'Lazaro',
-    id: 'd62a4c1e-fa53-4a03-96d7-25f2708bdc5a',
+    id: 'ae29ea9d-4304-4de3-ae36-5d7f2143541e',
     image_url: 'https://avatars.githubusercontent.com/u/3245424',
     last_name: 'Zulauf-Schowalter',
     metadata: [],
@@ -2595,7 +2595,7 @@ req = Models::Operations::UpdateLmsStudentRequest.new(
         type: Models::Shared::LmsTelephoneType::FAX
       ),
     ],
-    updated_at: DateTime.iso8601('2022-07-21T17:07:55.191Z')
+    updated_at: DateTime.iso8601('2022-07-22T08:16:40.084Z')
   ),
   connection_id: '<id>',
   id: '<id>'

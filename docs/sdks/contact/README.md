@@ -64,7 +64,7 @@ res = s.contact.create_accounting_contact(accounting_contact: Models::Shared::Ac
     ),
   ],
   first_name: 'Michele',
-  id: 'ad031aa1-4665-41b0-bad6-eda21a765bfc',
+  id: '96502e68-24ac-4210-af81-2583f977e393',
   identification: '508720595',
   is_active: true,
   is_customer: true,
@@ -75,7 +75,7 @@ res = s.contact.create_accounting_contact(accounting_contact: Models::Shared::Ac
   payment_methods: [
     Models::Shared::AccountingContactPaymentMethod.new(
       default: true,
-      id: 'c33308d7-46de-4bde-86b4-f181ec5b693c',
+      id: '5f6f25e1-f09f-422b-a077-740314df6ae1',
       name: 'Visa 5318',
       type: Models::Shared::AccountingContactPaymentMethodType::CARD
     ),
@@ -98,7 +98,7 @@ res = s.contact.create_accounting_contact(accounting_contact: Models::Shared::Ac
       type: Models::Shared::AccountingTelephoneType::FAX
     ),
   ],
-  updated_at: DateTime.iso8601('2024-01-16T00:59:13.375Z'),
+  updated_at: DateTime.iso8601('2024-01-16T20:49:58.884Z'),
   website: 'https://ricellc.com'
 ), connection_id: '<id>')
 
@@ -162,7 +162,7 @@ res = s.contact.create_crm_contact(crm_contact: Models::Shared::CrmContact.new(
     ),
   ],
   first_name: 'Alexandro',
-  id: '539c983c-15f7-4ede-bfe0-7c3a7e4e48b0',
+  id: '3becd6e1-258b-4d04-b4a9-53c5364c0627',
   image_url: 'https://avatars.githubusercontent.com/u/26594214',
   last_name: 'Kuphal',
   link_urls: [
@@ -174,7 +174,7 @@ res = s.contact.create_crm_contact(crm_contact: Models::Shared::CrmContact.new(
         'display_name' => 'Custom Property',
       },
       format: Models::Shared::CrmMetadataFormat::TEXT,
-      id: '511a9573-e4cb-40b9-bed9-8a84bea912ff',
+      id: '8227ff3f-b85f-41d0-8054-937e2bfd966e',
       namespace: 'custom',
       slug: 'custom_property',
       value: 'amplus'
@@ -192,7 +192,7 @@ res = s.contact.create_crm_contact(crm_contact: Models::Shared::CrmContact.new(
     ),
   ],
   title: 'Direct Infrastructure Administrator',
-  updated_at: DateTime.iso8601('2021-02-25T17:18:00.753Z')
+  updated_at: DateTime.iso8601('2021-02-25T18:24:05.765Z')
 ), connection_id: '<id>')
 
 unless res.crm_contact.nil?
@@ -246,7 +246,7 @@ res = s.contact.create_uc_contact(uc_contact: Models::Shared::UcContact.new(
     ),
   ],
   first_name: 'Norval',
-  id: '2ee5b7ae-a322-453a-95ca-43470f6b7429',
+  id: 'ff8c9ebb-fb49-4b13-9095-c97d29191461',
   last_name: 'Brekke',
   metadata: [],
   name: 'Norval Brekke',
@@ -265,7 +265,7 @@ res = s.contact.create_uc_contact(uc_contact: Models::Shared::UcContact.new(
     ),
   ],
   title: 'Internal Creative Director',
-  updated_at: DateTime.iso8601('2024-01-12T18:08:55.566Z')
+  updated_at: DateTime.iso8601('2024-01-13T19:59:13.756Z')
 ), connection_id: '<id>')
 
 unless res.uc_contact.nil?
@@ -597,7 +597,7 @@ req = Models::Operations::PatchAccountingContactRequest.new(
       ),
     ],
     first_name: 'Michele',
-    id: 'c5fdbd3d-2620-4943-bf4a-97b39c861a84',
+    id: '630c7c30-9c91-4cc3-a340-675baefec45a',
     identification: '508720595',
     is_active: true,
     is_customer: true,
@@ -608,7 +608,7 @@ req = Models::Operations::PatchAccountingContactRequest.new(
     payment_methods: [
       Models::Shared::AccountingContactPaymentMethod.new(
         default: true,
-        id: '9ba5c6d7-9e63-48bb-8947-96969cdcc069',
+        id: 'c6a305d1-5c75-4f5b-9476-3766d20b00fd',
         name: 'Visa 5318',
         type: Models::Shared::AccountingContactPaymentMethodType::CARD
       ),
@@ -631,7 +631,7 @@ req = Models::Operations::PatchAccountingContactRequest.new(
         type: Models::Shared::AccountingTelephoneType::FAX
       ),
     ],
-    updated_at: DateTime.iso8601('2024-01-16T00:59:13.387Z'),
+    updated_at: DateTime.iso8601('2024-01-16T20:49:58.891Z'),
     website: 'https://ricellc.com'
   ),
   connection_id: '<id>',
@@ -698,7 +698,7 @@ req = Models::Operations::PatchCrmContactRequest.new(
       ),
     ],
     first_name: 'Alexandro',
-    id: '4f43d04b-319a-4113-a7ac-9ff08955f883',
+    id: '78b2ba75-c602-4d98-93af-ff11938440a2',
     image_url: 'https://avatars.githubusercontent.com/u/26594214',
     last_name: 'Kuphal',
     link_urls: [
@@ -710,7 +710,7 @@ req = Models::Operations::PatchCrmContactRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '60a59bc4-a924-4eb4-a208-4cb9b3d68219',
+        id: 'a6351ba1-e493-4586-88ed-8094f0752b61',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'amplus'
@@ -728,7 +728,7 @@ req = Models::Operations::PatchCrmContactRequest.new(
       ),
     ],
     title: 'Direct Infrastructure Administrator',
-    updated_at: DateTime.iso8601('2021-02-25T17:18:00.753Z')
+    updated_at: DateTime.iso8601('2021-02-25T18:24:05.765Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -785,7 +785,7 @@ req = Models::Operations::PatchUcContactRequest.new(
       ),
     ],
     first_name: 'Norval',
-    id: '41615c7c-1e92-4c26-be78-4cc67aafc780',
+    id: '7c5dcab4-6fb7-412b-a6b5-4445e51ad448',
     last_name: 'Brekke',
     metadata: [],
     name: 'Norval Brekke',
@@ -804,7 +804,7 @@ req = Models::Operations::PatchUcContactRequest.new(
       ),
     ],
     title: 'Internal Creative Director',
-    updated_at: DateTime.iso8601('2024-01-12T18:08:55.569Z')
+    updated_at: DateTime.iso8601('2024-01-13T19:59:13.758Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1002,7 +1002,7 @@ req = Models::Operations::UpdateAccountingContactRequest.new(
       ),
     ],
     first_name: 'Michele',
-    id: 'c5fdbd3d-2620-4943-bf4a-97b39c861a84',
+    id: '630c7c30-9c91-4cc3-a340-675baefec45a',
     identification: '508720595',
     is_active: true,
     is_customer: true,
@@ -1013,7 +1013,7 @@ req = Models::Operations::UpdateAccountingContactRequest.new(
     payment_methods: [
       Models::Shared::AccountingContactPaymentMethod.new(
         default: true,
-        id: '9ba5c6d7-9e63-48bb-8947-96969cdcc069',
+        id: 'c6a305d1-5c75-4f5b-9476-3766d20b00fd',
         name: 'Visa 5318',
         type: Models::Shared::AccountingContactPaymentMethodType::CARD
       ),
@@ -1036,7 +1036,7 @@ req = Models::Operations::UpdateAccountingContactRequest.new(
         type: Models::Shared::AccountingTelephoneType::FAX
       ),
     ],
-    updated_at: DateTime.iso8601('2024-01-16T00:59:13.387Z'),
+    updated_at: DateTime.iso8601('2024-01-16T20:49:58.891Z'),
     website: 'https://ricellc.com'
   ),
   connection_id: '<id>',
@@ -1103,7 +1103,7 @@ req = Models::Operations::UpdateCrmContactRequest.new(
       ),
     ],
     first_name: 'Alexandro',
-    id: '4f43d04b-319a-4113-a7ac-9ff08955f883',
+    id: '78b2ba75-c602-4d98-93af-ff11938440a2',
     image_url: 'https://avatars.githubusercontent.com/u/26594214',
     last_name: 'Kuphal',
     link_urls: [
@@ -1115,7 +1115,7 @@ req = Models::Operations::UpdateCrmContactRequest.new(
           'display_name' => 'Custom Property',
         },
         format: Models::Shared::CrmMetadataFormat::TEXT,
-        id: '60a59bc4-a924-4eb4-a208-4cb9b3d68219',
+        id: 'a6351ba1-e493-4586-88ed-8094f0752b61',
         namespace: 'custom',
         slug: 'custom_property',
         value: 'amplus'
@@ -1133,7 +1133,7 @@ req = Models::Operations::UpdateCrmContactRequest.new(
       ),
     ],
     title: 'Direct Infrastructure Administrator',
-    updated_at: DateTime.iso8601('2021-02-25T17:18:00.753Z')
+    updated_at: DateTime.iso8601('2021-02-25T18:24:05.765Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1190,7 +1190,7 @@ req = Models::Operations::UpdateUcContactRequest.new(
       ),
     ],
     first_name: 'Norval',
-    id: '41615c7c-1e92-4c26-be78-4cc67aafc780',
+    id: '7c5dcab4-6fb7-412b-a6b5-4445e51ad448',
     last_name: 'Brekke',
     metadata: [],
     name: 'Norval Brekke',
@@ -1209,7 +1209,7 @@ req = Models::Operations::UpdateUcContactRequest.new(
       ),
     ],
     title: 'Internal Creative Director',
-    updated_at: DateTime.iso8601('2024-01-12T18:08:55.569Z')
+    updated_at: DateTime.iso8601('2024-01-13T19:59:13.758Z')
   ),
   connection_id: '<id>',
   id: '<id>'

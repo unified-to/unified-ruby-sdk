@@ -44,7 +44,7 @@ res = s.martech.create_martech_campaign(marketing_campaign: Models::Shared::Mark
   created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
   from_email: 'liana.dare@gmail.com',
   from_name: 'Liana Dare',
-  id: '87af0c25-4b45-446f-b71c-ccf13eeee747',
+  id: '86eed6e5-7b04-4ce5-bac3-0060242db8aa',
   metadata: [],
   name: 'Sumo trepide utpote conculco tibi solio supplanto.',
   preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -53,7 +53,7 @@ res = s.martech.create_martech_campaign(marketing_campaign: Models::Shared::Mark
   status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
   subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
   type: 'absplit',
-  updated_at: DateTime.iso8601('2022-07-17T03:16:54.545Z')
+  updated_at: DateTime.iso8601('2022-07-17T21:33:17.278Z')
 ), connection_id: '<id>')
 
 unless res.marketing_campaign.nil?
@@ -108,7 +108,7 @@ res = s.martech.create_martech_list(marketing_list: Models::Shared::MarketingLis
   ),
   created_at: DateTime.iso8601('2019-09-18T02:01:36.950Z'),
   description: 'Adamo currus at tutamen cubo.',
-  id: '7ab535bb-2626-44d5-92c1-8af43c8ebbfd',
+  id: '75c1677a-ebd5-4f18-b986-4055f9060a7a',
   is_active: true,
   language: 'pl',
   metadata: [],
@@ -118,7 +118,7 @@ res = s.martech.create_martech_list(marketing_list: Models::Shared::MarketingLis
   sender_name: 'Kaci Weissnat',
   sender_phone: '595.823.3882 x724',
   subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-  updated_at: DateTime.iso8601('2022-10-08T17:27:48.659Z')
+  updated_at: DateTime.iso8601('2022-10-09T11:56:44.734Z')
 ), connection_id: '<id>')
 
 unless res.marketing_list.nil?
@@ -172,7 +172,7 @@ res = s.martech.create_martech_member(marketing_member: Models::Shared::Marketin
     ),
   ],
   first_name: 'Jeremy',
-  id: '71a2a99b-a265-435a-b5c3-ee713b9840da',
+  id: '2e75244a-5864-49d2-b99a-21ca98c89e0d',
   last_name: 'Franecki',
   metadata: [],
   name: 'Jeremy Franecki',
@@ -181,7 +181,7 @@ res = s.martech.create_martech_member(marketing_member: Models::Shared::Marketin
     'deleniti',
     'subvenio',
   ],
-  updated_at: DateTime.iso8601('2025-08-20T19:09:34.507Z')
+  updated_at: DateTime.iso8601('2025-08-22T02:32:39.222Z')
 ), connection_id: '<id>')
 
 unless res.marketing_member.nil?
@@ -536,7 +536,7 @@ req = Models::Operations::PatchMartechCampaignRequest.new(
     created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
     from_email: 'liana.dare@gmail.com',
     from_name: 'Liana Dare',
-    id: 'cf051f56-7da4-41af-848b-99dfe2c3ab1a',
+    id: '1ae3eb71-7aac-44f4-91bc-ebb249b6e9f8',
     metadata: [],
     name: 'Sumo trepide utpote conculco tibi solio supplanto.',
     preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -545,7 +545,7 @@ req = Models::Operations::PatchMartechCampaignRequest.new(
     status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
     subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
     type: 'absplit',
-    updated_at: DateTime.iso8601('2022-07-17T03:16:54.548Z')
+    updated_at: DateTime.iso8601('2022-07-17T21:33:17.280Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -603,7 +603,7 @@ req = Models::Operations::PatchMartechListRequest.new(
     ),
     created_at: DateTime.iso8601('2019-09-18T02:01:36.950Z'),
     description: 'Adamo currus at tutamen cubo.',
-    id: '72abc71b-0c08-471b-a4b7-1b291c4931b8',
+    id: '474f4634-88cf-4403-9caf-b77e498092ce',
     is_active: true,
     language: 'pl',
     metadata: [],
@@ -613,7 +613,7 @@ req = Models::Operations::PatchMartechListRequest.new(
     sender_name: 'Kaci Weissnat',
     sender_phone: '595.823.3882 x724',
     subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-    updated_at: DateTime.iso8601('2022-10-08T17:27:48.662Z')
+    updated_at: DateTime.iso8601('2022-10-09T11:56:44.738Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -670,7 +670,7 @@ req = Models::Operations::PatchMartechMemberRequest.new(
       ),
     ],
     first_name: 'Jeremy',
-    id: '78c5a811-082a-471f-9440-3779a280dc1d',
+    id: 'a63d1708-d144-4849-a506-0bdd3048816f',
     last_name: 'Franecki',
     metadata: [],
     name: 'Jeremy Franecki',
@@ -679,7 +679,7 @@ req = Models::Operations::PatchMartechMemberRequest.new(
       'deleniti',
       'subvenio',
     ],
-    updated_at: DateTime.iso8601('2025-08-20T19:09:34.511Z')
+    updated_at: DateTime.iso8601('2025-08-22T02:32:39.224Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -856,7 +856,7 @@ req = Models::Operations::UpdateMartechCampaignRequest.new(
     created_at: DateTime.iso8601('2019-05-19T11:18:15.589Z'),
     from_email: 'liana.dare@gmail.com',
     from_name: 'Liana Dare',
-    id: 'cf051f56-7da4-41af-848b-99dfe2c3ab1a',
+    id: '1ae3eb71-7aac-44f4-91bc-ebb249b6e9f8',
     metadata: [],
     name: 'Sumo trepide utpote conculco tibi solio supplanto.',
     preview_text: 'Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.',
@@ -865,7 +865,7 @@ req = Models::Operations::UpdateMartechCampaignRequest.new(
     status: Models::Shared::MarketingCampaignStatus::SCHEDULED,
     subject_line: 'Tibi volo auctus votum ver umbra corroboro.',
     type: 'absplit',
-    updated_at: DateTime.iso8601('2022-07-17T03:16:54.548Z')
+    updated_at: DateTime.iso8601('2022-07-17T21:33:17.280Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -923,7 +923,7 @@ req = Models::Operations::UpdateMartechListRequest.new(
     ),
     created_at: DateTime.iso8601('2019-09-18T02:01:36.950Z'),
     description: 'Adamo currus at tutamen cubo.',
-    id: '72abc71b-0c08-471b-a4b7-1b291c4931b8',
+    id: '474f4634-88cf-4403-9caf-b77e498092ce',
     is_active: true,
     language: 'pl',
     metadata: [],
@@ -933,7 +933,7 @@ req = Models::Operations::UpdateMartechListRequest.new(
     sender_name: 'Kaci Weissnat',
     sender_phone: '595.823.3882 x724',
     subject: 'Celo calco contra asporto vallum solutio deficio paens demergo.',
-    updated_at: DateTime.iso8601('2022-10-08T17:27:48.662Z')
+    updated_at: DateTime.iso8601('2022-10-09T11:56:44.738Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -990,7 +990,7 @@ req = Models::Operations::UpdateMartechMemberRequest.new(
       ),
     ],
     first_name: 'Jeremy',
-    id: '78c5a811-082a-471f-9440-3779a280dc1d',
+    id: 'a63d1708-d144-4849-a506-0bdd3048816f',
     last_name: 'Franecki',
     metadata: [],
     name: 'Jeremy Franecki',
@@ -999,7 +999,7 @@ req = Models::Operations::UpdateMartechMemberRequest.new(
       'deleniti',
       'subvenio',
     ],
-    updated_at: DateTime.iso8601('2025-08-20T19:09:34.511Z')
+    updated_at: DateTime.iso8601('2025-08-22T02:32:39.224Z')
   ),
   connection_id: '<id>',
   id: '<id>'

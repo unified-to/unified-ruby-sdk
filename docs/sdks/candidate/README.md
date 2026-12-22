@@ -84,7 +84,7 @@ res = s.candidate.create_ats_candidate(ats_candidate: Models::Shared::AtsCandida
   ],
   first_name: 'Alyce',
   has_do_not_contact: true,
-  id: '701c39bd-5ff1-4678-b187-3544f17dc10e',
+  id: '5c5f497c-e9f5-46a6-9005-e46552f0fa03',
   image_url: 'https://avatars.githubusercontent.com/u/99913246',
   is_private: false,
   job_ids: [],
@@ -98,7 +98,7 @@ res = s.candidate.create_ats_candidate(ats_candidate: Models::Shared::AtsCandida
 
       },
       format: Models::Shared::AtsMetadataFormat::TEXT,
-      id: 'f2164329-d877-48b5-8094-b499cdbb130d',
+      id: 'fc81f757-c91a-4851-ad1a-903886db3e5c',
       namespace: 'custom',
       slug: 'custom_field',
       value: 'sperno'
@@ -125,7 +125,7 @@ res = s.candidate.create_ats_candidate(ats_candidate: Models::Shared::AtsCandida
     ),
   ],
   title: 'Internal Paradigm Consultant',
-  updated_at: DateTime.iso8601('2024-05-09T09:46:20.564Z'),
+  updated_at: DateTime.iso8601('2024-05-09T17:33:45.017Z'),
   web_url: 'https://light-meander.com/'
 ), connection_id: '<id>')
 
@@ -316,7 +316,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
     ],
     first_name: 'Alyce',
     has_do_not_contact: true,
-    id: '3128b803-a082-4f6c-a213-c2f2ad77bb99',
+    id: 'aaeb5304-dcb6-4cc3-9892-f965ed9a97c5',
     image_url: 'https://avatars.githubusercontent.com/u/99913246',
     is_private: false,
     job_ids: [],
@@ -330,7 +330,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '649a906d-a40f-4013-af46-672ad30d7764',
+        id: '5d9c16b0-002e-408f-b1fb-108a65eb1126',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'sperno'
@@ -357,7 +357,7 @@ req = Models::Operations::PatchAtsCandidateRequest.new(
       ),
     ],
     title: 'Internal Paradigm Consultant',
-    updated_at: DateTime.iso8601('2024-05-09T09:46:20.567Z'),
+    updated_at: DateTime.iso8601('2024-05-09T17:33:45.020Z'),
     web_url: 'https://light-meander.com/'
   ),
   connection_id: '<id>',
@@ -504,7 +504,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
     ],
     first_name: 'Alyce',
     has_do_not_contact: true,
-    id: '3128b803-a082-4f6c-a213-c2f2ad77bb99',
+    id: 'aaeb5304-dcb6-4cc3-9892-f965ed9a97c5',
     image_url: 'https://avatars.githubusercontent.com/u/99913246',
     is_private: false,
     job_ids: [],
@@ -518,7 +518,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
 
         },
         format: Models::Shared::AtsMetadataFormat::TEXT,
-        id: '649a906d-a40f-4013-af46-672ad30d7764',
+        id: '5d9c16b0-002e-408f-b1fb-108a65eb1126',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'sperno'
@@ -545,7 +545,7 @@ req = Models::Operations::UpdateAtsCandidateRequest.new(
       ),
     ],
     title: 'Internal Paradigm Consultant',
-    updated_at: DateTime.iso8601('2024-05-09T09:46:20.567Z'),
+    updated_at: DateTime.iso8601('2024-05-09T17:33:45.020Z'),
     web_url: 'https://light-meander.com/'
   ),
   connection_id: '<id>',

@@ -12,6 +12,8 @@ class UnifiedRubySDK::Models::Operations::ListMessagingMessagesRequest
   def connection_id=(str_); end
   def channel_id(); end
   def channel_id=(str_); end
+  def channel_type(); end
+  def channel_type=(str_); end
   def end_lt(); end
   def end_lt=(str_); end
   def expand(); end

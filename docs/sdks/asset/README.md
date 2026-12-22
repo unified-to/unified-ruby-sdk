@@ -33,13 +33,13 @@ res = s.asset.create_ads_asset(ads_asset: Models::Shared::AdsAsset.new(
     'talus coma alienus',
   ],
   final_url: 'https://distant-rosemary.org/',
-  id: '8ee6bc5c-c756-4b9a-9c53-6616d6326896',
+  id: '7eb6d716-003a-4a26-b9c5-f66054485a87',
   is_organization_level: false,
   metadata: [],
   name: 'Gibson and Sons',
   text: 'Shop now',
   type: Models::Shared::AdsAssetType::SITELINK,
-  updated_at: DateTime.iso8601('2020-07-11T14:10:03.860Z')
+  updated_at: DateTime.iso8601('2020-07-11T16:03:16.383Z')
 ), connection_id: '<id>')
 
 unless res.ads_asset.nil?
@@ -179,13 +179,13 @@ req = Models::Operations::PatchAdsAssetRequest.new(
       'talus coma alienus',
     ],
     final_url: 'https://distant-rosemary.org/',
-    id: 'fe008845-613a-4292-849a-6b187e245917',
+    id: '53d7e8a2-3d19-459b-9169-45b73519c0b5',
     is_organization_level: false,
     metadata: [],
     name: 'Gibson and Sons',
     text: 'Shop now',
     type: Models::Shared::AdsAssetType::SITELINK,
-    updated_at: DateTime.iso8601('2020-07-11T14:10:03.861Z')
+    updated_at: DateTime.iso8601('2020-07-11T16:03:16.384Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -239,13 +239,13 @@ req = Models::Operations::UpdateAdsAssetRequest.new(
       'talus coma alienus',
     ],
     final_url: 'https://distant-rosemary.org/',
-    id: 'fe008845-613a-4292-849a-6b187e245917',
+    id: '53d7e8a2-3d19-459b-9169-45b73519c0b5',
     is_organization_level: false,
     metadata: [],
     name: 'Gibson and Sons',
     text: 'Shop now',
     type: Models::Shared::AdsAssetType::SITELINK,
-    updated_at: DateTime.iso8601('2020-07-11T14:10:03.861Z')
+    updated_at: DateTime.iso8601('2020-07-11T16:03:16.384Z')
   ),
   connection_id: '<id>',
   id: '<id>'

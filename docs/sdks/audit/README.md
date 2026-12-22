@@ -28,9 +28,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.audit.create_qms_audit(qms_audit: Models::Shared::QmsAudit.new(
   created_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
-  end_at: DateTime.iso8601('2026-04-28T13:18:48.905Z'),
+  end_at: DateTime.iso8601('2026-04-30T04:19:15.431Z'),
   file_ids: [],
-  id: '5ee18b0c-87e3-4d70-a922-0cf2f080860f',
+  id: 'f58ad0ad-6bc0-437c-ba93-0b4e17c5b735',
   issue_ids: [],
   lifecycle_state: 'In Review',
   metadata: [],
@@ -39,10 +39,10 @@ res = s.audit.create_qms_audit(qms_audit: Models::Shared::QmsAudit.new(
   scheduled_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
   scope: 'Calibration',
   standard: 'ISO 9001:2015',
-  start_at: DateTime.iso8601('2023-02-06T04:23:21.794Z'),
+  start_at: DateTime.iso8601('2023-02-06T19:07:49.813Z'),
   status: Models::Shared::QmsAuditStatus::IN_REVIEW,
   type: Models::Shared::QmsAuditType::CERTIFICATION,
-  updated_at: DateTime.iso8601('2024-02-27T06:33:13.247Z'),
+  updated_at: DateTime.iso8601('2024-02-28T05:15:08.342Z'),
   url: 'https://mushy-obesity.name/'
 ), connection_id: '<id>')
 
@@ -178,9 +178,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchQmsAuditRequest.new(
   qms_audit: Models::Shared::QmsAudit.new(
     created_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
-    end_at: DateTime.iso8601('2026-04-28T13:18:48.910Z'),
+    end_at: DateTime.iso8601('2026-04-30T04:19:15.436Z'),
     file_ids: [],
-    id: '8d131cd0-f115-4447-b9bf-344138139bdf',
+    id: '9bb97e29-287c-4725-8377-ebdca3a6786f',
     issue_ids: [],
     lifecycle_state: 'In Review',
     metadata: [],
@@ -189,10 +189,10 @@ req = Models::Operations::PatchQmsAuditRequest.new(
     scheduled_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
     scope: 'Calibration',
     standard: 'ISO 9001:2015',
-    start_at: DateTime.iso8601('2023-02-06T04:23:21.796Z'),
+    start_at: DateTime.iso8601('2023-02-06T19:07:49.814Z'),
     status: Models::Shared::QmsAuditStatus::IN_REVIEW,
     type: Models::Shared::QmsAuditType::CERTIFICATION,
-    updated_at: DateTime.iso8601('2024-02-27T06:33:13.250Z'),
+    updated_at: DateTime.iso8601('2024-02-28T05:15:08.345Z'),
     url: 'https://mushy-obesity.name/'
   ),
   connection_id: '<id>',
@@ -242,9 +242,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateQmsAuditRequest.new(
   qms_audit: Models::Shared::QmsAudit.new(
     created_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
-    end_at: DateTime.iso8601('2026-04-28T13:18:48.910Z'),
+    end_at: DateTime.iso8601('2026-04-30T04:19:15.436Z'),
     file_ids: [],
-    id: '8d131cd0-f115-4447-b9bf-344138139bdf',
+    id: '9bb97e29-287c-4725-8377-ebdca3a6786f',
     issue_ids: [],
     lifecycle_state: 'In Review',
     metadata: [],
@@ -253,10 +253,10 @@ req = Models::Operations::UpdateQmsAuditRequest.new(
     scheduled_at: DateTime.iso8601('2021-02-20T23:02:37.667Z'),
     scope: 'Calibration',
     standard: 'ISO 9001:2015',
-    start_at: DateTime.iso8601('2023-02-06T04:23:21.796Z'),
+    start_at: DateTime.iso8601('2023-02-06T19:07:49.814Z'),
     status: Models::Shared::QmsAuditStatus::IN_REVIEW,
     type: Models::Shared::QmsAuditType::CERTIFICATION,
-    updated_at: DateTime.iso8601('2024-02-27T06:33:13.250Z'),
+    updated_at: DateTime.iso8601('2024-02-28T05:15:08.345Z'),
     url: 'https://mushy-obesity.name/'
   ),
   connection_id: '<id>',

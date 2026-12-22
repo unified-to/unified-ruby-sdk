@@ -14,6 +14,8 @@ class UnifiedRubySDK::Models::Operations::ListTaskTasksRequest
   def assigned_user_id=(str_); end
   def end_lt(); end
   def end_lt=(str_); end
+  def expand(); end
+  def expand=(str_); end
   def fields_(); end
   def fields_=(str_); end
   def limit(); end

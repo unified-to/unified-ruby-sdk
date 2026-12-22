@@ -3815,3 +3815,11 @@ Based on:
 - Speakeasy CLI 1.814.7 (2.973.8) https://github.com/speakeasy-api/speakeasy
 ### Generated
 - [ruby v0.69.32] .
+
+## 2026-12-22 00:16:31
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.7 (2.973.8) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [ruby v0.69.33] .

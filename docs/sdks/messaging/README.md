@@ -39,13 +39,13 @@ res = s.messaging.create_messaging_channel(messaging_channel: Models::Shared::Me
   created_at: DateTime.iso8601('2023-10-05T02:09:22.795Z'),
   description: 'Triduana tenuis.',
   has_subchannels: true,
-  id: '8c8619a2-4a46-4b16-be33-a3b86f03d116',
+  id: '03491602-05a8-4603-aab8-f6e3e9186579',
   is_active: false,
   is_private: true,
   members: [],
   metadata: [],
   name: 'tutis',
-  updated_at: DateTime.iso8601('2026-07-12T09:35:39.469Z'),
+  updated_at: DateTime.iso8601('2026-07-13T23:26:35.861Z'),
   web_url: 'https://blue-intent.biz'
 ), connection_id: '<id>')
 
@@ -93,17 +93,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.messaging.create_messaging_message(messaging_message: Models::Shared::MessagingMessage.new(
   attachments: [
     Models::Shared::MessagingAttachment.new(
-      content_identifier: '6e4c3d98-f4ea-49dd-95d7-870129dfca88',
+      content_identifier: '42bee64f-8380-4dc4-8c5d-beb4d51494c5',
       content_type: 'coaegresco',
       download_url: 'https://rotating-advertisement.org',
       filename: 'super',
-      message_id: '9deebc2e-cf56-44f9-a648-209f2464eaa5',
+      message_id: '06710dc3-594b-4ef6-b89e-4941d89b1de2',
       size: 327.0
     ),
   ],
   buttons: [
     Models::Shared::MessagingButton.new(
-      id: '9eceb878-656e-41bc-bd6c-1552306213f6',
+      id: 'ada191bb-da17-4e42-a6bc-9f17894141f5',
       text: 'comparo'
     ),
   ],
@@ -111,7 +111,7 @@ res = s.messaging.create_messaging_message(messaging_message: Models::Shared::Me
   destination_members: [],
   has_children: true,
   hidden_members: [],
-  id: '9deebc2e-cf56-44f9-a648-209f2464eaa5',
+  id: '06710dc3-594b-4ef6-b89e-4941d89b1de2',
   is_unread: false,
   mentioned_members: [],
   message: 'Sum utique aliquid.',
@@ -120,7 +120,7 @@ res = s.messaging.create_messaging_message(messaging_message: Models::Shared::Me
   metadata: [],
   reactions: [],
   subject: 'Summisse in.',
-  updated_at: DateTime.iso8601('2023-08-06T13:37:39.993Z'),
+  updated_at: DateTime.iso8601('2023-08-07T04:17:12.020Z'),
   web_url: 'https://grumpy-kit.net'
 ), connection_id: '<id>')
 
@@ -345,13 +345,13 @@ req = Models::Operations::PatchMessagingChannelRequest.new(
     created_at: DateTime.iso8601('2023-10-05T02:09:22.795Z'),
     description: 'Triduana tenuis.',
     has_subchannels: true,
-    id: 'd4ddaaff-27c7-4ee9-afe7-b57d4d4e98d7',
+    id: '57113d77-2445-4ad9-9f32-2331f706eca5',
     is_active: false,
     is_private: true,
     members: [],
     metadata: [],
     name: 'tutis',
-    updated_at: DateTime.iso8601('2026-07-12T09:35:39.474Z'),
+    updated_at: DateTime.iso8601('2026-07-13T23:26:35.864Z'),
     web_url: 'https://blue-intent.biz'
   ),
   connection_id: '<id>',
@@ -405,7 +405,7 @@ req = Models::Operations::PatchMessagingEventRequest.new(
       name: ''
     ),
     created_at: DateTime.iso8601('2019-05-30T19:44:46.461Z'),
-    id: 'fcb95fd1-5c5d-463b-bb48-cd623748aec8',
+    id: '77aa7a60-5e2c-4d03-99c3-61a4911e1701',
     is_replacing_original: false,
     metadata: [],
     type: Models::Shared::MessagingEventType::BUTTON_CLICK
@@ -458,17 +458,17 @@ req = Models::Operations::PatchMessagingMessageRequest.new(
   messaging_message: Models::Shared::MessagingMessage.new(
     attachments: [
       Models::Shared::MessagingAttachment.new(
-        content_identifier: '3943b91e-e796-4fb1-847e-db5d66395cd9',
+        content_identifier: 'ee7c9915-6b5b-4a46-aea7-553fa5d06f4b',
         content_type: 'coaegresco',
         download_url: 'https://rotating-advertisement.org',
         filename: 'super',
-        message_id: 'cb695a38-a5f6-4bf0-a250-3d5ca54cd477',
+        message_id: 'a84381bc-e32a-4a70-934b-7cca6c0166d3',
         size: 327.0
       ),
     ],
     buttons: [
       Models::Shared::MessagingButton.new(
-        id: '0d718bb5-6e50-46f4-81ca-9f2efc167fe2',
+        id: 'f32402d6-f4b6-4952-a9d0-0681aa1545de',
         text: 'comparo'
       ),
     ],
@@ -476,7 +476,7 @@ req = Models::Operations::PatchMessagingMessageRequest.new(
     destination_members: [],
     has_children: true,
     hidden_members: [],
-    id: 'cb695a38-a5f6-4bf0-a250-3d5ca54cd477',
+    id: 'a84381bc-e32a-4a70-934b-7cca6c0166d3',
     is_unread: false,
     mentioned_members: [],
     message: 'Sum utique aliquid.',
@@ -485,7 +485,7 @@ req = Models::Operations::PatchMessagingMessageRequest.new(
     metadata: [],
     reactions: [],
     subject: 'Summisse in.',
-    updated_at: DateTime.iso8601('2023-08-06T13:37:39.998Z'),
+    updated_at: DateTime.iso8601('2023-08-07T04:17:12.024Z'),
     web_url: 'https://grumpy-kit.net'
   ),
   connection_id: '<id>',
@@ -621,13 +621,13 @@ req = Models::Operations::UpdateMessagingChannelRequest.new(
     created_at: DateTime.iso8601('2023-10-05T02:09:22.795Z'),
     description: 'Triduana tenuis.',
     has_subchannels: true,
-    id: 'd4ddaaff-27c7-4ee9-afe7-b57d4d4e98d7',
+    id: '57113d77-2445-4ad9-9f32-2331f706eca5',
     is_active: false,
     is_private: true,
     members: [],
     metadata: [],
     name: 'tutis',
-    updated_at: DateTime.iso8601('2026-07-12T09:35:39.474Z'),
+    updated_at: DateTime.iso8601('2026-07-13T23:26:35.864Z'),
     web_url: 'https://blue-intent.biz'
   ),
   connection_id: '<id>',
@@ -681,7 +681,7 @@ req = Models::Operations::UpdateMessagingEventRequest.new(
       name: ''
     ),
     created_at: DateTime.iso8601('2019-05-30T19:44:46.461Z'),
-    id: 'fcb95fd1-5c5d-463b-bb48-cd623748aec8',
+    id: '77aa7a60-5e2c-4d03-99c3-61a4911e1701',
     is_replacing_original: false,
     metadata: [],
     type: Models::Shared::MessagingEventType::BUTTON_CLICK
@@ -734,17 +734,17 @@ req = Models::Operations::UpdateMessagingMessageRequest.new(
   messaging_message: Models::Shared::MessagingMessage.new(
     attachments: [
       Models::Shared::MessagingAttachment.new(
-        content_identifier: '3943b91e-e796-4fb1-847e-db5d66395cd9',
+        content_identifier: 'ee7c9915-6b5b-4a46-aea7-553fa5d06f4b',
         content_type: 'coaegresco',
         download_url: 'https://rotating-advertisement.org',
         filename: 'super',
-        message_id: 'cb695a38-a5f6-4bf0-a250-3d5ca54cd477',
+        message_id: 'a84381bc-e32a-4a70-934b-7cca6c0166d3',
         size: 327.0
       ),
     ],
     buttons: [
       Models::Shared::MessagingButton.new(
-        id: '0d718bb5-6e50-46f4-81ca-9f2efc167fe2',
+        id: 'f32402d6-f4b6-4952-a9d0-0681aa1545de',
         text: 'comparo'
       ),
     ],
@@ -752,7 +752,7 @@ req = Models::Operations::UpdateMessagingMessageRequest.new(
     destination_members: [],
     has_children: true,
     hidden_members: [],
-    id: 'cb695a38-a5f6-4bf0-a250-3d5ca54cd477',
+    id: 'a84381bc-e32a-4a70-934b-7cca6c0166d3',
     is_unread: false,
     mentioned_members: [],
     message: 'Sum utique aliquid.',
@@ -761,7 +761,7 @@ req = Models::Operations::UpdateMessagingMessageRequest.new(
     metadata: [],
     reactions: [],
     subject: 'Summisse in.',
-    updated_at: DateTime.iso8601('2023-08-06T13:37:39.998Z'),
+    updated_at: DateTime.iso8601('2023-08-07T04:17:12.024Z'),
     web_url: 'https://grumpy-kit.net'
   ),
   connection_id: '<id>',
