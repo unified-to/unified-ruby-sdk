@@ -45,7 +45,7 @@ res = s.guest.create_property_guest(property_guest: Models::Shared::PropertyGues
     ),
   ],
   first_name: 'Ed',
-  id: '151b5b27-7f59-47cf-9294-356f521235cb',
+  id: '8df01066-4b3d-4cf6-b8af-5eda80e05392',
   image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
   language: 'es',
   last_name: 'Pacocha',
@@ -59,7 +59,7 @@ res = s.guest.create_property_guest(property_guest: Models::Shared::PropertyGues
       type: Models::Shared::PropertyTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2025-08-11T12:33:49.325Z')
+  updated_at: DateTime.iso8601('2025-08-12T08:07:32.619Z')
 ), connection_id: '<id>')
 
 unless res.property_guest.nil?
@@ -210,7 +210,7 @@ req = Models::Operations::PatchPropertyGuestRequest.new(
       ),
     ],
     first_name: 'Ed',
-    id: '96e19777-9b56-43df-b7d9-ff28624633e5',
+    id: '4a6bf3bf-9934-4e18-8411-0e9b08b86a19',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
     language: 'es',
     last_name: 'Pacocha',
@@ -224,7 +224,7 @@ req = Models::Operations::PatchPropertyGuestRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2025-08-11T12:33:49.330Z')
+    updated_at: DateTime.iso8601('2025-08-12T08:07:32.628Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -331,7 +331,7 @@ req = Models::Operations::UpdatePropertyGuestRequest.new(
       ),
     ],
     first_name: 'Ed',
-    id: '96e19777-9b56-43df-b7d9-ff28624633e5',
+    id: '4a6bf3bf-9934-4e18-8411-0e9b08b86a19',
     image_url: 'https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg',
     language: 'es',
     last_name: 'Pacocha',
@@ -345,7 +345,7 @@ req = Models::Operations::UpdatePropertyGuestRequest.new(
         type: Models::Shared::PropertyTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2025-08-11T12:33:49.330Z')
+    updated_at: DateTime.iso8601('2025-08-12T08:07:32.628Z')
   ),
   connection_id: '<id>',
   id: '<id>'

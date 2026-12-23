@@ -92,6 +92,8 @@ class UnifiedRubySDK::Models::Shared::DmsVehicle
   def updated_at=(str_); end
   def vin(); end
   def vin=(str_); end
+  def vin_decoded(); end
+  def vin_decoded=(str_); end
   def warranty_expires_at(); end
   def warranty_expires_at=(str_); end
   def year(); end

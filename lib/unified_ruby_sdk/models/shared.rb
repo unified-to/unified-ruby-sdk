@@ -1838,6 +1838,8 @@ module UnifiedRubySDK
       autoload :PropertyDatastoreQueryResponse, 'unified_ruby_sdk/models/shared/property_datastorequery_response.rb'
       autoload :PropertyDatastoreQueryResponseAggregates, 'unified_ruby_sdk/models/shared/property_datastorequery_response_aggregates.rb'
       autoload :PropertyDmsPartsaleShippingAddress, 'unified_ruby_sdk/models/shared/property_dmspartsale_shipping_address.rb'
+      autoload :PropertyDmsVehicleVinDecoded, 'unified_ruby_sdk/models/shared/property_dmsvehicle_vin_decoded.rb'
+      autoload :PropertyDmsVehicleVinDecodedFuelType, 'unified_ruby_sdk/models/shared/property_dmsvehicle_vin_decoded_fuel_type.rb'
       autoload :PropertyDmsVehiclesaleFinance, 'unified_ruby_sdk/models/shared/property_dmsvehiclesale_finance.rb'
       autoload :PropertyEnrichCompanyAddress, 'unified_ruby_sdk/models/shared/property_enrichcompany_address.rb'
       autoload :PropertyEnrichLocationAddress, 'unified_ruby_sdk/models/shared/property_enrichlocation_address.rb'

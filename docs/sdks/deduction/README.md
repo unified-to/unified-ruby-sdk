@@ -35,15 +35,15 @@ res = s.deduction.create_hris_deduction(hris_deduction: Models::Shared::HrisDedu
   employer_type: Models::Shared::EmployerType::PERCENTAGE,
   frequency: Models::Shared::HrisDeductionFrequency::ONE_TIME,
   garnishment_type: Models::Shared::GarnishmentType::CHILD_SUPPORT,
-  id: '136781d2-9702-46c4-9a3b-cbd27b504271',
+  id: '34a2df3e-0856-498c-ace6-9cd0b76b87d6',
   is_active: true,
   loan_identifier: '9M6VMN15',
   max_amount: 21_794.0,
   metadata: [],
   notes: 'Tepidus colligo.',
-  start_at: DateTime.iso8601('2025-05-01T10:22:27.169Z'),
+  start_at: DateTime.iso8601('2025-05-02T06:34:48.765Z'),
   type: Models::Shared::HrisDeductionType::FIXED,
-  updated_at: DateTime.iso8601('2024-04-29T08:39:12.029Z')
+  updated_at: DateTime.iso8601('2024-04-30T00:58:51.084Z')
 ), connection_id: '<id>')
 
 unless res.hris_deduction.nil?
@@ -184,15 +184,15 @@ req = Models::Operations::PatchHrisDeductionRequest.new(
     employer_type: Models::Shared::EmployerType::PERCENTAGE,
     frequency: Models::Shared::HrisDeductionFrequency::ONE_TIME,
     garnishment_type: Models::Shared::GarnishmentType::CHILD_SUPPORT,
-    id: '97be8073-ca47-4822-a02c-fcb9c393e3af',
+    id: 'afaf8811-f670-480d-b345-58b22ba7882c',
     is_active: true,
     loan_identifier: '9M6VMN15',
     max_amount: 21_794.0,
     metadata: [],
     notes: 'Tepidus colligo.',
-    start_at: DateTime.iso8601('2025-05-01T10:22:27.176Z'),
+    start_at: DateTime.iso8601('2025-05-02T06:34:48.772Z'),
     type: Models::Shared::HrisDeductionType::FIXED,
-    updated_at: DateTime.iso8601('2024-04-29T08:39:12.034Z')
+    updated_at: DateTime.iso8601('2024-04-30T00:58:51.089Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -289,15 +289,15 @@ req = Models::Operations::UpdateHrisDeductionRequest.new(
     employer_type: Models::Shared::EmployerType::PERCENTAGE,
     frequency: Models::Shared::HrisDeductionFrequency::ONE_TIME,
     garnishment_type: Models::Shared::GarnishmentType::CHILD_SUPPORT,
-    id: '97be8073-ca47-4822-a02c-fcb9c393e3af',
+    id: 'afaf8811-f670-480d-b345-58b22ba7882c',
     is_active: true,
     loan_identifier: '9M6VMN15',
     max_amount: 21_794.0,
     metadata: [],
     notes: 'Tepidus colligo.',
-    start_at: DateTime.iso8601('2025-05-01T10:22:27.176Z'),
+    start_at: DateTime.iso8601('2025-05-02T06:34:48.772Z'),
     type: Models::Shared::HrisDeductionType::FIXED,
-    updated_at: DateTime.iso8601('2024-04-29T08:39:12.034Z')
+    updated_at: DateTime.iso8601('2024-04-30T00:58:51.089Z')
   ),
   connection_id: '<id>',
   id: '<id>'

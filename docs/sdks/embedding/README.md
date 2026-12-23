@@ -31,7 +31,7 @@ res = s.embedding.create_genai_embedding(genai_embedding: Models::Shared::GenaiE
   dimension: 423.0,
   embeddings: 'Venia tutis cernuus viscus officiis utilis porro utique.',
   encoding_format: Models::Shared::EncodingFormat::FLOAT,
-  id: 'd61fd029-f94f-4a3a-8d24-c329b312d6a7',
+  id: 'b1d72b05-4091-4d10-9807-5ccf5c1d7702',
   max_tokens: 223.0,
   tokens_used: 836.0,
   type: 'classification'

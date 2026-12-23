@@ -30,10 +30,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.note.create_ticketing_note(ticketing_note: Models::Shared::TicketingNote.new(
   created_at: DateTime.iso8601('2019-07-23T15:05:03.241Z'),
   description: 'Vitiosus recusandae tristis.',
-  id: '5ec496a2-7762-4ecf-9177-364f433f75be',
+  id: 'ed4c4194-44a1-4d27-99db-df2fd5cd4616',
   is_private: true,
   metadata: [],
-  updated_at: DateTime.iso8601('2024-11-12T13:59:06.422Z')
+  updated_at: DateTime.iso8601('2024-11-13T08:59:09.774Z')
 ), connection_id: '<id>')
 
 unless res.ticketing_note.nil?
@@ -169,10 +169,10 @@ req = Models::Operations::PatchTicketingNoteRequest.new(
   ticketing_note: Models::Shared::TicketingNote.new(
     created_at: DateTime.iso8601('2019-07-23T15:05:03.241Z'),
     description: 'Vitiosus recusandae tristis.',
-    id: 'b6330a57-6102-432d-a43b-c394e772f09f',
+    id: '310df005-c044-42ae-8e5a-3ffad20d2f48',
     is_private: true,
     metadata: [],
-    updated_at: DateTime.iso8601('2024-11-12T13:59:06.425Z')
+    updated_at: DateTime.iso8601('2024-11-13T08:59:09.777Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -264,10 +264,10 @@ req = Models::Operations::UpdateTicketingNoteRequest.new(
   ticketing_note: Models::Shared::TicketingNote.new(
     created_at: DateTime.iso8601('2019-07-23T15:05:03.241Z'),
     description: 'Vitiosus recusandae tristis.',
-    id: 'b6330a57-6102-432d-a43b-c394e772f09f',
+    id: '310df005-c044-42ae-8e5a-3ffad20d2f48',
     is_private: true,
     metadata: [],
-    updated_at: DateTime.iso8601('2024-11-12T13:59:06.425Z')
+    updated_at: DateTime.iso8601('2024-11-13T08:59:09.777Z')
   ),
   connection_id: '<id>',
   id: '<id>'

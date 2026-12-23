@@ -48,11 +48,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.ticketing.create_ticketing_category(ticketing_category: Models::Shared::TicketingCategory.new(
   created_at: DateTime.iso8601('2019-10-19T22:02:51.067Z'),
   description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-  id: 'c8ad2653-31a6-4043-b6f3-9fbdf1b73e6d',
+  id: '7c410cb3-7232-4888-9f58-7d2f632e815f',
   is_active: true,
   metadata: [],
   name: 'tempus',
-  updated_at: DateTime.iso8601('2026-03-10T03:08:45.181Z')
+  updated_at: DateTime.iso8601('2026-03-11T02:46:51.217Z')
 ), connection_id: '<id>')
 
 unless res.ticketing_category.nil?
@@ -104,7 +104,7 @@ res = s.ticketing.create_ticketing_customer(ticketing_customer: Models::Shared::
       type: Models::Shared::TicketingEmailType::HOME
     ),
   ],
-  id: '30cc2614-110f-4943-852a-24c5b54ea2d1',
+  id: '7ecffa30-6ab1-4d8f-9054-84cf494c7cfe',
   metadata: [],
   name: 'Veronica Waters',
   tags: [
@@ -125,7 +125,7 @@ res = s.ticketing.create_ticketing_customer(ticketing_customer: Models::Shared::
       type: Models::Shared::TicketingTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2026-07-31T18:11:57.621Z')
+  updated_at: DateTime.iso8601('2026-08-01T18:56:11.911Z')
 ), connection_id: '<id>')
 
 unless res.ticketing_customer.nil?
@@ -172,10 +172,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.ticketing.create_ticketing_note(ticketing_note: Models::Shared::TicketingNote.new(
   created_at: DateTime.iso8601('2019-07-23T15:05:03.241Z'),
   description: 'Vitiosus recusandae tristis.',
-  id: '5ec496a2-7762-4ecf-9177-364f433f75be',
+  id: 'ed4c4194-44a1-4d27-99db-df2fd5cd4616',
   is_private: true,
   metadata: [],
-  updated_at: DateTime.iso8601('2024-11-12T13:59:06.422Z')
+  updated_at: DateTime.iso8601('2024-11-13T08:59:09.774Z')
 ), connection_id: '<id>')
 
 unless res.ticketing_note.nil?
@@ -224,7 +224,7 @@ res = s.ticketing.create_ticketing_ticket(ticketing_ticket: Models::Shared::Tick
   created_at: DateTime.iso8601('2021-06-25T19:19:31.279Z'),
   description: 'Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.',
   due_at: DateTime.iso8601('2021-07-07T17:39:49.813Z'),
-  id: '1953b10e-bab8-4dc1-91ca-86e7b334355e',
+  id: 'a2f05a8f-6345-432b-9087-321293078d82',
   metadata: [],
   original_status: 'Pending',
   priority: 'MEDIUM',
@@ -234,7 +234,7 @@ res = s.ticketing.create_ticketing_ticket(ticketing_ticket: Models::Shared::Tick
   tags: [
     'cotidie',
   ],
-  updated_at: DateTime.iso8601('2021-07-04T00:34:11.085Z'),
+  updated_at: DateTime.iso8601('2021-07-04T00:40:42.702Z'),
   url: 'https://royal-flu.com'
 ), connection_id: '<id>')
 
@@ -632,11 +632,11 @@ req = Models::Operations::PatchTicketingCategoryRequest.new(
   ticketing_category: Models::Shared::TicketingCategory.new(
     created_at: DateTime.iso8601('2019-10-19T22:02:51.067Z'),
     description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-    id: '9c4a1dec-6cb8-4a20-9855-e3da3134304f',
+    id: '009315f4-7409-4544-b9ca-147e10dda526',
     is_active: true,
     metadata: [],
     name: 'tempus',
-    updated_at: DateTime.iso8601('2026-03-10T03:08:45.184Z')
+    updated_at: DateTime.iso8601('2026-03-11T02:46:51.222Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -691,7 +691,7 @@ req = Models::Operations::PatchTicketingCustomerRequest.new(
         type: Models::Shared::TicketingEmailType::HOME
       ),
     ],
-    id: '9c364774-5f50-4653-a8d6-8e96c08848c1',
+    id: '4e16726f-ce19-4d2a-962a-e9b9af88b3f4',
     metadata: [],
     name: 'Veronica Waters',
     tags: [
@@ -712,7 +712,7 @@ req = Models::Operations::PatchTicketingCustomerRequest.new(
         type: Models::Shared::TicketingTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-07-31T18:11:57.627Z')
+    updated_at: DateTime.iso8601('2026-08-01T18:56:11.920Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -762,10 +762,10 @@ req = Models::Operations::PatchTicketingNoteRequest.new(
   ticketing_note: Models::Shared::TicketingNote.new(
     created_at: DateTime.iso8601('2019-07-23T15:05:03.241Z'),
     description: 'Vitiosus recusandae tristis.',
-    id: 'b6330a57-6102-432d-a43b-c394e772f09f',
+    id: '310df005-c044-42ae-8e5a-3ffad20d2f48',
     is_private: true,
     metadata: [],
-    updated_at: DateTime.iso8601('2024-11-12T13:59:06.425Z')
+    updated_at: DateTime.iso8601('2024-11-13T08:59:09.777Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -817,7 +817,7 @@ req = Models::Operations::PatchTicketingTicketRequest.new(
     created_at: DateTime.iso8601('2021-06-25T19:19:31.279Z'),
     description: 'Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.',
     due_at: DateTime.iso8601('2021-07-07T17:39:49.813Z'),
-    id: '5332226c-e3b9-49d0-b930-d5107ac965b4',
+    id: '26440847-31ea-40f9-aca7-ed48f2fd7279',
     metadata: [],
     original_status: 'Pending',
     priority: 'MEDIUM',
@@ -827,7 +827,7 @@ req = Models::Operations::PatchTicketingTicketRequest.new(
     tags: [
       'cotidie',
     ],
-    updated_at: DateTime.iso8601('2021-07-04T00:34:11.085Z'),
+    updated_at: DateTime.iso8601('2021-07-04T00:40:42.702Z'),
     url: 'https://royal-flu.com'
   ),
   connection_id: '<id>',
@@ -1046,11 +1046,11 @@ req = Models::Operations::UpdateTicketingCategoryRequest.new(
   ticketing_category: Models::Shared::TicketingCategory.new(
     created_at: DateTime.iso8601('2019-10-19T22:02:51.067Z'),
     description: 'Carpo depulso torqueo coniecto curtus. Nam optio tendo utroque. Tumultus delectus arbitro amplus. Coerceo clam comprehendo vulnero triduana deprimo cruciamentum talio virtus. Substantia cogito deleo derelinquo traho.',
-    id: '9c4a1dec-6cb8-4a20-9855-e3da3134304f',
+    id: '009315f4-7409-4544-b9ca-147e10dda526',
     is_active: true,
     metadata: [],
     name: 'tempus',
-    updated_at: DateTime.iso8601('2026-03-10T03:08:45.184Z')
+    updated_at: DateTime.iso8601('2026-03-11T02:46:51.222Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1105,7 +1105,7 @@ req = Models::Operations::UpdateTicketingCustomerRequest.new(
         type: Models::Shared::TicketingEmailType::HOME
       ),
     ],
-    id: '9c364774-5f50-4653-a8d6-8e96c08848c1',
+    id: '4e16726f-ce19-4d2a-962a-e9b9af88b3f4',
     metadata: [],
     name: 'Veronica Waters',
     tags: [
@@ -1126,7 +1126,7 @@ req = Models::Operations::UpdateTicketingCustomerRequest.new(
         type: Models::Shared::TicketingTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-07-31T18:11:57.627Z')
+    updated_at: DateTime.iso8601('2026-08-01T18:56:11.920Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1176,10 +1176,10 @@ req = Models::Operations::UpdateTicketingNoteRequest.new(
   ticketing_note: Models::Shared::TicketingNote.new(
     created_at: DateTime.iso8601('2019-07-23T15:05:03.241Z'),
     description: 'Vitiosus recusandae tristis.',
-    id: 'b6330a57-6102-432d-a43b-c394e772f09f',
+    id: '310df005-c044-42ae-8e5a-3ffad20d2f48',
     is_private: true,
     metadata: [],
-    updated_at: DateTime.iso8601('2024-11-12T13:59:06.425Z')
+    updated_at: DateTime.iso8601('2024-11-13T08:59:09.777Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1231,7 +1231,7 @@ req = Models::Operations::UpdateTicketingTicketRequest.new(
     created_at: DateTime.iso8601('2021-06-25T19:19:31.279Z'),
     description: 'Aut clibanus vulgaris patrocinor confugo laborum acies. Antepono coniuratio conculco correptius curiositas sono. Coma socius bestia suus tot.',
     due_at: DateTime.iso8601('2021-07-07T17:39:49.813Z'),
-    id: '5332226c-e3b9-49d0-b930-d5107ac965b4',
+    id: '26440847-31ea-40f9-aca7-ed48f2fd7279',
     metadata: [],
     original_status: 'Pending',
     priority: 'MEDIUM',
@@ -1241,7 +1241,7 @@ req = Models::Operations::UpdateTicketingTicketRequest.new(
     tags: [
       'cotidie',
     ],
-    updated_at: DateTime.iso8601('2021-07-04T00:34:11.085Z'),
+    updated_at: DateTime.iso8601('2021-07-04T00:40:42.702Z'),
     url: 'https://royal-flu.com'
   ),
   connection_id: '<id>',

@@ -53,6 +53,7 @@ module UnifiedRubySDK
           IS_PUBLISHED = new('is_published')
           IS_ACTIVE = new('is_active')
           METADATA = new('metadata')
+          VIN_DECODED = new('vin_decoded')
           RAW = new('raw')
         end
       end
