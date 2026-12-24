@@ -32,14 +32,14 @@ res = s.keyword.create_ads_keyword(ads_keyword: Models::Shared::AdsKeyword.new(
   bid_amount: 1.4_326_869_390_904_902,
   created_at: DateTime.iso8601('2019-02-09T06:31:13.682Z'),
   final_url: 'https://focused-utilization.info/',
-  id: '3fd4db00-12f5-4028-b8b9-b93a4e1ab35d',
+  id: '5a94d077-dc90-4c8f-b26b-149589207a4d',
   is_negative: false,
   match_type: Models::Shared::AdsKeywordMatchType::PHRASE,
   metadata: [],
   quality_score: 10.0,
   status: Models::Shared::AdsKeywordStatus::PAUSED,
   text: 'trail running shoes',
-  updated_at: DateTime.iso8601('2020-12-18T01:39:45.513Z')
+  updated_at: DateTime.iso8601('2020-12-18T07:11:39.962Z')
 ), connection_id: '<id>')
 
 unless res.ads_keyword.nil?
@@ -177,14 +177,14 @@ req = Models::Operations::PatchAdsKeywordRequest.new(
     bid_amount: 1.4_326_869_390_904_902,
     created_at: DateTime.iso8601('2019-02-09T06:31:13.682Z'),
     final_url: 'https://focused-utilization.info/',
-    id: '83c7d296-63c5-442f-8272-6974ed9bd159',
+    id: '4146d874-50d1-4826-9670-f6a3a3c7a6bd',
     is_negative: false,
     match_type: Models::Shared::AdsKeywordPatchMatchType::PHRASE,
     metadata: [],
     quality_score: 10.0,
     status: Models::Shared::AdsKeywordPatchStatus::PAUSED,
     text: 'trail running shoes',
-    updated_at: DateTime.iso8601('2020-12-18T01:39:45.515Z')
+    updated_at: DateTime.iso8601('2020-12-18T07:11:39.964Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -278,14 +278,14 @@ req = Models::Operations::UpdateAdsKeywordRequest.new(
     bid_amount: 1.4_326_869_390_904_902,
     created_at: DateTime.iso8601('2019-02-09T06:31:13.682Z'),
     final_url: 'https://focused-utilization.info/',
-    id: '169c65ed-4f68-4471-a4d6-6c2aa8e9d60c',
+    id: 'c9edc9e8-6ec4-4f73-b8ed-f3f5876dec54',
     is_negative: false,
     match_type: Models::Shared::AdsKeywordMatchType::PHRASE,
     metadata: [],
     quality_score: 10.0,
     status: Models::Shared::AdsKeywordStatus::PAUSED,
     text: 'trail running shoes',
-    updated_at: DateTime.iso8601('2020-12-18T01:39:45.514Z')
+    updated_at: DateTime.iso8601('2020-12-18T07:11:39.963Z')
   ),
   connection_id: '<id>',
   id: '<id>'

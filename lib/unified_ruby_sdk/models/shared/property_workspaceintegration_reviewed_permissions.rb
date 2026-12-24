@@ -225,6 +225,7 @@ module UnifiedRubySDK
           GENAI_SKILL_WRITE = new('genai_skill_write')
           GENAI_MEMORY_READ = new('genai_memory_read')
           GENAI_MEMORY_WRITE = new('genai_memory_write')
+          GENAI_CONVERSATION_READ = new('genai_conversation_read')
           MESSAGING_MESSAGE_READ = new('messaging_message_read')
           MESSAGING_MESSAGE_WRITE = new('messaging_message_write')
           MESSAGING_CHANNEL_READ = new('messaging_channel_read')

@@ -33,16 +33,16 @@ res = s.journal.create_accounting_journal(accounting_journal: Models::Shared::Ac
   created_at: DateTime.iso8601('2020-02-20T15:14:55.881Z'),
   currency: 'CAD',
   description: 'Constans adipisci.',
-  id: '6b6f6870-ccfc-404f-b981-3cc298b9519f',
+  id: '7ae6ba16-41e0-43ea-b980-b94d8fa2a05c',
   is_inclusive_of_tax: true,
   lineitems: [],
   metadata: [],
-  posted_at: DateTime.iso8601('2023-12-11T11:58:27.380Z'),
+  posted_at: DateTime.iso8601('2023-12-12T01:01:37.647Z'),
   reference: 'JE-78884',
   source: 'crustulum',
   status: Models::Shared::AccountingJournalStatus::VOID,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2022-01-28T16:17:51.619Z')
+  updated_at: DateTime.iso8601('2022-01-28T22:56:50.057Z')
 ), connection_id: '<id>')
 
 unless res.accounting_journal.nil?
@@ -181,16 +181,16 @@ req = Models::Operations::PatchAccountingJournalRequest.new(
     created_at: DateTime.iso8601('2020-02-20T15:14:55.881Z'),
     currency: 'CAD',
     description: 'Constans adipisci.',
-    id: 'fd84b9ea-2d19-4f5d-bceb-edcc9c211621',
+    id: 'e0dc80e2-8e67-43e6-9080-38dce8711d64',
     is_inclusive_of_tax: true,
     lineitems: [],
     metadata: [],
-    posted_at: DateTime.iso8601('2023-12-11T11:58:27.386Z'),
+    posted_at: DateTime.iso8601('2023-12-12T01:01:37.651Z'),
     reference: 'JE-78884',
     source: 'crustulum',
     status: Models::Shared::AccountingJournalStatus::VOID,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2022-01-28T16:17:51.622Z')
+    updated_at: DateTime.iso8601('2022-01-28T22:56:50.059Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -285,16 +285,16 @@ req = Models::Operations::UpdateAccountingJournalRequest.new(
     created_at: DateTime.iso8601('2020-02-20T15:14:55.881Z'),
     currency: 'CAD',
     description: 'Constans adipisci.',
-    id: 'fd84b9ea-2d19-4f5d-bceb-edcc9c211621',
+    id: 'e0dc80e2-8e67-43e6-9080-38dce8711d64',
     is_inclusive_of_tax: true,
     lineitems: [],
     metadata: [],
-    posted_at: DateTime.iso8601('2023-12-11T11:58:27.386Z'),
+    posted_at: DateTime.iso8601('2023-12-12T01:01:37.651Z'),
     reference: 'JE-78884',
     source: 'crustulum',
     status: Models::Shared::AccountingJournalStatus::VOID,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2022-01-28T16:17:51.622Z')
+    updated_at: DateTime.iso8601('2022-01-28T22:56:50.059Z')
   ),
   connection_id: '<id>',
   id: '<id>'

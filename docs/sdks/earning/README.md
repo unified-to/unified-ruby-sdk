@@ -32,12 +32,12 @@ res = s.earning.create_hris_earning(hris_earning: Models::Shared::HrisEarning.ne
   created_at: DateTime.iso8601('2019-01-26T12:44:52.326Z'),
   currency: 'USD',
   frequency: Models::Shared::HrisEarningFrequency::SEMIMONTHLY,
-  id: '49547244-c152-45b8-9416-3a32d37b837d',
+  id: 'b5e201f0-8326-4f4b-b6a3-81e1c84f2a4e',
   metadata: [],
   notes: 'Beatae degusto decipio volo sum.',
-  start_at: DateTime.iso8601('2022-08-22T22:42:35.841Z'),
+  start_at: DateTime.iso8601('2022-08-23T09:18:18.936Z'),
   status: Models::Shared::HrisEarningStatus::ENDED,
-  updated_at: DateTime.iso8601('2020-02-17T07:01:40.981Z')
+  updated_at: DateTime.iso8601('2020-02-17T10:10:10.485Z')
 ), connection_id: '<id>')
 
 unless res.hris_earning.nil?
@@ -175,12 +175,12 @@ req = Models::Operations::PatchHrisEarningRequest.new(
     created_at: DateTime.iso8601('2019-01-26T12:44:52.326Z'),
     currency: 'USD',
     frequency: Models::Shared::HrisEarningFrequency::SEMIMONTHLY,
-    id: 'f2ad530f-f7e3-4f8f-8589-dbd2b8e3f908',
+    id: '5d10149b-03a2-416f-af73-2d08e6271f32',
     metadata: [],
     notes: 'Beatae degusto decipio volo sum.',
-    start_at: DateTime.iso8601('2022-08-22T22:42:35.844Z'),
+    start_at: DateTime.iso8601('2022-08-23T09:18:18.938Z'),
     status: Models::Shared::HrisEarningStatus::ENDED,
-    updated_at: DateTime.iso8601('2020-02-17T07:01:40.982Z')
+    updated_at: DateTime.iso8601('2020-02-17T10:10:10.485Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -274,12 +274,12 @@ req = Models::Operations::UpdateHrisEarningRequest.new(
     created_at: DateTime.iso8601('2019-01-26T12:44:52.326Z'),
     currency: 'USD',
     frequency: Models::Shared::HrisEarningFrequency::SEMIMONTHLY,
-    id: 'f2ad530f-f7e3-4f8f-8589-dbd2b8e3f908',
+    id: '5d10149b-03a2-416f-af73-2d08e6271f32',
     metadata: [],
     notes: 'Beatae degusto decipio volo sum.',
-    start_at: DateTime.iso8601('2022-08-22T22:42:35.844Z'),
+    start_at: DateTime.iso8601('2022-08-23T09:18:18.938Z'),
     status: Models::Shared::HrisEarningStatus::ENDED,
-    updated_at: DateTime.iso8601('2020-02-17T07:01:40.982Z')
+    updated_at: DateTime.iso8601('2020-02-17T10:10:10.485Z')
   ),
   connection_id: '<id>',
   id: '<id>'

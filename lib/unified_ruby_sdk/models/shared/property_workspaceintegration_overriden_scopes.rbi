@@ -496,6 +496,8 @@ class UnifiedRubySDK::Models::Shared::PropertyWorkspaceIntegrationOverridenScope
   def genai_agent_read=(str_); end
   def genai_agent_write(); end
   def genai_agent_write=(str_); end
+  def genai_conversation_read(); end
+  def genai_conversation_read=(str_); end
   def genai_decision_read(); end
   def genai_decision_read=(str_); end
   def genai_decision_write(); end

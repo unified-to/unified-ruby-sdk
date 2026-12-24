@@ -659,6 +659,7 @@ module UnifiedRubySDK
       autoload :GenaiAnswerProbability, 'unified_ruby_sdk/models/shared/genaianswerprobability.rb'
       autoload :GenaiAnswerType, 'unified_ruby_sdk/models/shared/genaianswer_type.rb'
       autoload :GenaiContent, 'unified_ruby_sdk/models/shared/genaicontent.rb'
+      autoload :GenaiConversation, 'unified_ruby_sdk/models/shared/genaiconversation.rb'
       autoload :GenaiDecision, 'unified_ruby_sdk/models/shared/genaidecision.rb'
       autoload :GenaiEmbedding, 'unified_ruby_sdk/models/shared/genaiembedding.rb'
       autoload :GenaiEmbeddingContent, 'unified_ruby_sdk/models/shared/genaiembeddingcontent.rb'

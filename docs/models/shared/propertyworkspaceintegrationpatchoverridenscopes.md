@@ -249,6 +249,7 @@
 | `forms_submission_write`               | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `genai_agent_read`                     | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `genai_agent_write`                    | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
+| `genai_conversation_read`              | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `genai_decision_read`                  | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `genai_decision_write`                 | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |
 | `genai_embedding_read`                 | *T.nilable(::String)*                  | :heavy_minus_sign:                     | N/A                                    |

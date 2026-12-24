@@ -35,7 +35,7 @@ res = s.customer.create_ticketing_customer(ticketing_customer: Models::Shared::T
       type: Models::Shared::TicketingEmailType::HOME
     ),
   ],
-  id: '7ecffa30-6ab1-4d8f-9054-84cf494c7cfe',
+  id: '97a5f444-ce62-4983-bb1a-5dbc20873252',
   metadata: [],
   name: 'Veronica Waters',
   tags: [
@@ -56,7 +56,7 @@ res = s.customer.create_ticketing_customer(ticketing_customer: Models::Shared::T
       type: Models::Shared::TicketingTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2026-08-01T18:56:11.911Z')
+  updated_at: DateTime.iso8601('2026-08-02T16:47:51.527Z')
 ), connection_id: '<id>')
 
 unless res.ticketing_customer.nil?
@@ -197,7 +197,7 @@ req = Models::Operations::PatchTicketingCustomerRequest.new(
         type: Models::Shared::TicketingEmailType::HOME
       ),
     ],
-    id: '4e16726f-ce19-4d2a-962a-e9b9af88b3f4',
+    id: 'fefa0879-4265-4a13-bafb-9aff8b83828c',
     metadata: [],
     name: 'Veronica Waters',
     tags: [
@@ -218,7 +218,7 @@ req = Models::Operations::PatchTicketingCustomerRequest.new(
         type: Models::Shared::TicketingTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-01T18:56:11.920Z')
+    updated_at: DateTime.iso8601('2026-08-02T16:47:51.532Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -315,7 +315,7 @@ req = Models::Operations::UpdateTicketingCustomerRequest.new(
         type: Models::Shared::TicketingEmailType::HOME
       ),
     ],
-    id: '4e16726f-ce19-4d2a-962a-e9b9af88b3f4',
+    id: 'fefa0879-4265-4a13-bafb-9aff8b83828c',
     metadata: [],
     name: 'Veronica Waters',
     tags: [
@@ -336,7 +336,7 @@ req = Models::Operations::UpdateTicketingCustomerRequest.new(
         type: Models::Shared::TicketingTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2026-08-01T18:56:11.920Z')
+    updated_at: DateTime.iso8601('2026-08-02T16:47:51.532Z')
   ),
   connection_id: '<id>',
   id: '<id>'

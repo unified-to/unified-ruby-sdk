@@ -29,14 +29,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.commit.create_repo_commit(repo_commit: Models::Shared::RepoCommit.new(
   created_at: DateTime.iso8601('2020-07-12T16:20:42.520Z'),
-  id: '6a61b266-de9a-467e-bdfa-daf9096ea50c',
+  id: '1e4a035e-f2fb-4cc1-a0a5-4672d6975c15',
   lines_added: 313.0,
   lines_changed: 659.0,
   lines_deleted: 482.0,
   message: 'input bluetooth circuit',
   metadata: [],
   repo_id: '<id>',
-  updated_at: DateTime.iso8601('2023-06-29T05:17:49.617Z')
+  updated_at: DateTime.iso8601('2023-06-29T16:04:17.076Z')
 ), connection_id: '<id>')
 
 unless res.repo_commit.nil?
@@ -171,14 +171,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchRepoCommitRequest.new(
   repo_commit: Models::Shared::RepoCommit.new(
     created_at: DateTime.iso8601('2020-07-12T16:20:42.520Z'),
-    id: '3c8782fe-aa26-4b73-9fab-9884079f8cb3',
+    id: '94a57137-9c5b-42dc-849b-3262fdb25782',
     lines_added: 313.0,
     lines_changed: 659.0,
     lines_deleted: 482.0,
     message: 'input bluetooth circuit',
     metadata: [],
     repo_id: '<id>',
-    updated_at: DateTime.iso8601('2023-06-29T05:17:49.619Z')
+    updated_at: DateTime.iso8601('2023-06-29T16:04:17.077Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -269,14 +269,14 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateRepoCommitRequest.new(
   repo_commit: Models::Shared::RepoCommit.new(
     created_at: DateTime.iso8601('2020-07-12T16:20:42.520Z'),
-    id: '3c8782fe-aa26-4b73-9fab-9884079f8cb3',
+    id: '94a57137-9c5b-42dc-849b-3262fdb25782',
     lines_added: 313.0,
     lines_changed: 659.0,
     lines_deleted: 482.0,
     message: 'input bluetooth circuit',
     metadata: [],
     repo_id: '<id>',
-    updated_at: DateTime.iso8601('2023-06-29T05:17:49.619Z')
+    updated_at: DateTime.iso8601('2023-06-29T16:04:17.077Z')
   ),
   connection_id: '<id>',
   id: '<id>'

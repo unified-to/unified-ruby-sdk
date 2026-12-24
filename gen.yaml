@@ -32,7 +32,7 @@ generation:
   flattenGlobalSecurity: true
   telemetryEnabled: false
 ruby:
-  version: 0.69.34
+  version: 0.69.35
   additionalDependencies:
     development: {}
     runtime: {}

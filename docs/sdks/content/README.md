@@ -35,7 +35,7 @@ res = s.content.create_lms_content(lms_content: Models::Shared::LmsContent.new(
   description: 'Adflicto despecto suppellex socius cresco.',
   difficulty: 'Beginner',
   duration_minutes: 19.0,
-  id: 'c5633998-288e-4062-aff3-ad338948ba1a',
+  id: '474e1dc4-00e1-497a-8e07-7e21a1e2fd04',
   instructors: [],
   is_active: true,
   languages: [
@@ -95,7 +95,7 @@ res = s.content.create_lms_content(lms_content: Models::Shared::LmsContent.new(
   metadata: [],
   name: 'laboriosam',
   provider_name: 'Mraz - Keeling',
-  published_at: DateTime.iso8601('2022-09-22T20:06:34.444Z'),
+  published_at: DateTime.iso8601('2022-09-23T03:23:54.823Z'),
   short_description: 'Videlicet pauci.',
   skills: [
     'soleo',
@@ -110,7 +110,7 @@ res = s.content.create_lms_content(lms_content: Models::Shared::LmsContent.new(
   tags: [
     'audio',
   ],
-  updated_at: DateTime.iso8601('2022-10-24T15:44:20.229Z')
+  updated_at: DateTime.iso8601('2022-10-24T23:21:33.513Z')
 ), connection_id: '<id>')
 
 unless res.lms_content.nil?
@@ -251,7 +251,7 @@ req = Models::Operations::PatchLmsContentRequest.new(
     description: 'Adflicto despecto suppellex socius cresco.',
     difficulty: 'Beginner',
     duration_minutes: 19.0,
-    id: '9f2deb06-2ab4-42ab-aa1b-8e27ad1251f3',
+    id: 'bf2d289c-9f7f-4540-aff7-2d6655a0e1f5',
     instructors: [],
     is_active: true,
     languages: [
@@ -311,7 +311,7 @@ req = Models::Operations::PatchLmsContentRequest.new(
     metadata: [],
     name: 'laboriosam',
     provider_name: 'Mraz - Keeling',
-    published_at: DateTime.iso8601('2022-09-22T20:06:34.448Z'),
+    published_at: DateTime.iso8601('2022-09-23T03:23:54.826Z'),
     short_description: 'Videlicet pauci.',
     skills: [
       'soleo',
@@ -326,7 +326,7 @@ req = Models::Operations::PatchLmsContentRequest.new(
     tags: [
       'audio',
     ],
-    updated_at: DateTime.iso8601('2022-10-24T15:44:20.233Z')
+    updated_at: DateTime.iso8601('2022-10-24T23:21:33.515Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -423,7 +423,7 @@ req = Models::Operations::UpdateLmsContentRequest.new(
     description: 'Adflicto despecto suppellex socius cresco.',
     difficulty: 'Beginner',
     duration_minutes: 19.0,
-    id: '9f2deb06-2ab4-42ab-aa1b-8e27ad1251f3',
+    id: 'bf2d289c-9f7f-4540-aff7-2d6655a0e1f5',
     instructors: [],
     is_active: true,
     languages: [
@@ -483,7 +483,7 @@ req = Models::Operations::UpdateLmsContentRequest.new(
     metadata: [],
     name: 'laboriosam',
     provider_name: 'Mraz - Keeling',
-    published_at: DateTime.iso8601('2022-09-22T20:06:34.448Z'),
+    published_at: DateTime.iso8601('2022-09-23T03:23:54.826Z'),
     short_description: 'Videlicet pauci.',
     skills: [
       'soleo',
@@ -498,7 +498,7 @@ req = Models::Operations::UpdateLmsContentRequest.new(
     tags: [
       'audio',
     ],
-    updated_at: DateTime.iso8601('2022-10-24T15:44:20.233Z')
+    updated_at: DateTime.iso8601('2022-10-24T23:21:33.515Z')
   ),
   connection_id: '<id>',
   id: '<id>'

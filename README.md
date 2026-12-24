@@ -55,7 +55,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '8d4efdb0-1f31-4369-a878-e5e3a61285de',
+  id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -68,7 +68,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-22T21:56:40.980Z')
+  updated_at: DateTime.iso8601('2023-08-23T03:54:23.924Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -105,7 +105,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '8d4efdb0-1f31-4369-a878-e5e3a61285de',
+  id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -118,7 +118,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-22T21:56:40.980Z')
+  updated_at: DateTime.iso8601('2023-08-23T03:54:23.924Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -1145,7 +1145,9 @@ end
 ### [Conversation](docs/sdks/conversation/README.md)
 
 * [create_property_conversation](docs/sdks/conversation/README.md#create_property_conversation) - Create a conversation
+* [get_genai_conversation](docs/sdks/conversation/README.md#get_genai_conversation) - Retrieve a conversation
 * [get_property_conversation](docs/sdks/conversation/README.md#get_property_conversation) - Retrieve a conversation
+* [list_genai_conversations](docs/sdks/conversation/README.md#list_genai_conversations) - List all conversations
 * [list_property_conversations](docs/sdks/conversation/README.md#list_property_conversations) - List all conversations
 
 ### [Conversion](docs/sdks/conversion/README.md)
@@ -1614,12 +1616,14 @@ end
 * [create_genai_prompt](docs/sdks/genai/README.md#create_genai_prompt) - Create a prompt
 * [create_genai_task](docs/sdks/genai/README.md#create_genai_task) - Create a task
 * [get_genai_agent](docs/sdks/genai/README.md#get_genai_agent) - Retrieve an agent
+* [get_genai_conversation](docs/sdks/genai/README.md#get_genai_conversation) - Retrieve a conversation
 * [get_genai_memory](docs/sdks/genai/README.md#get_genai_memory) - Retrieve a memory
 * [get_genai_model](docs/sdks/genai/README.md#get_genai_model) - Retrieve a model
 * [get_genai_organization](docs/sdks/genai/README.md#get_genai_organization) - Retrieve an organization
 * [get_genai_skill](docs/sdks/genai/README.md#get_genai_skill) - Retrieve a skill
 * [get_genai_task](docs/sdks/genai/README.md#get_genai_task) - Retrieve a task
 * [list_genai_agents](docs/sdks/genai/README.md#list_genai_agents) - List all agents
+* [list_genai_conversations](docs/sdks/genai/README.md#list_genai_conversations) - List all conversations
 * [list_genai_memories](docs/sdks/genai/README.md#list_genai_memories) - List all memories
 * [list_genai_models](docs/sdks/genai/README.md#list_genai_models) - List all models
 * [list_genai_organizations](docs/sdks/genai/README.md#list_genai_organizations) - List all organizations
@@ -3616,7 +3620,7 @@ begin
       currency: 'CAD',
       customer_defined_code: '6170',
       description: 'Comedo vilitas harum cupiditate animus quo iste.',
-      id: '8d4efdb0-1f31-4369-a878-e5e3a61285de',
+      id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
       is_payable: false,
       metadata: [],
       name: 'Savings Account',
@@ -3629,7 +3633,7 @@ begin
         ),
       ],
       type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-      updated_at: DateTime.iso8601('2023-08-22T21:56:40.980Z')
+      updated_at: DateTime.iso8601('2023-08-23T03:54:23.924Z')
     ), connection_id: '<id>')
 
     unless res.accounting_account.nil?
@@ -3674,7 +3678,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '8d4efdb0-1f31-4369-a878-e5e3a61285de',
+  id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -3687,7 +3691,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-22T21:56:40.980Z')
+  updated_at: DateTime.iso8601('2023-08-23T03:54:23.924Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -3715,7 +3719,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '8d4efdb0-1f31-4369-a878-e5e3a61285de',
+  id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -3728,7 +3732,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-22T21:56:40.980Z')
+  updated_at: DateTime.iso8601('2023-08-23T03:54:23.924Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
