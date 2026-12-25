@@ -26,6 +26,7 @@ module UnifiedRubySDK
           IS_FROM_PROFILE = new('is_from_profile')
           METRICS = new('metrics')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

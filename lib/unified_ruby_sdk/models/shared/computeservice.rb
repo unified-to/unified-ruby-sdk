@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :image, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('image') } }
         # Current number of running instances
         field :instance_count, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('instance_count') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ComputeService1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Autoscaling maximum
         field :max_instance_count, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('max_instance_count') } }
         # Vendor labels, tags and metadata
@@ -59,8 +61,8 @@ module UnifiedRubySDK
         # Public URL of the service
         field :url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('url') } }
 
-        sig { params(branch: T.nilable(::String), build_command: T.nilable(::String), created_at: T.nilable(::DateTime), env: T.nilable(T::Array[Models::Shared::ComputeEnv]), gputype_id: T.nilable(::String), id: T.nilable(::String), image: T.nilable(::String), instance_count: T.nilable(::Float), max_instance_count: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), min_instance_count: T.nilable(::Float), name: T.nilable(::String), project_identifier: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), region_id: T.nilable(::String), repo_url: T.nilable(::String), runtime: T.nilable(::String), sku: T.nilable(::String), start_command: T.nilable(::String), status: T.nilable(Models::Shared::ComputeServiceStatus), type: T.nilable(Models::Shared::ComputeServiceType), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
-        def initialize(branch: nil, build_command: nil, created_at: nil, env: nil, gputype_id: nil, id: nil, image: nil, instance_count: nil, max_instance_count: nil, metadata: nil, min_instance_count: nil, name: nil, project_identifier: nil, raw: nil, region_id: nil, repo_url: nil, runtime: nil, sku: nil, start_command: nil, status: nil, type: nil, updated_at: nil, url: nil)
+        sig { params(branch: T.nilable(::String), build_command: T.nilable(::String), created_at: T.nilable(::DateTime), env: T.nilable(T::Array[Models::Shared::ComputeEnv]), gputype_id: T.nilable(::String), id: T.nilable(::String), image: T.nilable(::String), instance_count: T.nilable(::Float), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ComputeService1, ::String, ::Float, T::Boolean)])), max_instance_count: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), min_instance_count: T.nilable(::Float), name: T.nilable(::String), project_identifier: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), region_id: T.nilable(::String), repo_url: T.nilable(::String), runtime: T.nilable(::String), sku: T.nilable(::String), start_command: T.nilable(::String), status: T.nilable(Models::Shared::ComputeServiceStatus), type: T.nilable(Models::Shared::ComputeServiceType), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
+        def initialize(branch: nil, build_command: nil, created_at: nil, env: nil, gputype_id: nil, id: nil, image: nil, instance_count: nil, mapped: nil, max_instance_count: nil, metadata: nil, min_instance_count: nil, name: nil, project_identifier: nil, raw: nil, region_id: nil, repo_url: nil, runtime: nil, sku: nil, start_command: nil, status: nil, type: nil, updated_at: nil, url: nil)
           @branch = branch
           @build_command = build_command
           @created_at = created_at
@@ -69,6 +71,7 @@ module UnifiedRubySDK
           @id = id
           @image = image
           @instance_count = instance_count
+          @mapped = mapped
           @max_instance_count = max_instance_count
           @metadata = metadata
           @min_instance_count = min_instance_count
@@ -97,6 +100,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @image == other.image
           return false unless @instance_count == other.instance_count
+          return false unless @mapped == other.mapped
           return false unless @max_instance_count == other.max_instance_count
           return false unless @metadata == other.metadata
           return false unless @min_instance_count == other.min_instance_count

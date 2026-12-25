@@ -20,6 +20,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :legal_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('legal_name') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HrisCompany1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -29,12 +31,13 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyHrisCompanyAddress), created_at: T.nilable(::DateTime), id: T.nilable(::String), legal_name: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime)).void }
-        def initialize(address: nil, created_at: nil, id: nil, legal_name: nil, metadata: nil, name: nil, raw: nil, updated_at: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyHrisCompanyAddress), created_at: T.nilable(::DateTime), id: T.nilable(::String), legal_name: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HrisCompany1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime)).void }
+        def initialize(address: nil, created_at: nil, id: nil, legal_name: nil, mapped: nil, metadata: nil, name: nil, raw: nil, updated_at: nil)
           @address = address
           @created_at = created_at
           @id = id
           @legal_name = legal_name
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -48,6 +51,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @id == other.id
           return false unless @legal_name == other.legal_name
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

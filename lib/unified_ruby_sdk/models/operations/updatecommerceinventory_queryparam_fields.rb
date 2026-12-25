@@ -19,6 +19,7 @@ module UnifiedRubySDK
           AVAILABLE = new('available')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

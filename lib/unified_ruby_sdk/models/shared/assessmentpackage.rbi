@@ -28,6 +28,8 @@ class UnifiedRubySDK::Models::Shared::AssessmentPackage
   def info_url=(str_); end
   def integration_types(); end
   def integration_types=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def max_score(); end
   def max_score=(str_); end
   def metadata(); end

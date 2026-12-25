@@ -21,6 +21,7 @@ module UnifiedRubySDK
           PARENT_ID = new('parent_id')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

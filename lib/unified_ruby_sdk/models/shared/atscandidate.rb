@@ -48,6 +48,8 @@ module UnifiedRubySDK
         field :last_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_name') } }
         # URLs for web pages containing additional material about the candidate (LinkedIn, other social media, articles, etc.)
         field :link_urls, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('link_urls') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AtsCandidate1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AtsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The candidate's full name
@@ -77,8 +79,8 @@ module UnifiedRubySDK
 
         field :web_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('web_url') } }
 
-        sig { params(unified_person_ids: T.nilable(T::Array[::String]), address: T.nilable(Models::Shared::PropertyAtsCandidateAddress), company_id: T.nilable(::String), company_name: T.nilable(::String), created_at: T.nilable(::DateTime), date_of_birth: T.nilable(::DateTime), education: T.nilable(T::Array[Models::Shared::AtsCandidateEducation]), emails: T.nilable(T::Array[Models::Shared::AtsEmail]), experiences: T.nilable(T::Array[Models::Shared::AtsCandidateExperience]), external_identifier: T.nilable(::String), first_name: T.nilable(::String), has_do_not_contact: T.nilable(T::Boolean), id: T.nilable(::String), image_url: T.nilable(::String), is_private: T.nilable(T::Boolean), job_ids: T.nilable(T::Array[::String]), last_name: T.nilable(::String), link_urls: T.nilable(T::Array[::String]), metadata: T.nilable(T::Array[Models::Shared::AtsMetadata]), name: T.nilable(::String), origin: T.nilable(Models::Shared::Origin), raw: T.nilable(T::Hash[::Symbol, ::Object]), skills: T.nilable(T::Array[::String]), sources: T.nilable(T::Array[::String]), summary: T.nilable(::String), tags: T.nilable(T::Array[::String]), telephones: T.nilable(T::Array[Models::Shared::AtsTelephone]), title: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), user_ids: T.nilable(T::Array[::String]), web_url: T.nilable(::String)).void }
-        def initialize(unified_person_ids: nil, address: nil, company_id: nil, company_name: nil, created_at: nil, date_of_birth: nil, education: nil, emails: nil, experiences: nil, external_identifier: nil, first_name: nil, has_do_not_contact: nil, id: nil, image_url: nil, is_private: nil, job_ids: nil, last_name: nil, link_urls: nil, metadata: nil, name: nil, origin: nil, raw: nil, skills: nil, sources: nil, summary: nil, tags: nil, telephones: nil, title: nil, updated_at: nil, user_id: nil, user_ids: nil, web_url: nil)
+        sig { params(unified_person_ids: T.nilable(T::Array[::String]), address: T.nilable(Models::Shared::PropertyAtsCandidateAddress), company_id: T.nilable(::String), company_name: T.nilable(::String), created_at: T.nilable(::DateTime), date_of_birth: T.nilable(::DateTime), education: T.nilable(T::Array[Models::Shared::AtsCandidateEducation]), emails: T.nilable(T::Array[Models::Shared::AtsEmail]), experiences: T.nilable(T::Array[Models::Shared::AtsCandidateExperience]), external_identifier: T.nilable(::String), first_name: T.nilable(::String), has_do_not_contact: T.nilable(T::Boolean), id: T.nilable(::String), image_url: T.nilable(::String), is_private: T.nilable(T::Boolean), job_ids: T.nilable(T::Array[::String]), last_name: T.nilable(::String), link_urls: T.nilable(T::Array[::String]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AtsCandidate1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AtsMetadata]), name: T.nilable(::String), origin: T.nilable(Models::Shared::Origin), raw: T.nilable(T::Hash[::Symbol, ::Object]), skills: T.nilable(T::Array[::String]), sources: T.nilable(T::Array[::String]), summary: T.nilable(::String), tags: T.nilable(T::Array[::String]), telephones: T.nilable(T::Array[Models::Shared::AtsTelephone]), title: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), user_ids: T.nilable(T::Array[::String]), web_url: T.nilable(::String)).void }
+        def initialize(unified_person_ids: nil, address: nil, company_id: nil, company_name: nil, created_at: nil, date_of_birth: nil, education: nil, emails: nil, experiences: nil, external_identifier: nil, first_name: nil, has_do_not_contact: nil, id: nil, image_url: nil, is_private: nil, job_ids: nil, last_name: nil, link_urls: nil, mapped: nil, metadata: nil, name: nil, origin: nil, raw: nil, skills: nil, sources: nil, summary: nil, tags: nil, telephones: nil, title: nil, updated_at: nil, user_id: nil, user_ids: nil, web_url: nil)
           @unified_person_ids = unified_person_ids
           @address = address
           @company_id = company_id
@@ -97,6 +99,7 @@ module UnifiedRubySDK
           @job_ids = job_ids
           @last_name = last_name
           @link_urls = link_urls
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @origin = origin
@@ -134,6 +137,7 @@ module UnifiedRubySDK
           return false unless @job_ids == other.job_ids
           return false unless @last_name == other.last_name
           return false unless @link_urls == other.link_urls
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @origin == other.origin

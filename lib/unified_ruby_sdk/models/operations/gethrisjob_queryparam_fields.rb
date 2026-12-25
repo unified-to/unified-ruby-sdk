@@ -27,6 +27,7 @@ module UnifiedRubySDK
           METADATA = new('metadata')
           JOB_LEVEL = new('job_level')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

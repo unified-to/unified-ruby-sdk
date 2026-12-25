@@ -38,6 +38,8 @@ module UnifiedRubySDK
         field :issued_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('issued_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :lineitems, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingLineitem)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lineitems') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AccountingVendorcredit1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -59,8 +61,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(account_id: T.nilable(::String), applications: T.nilable(T::Array[Models::Shared::AccountingCreditApplication]), apply_amount: T.nilable(::Float), balance_amount: T.nilable(::Float), bill_id: T.nilable(::String), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), delivered_at: T.nilable(::DateTime), due_at: T.nilable(::DateTime), id: T.nilable(::String), issued_at: T.nilable(::DateTime), lineitems: T.nilable(T::Array[Models::Shared::AccountingLineitem]), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), notes: T.nilable(::String), organization_id: T.nilable(::String), posted_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), service_end_at: T.nilable(::DateTime), service_start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::AccountingVendorcreditStatus), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(account_id: nil, applications: nil, apply_amount: nil, balance_amount: nil, bill_id: nil, contact_id: nil, created_at: nil, currency: nil, delivered_at: nil, due_at: nil, id: nil, issued_at: nil, lineitems: nil, metadata: nil, notes: nil, organization_id: nil, posted_at: nil, raw: nil, service_end_at: nil, service_start_at: nil, status: nil, total_amount: nil, updated_at: nil)
+        sig { params(account_id: T.nilable(::String), applications: T.nilable(T::Array[Models::Shared::AccountingCreditApplication]), apply_amount: T.nilable(::Float), balance_amount: T.nilable(::Float), bill_id: T.nilable(::String), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), delivered_at: T.nilable(::DateTime), due_at: T.nilable(::DateTime), id: T.nilable(::String), issued_at: T.nilable(::DateTime), lineitems: T.nilable(T::Array[Models::Shared::AccountingLineitem]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AccountingVendorcredit1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), notes: T.nilable(::String), organization_id: T.nilable(::String), posted_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), service_end_at: T.nilable(::DateTime), service_start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::AccountingVendorcreditStatus), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(account_id: nil, applications: nil, apply_amount: nil, balance_amount: nil, bill_id: nil, contact_id: nil, created_at: nil, currency: nil, delivered_at: nil, due_at: nil, id: nil, issued_at: nil, lineitems: nil, mapped: nil, metadata: nil, notes: nil, organization_id: nil, posted_at: nil, raw: nil, service_end_at: nil, service_start_at: nil, status: nil, total_amount: nil, updated_at: nil)
           @account_id = account_id
           @applications = applications
           @apply_amount = apply_amount
@@ -74,6 +76,7 @@ module UnifiedRubySDK
           @id = id
           @issued_at = issued_at
           @lineitems = lineitems
+          @mapped = mapped
           @metadata = metadata
           @notes = notes
           @organization_id = organization_id
@@ -102,6 +105,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @issued_at == other.issued_at
           return false unless @lineitems == other.lineitems
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @notes == other.notes
           return false unless @organization_id == other.organization_id

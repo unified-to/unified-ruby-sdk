@@ -28,6 +28,8 @@ class UnifiedRubySDK::Models::Shared::PropertyResident
   def last_name=(str_); end
   def lease_ids(); end
   def lease_ids=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def move_in_at(); end

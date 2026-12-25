@@ -16,6 +16,7 @@ module UnifiedRubySDK
           ANSWERS = new('answers')
           TOKENS_USED = new('tokens_used')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

@@ -20,6 +20,8 @@ module UnifiedRubySDK
         field :created_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('created_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::KmsComment1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::KmsPageMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # (reference to KmsPage)
@@ -35,12 +37,13 @@ module UnifiedRubySDK
         # (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(content: T.nilable(::String), content_type: T.nilable(Models::Shared::KmsCommentContentType), created_at: T.nilable(::DateTime), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::KmsPageMetadata]), page_id: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::KmsCommentType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
-        def initialize(content: nil, content_type: nil, created_at: nil, id: nil, metadata: nil, page_id: nil, parent_id: nil, raw: nil, type: nil, updated_at: nil, user_id: nil)
+        sig { params(content: T.nilable(::String), content_type: T.nilable(Models::Shared::KmsCommentContentType), created_at: T.nilable(::DateTime), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::KmsComment1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::KmsPageMetadata]), page_id: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::KmsCommentType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
+        def initialize(content: nil, content_type: nil, created_at: nil, id: nil, mapped: nil, metadata: nil, page_id: nil, parent_id: nil, raw: nil, type: nil, updated_at: nil, user_id: nil)
           @content = content
           @content_type = content_type
           @created_at = created_at
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @page_id = page_id
           @parent_id = parent_id
@@ -57,6 +60,7 @@ module UnifiedRubySDK
           return false unless @content_type == other.content_type
           return false unless @created_at == other.created_at
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @page_id == other.page_id
           return false unless @parent_id == other.parent_id

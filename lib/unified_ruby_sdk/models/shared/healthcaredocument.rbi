@@ -28,6 +28,8 @@ class UnifiedRubySDK::Models::Shared::HealthcareDocument
   def is_ai_generated=(str_); end
   def is_draft(); end
   def is_draft=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def mime_type(); end

@@ -30,6 +30,7 @@ module UnifiedRubySDK
           CONSENT = new('consent')
           SOURCE_ID = new('source_id')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

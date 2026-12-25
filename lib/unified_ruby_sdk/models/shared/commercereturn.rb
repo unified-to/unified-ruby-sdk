@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :lineitems, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CommerceReturnLineitem)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lineitems') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::CommerceReturn1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CommerceMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -41,14 +43,15 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(created_at: T.nilable(::DateTime), currency: T.nilable(::String), customer_email: T.nilable(::String), customer_name: T.nilable(::String), id: T.nilable(::String), lineitems: T.nilable(T::Array[Models::Shared::CommerceReturnLineitem]), metadata: T.nilable(T::Array[Models::Shared::CommerceMetadata]), order_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), return_by_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::CommerceReturnStatus), total_refund_amount: T.nilable(::Float), type: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(created_at: nil, currency: nil, customer_email: nil, customer_name: nil, id: nil, lineitems: nil, metadata: nil, order_id: nil, raw: nil, return_by_at: nil, status: nil, total_refund_amount: nil, type: nil, updated_at: nil)
+        sig { params(created_at: T.nilable(::DateTime), currency: T.nilable(::String), customer_email: T.nilable(::String), customer_name: T.nilable(::String), id: T.nilable(::String), lineitems: T.nilable(T::Array[Models::Shared::CommerceReturnLineitem]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::CommerceReturn1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::CommerceMetadata]), order_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), return_by_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::CommerceReturnStatus), total_refund_amount: T.nilable(::Float), type: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(created_at: nil, currency: nil, customer_email: nil, customer_name: nil, id: nil, lineitems: nil, mapped: nil, metadata: nil, order_id: nil, raw: nil, return_by_at: nil, status: nil, total_refund_amount: nil, type: nil, updated_at: nil)
           @created_at = created_at
           @currency = currency
           @customer_email = customer_email
           @customer_name = customer_name
           @id = id
           @lineitems = lineitems
+          @mapped = mapped
           @metadata = metadata
           @order_id = order_id
           @raw = raw
@@ -68,6 +71,7 @@ module UnifiedRubySDK
           return false unless @customer_name == other.customer_name
           return false unless @id == other.id
           return false unless @lineitems == other.lineitems
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @order_id == other.order_id
           return false unless @raw == other.raw

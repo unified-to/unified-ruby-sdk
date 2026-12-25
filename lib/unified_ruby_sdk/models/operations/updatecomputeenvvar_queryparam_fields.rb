@@ -20,6 +20,7 @@ module UnifiedRubySDK
           IS_SECRET = new('is_secret')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

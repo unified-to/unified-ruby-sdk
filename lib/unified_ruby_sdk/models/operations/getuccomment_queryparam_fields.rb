@@ -18,6 +18,7 @@ module UnifiedRubySDK
           CALL_ID = new('call_id')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

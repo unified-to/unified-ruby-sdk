@@ -36,6 +36,8 @@ module UnifiedRubySDK
         field :item_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('item_name') } }
         # (reference to CommerceCommerceItemvariant)
         field :item_variant_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('item_variant_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AffiliateConversion1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AffiliateMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -61,8 +63,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(commission_amount: T.nilable(::Float), commission_rate: T.nilable(::Float), content_identifier: T.nilable(::String), content_type: T.nilable(Models::Shared::ContentType), created_at: T.nilable(::DateTime), currency: T.nilable(::String), delivered_at: T.nilable(::DateTime), id: T.nilable(::String), is_commission_estimated: T.nilable(T::Boolean), item_id: T.nilable(::String), item_name: T.nilable(::String), item_variant_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AffiliateMetadata]), partner_id: T.nilable(::String), partner_username: T.nilable(::String), price_amount: T.nilable(::Float), program_id: T.nilable(::String), quantity: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), refunded_quantity: T.nilable(::Float), salesorder_id: T.nilable(::String), sku: T.nilable(::String), status: T.nilable(Models::Shared::AffiliateConversionStatus), updated_at: T.nilable(::DateTime)).void }
-        def initialize(commission_amount: nil, commission_rate: nil, content_identifier: nil, content_type: nil, created_at: nil, currency: nil, delivered_at: nil, id: nil, is_commission_estimated: nil, item_id: nil, item_name: nil, item_variant_id: nil, metadata: nil, partner_id: nil, partner_username: nil, price_amount: nil, program_id: nil, quantity: nil, raw: nil, refunded_quantity: nil, salesorder_id: nil, sku: nil, status: nil, updated_at: nil)
+        sig { params(commission_amount: T.nilable(::Float), commission_rate: T.nilable(::Float), content_identifier: T.nilable(::String), content_type: T.nilable(Models::Shared::ContentType), created_at: T.nilable(::DateTime), currency: T.nilable(::String), delivered_at: T.nilable(::DateTime), id: T.nilable(::String), is_commission_estimated: T.nilable(T::Boolean), item_id: T.nilable(::String), item_name: T.nilable(::String), item_variant_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AffiliateConversion1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AffiliateMetadata]), partner_id: T.nilable(::String), partner_username: T.nilable(::String), price_amount: T.nilable(::Float), program_id: T.nilable(::String), quantity: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), refunded_quantity: T.nilable(::Float), salesorder_id: T.nilable(::String), sku: T.nilable(::String), status: T.nilable(Models::Shared::AffiliateConversionStatus), updated_at: T.nilable(::DateTime)).void }
+        def initialize(commission_amount: nil, commission_rate: nil, content_identifier: nil, content_type: nil, created_at: nil, currency: nil, delivered_at: nil, id: nil, is_commission_estimated: nil, item_id: nil, item_name: nil, item_variant_id: nil, mapped: nil, metadata: nil, partner_id: nil, partner_username: nil, price_amount: nil, program_id: nil, quantity: nil, raw: nil, refunded_quantity: nil, salesorder_id: nil, sku: nil, status: nil, updated_at: nil)
           @commission_amount = commission_amount
           @commission_rate = commission_rate
           @content_identifier = content_identifier
@@ -75,6 +77,7 @@ module UnifiedRubySDK
           @item_id = item_id
           @item_name = item_name
           @item_variant_id = item_variant_id
+          @mapped = mapped
           @metadata = metadata
           @partner_id = partner_id
           @partner_username = partner_username
@@ -104,6 +107,7 @@ module UnifiedRubySDK
           return false unless @item_id == other.item_id
           return false unless @item_name == other.item_name
           return false unless @item_variant_id == other.item_variant_id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @partner_id == other.partner_id
           return false unless @partner_username == other.partner_username

@@ -21,6 +21,7 @@ module UnifiedRubySDK
           DESCRIPTION = new('description')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

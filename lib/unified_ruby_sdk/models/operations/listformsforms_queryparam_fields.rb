@@ -26,6 +26,7 @@ module UnifiedRubySDK
           CONFIRMATION_REDIRECT_URL = new('confirmation_redirect_url')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

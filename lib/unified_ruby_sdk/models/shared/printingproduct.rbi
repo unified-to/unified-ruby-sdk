@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Shared::PrintingProduct
   def image_urls=(str_); end
   def is_active(); end
   def is_active=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def model(); end

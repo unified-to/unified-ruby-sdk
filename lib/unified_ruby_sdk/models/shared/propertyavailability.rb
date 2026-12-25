@@ -18,6 +18,8 @@ module UnifiedRubySDK
         field :end_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('end_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
         # pointer to the Property Listing
         field :listing_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('listing_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyAvailability1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # maximum length of stay, in nights, for arrivals in this period
         field :max_nights, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('max_nights') } }
         # minimum length of stay, in nights, for arrivals in this period
@@ -39,11 +41,12 @@ module UnifiedRubySDK
         # pointer to the Property Unittype (room type)
         field :unittype_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('unittype_id') } }
 
-        sig { params(currency: T.nilable(::String), end_at: T.nilable(::DateTime), listing_id: T.nilable(::String), max_nights: T.nilable(::Float), min_nights: T.nilable(::Float), price_amount: T.nilable(::Float), rateplan_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reservation_ids: T.nilable(T::Array[::String]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::PropertyAvailabilityStatus), units_available: T.nilable(::Float), unittype_id: T.nilable(::String)).void }
-        def initialize(currency: nil, end_at: nil, listing_id: nil, max_nights: nil, min_nights: nil, price_amount: nil, rateplan_id: nil, raw: nil, reservation_ids: nil, start_at: nil, status: nil, units_available: nil, unittype_id: nil)
+        sig { params(currency: T.nilable(::String), end_at: T.nilable(::DateTime), listing_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyAvailability1, ::String, ::Float, T::Boolean)])), max_nights: T.nilable(::Float), min_nights: T.nilable(::Float), price_amount: T.nilable(::Float), rateplan_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reservation_ids: T.nilable(T::Array[::String]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::PropertyAvailabilityStatus), units_available: T.nilable(::Float), unittype_id: T.nilable(::String)).void }
+        def initialize(currency: nil, end_at: nil, listing_id: nil, mapped: nil, max_nights: nil, min_nights: nil, price_amount: nil, rateplan_id: nil, raw: nil, reservation_ids: nil, start_at: nil, status: nil, units_available: nil, unittype_id: nil)
           @currency = currency
           @end_at = end_at
           @listing_id = listing_id
+          @mapped = mapped
           @max_nights = max_nights
           @min_nights = min_nights
           @price_amount = price_amount
@@ -62,6 +65,7 @@ module UnifiedRubySDK
           return false unless @currency == other.currency
           return false unless @end_at == other.end_at
           return false unless @listing_id == other.listing_id
+          return false unless @mapped == other.mapped
           return false unless @max_nights == other.max_nights
           return false unless @min_nights == other.min_nights
           return false unless @price_amount == other.price_amount

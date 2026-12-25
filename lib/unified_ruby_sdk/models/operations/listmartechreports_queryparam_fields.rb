@@ -39,6 +39,7 @@ module UnifiedRubySDK
           HUMAN_OPEN_RATE = new('human_open_rate')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

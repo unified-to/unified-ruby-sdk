@@ -21,6 +21,7 @@ module UnifiedRubySDK
           PARENT_PAGE_ID = new('parent_page_id')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

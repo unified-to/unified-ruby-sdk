@@ -28,6 +28,7 @@ module UnifiedRubySDK
           SALESORDER_IDS = new('salesorder_ids')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

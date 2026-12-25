@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :is_active, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_active') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::FormsForm1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::FormsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -45,8 +47,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(confirmation_message: T.nilable(::String), confirmation_redirect_url: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), fields_: T.nilable(T::Array[Models::Shared::FormField]), has_multiple_submissions: T.nilable(T::Boolean), has_progress_bar: T.nilable(T::Boolean), has_shuffle_questions: T.nilable(T::Boolean), id: T.nilable(::String), is_active: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::FormsMetadata]), name: T.nilable(::String), published_url: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), response_count: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(confirmation_message: nil, confirmation_redirect_url: nil, created_at: nil, description: nil, fields_: nil, has_multiple_submissions: nil, has_progress_bar: nil, has_shuffle_questions: nil, id: nil, is_active: nil, metadata: nil, name: nil, published_url: nil, raw: nil, response_count: nil, updated_at: nil)
+        sig { params(confirmation_message: T.nilable(::String), confirmation_redirect_url: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), fields_: T.nilable(T::Array[Models::Shared::FormField]), has_multiple_submissions: T.nilable(T::Boolean), has_progress_bar: T.nilable(T::Boolean), has_shuffle_questions: T.nilable(T::Boolean), id: T.nilable(::String), is_active: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::FormsForm1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::FormsMetadata]), name: T.nilable(::String), published_url: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), response_count: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(confirmation_message: nil, confirmation_redirect_url: nil, created_at: nil, description: nil, fields_: nil, has_multiple_submissions: nil, has_progress_bar: nil, has_shuffle_questions: nil, id: nil, is_active: nil, mapped: nil, metadata: nil, name: nil, published_url: nil, raw: nil, response_count: nil, updated_at: nil)
           @confirmation_message = confirmation_message
           @confirmation_redirect_url = confirmation_redirect_url
           @created_at = created_at
@@ -57,6 +59,7 @@ module UnifiedRubySDK
           @has_shuffle_questions = has_shuffle_questions
           @id = id
           @is_active = is_active
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @published_url = published_url
@@ -78,6 +81,7 @@ module UnifiedRubySDK
           return false unless @has_shuffle_questions == other.has_shuffle_questions
           return false unless @id == other.id
           return false unless @is_active == other.is_active
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @published_url == other.published_url

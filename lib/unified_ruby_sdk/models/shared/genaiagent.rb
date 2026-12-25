@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :instructions, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('instructions') } }
 
         field :is_active, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_active') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::GenaiAgent1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # The model that the agent runs on.
         field :model_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('model_id') } }
 
@@ -31,13 +33,14 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), instructions: T.nilable(::String), is_active: T.nilable(T::Boolean), model_id: T.nilable(::String), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime)).void }
-        def initialize(created_at: nil, description: nil, id: nil, instructions: nil, is_active: nil, model_id: nil, name: nil, raw: nil, updated_at: nil)
+        sig { params(created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), instructions: T.nilable(::String), is_active: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::GenaiAgent1, ::String, ::Float, T::Boolean)])), model_id: T.nilable(::String), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime)).void }
+        def initialize(created_at: nil, description: nil, id: nil, instructions: nil, is_active: nil, mapped: nil, model_id: nil, name: nil, raw: nil, updated_at: nil)
           @created_at = created_at
           @description = description
           @id = id
           @instructions = instructions
           @is_active = is_active
+          @mapped = mapped
           @model_id = model_id
           @name = name
           @raw = raw
@@ -52,6 +55,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @instructions == other.instructions
           return false unless @is_active == other.is_active
+          return false unless @mapped == other.mapped
           return false unless @model_id == other.model_id
           return false unless @name == other.name
           return false unless @raw == other.raw

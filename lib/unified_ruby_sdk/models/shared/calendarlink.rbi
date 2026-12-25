@@ -20,6 +20,8 @@ class UnifiedRubySDK::Models::Shared::CalendarLink
   def id=(str_); end
   def is_active(); end
   def is_active=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

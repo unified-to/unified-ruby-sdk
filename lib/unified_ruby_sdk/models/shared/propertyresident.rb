@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :last_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_name') } }
         # Property Leases this resident is on
         field :lease_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lease_ids') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyResident1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PropertyMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # the move-in date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -55,8 +57,8 @@ module UnifiedRubySDK
         # when the resident was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyPropertyResidentAddress), balance_amount: T.nilable(::Float), building_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), emails: T.nilable(T::Array[Models::Shared::PropertyEmail]), first_name: T.nilable(::String), id: T.nilable(::String), last_name: T.nilable(::String), lease_ids: T.nilable(T::Array[::String]), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), move_in_at: T.nilable(::DateTime), move_out_at: T.nilable(::DateTime), name: T.nilable(::String), notes: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::PropertyResidentStatus), telephones: T.nilable(T::Array[Models::Shared::PropertyTelephone]), type: T.nilable(Models::Shared::PropertyResidentType), unit_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(address: nil, balance_amount: nil, building_id: nil, created_at: nil, currency: nil, emails: nil, first_name: nil, id: nil, last_name: nil, lease_ids: nil, metadata: nil, move_in_at: nil, move_out_at: nil, name: nil, notes: nil, raw: nil, status: nil, telephones: nil, type: nil, unit_id: nil, updated_at: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyPropertyResidentAddress), balance_amount: T.nilable(::Float), building_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), emails: T.nilable(T::Array[Models::Shared::PropertyEmail]), first_name: T.nilable(::String), id: T.nilable(::String), last_name: T.nilable(::String), lease_ids: T.nilable(T::Array[::String]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyResident1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), move_in_at: T.nilable(::DateTime), move_out_at: T.nilable(::DateTime), name: T.nilable(::String), notes: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::PropertyResidentStatus), telephones: T.nilable(T::Array[Models::Shared::PropertyTelephone]), type: T.nilable(Models::Shared::PropertyResidentType), unit_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(address: nil, balance_amount: nil, building_id: nil, created_at: nil, currency: nil, emails: nil, first_name: nil, id: nil, last_name: nil, lease_ids: nil, mapped: nil, metadata: nil, move_in_at: nil, move_out_at: nil, name: nil, notes: nil, raw: nil, status: nil, telephones: nil, type: nil, unit_id: nil, updated_at: nil)
           @address = address
           @balance_amount = balance_amount
           @building_id = building_id
@@ -67,6 +69,7 @@ module UnifiedRubySDK
           @id = id
           @last_name = last_name
           @lease_ids = lease_ids
+          @mapped = mapped
           @metadata = metadata
           @move_in_at = move_in_at
           @move_out_at = move_out_at
@@ -93,6 +96,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @last_name == other.last_name
           return false unless @lease_ids == other.lease_ids
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @move_in_at == other.move_in_at
           return false unless @move_out_at == other.move_out_at

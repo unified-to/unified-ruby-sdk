@@ -36,6 +36,8 @@ module UnifiedRubySDK
         field :is_public, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_public') } }
         # When an instance was last started from this template (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :last_used_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_used_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ComputeTemplate1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Default memory in MiB
         field :memory_mb, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('memory_mb') } }
         # Vendor labels, tags and metadata
@@ -53,8 +55,8 @@ module UnifiedRubySDK
         # When the template was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(aliases: T.nilable(T::Array[::String]), cpu_count: T.nilable(::Float), created_at: T.nilable(::DateTime), disk_mb: T.nilable(::Float), dockerfile: T.nilable(::String), env: T.nilable(T::Array[Models::Shared::ComputeEnv]), gpu_count: T.nilable(::Float), gpu_model: T.nilable(Models::Shared::ComputeTemplateGpuModel), id: T.nilable(::String), image: T.nilable(::String), is_public: T.nilable(T::Boolean), last_used_at: T.nilable(::DateTime), memory_mb: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), ports: T.nilable(T::Array[::Float]), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_command: T.nilable(::String), status: T.nilable(Models::Shared::ComputeTemplateStatus), updated_at: T.nilable(::DateTime)).void }
-        def initialize(aliases: nil, cpu_count: nil, created_at: nil, disk_mb: nil, dockerfile: nil, env: nil, gpu_count: nil, gpu_model: nil, id: nil, image: nil, is_public: nil, last_used_at: nil, memory_mb: nil, metadata: nil, name: nil, ports: nil, raw: nil, start_command: nil, status: nil, updated_at: nil)
+        sig { params(aliases: T.nilable(T::Array[::String]), cpu_count: T.nilable(::Float), created_at: T.nilable(::DateTime), disk_mb: T.nilable(::Float), dockerfile: T.nilable(::String), env: T.nilable(T::Array[Models::Shared::ComputeEnv]), gpu_count: T.nilable(::Float), gpu_model: T.nilable(Models::Shared::ComputeTemplateGpuModel), id: T.nilable(::String), image: T.nilable(::String), is_public: T.nilable(T::Boolean), last_used_at: T.nilable(::DateTime), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ComputeTemplate1, ::String, ::Float, T::Boolean)])), memory_mb: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), ports: T.nilable(T::Array[::Float]), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_command: T.nilable(::String), status: T.nilable(Models::Shared::ComputeTemplateStatus), updated_at: T.nilable(::DateTime)).void }
+        def initialize(aliases: nil, cpu_count: nil, created_at: nil, disk_mb: nil, dockerfile: nil, env: nil, gpu_count: nil, gpu_model: nil, id: nil, image: nil, is_public: nil, last_used_at: nil, mapped: nil, memory_mb: nil, metadata: nil, name: nil, ports: nil, raw: nil, start_command: nil, status: nil, updated_at: nil)
           @aliases = aliases
           @cpu_count = cpu_count
           @created_at = created_at
@@ -67,6 +69,7 @@ module UnifiedRubySDK
           @image = image
           @is_public = is_public
           @last_used_at = last_used_at
+          @mapped = mapped
           @memory_mb = memory_mb
           @metadata = metadata
           @name = name
@@ -92,6 +95,7 @@ module UnifiedRubySDK
           return false unless @image == other.image
           return false unless @is_public == other.is_public
           return false unless @last_used_at == other.last_used_at
+          return false unless @mapped == other.mapped
           return false unless @memory_mb == other.memory_mb
           return false unless @metadata == other.metadata
           return false unless @name == other.name

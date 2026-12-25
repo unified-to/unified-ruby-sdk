@@ -18,6 +18,8 @@ class UnifiedRubySDK::Models::Shared::GenaiEmbedding
   def encoding_format=(str_); end
   def id(); end
   def id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def max_tokens(); end
   def max_tokens=(str_); end
   def model_id(); end

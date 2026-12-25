@@ -42,6 +42,8 @@ class UnifiedRubySDK::Models::Shared::HrisTaxwithholding
   def jurisdiction=(str_); end
   def jurisdiction_type(); end
   def jurisdiction_type=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def other_deductions_amount(); end

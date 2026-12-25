@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :expires_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('expires_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::CalendarRecording1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :media, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CalendarRecordingMedia)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('media') } }
 
@@ -35,13 +37,14 @@ module UnifiedRubySDK
 
         field :web_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('web_url') } }
 
-        sig { params(created_at: T.nilable(::DateTime), end_at: T.nilable(::DateTime), event_id: T.nilable(::String), expires_at: T.nilable(::DateTime), id: T.nilable(::String), media: T.nilable(T::Array[Models::Shared::CalendarRecordingMedia]), metadata: T.nilable(T::Array[Models::Shared::CalendarMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String)).void }
-        def initialize(created_at: nil, end_at: nil, event_id: nil, expires_at: nil, id: nil, media: nil, metadata: nil, raw: nil, start_at: nil, updated_at: nil, web_url: nil)
+        sig { params(created_at: T.nilable(::DateTime), end_at: T.nilable(::DateTime), event_id: T.nilable(::String), expires_at: T.nilable(::DateTime), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::CalendarRecording1, ::String, ::Float, T::Boolean)])), media: T.nilable(T::Array[Models::Shared::CalendarRecordingMedia]), metadata: T.nilable(T::Array[Models::Shared::CalendarMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String)).void }
+        def initialize(created_at: nil, end_at: nil, event_id: nil, expires_at: nil, id: nil, mapped: nil, media: nil, metadata: nil, raw: nil, start_at: nil, updated_at: nil, web_url: nil)
           @created_at = created_at
           @end_at = end_at
           @event_id = event_id
           @expires_at = expires_at
           @id = id
+          @mapped = mapped
           @media = media
           @metadata = metadata
           @raw = raw
@@ -58,6 +61,7 @@ module UnifiedRubySDK
           return false unless @event_id == other.event_id
           return false unless @expires_at == other.expires_at
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @media == other.media
           return false unless @metadata == other.metadata
           return false unless @raw == other.raw

@@ -16,6 +16,8 @@ class UnifiedRubySDK::Models::Shared::LmsCollection
   def id=(str_); end
   def is_active(); end
   def is_active=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def media(); end
   def media=(str_); end
   def metadata(); end

@@ -34,6 +34,7 @@ module UnifiedRubySDK
           APPROVED_AT = new('approved_at')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

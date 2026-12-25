@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :is_recurring, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_recurring') } }
         # pointer to the Property Lease
         field :lease_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lease_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyCharge1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PropertyMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # the charge code or name, eg. Rent or Pet fee
@@ -49,8 +51,8 @@ module UnifiedRubySDK
         # when the charge was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(balance_amount: T.nilable(::Float), building_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), due_at: T.nilable(::DateTime), id: T.nilable(::String), is_recurring: T.nilable(T::Boolean), lease_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), name: T.nilable(::String), posted_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), resident_id: T.nilable(::String), total_amount: T.nilable(::Float), type: T.nilable(Models::Shared::PropertyChargeType), unit_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(balance_amount: nil, building_id: nil, created_at: nil, currency: nil, description: nil, due_at: nil, id: nil, is_recurring: nil, lease_id: nil, metadata: nil, name: nil, posted_at: nil, raw: nil, resident_id: nil, total_amount: nil, type: nil, unit_id: nil, updated_at: nil)
+        sig { params(balance_amount: T.nilable(::Float), building_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), due_at: T.nilable(::DateTime), id: T.nilable(::String), is_recurring: T.nilable(T::Boolean), lease_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyCharge1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), name: T.nilable(::String), posted_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), resident_id: T.nilable(::String), total_amount: T.nilable(::Float), type: T.nilable(Models::Shared::PropertyChargeType), unit_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(balance_amount: nil, building_id: nil, created_at: nil, currency: nil, description: nil, due_at: nil, id: nil, is_recurring: nil, lease_id: nil, mapped: nil, metadata: nil, name: nil, posted_at: nil, raw: nil, resident_id: nil, total_amount: nil, type: nil, unit_id: nil, updated_at: nil)
           @balance_amount = balance_amount
           @building_id = building_id
           @created_at = created_at
@@ -60,6 +62,7 @@ module UnifiedRubySDK
           @id = id
           @is_recurring = is_recurring
           @lease_id = lease_id
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @posted_at = posted_at
@@ -83,6 +86,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @is_recurring == other.is_recurring
           return false unless @lease_id == other.lease_id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @posted_at == other.posted_at

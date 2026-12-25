@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Shared::PropertyLease
   def id=(str_); end
   def is_month_to_month(); end
   def is_month_to_month=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def move_in_at(); end

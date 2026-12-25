@@ -46,6 +46,8 @@ module UnifiedRubySDK
         field :lineitems, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingLineitem)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lineitems') } }
         # store/site; reference to a commerce_location or hris_location
         field :location_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('location_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AccountingSalesorder1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # human-facing receipt/ticket/check number, distinct from id
@@ -85,8 +87,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(account_id: T.nilable(::String), balance_amount: T.nilable(::Float), billing_address: T.nilable(Models::Shared::PropertyAccountingSalesorderBillingAddress), category_ids: T.nilable(T::Array[::String]), closed_at: T.nilable(::DateTime), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), device_id: T.nilable(::String), discount_amount: T.nilable(::Float), employee_user_id: T.nilable(::String), fees: T.nilable(T::Array[Models::Shared::AccountingFee]), fulfillment_type: T.nilable(Models::Shared::FulfillmentType), guest_count: T.nilable(::Float), id: T.nilable(::String), lineitems: T.nilable(T::Array[Models::Shared::AccountingLineitem]), location_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), order_number: T.nilable(::String), organization_id: T.nilable(::String), paid_amount: T.nilable(::Float), payments: T.nilable(T::Array[Models::Shared::AccountingPaymentReference]), posted_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), refunded_amount: T.nilable(::Float), sales_channel: T.nilable(::String), service_charge_amount: T.nilable(::Float), shipping_address: T.nilable(Models::Shared::PropertyAccountingSalesorderShippingAddress), status: T.nilable(Models::Shared::AccountingSalesorderStatus), subscription_id: T.nilable(::String), subtotal_amount: T.nilable(::Float), table_id: T.nilable(::String), tax_amount: T.nilable(::Float), tip_amount: T.nilable(::Float), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(account_id: nil, balance_amount: nil, billing_address: nil, category_ids: nil, closed_at: nil, contact_id: nil, created_at: nil, currency: nil, device_id: nil, discount_amount: nil, employee_user_id: nil, fees: nil, fulfillment_type: nil, guest_count: nil, id: nil, lineitems: nil, location_id: nil, metadata: nil, order_number: nil, organization_id: nil, paid_amount: nil, payments: nil, posted_at: nil, raw: nil, refunded_amount: nil, sales_channel: nil, service_charge_amount: nil, shipping_address: nil, status: nil, subscription_id: nil, subtotal_amount: nil, table_id: nil, tax_amount: nil, tip_amount: nil, total_amount: nil, updated_at: nil)
+        sig { params(account_id: T.nilable(::String), balance_amount: T.nilable(::Float), billing_address: T.nilable(Models::Shared::PropertyAccountingSalesorderBillingAddress), category_ids: T.nilable(T::Array[::String]), closed_at: T.nilable(::DateTime), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), device_id: T.nilable(::String), discount_amount: T.nilable(::Float), employee_user_id: T.nilable(::String), fees: T.nilable(T::Array[Models::Shared::AccountingFee]), fulfillment_type: T.nilable(Models::Shared::FulfillmentType), guest_count: T.nilable(::Float), id: T.nilable(::String), lineitems: T.nilable(T::Array[Models::Shared::AccountingLineitem]), location_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AccountingSalesorder1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), order_number: T.nilable(::String), organization_id: T.nilable(::String), paid_amount: T.nilable(::Float), payments: T.nilable(T::Array[Models::Shared::AccountingPaymentReference]), posted_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), refunded_amount: T.nilable(::Float), sales_channel: T.nilable(::String), service_charge_amount: T.nilable(::Float), shipping_address: T.nilable(Models::Shared::PropertyAccountingSalesorderShippingAddress), status: T.nilable(Models::Shared::AccountingSalesorderStatus), subscription_id: T.nilable(::String), subtotal_amount: T.nilable(::Float), table_id: T.nilable(::String), tax_amount: T.nilable(::Float), tip_amount: T.nilable(::Float), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(account_id: nil, balance_amount: nil, billing_address: nil, category_ids: nil, closed_at: nil, contact_id: nil, created_at: nil, currency: nil, device_id: nil, discount_amount: nil, employee_user_id: nil, fees: nil, fulfillment_type: nil, guest_count: nil, id: nil, lineitems: nil, location_id: nil, mapped: nil, metadata: nil, order_number: nil, organization_id: nil, paid_amount: nil, payments: nil, posted_at: nil, raw: nil, refunded_amount: nil, sales_channel: nil, service_charge_amount: nil, shipping_address: nil, status: nil, subscription_id: nil, subtotal_amount: nil, table_id: nil, tax_amount: nil, tip_amount: nil, total_amount: nil, updated_at: nil)
           @account_id = account_id
           @balance_amount = balance_amount
           @billing_address = billing_address
@@ -104,6 +106,7 @@ module UnifiedRubySDK
           @id = id
           @lineitems = lineitems
           @location_id = location_id
+          @mapped = mapped
           @metadata = metadata
           @order_number = order_number
           @organization_id = organization_id
@@ -145,6 +148,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @lineitems == other.lineitems
           return false unless @location_id == other.location_id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @order_number == other.order_number
           return false unless @organization_id == other.organization_id

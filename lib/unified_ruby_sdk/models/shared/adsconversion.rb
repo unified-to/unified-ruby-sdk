@@ -26,6 +26,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Counted in the main conversions metric and used for bidding
         field :is_primary, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_primary') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AdsConversion1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -49,8 +51,8 @@ module UnifiedRubySDK
         # Counts an event only on a page whose URL matches one of these rules
         field :url_rules, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsConversionUrlRule)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('url_rules') } }
 
-        sig { params(category: T.nilable(Models::Shared::AdsConversionCategory), count_type: T.nilable(Models::Shared::CountType), created_at: T.nilable(::DateTime), currency: T.nilable(::String), default_value_amount: T.nilable(::Float), id: T.nilable(::String), is_primary: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), organization_id: T.nilable(::String), post_click_window_days: T.nilable(::Float), post_view_window_days: T.nilable(::Float), promoted_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::AdsConversionStatus), type: T.nilable(Models::Shared::AdsConversionType), updated_at: T.nilable(::DateTime), url_rules: T.nilable(T::Array[Models::Shared::AdsConversionUrlRule])).void }
-        def initialize(category: nil, count_type: nil, created_at: nil, currency: nil, default_value_amount: nil, id: nil, is_primary: nil, metadata: nil, name: nil, organization_id: nil, post_click_window_days: nil, post_view_window_days: nil, promoted_id: nil, raw: nil, status: nil, type: nil, updated_at: nil, url_rules: nil)
+        sig { params(category: T.nilable(Models::Shared::AdsConversionCategory), count_type: T.nilable(Models::Shared::CountType), created_at: T.nilable(::DateTime), currency: T.nilable(::String), default_value_amount: T.nilable(::Float), id: T.nilable(::String), is_primary: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AdsConversion1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), organization_id: T.nilable(::String), post_click_window_days: T.nilable(::Float), post_view_window_days: T.nilable(::Float), promoted_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::AdsConversionStatus), type: T.nilable(Models::Shared::AdsConversionType), updated_at: T.nilable(::DateTime), url_rules: T.nilable(T::Array[Models::Shared::AdsConversionUrlRule])).void }
+        def initialize(category: nil, count_type: nil, created_at: nil, currency: nil, default_value_amount: nil, id: nil, is_primary: nil, mapped: nil, metadata: nil, name: nil, organization_id: nil, post_click_window_days: nil, post_view_window_days: nil, promoted_id: nil, raw: nil, status: nil, type: nil, updated_at: nil, url_rules: nil)
           @category = category
           @count_type = count_type
           @created_at = created_at
@@ -58,6 +60,7 @@ module UnifiedRubySDK
           @default_value_amount = default_value_amount
           @id = id
           @is_primary = is_primary
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @organization_id = organization_id
@@ -81,6 +84,7 @@ module UnifiedRubySDK
           return false unless @default_value_amount == other.default_value_amount
           return false unless @id == other.id
           return false unless @is_primary == other.is_primary
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @organization_id == other.organization_id

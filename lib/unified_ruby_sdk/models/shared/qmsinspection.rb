@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :lifecycle_state, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lifecycle_state') } }
 
         field :lot_number, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lot_number') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::QmsInspection1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::QmsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -69,8 +71,8 @@ module UnifiedRubySDK
         # Inspector (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(characteristics: T.nilable(T::Array[Models::Shared::QmsCharacteristic]), created_at: T.nilable(::DateTime), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), inspected_at: T.nilable(::DateTime), issue_ids: T.nilable(T::Array[::String]), lifecycle_state: T.nilable(::String), lot_number: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::QmsMetadata]), name: T.nilable(::String), number: T.nilable(::String), original_type: T.nilable(::String), part_id: T.nilable(::String), part_number: T.nilable(::String), plan_name: T.nilable(::String), quantity_accepted: T.nilable(::Float), quantity_inspected: T.nilable(::Float), quantity_rejected: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), result: T.nilable(Models::Shared::QmsInspectionResult), revision: T.nilable(::String), serial_number: T.nilable(::String), status: T.nilable(Models::Shared::QmsInspectionStatus), supplier_name: T.nilable(::String), type: T.nilable(Models::Shared::QmsInspectionType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
-        def initialize(characteristics: nil, created_at: nil, file_ids: nil, id: nil, inspected_at: nil, issue_ids: nil, lifecycle_state: nil, lot_number: nil, metadata: nil, name: nil, number: nil, original_type: nil, part_id: nil, part_number: nil, plan_name: nil, quantity_accepted: nil, quantity_inspected: nil, quantity_rejected: nil, raw: nil, result: nil, revision: nil, serial_number: nil, status: nil, supplier_name: nil, type: nil, updated_at: nil, url: nil, user_id: nil)
+        sig { params(characteristics: T.nilable(T::Array[Models::Shared::QmsCharacteristic]), created_at: T.nilable(::DateTime), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), inspected_at: T.nilable(::DateTime), issue_ids: T.nilable(T::Array[::String]), lifecycle_state: T.nilable(::String), lot_number: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::QmsInspection1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::QmsMetadata]), name: T.nilable(::String), number: T.nilable(::String), original_type: T.nilable(::String), part_id: T.nilable(::String), part_number: T.nilable(::String), plan_name: T.nilable(::String), quantity_accepted: T.nilable(::Float), quantity_inspected: T.nilable(::Float), quantity_rejected: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), result: T.nilable(Models::Shared::QmsInspectionResult), revision: T.nilable(::String), serial_number: T.nilable(::String), status: T.nilable(Models::Shared::QmsInspectionStatus), supplier_name: T.nilable(::String), type: T.nilable(Models::Shared::QmsInspectionType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
+        def initialize(characteristics: nil, created_at: nil, file_ids: nil, id: nil, inspected_at: nil, issue_ids: nil, lifecycle_state: nil, lot_number: nil, mapped: nil, metadata: nil, name: nil, number: nil, original_type: nil, part_id: nil, part_number: nil, plan_name: nil, quantity_accepted: nil, quantity_inspected: nil, quantity_rejected: nil, raw: nil, result: nil, revision: nil, serial_number: nil, status: nil, supplier_name: nil, type: nil, updated_at: nil, url: nil, user_id: nil)
           @characteristics = characteristics
           @created_at = created_at
           @file_ids = file_ids
@@ -79,6 +81,7 @@ module UnifiedRubySDK
           @issue_ids = issue_ids
           @lifecycle_state = lifecycle_state
           @lot_number = lot_number
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @number = number
@@ -112,6 +115,7 @@ module UnifiedRubySDK
           return false unless @issue_ids == other.issue_ids
           return false unless @lifecycle_state == other.lifecycle_state
           return false unless @lot_number == other.lot_number
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @number == other.number

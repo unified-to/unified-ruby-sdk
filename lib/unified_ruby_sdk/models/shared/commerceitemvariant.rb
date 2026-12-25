@@ -34,6 +34,8 @@ module UnifiedRubySDK
         field :items, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CommerceReference)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('items') } }
 
         field :length, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('length') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::CommerceItemvariant1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :media, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CommerceItemMedia)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('media') } }
 
@@ -69,8 +71,8 @@ module UnifiedRubySDK
 
         field :width, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('width') } }
 
-        sig { params(available_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), description: T.nilable(::String), height: T.nilable(::Float), id: T.nilable(::String), inventory_id: T.nilable(::String), is_active: T.nilable(T::Boolean), is_featured: T.nilable(T::Boolean), is_visible: T.nilable(T::Boolean), items: T.nilable(T::Array[Models::Shared::CommerceReference]), length: T.nilable(::Float), media: T.nilable(T::Array[Models::Shared::CommerceItemMedia]), metadata: T.nilable(T::Array[Models::Shared::CommerceMetadata]), name: T.nilable(::String), options: T.nilable(T::Array[Models::Shared::CommerceItemOption]), prices: T.nilable(T::Array[Models::Shared::CommerceItemPrice]), public_description: T.nilable(::String), public_name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), requires_shipping: T.nilable(T::Boolean), size_unit: T.nilable(Models::Shared::SizeUnit), sku: T.nilable(::String), tags: T.nilable(T::Array[::String]), total_stock: T.nilable(::Float), updated_at: T.nilable(::DateTime), weight: T.nilable(::Float), weight_unit: T.nilable(Models::Shared::CommerceItemvariantWeightUnit), width: T.nilable(::Float)).void }
-        def initialize(available_at: nil, created_at: nil, description: nil, height: nil, id: nil, inventory_id: nil, is_active: nil, is_featured: nil, is_visible: nil, items: nil, length: nil, media: nil, metadata: nil, name: nil, options: nil, prices: nil, public_description: nil, public_name: nil, raw: nil, requires_shipping: nil, size_unit: nil, sku: nil, tags: nil, total_stock: nil, updated_at: nil, weight: nil, weight_unit: nil, width: nil)
+        sig { params(available_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), description: T.nilable(::String), height: T.nilable(::Float), id: T.nilable(::String), inventory_id: T.nilable(::String), is_active: T.nilable(T::Boolean), is_featured: T.nilable(T::Boolean), is_visible: T.nilable(T::Boolean), items: T.nilable(T::Array[Models::Shared::CommerceReference]), length: T.nilable(::Float), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::CommerceItemvariant1, ::String, ::Float, T::Boolean)])), media: T.nilable(T::Array[Models::Shared::CommerceItemMedia]), metadata: T.nilable(T::Array[Models::Shared::CommerceMetadata]), name: T.nilable(::String), options: T.nilable(T::Array[Models::Shared::CommerceItemOption]), prices: T.nilable(T::Array[Models::Shared::CommerceItemPrice]), public_description: T.nilable(::String), public_name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), requires_shipping: T.nilable(T::Boolean), size_unit: T.nilable(Models::Shared::SizeUnit), sku: T.nilable(::String), tags: T.nilable(T::Array[::String]), total_stock: T.nilable(::Float), updated_at: T.nilable(::DateTime), weight: T.nilable(::Float), weight_unit: T.nilable(Models::Shared::CommerceItemvariantWeightUnit), width: T.nilable(::Float)).void }
+        def initialize(available_at: nil, created_at: nil, description: nil, height: nil, id: nil, inventory_id: nil, is_active: nil, is_featured: nil, is_visible: nil, items: nil, length: nil, mapped: nil, media: nil, metadata: nil, name: nil, options: nil, prices: nil, public_description: nil, public_name: nil, raw: nil, requires_shipping: nil, size_unit: nil, sku: nil, tags: nil, total_stock: nil, updated_at: nil, weight: nil, weight_unit: nil, width: nil)
           @available_at = available_at
           @created_at = created_at
           @description = description
@@ -82,6 +84,7 @@ module UnifiedRubySDK
           @is_visible = is_visible
           @items = items
           @length = length
+          @mapped = mapped
           @media = media
           @metadata = metadata
           @name = name
@@ -115,6 +118,7 @@ module UnifiedRubySDK
           return false unless @is_visible == other.is_visible
           return false unless @items == other.items
           return false unless @length == other.length
+          return false unless @mapped == other.mapped
           return false unless @media == other.media
           return false unless @metadata == other.metadata
           return false unless @name == other.name

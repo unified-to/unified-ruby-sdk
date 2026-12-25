@@ -26,6 +26,8 @@ class UnifiedRubySDK::Models::Shared::DmsPartsale
   def id=(str_); end
   def lines(); end
   def lines=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def notes(); end

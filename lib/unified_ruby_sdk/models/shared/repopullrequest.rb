@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :labels, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('labels') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::RepoPullrequest1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::RepoMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -43,13 +45,14 @@ module UnifiedRubySDK
 
         field :user_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_ids') } }
 
-        sig { params(closed_at: T.nilable(::DateTime), commit_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), id: T.nilable(::String), labels: T.nilable(T::Array[::String]), metadata: T.nilable(T::Array[Models::Shared::RepoMetadata]), notes: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), repo_id: T.nilable(::String), source_branch_id: T.nilable(::String), status: T.nilable(Models::Shared::RepoPullrequestStatus), target_branch_id: T.nilable(::String), title: T.nilable(::String), updated_at: T.nilable(::DateTime), user_ids: T.nilable(T::Array[::String])).void }
-        def initialize(closed_at: nil, commit_ids: nil, created_at: nil, id: nil, labels: nil, metadata: nil, notes: nil, raw: nil, repo_id: nil, source_branch_id: nil, status: nil, target_branch_id: nil, title: nil, updated_at: nil, user_ids: nil)
+        sig { params(closed_at: T.nilable(::DateTime), commit_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), id: T.nilable(::String), labels: T.nilable(T::Array[::String]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::RepoPullrequest1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::RepoMetadata]), notes: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), repo_id: T.nilable(::String), source_branch_id: T.nilable(::String), status: T.nilable(Models::Shared::RepoPullrequestStatus), target_branch_id: T.nilable(::String), title: T.nilable(::String), updated_at: T.nilable(::DateTime), user_ids: T.nilable(T::Array[::String])).void }
+        def initialize(closed_at: nil, commit_ids: nil, created_at: nil, id: nil, labels: nil, mapped: nil, metadata: nil, notes: nil, raw: nil, repo_id: nil, source_branch_id: nil, status: nil, target_branch_id: nil, title: nil, updated_at: nil, user_ids: nil)
           @closed_at = closed_at
           @commit_ids = commit_ids
           @created_at = created_at
           @id = id
           @labels = labels
+          @mapped = mapped
           @metadata = metadata
           @notes = notes
           @raw = raw
@@ -70,6 +73,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @id == other.id
           return false unless @labels == other.labels
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @notes == other.notes
           return false unless @raw == other.raw

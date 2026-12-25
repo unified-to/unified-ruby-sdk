@@ -19,6 +19,7 @@ module UnifiedRubySDK
           MODEL_ID = new('model_id')
           IS_ACTIVE = new('is_active')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

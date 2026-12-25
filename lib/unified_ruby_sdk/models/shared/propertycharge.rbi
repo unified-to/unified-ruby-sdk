@@ -26,6 +26,8 @@ class UnifiedRubySDK::Models::Shared::PropertyCharge
   def is_recurring=(str_); end
   def lease_id(); end
   def lease_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

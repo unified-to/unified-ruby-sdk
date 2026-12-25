@@ -46,7 +46,7 @@ res = s.vehiclesale.create_dms_vehiclesale(dms_vehiclesale: Models::Shared::DmsV
   ],
   finance: Models::Shared::PropertyDmsVehiclesaleFinance.new(
     financed_amount: 0.0,
-    first_payment_at: DateTime.iso8601('2022-08-26T01:42:53.037Z'),
+    first_payment_at: DateTime.iso8601('2022-08-26T09:53:56.594Z'),
     interest_rate: 6.68,
     lender_name: 'Mueller, Yundt and Murray Financial',
     payment_amount: 339.0,
@@ -54,7 +54,7 @@ res = s.vehiclesale.create_dms_vehiclesale(dms_vehiclesale: Models::Shared::DmsV
     term_months: 72.0
   ),
   finance_type: Models::Shared::FinanceType::FINANCE,
-  id: '39657bf8-4673-4d90-b48b-d67a2e0ec6e4',
+  id: 'ce7466c9-e0e7-442a-9a7c-6dd20faf7c48',
   metadata: [],
   number: 'D84591',
   products: [
@@ -79,7 +79,7 @@ res = s.vehiclesale.create_dms_vehiclesale(dms_vehiclesale: Models::Shared::DmsV
     ),
   ],
   rebate_amount: 500.0,
-  sold_at: DateTime.iso8601('2022-08-24T10:27:18.750Z'),
+  sold_at: DateTime.iso8601('2022-08-24T18:38:22.307Z'),
   source: 'Website',
   status: Models::Shared::DmsVehiclesaleStatus::SOLD,
   tax_amount: 0.0,
@@ -93,7 +93,7 @@ res = s.vehiclesale.create_dms_vehiclesale(dms_vehiclesale: Models::Shared::DmsV
   total_amount: 7891.0,
   trade_ins: [],
   type: Models::Shared::DmsVehiclesaleType::RETAIL,
-  updated_at: DateTime.iso8601('2025-05-07T07:45:49.538Z'),
+  updated_at: DateTime.iso8601('2025-05-08T01:11:18.733Z'),
   vehicles: []
 ), connection_id: '<id>')
 
@@ -247,7 +247,7 @@ req = Models::Operations::PatchDmsVehiclesaleRequest.new(
     ],
     finance: Models::Shared::PropertyDmsVehiclesaleFinance.new(
       financed_amount: 0.0,
-      first_payment_at: DateTime.iso8601('2022-08-26T01:42:53.042Z'),
+      first_payment_at: DateTime.iso8601('2022-08-26T09:53:56.601Z'),
       interest_rate: 6.68,
       lender_name: 'Mueller, Yundt and Murray Financial',
       payment_amount: 339.0,
@@ -255,7 +255,7 @@ req = Models::Operations::PatchDmsVehiclesaleRequest.new(
       term_months: 72.0
     ),
     finance_type: Models::Shared::FinanceType::FINANCE,
-    id: '41941734-76ac-49de-90f0-e8699c34726a',
+    id: '97c28509-9b53-49a0-8498-34ff20fdede0',
     metadata: [],
     number: 'D84591',
     products: [
@@ -280,7 +280,7 @@ req = Models::Operations::PatchDmsVehiclesaleRequest.new(
       ),
     ],
     rebate_amount: 500.0,
-    sold_at: DateTime.iso8601('2022-08-24T10:27:18.755Z'),
+    sold_at: DateTime.iso8601('2022-08-24T18:38:22.314Z'),
     source: 'Website',
     status: Models::Shared::DmsVehiclesaleStatus::SOLD,
     tax_amount: 0.0,
@@ -294,7 +294,7 @@ req = Models::Operations::PatchDmsVehiclesaleRequest.new(
     total_amount: 7891.0,
     trade_ins: [],
     type: Models::Shared::DmsVehiclesaleType::RETAIL,
-    updated_at: DateTime.iso8601('2025-05-07T07:45:49.548Z'),
+    updated_at: DateTime.iso8601('2025-05-08T01:11:18.748Z'),
     vehicles: []
   ),
   connection_id: '<id>',
@@ -362,7 +362,7 @@ req = Models::Operations::UpdateDmsVehiclesaleRequest.new(
     ],
     finance: Models::Shared::PropertyDmsVehiclesaleFinance.new(
       financed_amount: 0.0,
-      first_payment_at: DateTime.iso8601('2022-08-26T01:42:53.042Z'),
+      first_payment_at: DateTime.iso8601('2022-08-26T09:53:56.601Z'),
       interest_rate: 6.68,
       lender_name: 'Mueller, Yundt and Murray Financial',
       payment_amount: 339.0,
@@ -370,7 +370,7 @@ req = Models::Operations::UpdateDmsVehiclesaleRequest.new(
       term_months: 72.0
     ),
     finance_type: Models::Shared::FinanceType::FINANCE,
-    id: '41941734-76ac-49de-90f0-e8699c34726a',
+    id: '97c28509-9b53-49a0-8498-34ff20fdede0',
     metadata: [],
     number: 'D84591',
     products: [
@@ -395,7 +395,7 @@ req = Models::Operations::UpdateDmsVehiclesaleRequest.new(
       ),
     ],
     rebate_amount: 500.0,
-    sold_at: DateTime.iso8601('2022-08-24T10:27:18.755Z'),
+    sold_at: DateTime.iso8601('2022-08-24T18:38:22.314Z'),
     source: 'Website',
     status: Models::Shared::DmsVehiclesaleStatus::SOLD,
     tax_amount: 0.0,
@@ -409,7 +409,7 @@ req = Models::Operations::UpdateDmsVehiclesaleRequest.new(
     total_amount: 7891.0,
     trade_ins: [],
     type: Models::Shared::DmsVehiclesaleType::RETAIL,
-    updated_at: DateTime.iso8601('2025-05-07T07:45:49.548Z'),
+    updated_at: DateTime.iso8601('2025-05-08T01:11:18.748Z'),
     vehicles: []
   ),
   connection_id: '<id>',

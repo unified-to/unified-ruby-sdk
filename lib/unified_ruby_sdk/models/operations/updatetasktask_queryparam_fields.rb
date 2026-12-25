@@ -39,6 +39,7 @@ module UnifiedRubySDK
           STORY_POINTS = new('story_points')
           ORIGINAL_STATUS = new('original_status')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

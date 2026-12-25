@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :last_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_name') } }
         # An array of list IDs associated with this member
         field :list_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('list_ids') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::MarketingMember1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::MarketingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The name of the member
@@ -41,8 +43,8 @@ module UnifiedRubySDK
         # The last date that this member object was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(unified_person_ids: T.nilable(T::Array[::String]), company: T.nilable(::String), created_at: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::MarketingEmail]), first_name: T.nilable(::String), id: T.nilable(::String), last_name: T.nilable(::String), list_ids: T.nilable(T::Array[::String]), metadata: T.nilable(T::Array[Models::Shared::MarketingMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::MarketingMemberStatus), tags: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime)).void }
-        def initialize(unified_person_ids: nil, company: nil, created_at: nil, emails: nil, first_name: nil, id: nil, last_name: nil, list_ids: nil, metadata: nil, name: nil, raw: nil, status: nil, tags: nil, updated_at: nil)
+        sig { params(unified_person_ids: T.nilable(T::Array[::String]), company: T.nilable(::String), created_at: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::MarketingEmail]), first_name: T.nilable(::String), id: T.nilable(::String), last_name: T.nilable(::String), list_ids: T.nilable(T::Array[::String]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::MarketingMember1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::MarketingMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::MarketingMemberStatus), tags: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime)).void }
+        def initialize(unified_person_ids: nil, company: nil, created_at: nil, emails: nil, first_name: nil, id: nil, last_name: nil, list_ids: nil, mapped: nil, metadata: nil, name: nil, raw: nil, status: nil, tags: nil, updated_at: nil)
           @unified_person_ids = unified_person_ids
           @company = company
           @created_at = created_at
@@ -51,6 +53,7 @@ module UnifiedRubySDK
           @id = id
           @last_name = last_name
           @list_ids = list_ids
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -70,6 +73,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @last_name == other.last_name
           return false unless @list_ids == other.list_ids
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

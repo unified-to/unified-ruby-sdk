@@ -34,6 +34,8 @@ class UnifiedRubySDK::Models::Shared::HrisDeduction
   def is_active=(str_); end
   def loan_identifier(); end
   def loan_identifier=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def max_amount(); end
   def max_amount=(str_); end
   def metadata(); end

@@ -34,6 +34,7 @@ module UnifiedRubySDK
           AD_PERSONALIZATION_CONSENT = new('ad_personalization_consent')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

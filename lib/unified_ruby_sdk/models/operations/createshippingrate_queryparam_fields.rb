@@ -21,6 +21,7 @@ module UnifiedRubySDK
           RATES = new('rates')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

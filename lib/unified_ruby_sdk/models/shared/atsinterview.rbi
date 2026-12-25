@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Shared::AtsInterview
   def job_id=(str_); end
   def location(); end
   def location=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def meeting_url(); end
   def meeting_url=(str_); end
   def metadata(); end

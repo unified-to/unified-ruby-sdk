@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :email, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('email') } }
         # Unique identifier for this signatory
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::SigningSignatory1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::SigningMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Full name of the signatory
@@ -39,13 +41,14 @@ module UnifiedRubySDK
         # The last date that this signatory was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(created_at: T.nilable(::DateTime), decline_reason: T.nilable(::String), document_id: T.nilable(::String), email: T.nilable(::String), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::SigningMetadata]), name: T.nilable(::String), order: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), role: T.nilable(Models::Shared::SigningSignatoryRole), signed_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::SigningSignatoryStatus), updated_at: T.nilable(::DateTime)).void }
-        def initialize(created_at: nil, decline_reason: nil, document_id: nil, email: nil, id: nil, metadata: nil, name: nil, order: nil, raw: nil, role: nil, signed_at: nil, status: nil, updated_at: nil)
+        sig { params(created_at: T.nilable(::DateTime), decline_reason: T.nilable(::String), document_id: T.nilable(::String), email: T.nilable(::String), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::SigningSignatory1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::SigningMetadata]), name: T.nilable(::String), order: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), role: T.nilable(Models::Shared::SigningSignatoryRole), signed_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::SigningSignatoryStatus), updated_at: T.nilable(::DateTime)).void }
+        def initialize(created_at: nil, decline_reason: nil, document_id: nil, email: nil, id: nil, mapped: nil, metadata: nil, name: nil, order: nil, raw: nil, role: nil, signed_at: nil, status: nil, updated_at: nil)
           @created_at = created_at
           @decline_reason = decline_reason
           @document_id = document_id
           @email = email
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @order = order
@@ -64,6 +67,7 @@ module UnifiedRubySDK
           return false unless @document_id == other.document_id
           return false unless @email == other.email
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @order == other.order

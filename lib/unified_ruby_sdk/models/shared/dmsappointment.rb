@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :end_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('end_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::DmsAppointment1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::DmsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -53,14 +55,15 @@ module UnifiedRubySDK
 
         field :vin, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('vin') } }
 
-        sig { params(advisor_user_id: T.nilable(::String), booked_by_user_id: T.nilable(::String), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), end_at: T.nilable(::DateTime), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::DmsMetadata]), notes: T.nilable(::String), number: T.nilable(::String), odometer: T.nilable(::Float), odometer_unit: T.nilable(Models::Shared::OdometerUnit), raw: T.nilable(T::Hash[::Symbol, ::Object]), repairorder_id: T.nilable(::String), services: T.nilable(T::Array[Models::Shared::DmsAppointmentService]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::DmsAppointmentStatus), transport_type: T.nilable(Models::Shared::TransportType), updated_at: T.nilable(::DateTime), vehicle_id: T.nilable(::String), vin: T.nilable(::String)).void }
-        def initialize(advisor_user_id: nil, booked_by_user_id: nil, contact_id: nil, created_at: nil, end_at: nil, id: nil, metadata: nil, notes: nil, number: nil, odometer: nil, odometer_unit: nil, raw: nil, repairorder_id: nil, services: nil, start_at: nil, status: nil, transport_type: nil, updated_at: nil, vehicle_id: nil, vin: nil)
+        sig { params(advisor_user_id: T.nilable(::String), booked_by_user_id: T.nilable(::String), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), end_at: T.nilable(::DateTime), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::DmsAppointment1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::DmsMetadata]), notes: T.nilable(::String), number: T.nilable(::String), odometer: T.nilable(::Float), odometer_unit: T.nilable(Models::Shared::OdometerUnit), raw: T.nilable(T::Hash[::Symbol, ::Object]), repairorder_id: T.nilable(::String), services: T.nilable(T::Array[Models::Shared::DmsAppointmentService]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::DmsAppointmentStatus), transport_type: T.nilable(Models::Shared::TransportType), updated_at: T.nilable(::DateTime), vehicle_id: T.nilable(::String), vin: T.nilable(::String)).void }
+        def initialize(advisor_user_id: nil, booked_by_user_id: nil, contact_id: nil, created_at: nil, end_at: nil, id: nil, mapped: nil, metadata: nil, notes: nil, number: nil, odometer: nil, odometer_unit: nil, raw: nil, repairorder_id: nil, services: nil, start_at: nil, status: nil, transport_type: nil, updated_at: nil, vehicle_id: nil, vin: nil)
           @advisor_user_id = advisor_user_id
           @booked_by_user_id = booked_by_user_id
           @contact_id = contact_id
           @created_at = created_at
           @end_at = end_at
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @notes = notes
           @number = number
@@ -86,6 +89,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @end_at == other.end_at
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @notes == other.notes
           return false unless @number == other.number

@@ -30,6 +30,7 @@ module UnifiedRubySDK
           EMPLOYER_CONTRIBUTION_CATEGORY = new('employer_contribution_category')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

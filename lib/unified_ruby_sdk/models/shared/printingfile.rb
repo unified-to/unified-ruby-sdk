@@ -20,6 +20,8 @@ module UnifiedRubySDK
         field :height, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('height') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PrintingFile1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PrintingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -41,12 +43,13 @@ module UnifiedRubySDK
         # Width in pixels
         field :width, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('width') } }
 
-        sig { params(created_at: T.nilable(::DateTime), dpi: T.nilable(::Float), height: T.nilable(::Float), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PrintingMetadata]), mime_type: T.nilable(::String), name: T.nilable(::String), preview_url: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), size: T.nilable(::Float), status: T.nilable(Models::Shared::PrintingFileStatus), updated_at: T.nilable(::DateTime), url: T.nilable(::String), width: T.nilable(::Float)).void }
-        def initialize(created_at: nil, dpi: nil, height: nil, id: nil, metadata: nil, mime_type: nil, name: nil, preview_url: nil, raw: nil, size: nil, status: nil, updated_at: nil, url: nil, width: nil)
+        sig { params(created_at: T.nilable(::DateTime), dpi: T.nilable(::Float), height: T.nilable(::Float), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PrintingFile1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PrintingMetadata]), mime_type: T.nilable(::String), name: T.nilable(::String), preview_url: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), size: T.nilable(::Float), status: T.nilable(Models::Shared::PrintingFileStatus), updated_at: T.nilable(::DateTime), url: T.nilable(::String), width: T.nilable(::Float)).void }
+        def initialize(created_at: nil, dpi: nil, height: nil, id: nil, mapped: nil, metadata: nil, mime_type: nil, name: nil, preview_url: nil, raw: nil, size: nil, status: nil, updated_at: nil, url: nil, width: nil)
           @created_at = created_at
           @dpi = dpi
           @height = height
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @mime_type = mime_type
           @name = name
@@ -66,6 +69,7 @@ module UnifiedRubySDK
           return false unless @dpi == other.dpi
           return false unless @height == other.height
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @mime_type == other.mime_type
           return false unless @name == other.name

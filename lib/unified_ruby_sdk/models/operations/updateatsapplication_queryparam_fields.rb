@@ -29,6 +29,7 @@ module UnifiedRubySDK
           ORIGINAL_SUBSTATUS = new('original_substatus')
           SUMMARY = new('summary')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

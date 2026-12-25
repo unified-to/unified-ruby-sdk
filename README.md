@@ -55,7 +55,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
+  id: 'edb0d2e3-0423-41cd-a625-31ad3cf590e1',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -68,7 +68,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-23T03:54:23.924Z')
+  updated_at: DateTime.iso8601('2023-08-23T09:45:13.028Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -105,7 +105,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
+  id: 'edb0d2e3-0423-41cd-a625-31ad3cf590e1',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -118,7 +118,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-23T03:54:23.924Z')
+  updated_at: DateTime.iso8601('2023-08-23T09:45:13.028Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -3620,7 +3620,7 @@ begin
       currency: 'CAD',
       customer_defined_code: '6170',
       description: 'Comedo vilitas harum cupiditate animus quo iste.',
-      id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
+      id: 'edb0d2e3-0423-41cd-a625-31ad3cf590e1',
       is_payable: false,
       metadata: [],
       name: 'Savings Account',
@@ -3633,7 +3633,7 @@ begin
         ),
       ],
       type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-      updated_at: DateTime.iso8601('2023-08-23T03:54:23.924Z')
+      updated_at: DateTime.iso8601('2023-08-23T09:45:13.028Z')
     ), connection_id: '<id>')
 
     unless res.accounting_account.nil?
@@ -3678,7 +3678,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
+  id: 'edb0d2e3-0423-41cd-a625-31ad3cf590e1',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -3691,7 +3691,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-23T03:54:23.924Z')
+  updated_at: DateTime.iso8601('2023-08-23T09:45:13.028Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -3719,7 +3719,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
+  id: 'edb0d2e3-0423-41cd-a625-31ad3cf590e1',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -3732,7 +3732,7 @@ res = s.accounting.create_accounting_account(accounting_account: Models::Shared:
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-23T03:54:23.924Z')
+  updated_at: DateTime.iso8601('2023-08-23T09:45:13.028Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?

@@ -38,6 +38,8 @@ module UnifiedRubySDK
         field :last_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_name') } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :last_seen_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_seen_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AnalyticsVisitor1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, Models::Shared::PropertyAnalyticsVisitorMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -57,8 +59,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(age: T.nilable(::Float), city: T.nilable(::String), country: T.nilable(::String), country_code: T.nilable(::String), created_at: T.nilable(::DateTime), email: T.nilable(::String), first_name: T.nilable(::String), first_seen_at: T.nilable(::DateTime), gender: T.nilable(Models::Shared::Gender), id: T.nilable(::String), language: T.nilable(::String), last_name: T.nilable(::String), last_seen_at: T.nilable(::DateTime), metadata: T.nilable(T::Hash[::Symbol, Models::Shared::PropertyAnalyticsVisitorMetadata]), name: T.nilable(::String), property_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), timezone: T.nilable(::String), total_events: T.nilable(::Float), total_page_views: T.nilable(::Float), total_sessions: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(age: nil, city: nil, country: nil, country_code: nil, created_at: nil, email: nil, first_name: nil, first_seen_at: nil, gender: nil, id: nil, language: nil, last_name: nil, last_seen_at: nil, metadata: nil, name: nil, property_id: nil, raw: nil, timezone: nil, total_events: nil, total_page_views: nil, total_sessions: nil, updated_at: nil)
+        sig { params(age: T.nilable(::Float), city: T.nilable(::String), country: T.nilable(::String), country_code: T.nilable(::String), created_at: T.nilable(::DateTime), email: T.nilable(::String), first_name: T.nilable(::String), first_seen_at: T.nilable(::DateTime), gender: T.nilable(Models::Shared::Gender), id: T.nilable(::String), language: T.nilable(::String), last_name: T.nilable(::String), last_seen_at: T.nilable(::DateTime), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AnalyticsVisitor1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Hash[::Symbol, Models::Shared::PropertyAnalyticsVisitorMetadata]), name: T.nilable(::String), property_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), timezone: T.nilable(::String), total_events: T.nilable(::Float), total_page_views: T.nilable(::Float), total_sessions: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(age: nil, city: nil, country: nil, country_code: nil, created_at: nil, email: nil, first_name: nil, first_seen_at: nil, gender: nil, id: nil, language: nil, last_name: nil, last_seen_at: nil, mapped: nil, metadata: nil, name: nil, property_id: nil, raw: nil, timezone: nil, total_events: nil, total_page_views: nil, total_sessions: nil, updated_at: nil)
           @age = age
           @city = city
           @country = country
@@ -72,6 +74,7 @@ module UnifiedRubySDK
           @language = language
           @last_name = last_name
           @last_seen_at = last_seen_at
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @property_id = property_id
@@ -99,6 +102,7 @@ module UnifiedRubySDK
           return false unless @language == other.language
           return false unless @last_name == other.last_name
           return false unless @last_seen_at == other.last_seen_at
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @property_id == other.property_id

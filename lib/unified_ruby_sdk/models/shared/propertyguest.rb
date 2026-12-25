@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :language, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('language') } }
         # the guest last name
         field :last_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_name') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyGuest1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PropertyMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # the guest full name
@@ -45,8 +47,8 @@ module UnifiedRubySDK
         # when the guest was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyPropertyGuestAddress), company_name: T.nilable(::String), created_at: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::PropertyEmail]), first_name: T.nilable(::String), id: T.nilable(::String), image_url: T.nilable(::String), language: T.nilable(::String), last_name: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), name: T.nilable(::String), nationality: T.nilable(::String), notes: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[Models::Shared::PropertyTelephone]), updated_at: T.nilable(::DateTime)).void }
-        def initialize(address: nil, company_name: nil, created_at: nil, emails: nil, first_name: nil, id: nil, image_url: nil, language: nil, last_name: nil, metadata: nil, name: nil, nationality: nil, notes: nil, raw: nil, telephones: nil, updated_at: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyPropertyGuestAddress), company_name: T.nilable(::String), created_at: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::PropertyEmail]), first_name: T.nilable(::String), id: T.nilable(::String), image_url: T.nilable(::String), language: T.nilable(::String), last_name: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyGuest1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), name: T.nilable(::String), nationality: T.nilable(::String), notes: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[Models::Shared::PropertyTelephone]), updated_at: T.nilable(::DateTime)).void }
+        def initialize(address: nil, company_name: nil, created_at: nil, emails: nil, first_name: nil, id: nil, image_url: nil, language: nil, last_name: nil, mapped: nil, metadata: nil, name: nil, nationality: nil, notes: nil, raw: nil, telephones: nil, updated_at: nil)
           @address = address
           @company_name = company_name
           @created_at = created_at
@@ -56,6 +58,7 @@ module UnifiedRubySDK
           @image_url = image_url
           @language = language
           @last_name = last_name
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @nationality = nationality
@@ -77,6 +80,7 @@ module UnifiedRubySDK
           return false unless @image_url == other.image_url
           return false unless @language == other.language
           return false unless @last_name == other.last_name
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @nationality == other.nationality

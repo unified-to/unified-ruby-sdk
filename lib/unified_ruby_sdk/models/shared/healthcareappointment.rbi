@@ -22,6 +22,8 @@ class UnifiedRubySDK::Models::Shared::HealthcareAppointment
   def is_virtual=(str_); end
   def location_id(); end
   def location_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def meeting_url(); end
   def meeting_url=(str_); end
   def metadata(); end

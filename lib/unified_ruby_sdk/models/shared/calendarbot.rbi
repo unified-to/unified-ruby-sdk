@@ -20,6 +20,8 @@ class UnifiedRubySDK::Models::Shared::CalendarBot
   def id=(str_); end
   def join_at(); end
   def join_at=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def meeting_metadata(); end
   def meeting_metadata=(str_); end
   def meeting_url(); end

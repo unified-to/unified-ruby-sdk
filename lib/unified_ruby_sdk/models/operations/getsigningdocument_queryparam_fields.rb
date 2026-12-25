@@ -23,6 +23,7 @@ module UnifiedRubySDK
           DOWNLOAD_URL = new('download_url')
           CREATOR_ID = new('creator_id')
           RAW = new('raw')
+          MAPPED = new('mapped')
           METADATA = new('metadata')
         end
       end

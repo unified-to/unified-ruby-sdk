@@ -34,6 +34,8 @@ class UnifiedRubySDK::Models::Shared::LmsContent
   def languages=(str_); end
   def localizations(); end
   def localizations=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def media(); end
   def media=(str_); end
   def metadata(); end

@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Whether the note is internal (visible to agents only) rather than a reply the customer can see. Defaults to true (internal) on create
         field :is_private, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_private') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::TicketingNote1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::TicketingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -33,13 +35,14 @@ module UnifiedRubySDK
         # (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(created_at: T.nilable(::DateTime), customer_id: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), is_private: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::TicketingMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), ticket_id: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
-        def initialize(created_at: nil, customer_id: nil, description: nil, id: nil, is_private: nil, metadata: nil, raw: nil, ticket_id: nil, updated_at: nil, user_id: nil)
+        sig { params(created_at: T.nilable(::DateTime), customer_id: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), is_private: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::TicketingNote1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::TicketingMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), ticket_id: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
+        def initialize(created_at: nil, customer_id: nil, description: nil, id: nil, is_private: nil, mapped: nil, metadata: nil, raw: nil, ticket_id: nil, updated_at: nil, user_id: nil)
           @created_at = created_at
           @customer_id = customer_id
           @description = description
           @id = id
           @is_private = is_private
+          @mapped = mapped
           @metadata = metadata
           @raw = raw
           @ticket_id = ticket_id
@@ -55,6 +58,7 @@ module UnifiedRubySDK
           return false unless @description == other.description
           return false unless @id == other.id
           return false unless @is_private == other.is_private
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @raw == other.raw
           return false unless @ticket_id == other.ticket_id

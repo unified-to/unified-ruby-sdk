@@ -35,6 +35,7 @@ module UnifiedRubySDK
           LINES = new('lines')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

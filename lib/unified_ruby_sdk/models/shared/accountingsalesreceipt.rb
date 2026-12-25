@@ -36,6 +36,8 @@ module UnifiedRubySDK
         field :is_inclusive_of_tax, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_inclusive_of_tax') } }
 
         field :lineitems, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingLineitem)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lineitems') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AccountingSalesreceipt1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -67,8 +69,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(account_id: T.nilable(::String), attachments: T.nilable(T::Array[Models::Shared::AccountingAttachment]), billing_address: T.nilable(Models::Shared::PropertyAccountingSalesreceiptBillingAddress), category_ids: T.nilable(T::Array[::String]), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), discount_amount: T.nilable(::Float), exchange_rate: T.nilable(::Float), id: T.nilable(::String), is_inclusive_of_tax: T.nilable(T::Boolean), lineitems: T.nilable(T::Array[Models::Shared::AccountingLineitem]), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), notes: T.nilable(::String), organization_id: T.nilable(::String), payment_method: T.nilable(::String), posted_at: T.nilable(::DateTime), project_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), receipt_number: T.nilable(::String), reference: T.nilable(::String), shipping_address: T.nilable(Models::Shared::PropertyAccountingSalesreceiptShippingAddress), status: T.nilable(Models::Shared::AccountingSalesreceiptStatus), sub_total_amount: T.nilable(::Float), tax_amount: T.nilable(::Float), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(account_id: nil, attachments: nil, billing_address: nil, category_ids: nil, contact_id: nil, created_at: nil, currency: nil, discount_amount: nil, exchange_rate: nil, id: nil, is_inclusive_of_tax: nil, lineitems: nil, metadata: nil, notes: nil, organization_id: nil, payment_method: nil, posted_at: nil, project_id: nil, raw: nil, receipt_number: nil, reference: nil, shipping_address: nil, status: nil, sub_total_amount: nil, tax_amount: nil, total_amount: nil, updated_at: nil)
+        sig { params(account_id: T.nilable(::String), attachments: T.nilable(T::Array[Models::Shared::AccountingAttachment]), billing_address: T.nilable(Models::Shared::PropertyAccountingSalesreceiptBillingAddress), category_ids: T.nilable(T::Array[::String]), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), discount_amount: T.nilable(::Float), exchange_rate: T.nilable(::Float), id: T.nilable(::String), is_inclusive_of_tax: T.nilable(T::Boolean), lineitems: T.nilable(T::Array[Models::Shared::AccountingLineitem]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AccountingSalesreceipt1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), notes: T.nilable(::String), organization_id: T.nilable(::String), payment_method: T.nilable(::String), posted_at: T.nilable(::DateTime), project_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), receipt_number: T.nilable(::String), reference: T.nilable(::String), shipping_address: T.nilable(Models::Shared::PropertyAccountingSalesreceiptShippingAddress), status: T.nilable(Models::Shared::AccountingSalesreceiptStatus), sub_total_amount: T.nilable(::Float), tax_amount: T.nilable(::Float), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(account_id: nil, attachments: nil, billing_address: nil, category_ids: nil, contact_id: nil, created_at: nil, currency: nil, discount_amount: nil, exchange_rate: nil, id: nil, is_inclusive_of_tax: nil, lineitems: nil, mapped: nil, metadata: nil, notes: nil, organization_id: nil, payment_method: nil, posted_at: nil, project_id: nil, raw: nil, receipt_number: nil, reference: nil, shipping_address: nil, status: nil, sub_total_amount: nil, tax_amount: nil, total_amount: nil, updated_at: nil)
           @account_id = account_id
           @attachments = attachments
           @billing_address = billing_address
@@ -81,6 +83,7 @@ module UnifiedRubySDK
           @id = id
           @is_inclusive_of_tax = is_inclusive_of_tax
           @lineitems = lineitems
+          @mapped = mapped
           @metadata = metadata
           @notes = notes
           @organization_id = organization_id
@@ -113,6 +116,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @is_inclusive_of_tax == other.is_inclusive_of_tax
           return false unless @lineitems == other.lineitems
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @notes == other.notes
           return false unless @organization_id == other.organization_id

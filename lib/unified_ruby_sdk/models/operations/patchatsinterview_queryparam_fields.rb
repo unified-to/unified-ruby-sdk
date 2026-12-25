@@ -25,6 +25,7 @@ module UnifiedRubySDK
           EXTERNAL_EVENT_XREF = new('external_event_xref')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

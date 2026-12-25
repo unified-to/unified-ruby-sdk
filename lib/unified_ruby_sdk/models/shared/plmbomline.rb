@@ -26,6 +26,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Find or item number on the BOM
         field :line_number, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('line_number') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PlmBomline1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :notes, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('notes') } }
         # The assembly
@@ -41,8 +43,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(child_part_id: T.nilable(::String), child_revision: T.nilable(::String), created_at: T.nilable(::DateTime), effective_at: T.nilable(::DateTime), expires_at: T.nilable(::DateTime), id: T.nilable(::String), line_number: T.nilable(::String), notes: T.nilable(::String), parent_part_id: T.nilable(::String), quantity: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), reference_designators: T.nilable(T::Array[::String]), unit_of_measure: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(child_part_id: nil, child_revision: nil, created_at: nil, effective_at: nil, expires_at: nil, id: nil, line_number: nil, notes: nil, parent_part_id: nil, quantity: nil, raw: nil, reference_designators: nil, unit_of_measure: nil, updated_at: nil)
+        sig { params(child_part_id: T.nilable(::String), child_revision: T.nilable(::String), created_at: T.nilable(::DateTime), effective_at: T.nilable(::DateTime), expires_at: T.nilable(::DateTime), id: T.nilable(::String), line_number: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PlmBomline1, ::String, ::Float, T::Boolean)])), notes: T.nilable(::String), parent_part_id: T.nilable(::String), quantity: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), reference_designators: T.nilable(T::Array[::String]), unit_of_measure: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(child_part_id: nil, child_revision: nil, created_at: nil, effective_at: nil, expires_at: nil, id: nil, line_number: nil, mapped: nil, notes: nil, parent_part_id: nil, quantity: nil, raw: nil, reference_designators: nil, unit_of_measure: nil, updated_at: nil)
           @child_part_id = child_part_id
           @child_revision = child_revision
           @created_at = created_at
@@ -50,6 +52,7 @@ module UnifiedRubySDK
           @expires_at = expires_at
           @id = id
           @line_number = line_number
+          @mapped = mapped
           @notes = notes
           @parent_part_id = parent_part_id
           @quantity = quantity
@@ -69,6 +72,7 @@ module UnifiedRubySDK
           return false unless @expires_at == other.expires_at
           return false unless @id == other.id
           return false unless @line_number == other.line_number
+          return false unless @mapped == other.mapped
           return false unless @notes == other.notes
           return false unless @parent_part_id == other.parent_part_id
           return false unless @quantity == other.quantity

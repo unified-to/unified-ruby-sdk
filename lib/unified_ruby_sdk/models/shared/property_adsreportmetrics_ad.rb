@@ -58,6 +58,8 @@ module UnifiedRubySDK
         field :logo_creative_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('logo_creative_id') } }
 
         field :long_headline, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('long_headline') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyAdsReportMetricsAd1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The ad's name
@@ -79,8 +81,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(ad_copy: T.nilable(::String), ad_strength: T.nilable(Models::Shared::PropertyAdsReportMetricsAdAdStrength), ad_type: T.nilable(Models::Shared::PropertyAdsReportMetricsAdAdType), advertiser_name: T.nilable(::String), approval_status: T.nilable(Models::Shared::PropertyAdsReportMetricsAdApprovalStatus), asset_ids: T.nilable(T::Array[::String]), business_name: T.nilable(::String), campaign_id: T.nilable(::String), created_at: T.nilable(::DateTime), creative_asset_url: T.nilable(::String), creative_ids: T.nilable(T::Array[::String]), cta: T.nilable(::String), description: T.nilable(::String), descriptions: T.nilable(T::Array[Models::Shared::AdsAdText]), display_url: T.nilable(::String), effective_status: T.nilable(Models::Shared::PropertyAdsReportMetricsAdEffectiveStatus), final_url: T.nilable(::String), group_id: T.nilable(::String), headline: T.nilable(::String), headlines: T.nilable(T::Array[Models::Shared::AdsAdText]), id: T.nilable(::String), logo_creative_id: T.nilable(::String), long_headline: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), organization_id: T.nilable(::String), path1: T.nilable(::String), path2: T.nilable(::String), policy_issues: T.nilable(T::Array[::String]), promoted: T.nilable(T::Array[Models::Shared::AdsPromoted]), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::PropertyAdsReportMetricsAdStatus), updated_at: T.nilable(::DateTime)).void }
-        def initialize(ad_copy: nil, ad_strength: nil, ad_type: nil, advertiser_name: nil, approval_status: nil, asset_ids: nil, business_name: nil, campaign_id: nil, created_at: nil, creative_asset_url: nil, creative_ids: nil, cta: nil, description: nil, descriptions: nil, display_url: nil, effective_status: nil, final_url: nil, group_id: nil, headline: nil, headlines: nil, id: nil, logo_creative_id: nil, long_headline: nil, metadata: nil, name: nil, organization_id: nil, path1: nil, path2: nil, policy_issues: nil, promoted: nil, raw: nil, status: nil, updated_at: nil)
+        sig { params(ad_copy: T.nilable(::String), ad_strength: T.nilable(Models::Shared::PropertyAdsReportMetricsAdAdStrength), ad_type: T.nilable(Models::Shared::PropertyAdsReportMetricsAdAdType), advertiser_name: T.nilable(::String), approval_status: T.nilable(Models::Shared::PropertyAdsReportMetricsAdApprovalStatus), asset_ids: T.nilable(T::Array[::String]), business_name: T.nilable(::String), campaign_id: T.nilable(::String), created_at: T.nilable(::DateTime), creative_asset_url: T.nilable(::String), creative_ids: T.nilable(T::Array[::String]), cta: T.nilable(::String), description: T.nilable(::String), descriptions: T.nilable(T::Array[Models::Shared::AdsAdText]), display_url: T.nilable(::String), effective_status: T.nilable(Models::Shared::PropertyAdsReportMetricsAdEffectiveStatus), final_url: T.nilable(::String), group_id: T.nilable(::String), headline: T.nilable(::String), headlines: T.nilable(T::Array[Models::Shared::AdsAdText]), id: T.nilable(::String), logo_creative_id: T.nilable(::String), long_headline: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyAdsReportMetricsAd1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), organization_id: T.nilable(::String), path1: T.nilable(::String), path2: T.nilable(::String), policy_issues: T.nilable(T::Array[::String]), promoted: T.nilable(T::Array[Models::Shared::AdsPromoted]), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::PropertyAdsReportMetricsAdStatus), updated_at: T.nilable(::DateTime)).void }
+        def initialize(ad_copy: nil, ad_strength: nil, ad_type: nil, advertiser_name: nil, approval_status: nil, asset_ids: nil, business_name: nil, campaign_id: nil, created_at: nil, creative_asset_url: nil, creative_ids: nil, cta: nil, description: nil, descriptions: nil, display_url: nil, effective_status: nil, final_url: nil, group_id: nil, headline: nil, headlines: nil, id: nil, logo_creative_id: nil, long_headline: nil, mapped: nil, metadata: nil, name: nil, organization_id: nil, path1: nil, path2: nil, policy_issues: nil, promoted: nil, raw: nil, status: nil, updated_at: nil)
           @ad_copy = ad_copy
           @ad_strength = ad_strength
           @ad_type = ad_type
@@ -104,6 +106,7 @@ module UnifiedRubySDK
           @id = id
           @logo_creative_id = logo_creative_id
           @long_headline = long_headline
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @organization_id = organization_id
@@ -142,6 +145,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @logo_creative_id == other.logo_creative_id
           return false unless @long_headline == other.long_headline
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @organization_id == other.organization_id

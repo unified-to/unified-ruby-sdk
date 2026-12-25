@@ -38,6 +38,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # primary for direct deposit
         field :is_primary, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_primary') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HrisBankaccount1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # account nickname (e.g. "BoA Checking")
@@ -57,8 +59,8 @@ module UnifiedRubySDK
         # employee ID (required for list and create) (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(account_number: T.nilable(::String), account_number_last4: T.nilable(::String), account_type: T.nilable(Models::Shared::HrisBankaccountAccountType), bank_name: T.nilable(::String), bic: T.nilable(::String), company_id: T.nilable(::String), country_code: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), holder_name: T.nilable(::String), iban: T.nilable(::String), id: T.nilable(::String), is_primary: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), priority: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), routing_number: T.nilable(::String), split_amount: T.nilable(::Float), split_type: T.nilable(Models::Shared::SplitType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
-        def initialize(account_number: nil, account_number_last4: nil, account_type: nil, bank_name: nil, bic: nil, company_id: nil, country_code: nil, created_at: nil, currency: nil, holder_name: nil, iban: nil, id: nil, is_primary: nil, metadata: nil, name: nil, priority: nil, raw: nil, routing_number: nil, split_amount: nil, split_type: nil, updated_at: nil, user_id: nil)
+        sig { params(account_number: T.nilable(::String), account_number_last4: T.nilable(::String), account_type: T.nilable(Models::Shared::HrisBankaccountAccountType), bank_name: T.nilable(::String), bic: T.nilable(::String), company_id: T.nilable(::String), country_code: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), holder_name: T.nilable(::String), iban: T.nilable(::String), id: T.nilable(::String), is_primary: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HrisBankaccount1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), priority: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), routing_number: T.nilable(::String), split_amount: T.nilable(::Float), split_type: T.nilable(Models::Shared::SplitType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
+        def initialize(account_number: nil, account_number_last4: nil, account_type: nil, bank_name: nil, bic: nil, company_id: nil, country_code: nil, created_at: nil, currency: nil, holder_name: nil, iban: nil, id: nil, is_primary: nil, mapped: nil, metadata: nil, name: nil, priority: nil, raw: nil, routing_number: nil, split_amount: nil, split_type: nil, updated_at: nil, user_id: nil)
           @account_number = account_number
           @account_number_last4 = account_number_last4
           @account_type = account_type
@@ -72,6 +74,7 @@ module UnifiedRubySDK
           @iban = iban
           @id = id
           @is_primary = is_primary
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @priority = priority
@@ -99,6 +102,7 @@ module UnifiedRubySDK
           return false unless @iban == other.iban
           return false unless @id == other.id
           return false unless @is_primary == other.is_primary
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @priority == other.priority

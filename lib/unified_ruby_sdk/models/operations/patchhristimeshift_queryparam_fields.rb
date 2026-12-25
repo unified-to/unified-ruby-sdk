@@ -26,6 +26,7 @@ module UnifiedRubySDK
           IS_APPROVED = new('is_approved')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

@@ -36,6 +36,8 @@ module UnifiedRubySDK
         field :is_chargeable_now, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_chargeable_now') } }
 
         field :lineitems, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PaymentLineitem)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lineitems') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PaymentLink1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PaymentMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # (reference to PaymentPayment)
@@ -49,8 +51,8 @@ module UnifiedRubySDK
         # the payment link
         field :url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('url') } }
 
-        sig { params(amount: T.nilable(::Float), contact_email: T.nilable(::String), contact_id: T.nilable(::String), contact_name: T.nilable(::String), contact_phone: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), is_active: T.nilable(T::Boolean), is_chargeable_now: T.nilable(T::Boolean), lineitems: T.nilable(T::Array[Models::Shared::PaymentLineitem]), metadata: T.nilable(T::Array[Models::Shared::PaymentMetadata]), payment_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), success_url: T.nilable(::String), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
-        def initialize(amount: nil, contact_email: nil, contact_id: nil, contact_name: nil, contact_phone: nil, created_at: nil, currency: nil, description: nil, id: nil, is_active: nil, is_chargeable_now: nil, lineitems: nil, metadata: nil, payment_id: nil, raw: nil, success_url: nil, updated_at: nil, url: nil)
+        sig { params(amount: T.nilable(::Float), contact_email: T.nilable(::String), contact_id: T.nilable(::String), contact_name: T.nilable(::String), contact_phone: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), is_active: T.nilable(T::Boolean), is_chargeable_now: T.nilable(T::Boolean), lineitems: T.nilable(T::Array[Models::Shared::PaymentLineitem]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PaymentLink1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PaymentMetadata]), payment_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), success_url: T.nilable(::String), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
+        def initialize(amount: nil, contact_email: nil, contact_id: nil, contact_name: nil, contact_phone: nil, created_at: nil, currency: nil, description: nil, id: nil, is_active: nil, is_chargeable_now: nil, lineitems: nil, mapped: nil, metadata: nil, payment_id: nil, raw: nil, success_url: nil, updated_at: nil, url: nil)
           @amount = amount
           @contact_email = contact_email
           @contact_id = contact_id
@@ -63,6 +65,7 @@ module UnifiedRubySDK
           @is_active = is_active
           @is_chargeable_now = is_chargeable_now
           @lineitems = lineitems
+          @mapped = mapped
           @metadata = metadata
           @payment_id = payment_id
           @raw = raw
@@ -86,6 +89,7 @@ module UnifiedRubySDK
           return false unless @is_active == other.is_active
           return false unless @is_chargeable_now == other.is_chargeable_now
           return false unless @lineitems == other.lineitems
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @payment_id == other.payment_id
           return false unless @raw == other.raw

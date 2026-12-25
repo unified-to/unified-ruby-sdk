@@ -46,6 +46,8 @@ module UnifiedRubySDK
         field :linkedin_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('linkedin_url') } }
         # The URL of the logo of the company
         field :logo_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('logo_url') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::EnrichCompany1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # The NAICS code of the company
         field :naics_code, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('naics_code') } }
         # The name of the company
@@ -77,8 +79,8 @@ module UnifiedRubySDK
         # The Youtube URL of the company
         field :youtube_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('youtube_url') } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyEnrichCompanyAddress), alexa_rank: T.nilable(::Float), created_at: T.nilable(::DateTime), crunchbase_url: T.nilable(::String), description: T.nilable(::String), domain: T.nilable(::String), employees: T.nilable(::String), exchange: T.nilable(::String), facebook_url: T.nilable(::String), id: T.nilable(::String), industry: T.nilable(::String), instagram_url: T.nilable(::String), last_funding_amount: T.nilable(::Float), last_funding_at: T.nilable(::DateTime), last_funding_type: T.nilable(Models::Shared::LastFundingType), linkedin_url: T.nilable(::String), logo_url: T.nilable(::String), naics_code: T.nilable(::Float), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), revenue: T.nilable(::String), sic_code: T.nilable(::Float), stock: T.nilable(::String), tags: T.nilable(T::Array[::String]), telephones: T.nilable(T::Array[Models::Shared::EnrichTelephone]), total_funding_amount: T.nilable(::Float), twitter_handle: T.nilable(::String), twitter_url: T.nilable(::String), updated_at: T.nilable(::DateTime), year_founded: T.nilable(::Float), yelp_url: T.nilable(::String), youtube_url: T.nilable(::String)).void }
-        def initialize(address: nil, alexa_rank: nil, created_at: nil, crunchbase_url: nil, description: nil, domain: nil, employees: nil, exchange: nil, facebook_url: nil, id: nil, industry: nil, instagram_url: nil, last_funding_amount: nil, last_funding_at: nil, last_funding_type: nil, linkedin_url: nil, logo_url: nil, naics_code: nil, name: nil, raw: nil, revenue: nil, sic_code: nil, stock: nil, tags: nil, telephones: nil, total_funding_amount: nil, twitter_handle: nil, twitter_url: nil, updated_at: nil, year_founded: nil, yelp_url: nil, youtube_url: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyEnrichCompanyAddress), alexa_rank: T.nilable(::Float), created_at: T.nilable(::DateTime), crunchbase_url: T.nilable(::String), description: T.nilable(::String), domain: T.nilable(::String), employees: T.nilable(::String), exchange: T.nilable(::String), facebook_url: T.nilable(::String), id: T.nilable(::String), industry: T.nilable(::String), instagram_url: T.nilable(::String), last_funding_amount: T.nilable(::Float), last_funding_at: T.nilable(::DateTime), last_funding_type: T.nilable(Models::Shared::LastFundingType), linkedin_url: T.nilable(::String), logo_url: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::EnrichCompany1, ::String, ::Float, T::Boolean)])), naics_code: T.nilable(::Float), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), revenue: T.nilable(::String), sic_code: T.nilable(::Float), stock: T.nilable(::String), tags: T.nilable(T::Array[::String]), telephones: T.nilable(T::Array[Models::Shared::EnrichTelephone]), total_funding_amount: T.nilable(::Float), twitter_handle: T.nilable(::String), twitter_url: T.nilable(::String), updated_at: T.nilable(::DateTime), year_founded: T.nilable(::Float), yelp_url: T.nilable(::String), youtube_url: T.nilable(::String)).void }
+        def initialize(address: nil, alexa_rank: nil, created_at: nil, crunchbase_url: nil, description: nil, domain: nil, employees: nil, exchange: nil, facebook_url: nil, id: nil, industry: nil, instagram_url: nil, last_funding_amount: nil, last_funding_at: nil, last_funding_type: nil, linkedin_url: nil, logo_url: nil, mapped: nil, naics_code: nil, name: nil, raw: nil, revenue: nil, sic_code: nil, stock: nil, tags: nil, telephones: nil, total_funding_amount: nil, twitter_handle: nil, twitter_url: nil, updated_at: nil, year_founded: nil, yelp_url: nil, youtube_url: nil)
           @address = address
           @alexa_rank = alexa_rank
           @created_at = created_at
@@ -96,6 +98,7 @@ module UnifiedRubySDK
           @last_funding_type = last_funding_type
           @linkedin_url = linkedin_url
           @logo_url = logo_url
+          @mapped = mapped
           @naics_code = naics_code
           @name = name
           @raw = raw
@@ -133,6 +136,7 @@ module UnifiedRubySDK
           return false unless @last_funding_type == other.last_funding_type
           return false unless @linkedin_url == other.linkedin_url
           return false unless @logo_url == other.logo_url
+          return false unless @mapped == other.mapped
           return false unless @naics_code == other.naics_code
           return false unless @name == other.name
           return false unless @raw == other.raw

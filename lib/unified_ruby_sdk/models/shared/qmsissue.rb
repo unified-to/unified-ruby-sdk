@@ -34,6 +34,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Vendor's own state or workflow step name
         field :lifecycle_state, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lifecycle_state') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::QmsIssue1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::QmsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -67,8 +69,8 @@ module UnifiedRubySDK
         # Owner or assignee (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(action_ids: T.nilable(T::Array[::String]), affected_items: T.nilable(T::Array[Models::Shared::QmsAffectedItem]), change_ids: T.nilable(T::Array[::String]), closed_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), description: T.nilable(::String), disposition: T.nilable(Models::Shared::Disposition), due_at: T.nilable(::DateTime), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), lifecycle_state: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::QmsMetadata]), name: T.nilable(::String), number: T.nilable(::String), opened_at: T.nilable(::DateTime), original_disposition: T.nilable(::String), original_type: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reporter_user_id: T.nilable(::String), severity: T.nilable(Models::Shared::Severity), source: T.nilable(Models::Shared::QmsIssueSource), status: T.nilable(Models::Shared::QmsIssueStatus), supplier_name: T.nilable(::String), type: T.nilable(Models::Shared::QmsIssueType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
-        def initialize(action_ids: nil, affected_items: nil, change_ids: nil, closed_at: nil, created_at: nil, description: nil, disposition: nil, due_at: nil, file_ids: nil, id: nil, lifecycle_state: nil, metadata: nil, name: nil, number: nil, opened_at: nil, original_disposition: nil, original_type: nil, raw: nil, reporter_user_id: nil, severity: nil, source: nil, status: nil, supplier_name: nil, type: nil, updated_at: nil, url: nil, user_id: nil)
+        sig { params(action_ids: T.nilable(T::Array[::String]), affected_items: T.nilable(T::Array[Models::Shared::QmsAffectedItem]), change_ids: T.nilable(T::Array[::String]), closed_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), description: T.nilable(::String), disposition: T.nilable(Models::Shared::Disposition), due_at: T.nilable(::DateTime), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), lifecycle_state: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::QmsIssue1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::QmsMetadata]), name: T.nilable(::String), number: T.nilable(::String), opened_at: T.nilable(::DateTime), original_disposition: T.nilable(::String), original_type: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reporter_user_id: T.nilable(::String), severity: T.nilable(Models::Shared::Severity), source: T.nilable(Models::Shared::QmsIssueSource), status: T.nilable(Models::Shared::QmsIssueStatus), supplier_name: T.nilable(::String), type: T.nilable(Models::Shared::QmsIssueType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
+        def initialize(action_ids: nil, affected_items: nil, change_ids: nil, closed_at: nil, created_at: nil, description: nil, disposition: nil, due_at: nil, file_ids: nil, id: nil, lifecycle_state: nil, mapped: nil, metadata: nil, name: nil, number: nil, opened_at: nil, original_disposition: nil, original_type: nil, raw: nil, reporter_user_id: nil, severity: nil, source: nil, status: nil, supplier_name: nil, type: nil, updated_at: nil, url: nil, user_id: nil)
           @action_ids = action_ids
           @affected_items = affected_items
           @change_ids = change_ids
@@ -80,6 +82,7 @@ module UnifiedRubySDK
           @file_ids = file_ids
           @id = id
           @lifecycle_state = lifecycle_state
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @number = number
@@ -112,6 +115,7 @@ module UnifiedRubySDK
           return false unless @file_ids == other.file_ids
           return false unless @id == other.id
           return false unless @lifecycle_state == other.lifecycle_state
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @number == other.number

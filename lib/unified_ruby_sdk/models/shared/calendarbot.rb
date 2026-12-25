@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # When to join the meeting (for scheduled bots) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :join_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('join_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::CalendarBot1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :meeting_metadata, Crystalline::Nilable.new(Models::Shared::PropertyCalendarBotMeetingMetadata), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('meeting_metadata') } }
         # URL of the meeting to join
@@ -47,14 +49,15 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(automatic_leave: T.nilable(Models::Shared::PropertyCalendarBotAutomaticLeave), created_at: T.nilable(::DateTime), ended_at: T.nilable(::DateTime), event_id: T.nilable(::String), id: T.nilable(::String), join_at: T.nilable(::DateTime), meeting_metadata: T.nilable(Models::Shared::PropertyCalendarBotMeetingMetadata), meeting_url: T.nilable(::String), name: T.nilable(::String), participants: T.nilable(T::Array[Models::Shared::CalendarBotParticipant]), raw: T.nilable(T::Hash[::Symbol, ::Object]), recording_config: T.nilable(Models::Shared::PropertyCalendarBotRecordingConfig), recording_id: T.nilable(::String), started_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::CalendarBotStatus), status_changes: T.nilable(T::Array[Models::Shared::CalendarBotStatusChange]), updated_at: T.nilable(::DateTime)).void }
-        def initialize(automatic_leave: nil, created_at: nil, ended_at: nil, event_id: nil, id: nil, join_at: nil, meeting_metadata: nil, meeting_url: nil, name: nil, participants: nil, raw: nil, recording_config: nil, recording_id: nil, started_at: nil, status: nil, status_changes: nil, updated_at: nil)
+        sig { params(automatic_leave: T.nilable(Models::Shared::PropertyCalendarBotAutomaticLeave), created_at: T.nilable(::DateTime), ended_at: T.nilable(::DateTime), event_id: T.nilable(::String), id: T.nilable(::String), join_at: T.nilable(::DateTime), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::CalendarBot1, ::String, ::Float, T::Boolean)])), meeting_metadata: T.nilable(Models::Shared::PropertyCalendarBotMeetingMetadata), meeting_url: T.nilable(::String), name: T.nilable(::String), participants: T.nilable(T::Array[Models::Shared::CalendarBotParticipant]), raw: T.nilable(T::Hash[::Symbol, ::Object]), recording_config: T.nilable(Models::Shared::PropertyCalendarBotRecordingConfig), recording_id: T.nilable(::String), started_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::CalendarBotStatus), status_changes: T.nilable(T::Array[Models::Shared::CalendarBotStatusChange]), updated_at: T.nilable(::DateTime)).void }
+        def initialize(automatic_leave: nil, created_at: nil, ended_at: nil, event_id: nil, id: nil, join_at: nil, mapped: nil, meeting_metadata: nil, meeting_url: nil, name: nil, participants: nil, raw: nil, recording_config: nil, recording_id: nil, started_at: nil, status: nil, status_changes: nil, updated_at: nil)
           @automatic_leave = automatic_leave
           @created_at = created_at
           @ended_at = ended_at
           @event_id = event_id
           @id = id
           @join_at = join_at
+          @mapped = mapped
           @meeting_metadata = meeting_metadata
           @meeting_url = meeting_url
           @name = name
@@ -77,6 +80,7 @@ module UnifiedRubySDK
           return false unless @event_id == other.event_id
           return false unless @id == other.id
           return false unless @join_at == other.join_at
+          return false unless @mapped == other.mapped
           return false unless @meeting_metadata == other.meeting_metadata
           return false unless @meeting_url == other.meeting_url
           return false unless @name == other.name

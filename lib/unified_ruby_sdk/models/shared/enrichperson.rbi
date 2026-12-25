@@ -42,6 +42,8 @@ class UnifiedRubySDK::Models::Shared::EnrichPerson
   def last_name=(str_); end
   def linkedin_url(); end
   def linkedin_url=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def name(); end
   def name=(str_); end
   def raw(); end

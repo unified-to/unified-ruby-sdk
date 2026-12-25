@@ -42,6 +42,8 @@ module UnifiedRubySDK
         field :job_title, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('job_title') } }
 
         field :last_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_name') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AdsAudiencemember1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Number of people sent to the platform in this upload
         field :member_count, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('member_count') } }
         # The people in this upload
@@ -61,8 +63,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(action: T.nilable(Models::Shared::Action), ad_personalization_consent: T.nilable(Models::Shared::AdPersonalizationConsent), ad_user_data_consent: T.nilable(Models::Shared::AdUserDataConsent), audience_id: T.nilable(::String), company_domain: T.nilable(::String), company_name: T.nilable(::String), country: T.nilable(::String), created_at: T.nilable(::DateTime), emails: T.nilable(T::Array[::String]), external_identifiers: T.nilable(T::Array[::String]), first_name: T.nilable(::String), id: T.nilable(::String), is_hashed: T.nilable(T::Boolean), job_title: T.nilable(::String), last_name: T.nilable(::String), member_count: T.nilable(::Float), members: T.nilable(T::Array[Models::Shared::AdsAudiencememberPerson]), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), mobile_identifiers: T.nilable(T::Array[::String]), organization_id: T.nilable(::String), postal_code: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime)).void }
-        def initialize(action: nil, ad_personalization_consent: nil, ad_user_data_consent: nil, audience_id: nil, company_domain: nil, company_name: nil, country: nil, created_at: nil, emails: nil, external_identifiers: nil, first_name: nil, id: nil, is_hashed: nil, job_title: nil, last_name: nil, member_count: nil, members: nil, metadata: nil, mobile_identifiers: nil, organization_id: nil, postal_code: nil, raw: nil, telephones: nil, updated_at: nil)
+        sig { params(action: T.nilable(Models::Shared::Action), ad_personalization_consent: T.nilable(Models::Shared::AdPersonalizationConsent), ad_user_data_consent: T.nilable(Models::Shared::AdUserDataConsent), audience_id: T.nilable(::String), company_domain: T.nilable(::String), company_name: T.nilable(::String), country: T.nilable(::String), created_at: T.nilable(::DateTime), emails: T.nilable(T::Array[::String]), external_identifiers: T.nilable(T::Array[::String]), first_name: T.nilable(::String), id: T.nilable(::String), is_hashed: T.nilable(T::Boolean), job_title: T.nilable(::String), last_name: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AdsAudiencemember1, ::String, ::Float, T::Boolean)])), member_count: T.nilable(::Float), members: T.nilable(T::Array[Models::Shared::AdsAudiencememberPerson]), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), mobile_identifiers: T.nilable(T::Array[::String]), organization_id: T.nilable(::String), postal_code: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime)).void }
+        def initialize(action: nil, ad_personalization_consent: nil, ad_user_data_consent: nil, audience_id: nil, company_domain: nil, company_name: nil, country: nil, created_at: nil, emails: nil, external_identifiers: nil, first_name: nil, id: nil, is_hashed: nil, job_title: nil, last_name: nil, mapped: nil, member_count: nil, members: nil, metadata: nil, mobile_identifiers: nil, organization_id: nil, postal_code: nil, raw: nil, telephones: nil, updated_at: nil)
           @action = action
           @ad_personalization_consent = ad_personalization_consent
           @ad_user_data_consent = ad_user_data_consent
@@ -78,6 +80,7 @@ module UnifiedRubySDK
           @is_hashed = is_hashed
           @job_title = job_title
           @last_name = last_name
+          @mapped = mapped
           @member_count = member_count
           @members = members
           @metadata = metadata
@@ -107,6 +110,7 @@ module UnifiedRubySDK
           return false unless @is_hashed == other.is_hashed
           return false unless @job_title == other.job_title
           return false unless @last_name == other.last_name
+          return false unless @mapped == other.mapped
           return false unless @member_count == other.member_count
           return false unless @members == other.members
           return false unless @metadata == other.metadata

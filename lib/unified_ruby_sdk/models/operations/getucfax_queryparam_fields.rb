@@ -25,6 +25,7 @@ module UnifiedRubySDK
           ERROR_MESSAGE = new('error_message')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

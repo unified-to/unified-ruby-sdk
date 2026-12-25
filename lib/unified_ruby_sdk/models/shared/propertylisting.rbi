@@ -50,6 +50,8 @@ class UnifiedRubySDK::Models::Shared::PropertyListing
   def latitude=(str_); end
   def longitude(); end
   def longitude=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def max_nights(); end
   def max_nights=(str_); end
   def max_occupancy(); end

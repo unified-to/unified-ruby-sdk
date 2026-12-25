@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :hash, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('hash') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::StorageFile1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::StorageMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -53,14 +55,15 @@ module UnifiedRubySDK
 
         field :web_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('web_url') } }
 
-        sig { params(created_at: T.nilable(::DateTime), data: T.nilable(::String), description: T.nilable(::String), download_url: T.nilable(::String), hash: T.nilable(::String), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::StorageMetadata]), mime_type: T.nilable(::String), name: T.nilable(::String), parent_id: T.nilable(::String), permissions: T.nilable(T::Array[Models::Shared::StoragePermission]), raw: T.nilable(T::Hash[::Symbol, ::Object]), references: T.nilable(T::Array[Models::Shared::StorageReference]), size: T.nilable(::Float), tags: T.nilable(T::Array[::String]), type: T.nilable(Models::Shared::StorageFileType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), version: T.nilable(::String), web_url: T.nilable(::String)).void }
-        def initialize(created_at: nil, data: nil, description: nil, download_url: nil, hash: nil, id: nil, metadata: nil, mime_type: nil, name: nil, parent_id: nil, permissions: nil, raw: nil, references: nil, size: nil, tags: nil, type: nil, updated_at: nil, user_id: nil, version: nil, web_url: nil)
+        sig { params(created_at: T.nilable(::DateTime), data: T.nilable(::String), description: T.nilable(::String), download_url: T.nilable(::String), hash: T.nilable(::String), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::StorageFile1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::StorageMetadata]), mime_type: T.nilable(::String), name: T.nilable(::String), parent_id: T.nilable(::String), permissions: T.nilable(T::Array[Models::Shared::StoragePermission]), raw: T.nilable(T::Hash[::Symbol, ::Object]), references: T.nilable(T::Array[Models::Shared::StorageReference]), size: T.nilable(::Float), tags: T.nilable(T::Array[::String]), type: T.nilable(Models::Shared::StorageFileType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), version: T.nilable(::String), web_url: T.nilable(::String)).void }
+        def initialize(created_at: nil, data: nil, description: nil, download_url: nil, hash: nil, id: nil, mapped: nil, metadata: nil, mime_type: nil, name: nil, parent_id: nil, permissions: nil, raw: nil, references: nil, size: nil, tags: nil, type: nil, updated_at: nil, user_id: nil, version: nil, web_url: nil)
           @created_at = created_at
           @data = data
           @description = description
           @download_url = download_url
           @hash = hash
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @mime_type = mime_type
           @name = name
@@ -86,6 +89,7 @@ module UnifiedRubySDK
           return false unless @download_url == other.download_url
           return false unless @hash == other.hash
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @mime_type == other.mime_type
           return false unless @name == other.name

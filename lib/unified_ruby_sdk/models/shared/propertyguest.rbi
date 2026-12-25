@@ -26,6 +26,8 @@ class UnifiedRubySDK::Models::Shared::PropertyGuest
   def language=(str_); end
   def last_name(); end
   def last_name=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

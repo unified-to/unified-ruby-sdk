@@ -26,6 +26,7 @@ module UnifiedRubySDK
           ISSUED_AT = new('issued_at')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

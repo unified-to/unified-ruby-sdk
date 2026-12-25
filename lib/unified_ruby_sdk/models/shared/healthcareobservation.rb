@@ -26,6 +26,8 @@ module UnifiedRubySDK
         field :interpretation, Crystalline::Nilable.new(Models::Shared::Interpretation), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('interpretation'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::Interpretation, true) } }
         # When the result was released (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :issued_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('issued_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HealthcareObservation1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HealthcareMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Human-readable name of what was observed
@@ -55,8 +57,8 @@ module UnifiedRubySDK
         # Unit of the numeric result (e.g. mg/dL)
         field :value_unit, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('value_unit') } }
 
-        sig { params(codes: T.nilable(T::Array[Models::Shared::HealthcareCode]), components: T.nilable(T::Array[Models::Shared::HealthcareObservationComponent]), created_at: T.nilable(::DateTime), encounter_id: T.nilable(::String), id: T.nilable(::String), interpretation: T.nilable(Models::Shared::Interpretation), issued_at: T.nilable(::DateTime), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), name: T.nilable(::String), notes: T.nilable(::String), observed_at: T.nilable(::DateTime), patient_id: T.nilable(::String), practitioner_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reference_range: T.nilable(Models::Shared::PropertyHealthcareObservationReferenceRange), status: T.nilable(Models::Shared::HealthcareObservationStatus), type: T.nilable(Models::Shared::HealthcareObservationType), updated_at: T.nilable(::DateTime), value_number: T.nilable(::Float), value_text: T.nilable(::String), value_unit: T.nilable(::String)).void }
-        def initialize(codes: nil, components: nil, created_at: nil, encounter_id: nil, id: nil, interpretation: nil, issued_at: nil, metadata: nil, name: nil, notes: nil, observed_at: nil, patient_id: nil, practitioner_id: nil, raw: nil, reference_range: nil, status: nil, type: nil, updated_at: nil, value_number: nil, value_text: nil, value_unit: nil)
+        sig { params(codes: T.nilable(T::Array[Models::Shared::HealthcareCode]), components: T.nilable(T::Array[Models::Shared::HealthcareObservationComponent]), created_at: T.nilable(::DateTime), encounter_id: T.nilable(::String), id: T.nilable(::String), interpretation: T.nilable(Models::Shared::Interpretation), issued_at: T.nilable(::DateTime), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HealthcareObservation1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), name: T.nilable(::String), notes: T.nilable(::String), observed_at: T.nilable(::DateTime), patient_id: T.nilable(::String), practitioner_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reference_range: T.nilable(Models::Shared::PropertyHealthcareObservationReferenceRange), status: T.nilable(Models::Shared::HealthcareObservationStatus), type: T.nilable(Models::Shared::HealthcareObservationType), updated_at: T.nilable(::DateTime), value_number: T.nilable(::Float), value_text: T.nilable(::String), value_unit: T.nilable(::String)).void }
+        def initialize(codes: nil, components: nil, created_at: nil, encounter_id: nil, id: nil, interpretation: nil, issued_at: nil, mapped: nil, metadata: nil, name: nil, notes: nil, observed_at: nil, patient_id: nil, practitioner_id: nil, raw: nil, reference_range: nil, status: nil, type: nil, updated_at: nil, value_number: nil, value_text: nil, value_unit: nil)
           @codes = codes
           @components = components
           @created_at = created_at
@@ -64,6 +66,7 @@ module UnifiedRubySDK
           @id = id
           @interpretation = interpretation
           @issued_at = issued_at
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @notes = notes
@@ -90,6 +93,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @interpretation == other.interpretation
           return false unless @issued_at == other.issued_at
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @notes == other.notes

@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # true when publicly visible (e.g. praise wall); false when private or manager-only
         field :is_visible, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_visible') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PerformanceFeedback1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :message, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('message') } }
 
@@ -35,13 +37,14 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(user_id: ::String, author_user_id: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), is_visible: T.nilable(T::Boolean), message: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PerformanceMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), tags: T.nilable(T::Array[::String]), type: T.nilable(Models::Shared::PerformanceFeedbackType), updated_at: T.nilable(::DateTime)).void }
-        def initialize(user_id:, author_user_id: nil, created_at: nil, id: nil, is_visible: nil, message: nil, metadata: nil, raw: nil, tags: nil, type: nil, updated_at: nil)
+        sig { params(user_id: ::String, author_user_id: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), is_visible: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PerformanceFeedback1, ::String, ::Float, T::Boolean)])), message: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PerformanceMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), tags: T.nilable(T::Array[::String]), type: T.nilable(Models::Shared::PerformanceFeedbackType), updated_at: T.nilable(::DateTime)).void }
+        def initialize(user_id:, author_user_id: nil, created_at: nil, id: nil, is_visible: nil, mapped: nil, message: nil, metadata: nil, raw: nil, tags: nil, type: nil, updated_at: nil)
           @user_id = user_id
           @author_user_id = author_user_id
           @created_at = created_at
           @id = id
           @is_visible = is_visible
+          @mapped = mapped
           @message = message
           @metadata = metadata
           @raw = raw
@@ -58,6 +61,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @id == other.id
           return false unless @is_visible == other.is_visible
+          return false unless @mapped == other.mapped
           return false unless @message == other.message
           return false unless @metadata == other.metadata
           return false unless @raw == other.raw

@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :lifecycle_state, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lifecycle_state') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PlmDocument1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Vendor ID shared by every revision of the same document; not a unified object
         field :master_identifier, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('master_identifier') } }
 
@@ -51,14 +53,15 @@ module UnifiedRubySDK
         # (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(category_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), lifecycle_state: T.nilable(::String), master_identifier: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PlmMetadata]), name: T.nilable(::String), number: T.nilable(::String), original_type: T.nilable(::String), part_ids: T.nilable(T::Array[::String]), raw: T.nilable(T::Hash[::Symbol, ::Object]), revision: T.nilable(::String), status: T.nilable(Models::Shared::PlmDocumentStatus), type: T.nilable(Models::Shared::PlmDocumentType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
-        def initialize(category_id: nil, created_at: nil, description: nil, file_ids: nil, id: nil, lifecycle_state: nil, master_identifier: nil, metadata: nil, name: nil, number: nil, original_type: nil, part_ids: nil, raw: nil, revision: nil, status: nil, type: nil, updated_at: nil, url: nil, user_id: nil)
+        sig { params(category_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), lifecycle_state: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PlmDocument1, ::String, ::Float, T::Boolean)])), master_identifier: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PlmMetadata]), name: T.nilable(::String), number: T.nilable(::String), original_type: T.nilable(::String), part_ids: T.nilable(T::Array[::String]), raw: T.nilable(T::Hash[::Symbol, ::Object]), revision: T.nilable(::String), status: T.nilable(Models::Shared::PlmDocumentStatus), type: T.nilable(Models::Shared::PlmDocumentType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
+        def initialize(category_id: nil, created_at: nil, description: nil, file_ids: nil, id: nil, lifecycle_state: nil, mapped: nil, master_identifier: nil, metadata: nil, name: nil, number: nil, original_type: nil, part_ids: nil, raw: nil, revision: nil, status: nil, type: nil, updated_at: nil, url: nil, user_id: nil)
           @category_id = category_id
           @created_at = created_at
           @description = description
           @file_ids = file_ids
           @id = id
           @lifecycle_state = lifecycle_state
+          @mapped = mapped
           @master_identifier = master_identifier
           @metadata = metadata
           @name = name
@@ -83,6 +86,7 @@ module UnifiedRubySDK
           return false unless @file_ids == other.file_ids
           return false unless @id == other.id
           return false unless @lifecycle_state == other.lifecycle_state
+          return false unless @mapped == other.mapped
           return false unless @master_identifier == other.master_identifier
           return false unless @metadata == other.metadata
           return false unless @name == other.name

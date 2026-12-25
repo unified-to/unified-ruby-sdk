@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Shared::AccountingTaxrate
   def is_active=(str_); end
   def is_compound(); end
   def is_compound=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

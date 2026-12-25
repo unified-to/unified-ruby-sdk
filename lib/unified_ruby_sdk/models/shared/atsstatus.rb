@@ -18,6 +18,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # The ID of the job this status/stage belongs to, when the provider scopes statuses per job.
         field :job_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('job_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AtsStatus1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AtsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -27,11 +29,12 @@ module UnifiedRubySDK
 
         field :status, Crystalline::Nilable.new(Models::Shared::AtsStatusStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AtsStatusStatus, true) } }
 
-        sig { params(description: T.nilable(::String), id: T.nilable(::String), job_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AtsMetadata]), original_status: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::AtsStatusStatus)).void }
-        def initialize(description: nil, id: nil, job_id: nil, metadata: nil, original_status: nil, raw: nil, status: nil)
+        sig { params(description: T.nilable(::String), id: T.nilable(::String), job_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AtsStatus1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AtsMetadata]), original_status: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::AtsStatusStatus)).void }
+        def initialize(description: nil, id: nil, job_id: nil, mapped: nil, metadata: nil, original_status: nil, raw: nil, status: nil)
           @description = description
           @id = id
           @job_id = job_id
+          @mapped = mapped
           @metadata = metadata
           @original_status = original_status
           @raw = raw
@@ -44,6 +47,7 @@ module UnifiedRubySDK
           return false unless @description == other.description
           return false unless @id == other.id
           return false unless @job_id == other.job_id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @original_status == other.original_status
           return false unless @raw == other.raw

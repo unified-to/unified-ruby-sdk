@@ -22,6 +22,7 @@ module UnifiedRubySDK
           DUE_AT = new('due_at')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

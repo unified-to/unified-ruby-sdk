@@ -16,6 +16,8 @@ module UnifiedRubySDK
         field :has_thread, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('has_thread') } }
         # The id of this prompt, returned by the LLM API. Send it as parent_id on the next prompt to continue the conversation.
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::GenaiPrompt1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # a float between 0-1
         field :max_tokens, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('max_tokens') } }
         # OAuth Bearer token for MCP servers that require authentication.
@@ -41,10 +43,11 @@ module UnifiedRubySDK
 
         field :tokens_used, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('tokens_used') } }
 
-        sig { params(has_thread: T.nilable(T::Boolean), id: T.nilable(::String), max_tokens: T.nilable(::Float), mcp_authorization_token: T.nilable(::String), mcp_deferred_tools: T.nilable(T::Array[::String]), mcp_url: T.nilable(::String), messages: T.nilable(T::Array[Models::Shared::GenaiContent]), model_id: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), responses: T.nilable(T::Array[::String]), skill_ids: T.nilable(T::Array[::String]), temperature: T.nilable(::Float), tokens_used: T.nilable(::Float)).void }
-        def initialize(has_thread: nil, id: nil, max_tokens: nil, mcp_authorization_token: nil, mcp_deferred_tools: nil, mcp_url: nil, messages: nil, model_id: nil, parent_id: nil, raw: nil, responses: nil, skill_ids: nil, temperature: nil, tokens_used: nil)
+        sig { params(has_thread: T.nilable(T::Boolean), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::GenaiPrompt1, ::String, ::Float, T::Boolean)])), max_tokens: T.nilable(::Float), mcp_authorization_token: T.nilable(::String), mcp_deferred_tools: T.nilable(T::Array[::String]), mcp_url: T.nilable(::String), messages: T.nilable(T::Array[Models::Shared::GenaiContent]), model_id: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), responses: T.nilable(T::Array[::String]), skill_ids: T.nilable(T::Array[::String]), temperature: T.nilable(::Float), tokens_used: T.nilable(::Float)).void }
+        def initialize(has_thread: nil, id: nil, mapped: nil, max_tokens: nil, mcp_authorization_token: nil, mcp_deferred_tools: nil, mcp_url: nil, messages: nil, model_id: nil, parent_id: nil, raw: nil, responses: nil, skill_ids: nil, temperature: nil, tokens_used: nil)
           @has_thread = has_thread
           @id = id
+          @mapped = mapped
           @max_tokens = max_tokens
           @mcp_authorization_token = mcp_authorization_token
           @mcp_deferred_tools = mcp_deferred_tools
@@ -64,6 +67,7 @@ module UnifiedRubySDK
           return false unless other.is_a? self.class
           return false unless @has_thread == other.has_thread
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @max_tokens == other.max_tokens
           return false unless @mcp_authorization_token == other.mcp_authorization_token
           return false unless @mcp_deferred_tools == other.mcp_deferred_tools

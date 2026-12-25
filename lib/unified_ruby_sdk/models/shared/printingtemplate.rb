@@ -18,6 +18,8 @@ module UnifiedRubySDK
         field :description, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('description') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PrintingTemplate1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PrintingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -35,11 +37,12 @@ module UnifiedRubySDK
         # Identifiers of the product variants this template is available for
         field :variant_identifiers, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('variant_identifiers') } }
 
-        sig { params(created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PrintingMetadata]), name: T.nilable(::String), placements: T.nilable(T::Array[Models::Shared::PrintingPlacement]), preview_url: T.nilable(::String), product_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), variant_identifiers: T.nilable(T::Array[::String])).void }
-        def initialize(created_at: nil, description: nil, id: nil, metadata: nil, name: nil, placements: nil, preview_url: nil, product_id: nil, raw: nil, updated_at: nil, variant_identifiers: nil)
+        sig { params(created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PrintingTemplate1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PrintingMetadata]), name: T.nilable(::String), placements: T.nilable(T::Array[Models::Shared::PrintingPlacement]), preview_url: T.nilable(::String), product_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), variant_identifiers: T.nilable(T::Array[::String])).void }
+        def initialize(created_at: nil, description: nil, id: nil, mapped: nil, metadata: nil, name: nil, placements: nil, preview_url: nil, product_id: nil, raw: nil, updated_at: nil, variant_identifiers: nil)
           @created_at = created_at
           @description = description
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @placements = placements
@@ -56,6 +59,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @description == other.description
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @placements == other.placements

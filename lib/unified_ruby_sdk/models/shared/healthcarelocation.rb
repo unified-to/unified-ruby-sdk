@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :latitude, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('latitude') } }
         # Longitude of the location
         field :longitude, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('longitude') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HealthcareLocation1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HealthcareMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Name of the location
@@ -45,8 +47,8 @@ module UnifiedRubySDK
         # When the location record was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyHealthcareLocationAddress), created_at: T.nilable(::DateTime), description: T.nilable(::String), emails: T.nilable(T::Array[Models::Shared::HealthcareEmail]), id: T.nilable(::String), identifiers: T.nilable(T::Array[Models::Shared::HealthcareIdentifier]), is_active: T.nilable(T::Boolean), latitude: T.nilable(::Float), longitude: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), name: T.nilable(::String), organization_name: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[Models::Shared::HealthcareTelephone]), updated_at: T.nilable(::DateTime)).void }
-        def initialize(address: nil, created_at: nil, description: nil, emails: nil, id: nil, identifiers: nil, is_active: nil, latitude: nil, longitude: nil, metadata: nil, name: nil, organization_name: nil, parent_id: nil, raw: nil, telephones: nil, updated_at: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyHealthcareLocationAddress), created_at: T.nilable(::DateTime), description: T.nilable(::String), emails: T.nilable(T::Array[Models::Shared::HealthcareEmail]), id: T.nilable(::String), identifiers: T.nilable(T::Array[Models::Shared::HealthcareIdentifier]), is_active: T.nilable(T::Boolean), latitude: T.nilable(::Float), longitude: T.nilable(::Float), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HealthcareLocation1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), name: T.nilable(::String), organization_name: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[Models::Shared::HealthcareTelephone]), updated_at: T.nilable(::DateTime)).void }
+        def initialize(address: nil, created_at: nil, description: nil, emails: nil, id: nil, identifiers: nil, is_active: nil, latitude: nil, longitude: nil, mapped: nil, metadata: nil, name: nil, organization_name: nil, parent_id: nil, raw: nil, telephones: nil, updated_at: nil)
           @address = address
           @created_at = created_at
           @description = description
@@ -56,6 +58,7 @@ module UnifiedRubySDK
           @is_active = is_active
           @latitude = latitude
           @longitude = longitude
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @organization_name = organization_name
@@ -77,6 +80,7 @@ module UnifiedRubySDK
           return false unless @is_active == other.is_active
           return false unless @latitude == other.latitude
           return false unless @longitude == other.longitude
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @organization_name == other.organization_name

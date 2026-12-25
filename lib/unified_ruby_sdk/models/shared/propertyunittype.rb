@@ -36,6 +36,8 @@ module UnifiedRubySDK
         field :image_urls, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('image_urls') } }
         # pointer to the Property Listing this unit type belongs to
         field :listing_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('listing_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyUnittype1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # maximum length of stay, in nights
         field :max_nights, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('max_nights') } }
         # maximum number of guests
@@ -55,8 +57,8 @@ module UnifiedRubySDK
         # when the unit type was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(amenities: T.nilable(T::Array[::String]), bathrooms: T.nilable(::Float), bedrooms: T.nilable(::Float), beds: T.nilable(::Float), cleaning_fee_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), extra_person_fee_amount: T.nilable(::Float), id: T.nilable(::String), image_urls: T.nilable(T::Array[::String]), listing_id: T.nilable(::String), max_nights: T.nilable(::Float), max_occupancy: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), min_nights: T.nilable(::Float), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_price_amount: T.nilable(::Float), unit_count: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(amenities: nil, bathrooms: nil, bedrooms: nil, beds: nil, cleaning_fee_amount: nil, created_at: nil, currency: nil, description: nil, extra_person_fee_amount: nil, id: nil, image_urls: nil, listing_id: nil, max_nights: nil, max_occupancy: nil, metadata: nil, min_nights: nil, name: nil, raw: nil, start_price_amount: nil, unit_count: nil, updated_at: nil)
+        sig { params(amenities: T.nilable(T::Array[::String]), bathrooms: T.nilable(::Float), bedrooms: T.nilable(::Float), beds: T.nilable(::Float), cleaning_fee_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), extra_person_fee_amount: T.nilable(::Float), id: T.nilable(::String), image_urls: T.nilable(T::Array[::String]), listing_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyUnittype1, ::String, ::Float, T::Boolean)])), max_nights: T.nilable(::Float), max_occupancy: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), min_nights: T.nilable(::Float), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_price_amount: T.nilable(::Float), unit_count: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(amenities: nil, bathrooms: nil, bedrooms: nil, beds: nil, cleaning_fee_amount: nil, created_at: nil, currency: nil, description: nil, extra_person_fee_amount: nil, id: nil, image_urls: nil, listing_id: nil, mapped: nil, max_nights: nil, max_occupancy: nil, metadata: nil, min_nights: nil, name: nil, raw: nil, start_price_amount: nil, unit_count: nil, updated_at: nil)
           @amenities = amenities
           @bathrooms = bathrooms
           @bedrooms = bedrooms
@@ -69,6 +71,7 @@ module UnifiedRubySDK
           @id = id
           @image_urls = image_urls
           @listing_id = listing_id
+          @mapped = mapped
           @max_nights = max_nights
           @max_occupancy = max_occupancy
           @metadata = metadata
@@ -95,6 +98,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @image_urls == other.image_urls
           return false unless @listing_id == other.listing_id
+          return false unless @mapped == other.mapped
           return false unless @max_nights == other.max_nights
           return false unless @max_occupancy == other.max_occupancy
           return false unless @metadata == other.metadata

@@ -26,6 +26,8 @@ class UnifiedRubySDK::Models::Shared::PropertyProspect
   def id=(str_); end
   def last_name(); end
   def last_name=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def max_rent_amount(); end
   def max_rent_amount=(str_); end
   def metadata(); end

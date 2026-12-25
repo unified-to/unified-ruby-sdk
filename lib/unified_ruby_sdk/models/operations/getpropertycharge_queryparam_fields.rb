@@ -28,6 +28,7 @@ module UnifiedRubySDK
           IS_RECURRING = new('is_recurring')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :from_telephone, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('from_telephone') } }
         # Unique identifier for this fax object
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::UcFax1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # URL of the fax document (PDF); on create, a public URL of the document to send
         field :media_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('media_url') } }
 
@@ -43,14 +45,15 @@ module UnifiedRubySDK
         # The user that sent or owns the fax (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), error_message: T.nilable(::String), from_telephone: T.nilable(::String), id: T.nilable(::String), media_url: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::UcMetadata]), pages: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::UcFaxStatus), to_telephone: T.nilable(::String), type: T.nilable(Models::Shared::UcFaxType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
-        def initialize(cost_amount: nil, created_at: nil, currency: nil, error_message: nil, from_telephone: nil, id: nil, media_url: nil, metadata: nil, pages: nil, raw: nil, status: nil, to_telephone: nil, type: nil, updated_at: nil, user_id: nil)
+        sig { params(cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), error_message: T.nilable(::String), from_telephone: T.nilable(::String), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::UcFax1, ::String, ::Float, T::Boolean)])), media_url: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::UcMetadata]), pages: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::UcFaxStatus), to_telephone: T.nilable(::String), type: T.nilable(Models::Shared::UcFaxType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
+        def initialize(cost_amount: nil, created_at: nil, currency: nil, error_message: nil, from_telephone: nil, id: nil, mapped: nil, media_url: nil, metadata: nil, pages: nil, raw: nil, status: nil, to_telephone: nil, type: nil, updated_at: nil, user_id: nil)
           @cost_amount = cost_amount
           @created_at = created_at
           @currency = currency
           @error_message = error_message
           @from_telephone = from_telephone
           @id = id
+          @mapped = mapped
           @media_url = media_url
           @metadata = metadata
           @pages = pages
@@ -71,6 +74,7 @@ module UnifiedRubySDK
           return false unless @error_message == other.error_message
           return false unless @from_telephone == other.from_telephone
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @media_url == other.media_url
           return false unless @metadata == other.metadata
           return false unless @pages == other.pages

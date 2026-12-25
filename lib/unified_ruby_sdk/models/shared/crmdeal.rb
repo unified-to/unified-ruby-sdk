@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Why the deal was lost
         field :lost_reason, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lost_reason') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::CrmDeal1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CrmMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The name of this deal
@@ -57,8 +59,8 @@ module UnifiedRubySDK
         # Why the deal was won
         field :won_reason, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('won_reason') } }
 
-        sig { params(amount: T.nilable(::Float), closed_at: T.nilable(::DateTime), closing_at: T.nilable(::DateTime), company_ids: T.nilable(T::Array[::String]), contact_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), lost_reason: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::CrmMetadata]), name: T.nilable(::String), pipelines: T.nilable(T::Array[Models::Shared::CrmReference]), probability: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), source: T.nilable(::String), stages: T.nilable(T::Array[Models::Shared::CrmReference]), tags: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), vehicle_ids: T.nilable(T::Array[::String]), won_reason: T.nilable(::String)).void }
-        def initialize(amount: nil, closed_at: nil, closing_at: nil, company_ids: nil, contact_ids: nil, created_at: nil, currency: nil, description: nil, id: nil, lost_reason: nil, metadata: nil, name: nil, pipelines: nil, probability: nil, raw: nil, source: nil, stages: nil, tags: nil, updated_at: nil, user_id: nil, vehicle_ids: nil, won_reason: nil)
+        sig { params(amount: T.nilable(::Float), closed_at: T.nilable(::DateTime), closing_at: T.nilable(::DateTime), company_ids: T.nilable(T::Array[::String]), contact_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), lost_reason: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::CrmDeal1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::CrmMetadata]), name: T.nilable(::String), pipelines: T.nilable(T::Array[Models::Shared::CrmReference]), probability: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), source: T.nilable(::String), stages: T.nilable(T::Array[Models::Shared::CrmReference]), tags: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), vehicle_ids: T.nilable(T::Array[::String]), won_reason: T.nilable(::String)).void }
+        def initialize(amount: nil, closed_at: nil, closing_at: nil, company_ids: nil, contact_ids: nil, created_at: nil, currency: nil, description: nil, id: nil, lost_reason: nil, mapped: nil, metadata: nil, name: nil, pipelines: nil, probability: nil, raw: nil, source: nil, stages: nil, tags: nil, updated_at: nil, user_id: nil, vehicle_ids: nil, won_reason: nil)
           @amount = amount
           @closed_at = closed_at
           @closing_at = closing_at
@@ -69,6 +71,7 @@ module UnifiedRubySDK
           @description = description
           @id = id
           @lost_reason = lost_reason
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @pipelines = pipelines
@@ -96,6 +99,7 @@ module UnifiedRubySDK
           return false unless @description == other.description
           return false unless @id == other.id
           return false unless @lost_reason == other.lost_reason
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @pipelines == other.pipelines

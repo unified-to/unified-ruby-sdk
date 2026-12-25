@@ -26,6 +26,8 @@ class UnifiedRubySDK::Models::Shared::AdsKeywordPatch
   def id=(str_); end
   def is_negative(); end
   def is_negative=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def match_type(); end
   def match_type=(str_); end
   def metadata(); end

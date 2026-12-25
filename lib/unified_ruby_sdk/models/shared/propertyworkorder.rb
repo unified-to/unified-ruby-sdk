@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # whether staff may enter the unit without the resident
         field :is_entry_permitted, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_entry_permitted') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyWorkorder1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PropertyMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # short summary of the work order
@@ -55,8 +57,8 @@ module UnifiedRubySDK
         # the contractor assigned to the work order
         field :vendor_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('vendor_name') } }
 
-        sig { params(building_id: T.nilable(::String), category: T.nilable(::String), completed_at: T.nilable(::DateTime), cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), due_at: T.nilable(::DateTime), id: T.nilable(::String), is_entry_permitted: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), name: T.nilable(::String), priority: T.nilable(Models::Shared::Priority), raw: T.nilable(T::Hash[::Symbol, ::Object]), resident_id: T.nilable(::String), scheduled_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::PropertyWorkorderStatus), unit_id: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), vendor_name: T.nilable(::String)).void }
-        def initialize(building_id: nil, category: nil, completed_at: nil, cost_amount: nil, created_at: nil, currency: nil, description: nil, due_at: nil, id: nil, is_entry_permitted: nil, metadata: nil, name: nil, priority: nil, raw: nil, resident_id: nil, scheduled_at: nil, status: nil, unit_id: nil, updated_at: nil, user_id: nil, vendor_name: nil)
+        sig { params(building_id: T.nilable(::String), category: T.nilable(::String), completed_at: T.nilable(::DateTime), cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), due_at: T.nilable(::DateTime), id: T.nilable(::String), is_entry_permitted: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyWorkorder1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), name: T.nilable(::String), priority: T.nilable(Models::Shared::Priority), raw: T.nilable(T::Hash[::Symbol, ::Object]), resident_id: T.nilable(::String), scheduled_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::PropertyWorkorderStatus), unit_id: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), vendor_name: T.nilable(::String)).void }
+        def initialize(building_id: nil, category: nil, completed_at: nil, cost_amount: nil, created_at: nil, currency: nil, description: nil, due_at: nil, id: nil, is_entry_permitted: nil, mapped: nil, metadata: nil, name: nil, priority: nil, raw: nil, resident_id: nil, scheduled_at: nil, status: nil, unit_id: nil, updated_at: nil, user_id: nil, vendor_name: nil)
           @building_id = building_id
           @category = category
           @completed_at = completed_at
@@ -67,6 +69,7 @@ module UnifiedRubySDK
           @due_at = due_at
           @id = id
           @is_entry_permitted = is_entry_permitted
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @priority = priority
@@ -93,6 +96,7 @@ module UnifiedRubySDK
           return false unless @due_at == other.due_at
           return false unless @id == other.id
           return false unless @is_entry_permitted == other.is_entry_permitted
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @priority == other.priority

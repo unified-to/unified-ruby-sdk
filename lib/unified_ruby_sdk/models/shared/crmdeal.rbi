@@ -28,6 +28,8 @@ class UnifiedRubySDK::Models::Shared::CrmDeal
   def id=(str_); end
   def lost_reason(); end
   def lost_reason=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

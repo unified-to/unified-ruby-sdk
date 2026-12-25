@@ -20,6 +20,7 @@ module UnifiedRubySDK
           VALUE = new('value')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

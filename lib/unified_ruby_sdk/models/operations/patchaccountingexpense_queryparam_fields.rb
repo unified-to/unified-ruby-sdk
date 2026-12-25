@@ -40,6 +40,7 @@ module UnifiedRubySDK
           EXCHANGE_RATE = new('exchange_rate')
           TYPE = new('type')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

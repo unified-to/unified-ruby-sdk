@@ -20,6 +20,8 @@ class UnifiedRubySDK::Models::Shared::PropertyMessagingEventChannel
   def is_active=(str_); end
   def is_private(); end
   def is_private=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def members(); end
   def members=(str_); end
   def metadata(); end

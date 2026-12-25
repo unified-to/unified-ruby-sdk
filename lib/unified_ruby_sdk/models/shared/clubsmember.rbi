@@ -30,6 +30,8 @@ class UnifiedRubySDK::Models::Shared::ClubsMember
   def is_owner=(str_); end
   def last_name(); end
   def last_name=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def membership_status(); end
   def membership_status=(str_); end
   def metadata(); end

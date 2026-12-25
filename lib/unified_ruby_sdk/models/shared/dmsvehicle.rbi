@@ -56,6 +56,8 @@ class UnifiedRubySDK::Models::Shared::DmsVehicle
   def license_plate=(str_); end
   def make(); end
   def make=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def model(); end

@@ -22,6 +22,7 @@ module UnifiedRubySDK
           STUDENTS = new('students')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

@@ -24,6 +24,7 @@ module UnifiedRubySDK
           EXPIRES_AT = new('expires_at')
           NOTES = new('notes')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

@@ -40,6 +40,8 @@ class UnifiedRubySDK::Models::Shared::ComputeInstance
   def idle_timeout_seconds=(str_); end
   def image(); end
   def image=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def market(); end
   def market=(str_); end
   def memory_mb(); end

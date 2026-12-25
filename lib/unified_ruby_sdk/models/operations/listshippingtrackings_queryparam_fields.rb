@@ -25,6 +25,7 @@ module UnifiedRubySDK
           CARRIER_STATUS_DESCRIPTION = new('carrier_status_description')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

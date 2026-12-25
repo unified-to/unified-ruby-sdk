@@ -32,6 +32,8 @@ class UnifiedRubySDK::Models::Shared::CommerceLocation
   def location_type=(str_); end
   def longitude(); end
   def longitude=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def media(); end
   def media=(str_); end
   def metadata(); end

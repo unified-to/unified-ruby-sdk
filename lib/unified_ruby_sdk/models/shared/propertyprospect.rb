@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # the prospect last name
         field :last_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_name') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyProspect1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # the maximum monthly rent
         field :max_rent_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('max_rent_amount') } }
         # custom field values
@@ -55,8 +57,8 @@ module UnifiedRubySDK
         # pointer to the HR Employee (leasing agent) assigned to the prospect (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(bedrooms: T.nilable(::Float), building_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), desired_move_in_at: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::PropertyEmail]), first_name: T.nilable(::String), id: T.nilable(::String), last_name: T.nilable(::String), max_rent_amount: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), name: T.nilable(::String), notes: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), source: T.nilable(::String), status: T.nilable(Models::Shared::PropertyProspectStatus), telephones: T.nilable(T::Array[Models::Shared::PropertyTelephone]), unit_ids: T.nilable(T::Array[::String]), unittype_ids: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
-        def initialize(bedrooms: nil, building_id: nil, created_at: nil, currency: nil, desired_move_in_at: nil, emails: nil, first_name: nil, id: nil, last_name: nil, max_rent_amount: nil, metadata: nil, name: nil, notes: nil, raw: nil, source: nil, status: nil, telephones: nil, unit_ids: nil, unittype_ids: nil, updated_at: nil, user_id: nil)
+        sig { params(bedrooms: T.nilable(::Float), building_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), desired_move_in_at: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::PropertyEmail]), first_name: T.nilable(::String), id: T.nilable(::String), last_name: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyProspect1, ::String, ::Float, T::Boolean)])), max_rent_amount: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), name: T.nilable(::String), notes: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), source: T.nilable(::String), status: T.nilable(Models::Shared::PropertyProspectStatus), telephones: T.nilable(T::Array[Models::Shared::PropertyTelephone]), unit_ids: T.nilable(T::Array[::String]), unittype_ids: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
+        def initialize(bedrooms: nil, building_id: nil, created_at: nil, currency: nil, desired_move_in_at: nil, emails: nil, first_name: nil, id: nil, last_name: nil, mapped: nil, max_rent_amount: nil, metadata: nil, name: nil, notes: nil, raw: nil, source: nil, status: nil, telephones: nil, unit_ids: nil, unittype_ids: nil, updated_at: nil, user_id: nil)
           @bedrooms = bedrooms
           @building_id = building_id
           @created_at = created_at
@@ -66,6 +68,7 @@ module UnifiedRubySDK
           @first_name = first_name
           @id = id
           @last_name = last_name
+          @mapped = mapped
           @max_rent_amount = max_rent_amount
           @metadata = metadata
           @name = name
@@ -92,6 +95,7 @@ module UnifiedRubySDK
           return false unless @first_name == other.first_name
           return false unless @id == other.id
           return false unless @last_name == other.last_name
+          return false unless @mapped == other.mapped
           return false unless @max_rent_amount == other.max_rent_amount
           return false unless @metadata == other.metadata
           return false unless @name == other.name

@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :implemented_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('implemented_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PlmChange1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PlmMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -51,8 +53,8 @@ module UnifiedRubySDK
         # Originator (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(affected_items: T.nilable(T::Array[Models::Shared::PlmAffectedItem]), approved_at: T.nilable(::DateTime), category_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), effective_at: T.nilable(::DateTime), expires_at: T.nilable(::DateTime), id: T.nilable(::String), implemented_at: T.nilable(::DateTime), metadata: T.nilable(T::Array[Models::Shared::PlmMetadata]), name: T.nilable(::String), number: T.nilable(::String), priority: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::PlmChangeStatus), type: T.nilable(Models::Shared::PlmChangeType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
-        def initialize(affected_items: nil, approved_at: nil, category_id: nil, created_at: nil, description: nil, effective_at: nil, expires_at: nil, id: nil, implemented_at: nil, metadata: nil, name: nil, number: nil, priority: nil, raw: nil, status: nil, type: nil, updated_at: nil, url: nil, user_id: nil)
+        sig { params(affected_items: T.nilable(T::Array[Models::Shared::PlmAffectedItem]), approved_at: T.nilable(::DateTime), category_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), effective_at: T.nilable(::DateTime), expires_at: T.nilable(::DateTime), id: T.nilable(::String), implemented_at: T.nilable(::DateTime), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PlmChange1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PlmMetadata]), name: T.nilable(::String), number: T.nilable(::String), priority: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::PlmChangeStatus), type: T.nilable(Models::Shared::PlmChangeType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
+        def initialize(affected_items: nil, approved_at: nil, category_id: nil, created_at: nil, description: nil, effective_at: nil, expires_at: nil, id: nil, implemented_at: nil, mapped: nil, metadata: nil, name: nil, number: nil, priority: nil, raw: nil, status: nil, type: nil, updated_at: nil, url: nil, user_id: nil)
           @affected_items = affected_items
           @approved_at = approved_at
           @category_id = category_id
@@ -62,6 +64,7 @@ module UnifiedRubySDK
           @expires_at = expires_at
           @id = id
           @implemented_at = implemented_at
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @number = number
@@ -86,6 +89,7 @@ module UnifiedRubySDK
           return false unless @expires_at == other.expires_at
           return false unless @id == other.id
           return false unless @implemented_at == other.implemented_at
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @number == other.number

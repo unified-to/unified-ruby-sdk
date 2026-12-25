@@ -34,6 +34,8 @@ module UnifiedRubySDK
         field :job_level, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('job_level') } }
         # where this job is worked. May not have all of the Location fields present, but should have id and name
         field :locations, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisLocation)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('locations') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HrisJob1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # the job or position title
@@ -47,8 +49,8 @@ module UnifiedRubySDK
         # the employees currently holding this job. May not have all of the Employee fields present, but should have id and name
         field :users, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisEmployee)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('users') } }
 
-        sig { params(code: T.nilable(::String), company_id: T.nilable(::String), compensation: T.nilable(T::Array[Models::Shared::HrisCompensation]), created_at: T.nilable(::DateTime), description: T.nilable(::String), employment_type: T.nilable(Models::Shared::HrisJobEmploymentType), groups: T.nilable(T::Array[Models::Shared::HrisGroup]), id: T.nilable(::String), is_active: T.nilable(T::Boolean), job_level: T.nilable(::String), locations: T.nilable(T::Array[Models::Shared::HrisLocation]), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), users: T.nilable(T::Array[Models::Shared::HrisEmployee])).void }
-        def initialize(code: nil, company_id: nil, compensation: nil, created_at: nil, description: nil, employment_type: nil, groups: nil, id: nil, is_active: nil, job_level: nil, locations: nil, metadata: nil, name: nil, parent_id: nil, raw: nil, updated_at: nil, users: nil)
+        sig { params(code: T.nilable(::String), company_id: T.nilable(::String), compensation: T.nilable(T::Array[Models::Shared::HrisCompensation]), created_at: T.nilable(::DateTime), description: T.nilable(::String), employment_type: T.nilable(Models::Shared::HrisJobEmploymentType), groups: T.nilable(T::Array[Models::Shared::HrisGroup]), id: T.nilable(::String), is_active: T.nilable(T::Boolean), job_level: T.nilable(::String), locations: T.nilable(T::Array[Models::Shared::HrisLocation]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HrisJob1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), users: T.nilable(T::Array[Models::Shared::HrisEmployee])).void }
+        def initialize(code: nil, company_id: nil, compensation: nil, created_at: nil, description: nil, employment_type: nil, groups: nil, id: nil, is_active: nil, job_level: nil, locations: nil, mapped: nil, metadata: nil, name: nil, parent_id: nil, raw: nil, updated_at: nil, users: nil)
           @code = code
           @company_id = company_id
           @compensation = compensation
@@ -60,6 +62,7 @@ module UnifiedRubySDK
           @is_active = is_active
           @job_level = job_level
           @locations = locations
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @parent_id = parent_id
@@ -82,6 +85,7 @@ module UnifiedRubySDK
           return false unless @is_active == other.is_active
           return false unless @job_level == other.job_level
           return false unless @locations == other.locations
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @parent_id == other.parent_id

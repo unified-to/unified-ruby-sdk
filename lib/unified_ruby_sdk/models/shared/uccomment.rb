@@ -20,6 +20,8 @@ module UnifiedRubySDK
         field :created_at, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('created_at') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::UcComment1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::UcMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -29,12 +31,13 @@ module UnifiedRubySDK
         # reference to HrisEmployee (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(call_id: T.nilable(::String), content: T.nilable(::String), created_at: T.nilable(::String), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::UcMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::String), user_id: T.nilable(::String)).void }
-        def initialize(call_id: nil, content: nil, created_at: nil, id: nil, metadata: nil, raw: nil, updated_at: nil, user_id: nil)
+        sig { params(call_id: T.nilable(::String), content: T.nilable(::String), created_at: T.nilable(::String), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::UcComment1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::UcMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::String), user_id: T.nilable(::String)).void }
+        def initialize(call_id: nil, content: nil, created_at: nil, id: nil, mapped: nil, metadata: nil, raw: nil, updated_at: nil, user_id: nil)
           @call_id = call_id
           @content = content
           @created_at = created_at
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @raw = raw
           @updated_at = updated_at
@@ -48,6 +51,7 @@ module UnifiedRubySDK
           return false unless @content == other.content
           return false unless @created_at == other.created_at
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @raw == other.raw
           return false unless @updated_at == other.updated_at

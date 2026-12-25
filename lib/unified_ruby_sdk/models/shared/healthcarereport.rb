@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # When the report was released (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :issued_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('issued_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HealthcareReport1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HealthcareMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Human-readable name of the report (e.g. Complete blood count)
@@ -45,14 +47,15 @@ module UnifiedRubySDK
         # When the report record was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(codes: T.nilable(T::Array[Models::Shared::HealthcareCode]), conclusion: T.nilable(::String), created_at: T.nilable(::DateTime), encounter_id: T.nilable(::String), id: T.nilable(::String), issued_at: T.nilable(::DateTime), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), name: T.nilable(::String), observation_ids: T.nilable(T::Array[::String]), observed_at: T.nilable(::DateTime), patient_id: T.nilable(::String), practitioner_ids: T.nilable(T::Array[::String]), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::HealthcareReportStatus), type: T.nilable(Models::Shared::HealthcareReportType), updated_at: T.nilable(::DateTime)).void }
-        def initialize(codes: nil, conclusion: nil, created_at: nil, encounter_id: nil, id: nil, issued_at: nil, metadata: nil, name: nil, observation_ids: nil, observed_at: nil, patient_id: nil, practitioner_ids: nil, raw: nil, status: nil, type: nil, updated_at: nil)
+        sig { params(codes: T.nilable(T::Array[Models::Shared::HealthcareCode]), conclusion: T.nilable(::String), created_at: T.nilable(::DateTime), encounter_id: T.nilable(::String), id: T.nilable(::String), issued_at: T.nilable(::DateTime), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HealthcareReport1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), name: T.nilable(::String), observation_ids: T.nilable(T::Array[::String]), observed_at: T.nilable(::DateTime), patient_id: T.nilable(::String), practitioner_ids: T.nilable(T::Array[::String]), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::HealthcareReportStatus), type: T.nilable(Models::Shared::HealthcareReportType), updated_at: T.nilable(::DateTime)).void }
+        def initialize(codes: nil, conclusion: nil, created_at: nil, encounter_id: nil, id: nil, issued_at: nil, mapped: nil, metadata: nil, name: nil, observation_ids: nil, observed_at: nil, patient_id: nil, practitioner_ids: nil, raw: nil, status: nil, type: nil, updated_at: nil)
           @codes = codes
           @conclusion = conclusion
           @created_at = created_at
           @encounter_id = encounter_id
           @id = id
           @issued_at = issued_at
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @observation_ids = observation_ids
@@ -74,6 +77,7 @@ module UnifiedRubySDK
           return false unless @encounter_id == other.encounter_id
           return false unless @id == other.id
           return false unless @issued_at == other.issued_at
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @observation_ids == other.observation_ids

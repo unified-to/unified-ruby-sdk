@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Shared::PlmPart
   def is_assembly=(str_); end
   def lifecycle_state(); end
   def lifecycle_state=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def master_identifier(); end
   def master_identifier=(str_); end
   def metadata(); end

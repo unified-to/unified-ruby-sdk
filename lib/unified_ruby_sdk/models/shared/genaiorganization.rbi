@@ -16,6 +16,8 @@ class UnifiedRubySDK::Models::Shared::GenaiOrganization
   def id=(str_); end
   def is_active(); end
   def is_active=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def name(); end
   def name=(str_); end
   def raw(); end

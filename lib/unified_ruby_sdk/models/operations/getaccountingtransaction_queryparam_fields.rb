@@ -36,6 +36,7 @@ module UnifiedRubySDK
           METADATA = new('metadata')
           RECONCILE_STATUS = new('reconcile_status')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

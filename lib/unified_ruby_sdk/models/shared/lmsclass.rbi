@@ -20,6 +20,8 @@ class UnifiedRubySDK::Models::Shared::LmsClass
   def instructors=(str_); end
   def languages(); end
   def languages=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def media(); end
   def media=(str_); end
   def metadata(); end

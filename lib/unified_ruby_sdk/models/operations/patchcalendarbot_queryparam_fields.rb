@@ -27,6 +27,7 @@ module UnifiedRubySDK
           PARTICIPANTS = new('participants')
           RECORDING_ID = new('recording_id')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

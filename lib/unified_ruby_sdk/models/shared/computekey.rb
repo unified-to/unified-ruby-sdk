@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # The instance this key is scoped to, for per-instance keys
         field :instance_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('instance_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ComputeKey1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::ComputeMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Display name of the key
@@ -43,13 +45,14 @@ module UnifiedRubySDK
         # Registry or SSH username
         field :username, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('username') } }
 
-        sig { params(created_at: T.nilable(::DateTime), expires_at: T.nilable(::DateTime), fingerprint: T.nilable(::String), id: T.nilable(::String), instance_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), private_key: T.nilable(::String), public_key: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), registry_url: T.nilable(::String), secret: T.nilable(::String), type: T.nilable(Models::Shared::ComputeKeyType), updated_at: T.nilable(::DateTime), username: T.nilable(::String)).void }
-        def initialize(created_at: nil, expires_at: nil, fingerprint: nil, id: nil, instance_id: nil, metadata: nil, name: nil, private_key: nil, public_key: nil, raw: nil, registry_url: nil, secret: nil, type: nil, updated_at: nil, username: nil)
+        sig { params(created_at: T.nilable(::DateTime), expires_at: T.nilable(::DateTime), fingerprint: T.nilable(::String), id: T.nilable(::String), instance_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ComputeKey1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), private_key: T.nilable(::String), public_key: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), registry_url: T.nilable(::String), secret: T.nilable(::String), type: T.nilable(Models::Shared::ComputeKeyType), updated_at: T.nilable(::DateTime), username: T.nilable(::String)).void }
+        def initialize(created_at: nil, expires_at: nil, fingerprint: nil, id: nil, instance_id: nil, mapped: nil, metadata: nil, name: nil, private_key: nil, public_key: nil, raw: nil, registry_url: nil, secret: nil, type: nil, updated_at: nil, username: nil)
           @created_at = created_at
           @expires_at = expires_at
           @fingerprint = fingerprint
           @id = id
           @instance_id = instance_id
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @private_key = private_key
@@ -70,6 +73,7 @@ module UnifiedRubySDK
           return false unless @fingerprint == other.fingerprint
           return false unless @id == other.id
           return false unless @instance_id == other.instance_id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @private_key == other.private_key

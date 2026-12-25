@@ -18,6 +18,8 @@ module UnifiedRubySDK
         field :created_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('created_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::GenaiConversation1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # The prompts and responses, oldest first. Tool calls and their results are left out.
         field :messages, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::GenaiContent)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('messages') } }
 
@@ -33,11 +35,12 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(agent_id: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), messages: T.nilable(T::Array[Models::Shared::GenaiContent]), metadata: T.nilable(T::Array[Models::Shared::GenaiMetadata]), model_id: T.nilable(::String), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), tokens_used: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(agent_id: nil, created_at: nil, id: nil, messages: nil, metadata: nil, model_id: nil, name: nil, raw: nil, tokens_used: nil, updated_at: nil)
+        sig { params(agent_id: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::GenaiConversation1, ::String, ::Float, T::Boolean)])), messages: T.nilable(T::Array[Models::Shared::GenaiContent]), metadata: T.nilable(T::Array[Models::Shared::GenaiMetadata]), model_id: T.nilable(::String), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), tokens_used: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(agent_id: nil, created_at: nil, id: nil, mapped: nil, messages: nil, metadata: nil, model_id: nil, name: nil, raw: nil, tokens_used: nil, updated_at: nil)
           @agent_id = agent_id
           @created_at = created_at
           @id = id
+          @mapped = mapped
           @messages = messages
           @metadata = metadata
           @model_id = model_id
@@ -53,6 +56,7 @@ module UnifiedRubySDK
           return false unless @agent_id == other.agent_id
           return false unless @created_at == other.created_at
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @messages == other.messages
           return false unless @metadata == other.metadata
           return false unless @model_id == other.model_id

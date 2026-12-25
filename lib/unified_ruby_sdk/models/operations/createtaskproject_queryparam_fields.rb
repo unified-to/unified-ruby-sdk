@@ -22,6 +22,7 @@ module UnifiedRubySDK
           HAS_CHILDREN = new('has_children')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

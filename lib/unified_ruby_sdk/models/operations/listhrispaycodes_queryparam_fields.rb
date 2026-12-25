@@ -25,6 +25,7 @@ module UnifiedRubySDK
           IS_RETIREMENT_ELIGIBLE = new('is_retirement_eligible')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

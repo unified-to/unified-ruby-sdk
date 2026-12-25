@@ -26,6 +26,8 @@ module UnifiedRubySDK
         field :expires_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('expires_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::UcRecording1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :media, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::UcRecordingMedia)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('media') } }
 
@@ -47,8 +49,8 @@ module UnifiedRubySDK
 
         field :web_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('web_url') } }
 
-        sig { params(call_id: T.nilable(::String), contacts: T.nilable(T::Array[Models::Shared::UcContact]), conversation_identifier: T.nilable(::String), created_at: T.nilable(::DateTime), end_at: T.nilable(::DateTime), expires_at: T.nilable(::DateTime), id: T.nilable(::String), media: T.nilable(T::Array[Models::Shared::UcRecordingMedia]), metadata: T.nilable(T::Array[Models::Shared::UcMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), type: T.nilable(Models::Shared::UcRecordingType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), user_name: T.nilable(::String), user_phone: T.nilable(::String), web_url: T.nilable(::String)).void }
-        def initialize(call_id: nil, contacts: nil, conversation_identifier: nil, created_at: nil, end_at: nil, expires_at: nil, id: nil, media: nil, metadata: nil, raw: nil, start_at: nil, type: nil, updated_at: nil, user_id: nil, user_name: nil, user_phone: nil, web_url: nil)
+        sig { params(call_id: T.nilable(::String), contacts: T.nilable(T::Array[Models::Shared::UcContact]), conversation_identifier: T.nilable(::String), created_at: T.nilable(::DateTime), end_at: T.nilable(::DateTime), expires_at: T.nilable(::DateTime), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::UcRecording1, ::String, ::Float, T::Boolean)])), media: T.nilable(T::Array[Models::Shared::UcRecordingMedia]), metadata: T.nilable(T::Array[Models::Shared::UcMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), type: T.nilable(Models::Shared::UcRecordingType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), user_name: T.nilable(::String), user_phone: T.nilable(::String), web_url: T.nilable(::String)).void }
+        def initialize(call_id: nil, contacts: nil, conversation_identifier: nil, created_at: nil, end_at: nil, expires_at: nil, id: nil, mapped: nil, media: nil, metadata: nil, raw: nil, start_at: nil, type: nil, updated_at: nil, user_id: nil, user_name: nil, user_phone: nil, web_url: nil)
           @call_id = call_id
           @contacts = contacts
           @conversation_identifier = conversation_identifier
@@ -56,6 +58,7 @@ module UnifiedRubySDK
           @end_at = end_at
           @expires_at = expires_at
           @id = id
+          @mapped = mapped
           @media = media
           @metadata = metadata
           @raw = raw
@@ -78,6 +81,7 @@ module UnifiedRubySDK
           return false unless @end_at == other.end_at
           return false unless @expires_at == other.expires_at
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @media == other.media
           return false unless @metadata == other.metadata
           return false unless @raw == other.raw

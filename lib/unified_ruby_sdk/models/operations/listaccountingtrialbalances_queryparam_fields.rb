@@ -22,6 +22,7 @@ module UnifiedRubySDK
           SUB_ITEMS = new('sub_items')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

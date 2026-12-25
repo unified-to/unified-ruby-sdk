@@ -36,6 +36,8 @@ class UnifiedRubySDK::Models::Shared::PropertyUnit
   def image_urls=(str_); end
   def is_available(); end
   def is_available=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def market_rent_amount(); end
   def market_rent_amount=(str_); end
   def metadata(); end

@@ -20,6 +20,8 @@ module UnifiedRubySDK
         field :audience_count_min, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('audience_count_min') } }
 
         field :is_active, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_active') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AdsTarget1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -31,12 +33,13 @@ module UnifiedRubySDK
         # Targeting search types for ads_target list endpoint (Meta: adinterest, adbehavior, adlocale, adgeolocation; Google: geoTargetConstants, user_interest, topic_constant, language_constant)
         field :type, Crystalline::Nilable.new(Models::Shared::AdsTargetType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AdsTargetType, true) } }
 
-        sig { params(id: ::String, audience_count_max: T.nilable(::Float), audience_count_min: T.nilable(::Float), is_active: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::AdsTargetType)).void }
-        def initialize(id:, audience_count_max: nil, audience_count_min: nil, is_active: nil, metadata: nil, name: nil, parent_id: nil, raw: nil, type: nil)
+        sig { params(id: ::String, audience_count_max: T.nilable(::Float), audience_count_min: T.nilable(::Float), is_active: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AdsTarget1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::AdsTargetType)).void }
+        def initialize(id:, audience_count_max: nil, audience_count_min: nil, is_active: nil, mapped: nil, metadata: nil, name: nil, parent_id: nil, raw: nil, type: nil)
           @id = id
           @audience_count_max = audience_count_max
           @audience_count_min = audience_count_min
           @is_active = is_active
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @parent_id = parent_id
@@ -51,6 +54,7 @@ module UnifiedRubySDK
           return false unless @audience_count_max == other.audience_count_max
           return false unless @audience_count_min == other.audience_count_min
           return false unless @is_active == other.is_active
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @parent_id == other.parent_id

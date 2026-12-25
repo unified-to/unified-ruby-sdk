@@ -18,6 +18,7 @@ module UnifiedRubySDK
           IS_ACTIVE = new('is_active')
           CREATOR_ID = new('creator_id')
           RAW = new('raw')
+          MAPPED = new('mapped')
           METADATA = new('metadata')
         end
       end

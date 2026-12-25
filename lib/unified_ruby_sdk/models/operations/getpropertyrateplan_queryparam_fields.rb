@@ -28,6 +28,7 @@ module UnifiedRubySDK
           MAX_NIGHTS = new('max_nights')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

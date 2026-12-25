@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Shared::CommerceCollection
   def is_visible=(str_); end
   def item_metadata(); end
   def item_metadata=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def media(); end
   def media=(str_); end
   def metadata(); end

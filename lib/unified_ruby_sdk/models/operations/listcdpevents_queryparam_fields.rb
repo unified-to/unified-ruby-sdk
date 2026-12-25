@@ -21,6 +21,7 @@ module UnifiedRubySDK
           SOURCE = new('source')
           SOURCE_ID = new('source_id')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

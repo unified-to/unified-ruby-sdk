@@ -18,6 +18,8 @@ module UnifiedRubySDK
         field :has_children, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('has_children') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::TaskComment1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::TaskMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -35,11 +37,12 @@ module UnifiedRubySDK
 
         field :user_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_name') } }
 
-        sig { params(created_at: T.nilable(::DateTime), has_children: T.nilable(T::Boolean), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::TaskMetadata]), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), task_id: T.nilable(::String), text: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), user_name: T.nilable(::String)).void }
-        def initialize(created_at: nil, has_children: nil, id: nil, metadata: nil, parent_id: nil, raw: nil, task_id: nil, text: nil, updated_at: nil, user_id: nil, user_name: nil)
+        sig { params(created_at: T.nilable(::DateTime), has_children: T.nilable(T::Boolean), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::TaskComment1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::TaskMetadata]), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), task_id: T.nilable(::String), text: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), user_name: T.nilable(::String)).void }
+        def initialize(created_at: nil, has_children: nil, id: nil, mapped: nil, metadata: nil, parent_id: nil, raw: nil, task_id: nil, text: nil, updated_at: nil, user_id: nil, user_name: nil)
           @created_at = created_at
           @has_children = has_children
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @parent_id = parent_id
           @raw = raw
@@ -56,6 +59,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @has_children == other.has_children
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @parent_id == other.parent_id
           return false unless @raw == other.raw

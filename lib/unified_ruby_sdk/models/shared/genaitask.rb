@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :lines_added, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lines_added') } }
 
         field :lines_deleted, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lines_deleted') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::GenaiTask1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # The conversation between the user and the coding agent.
         field :messages, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::GenaiContent)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('messages') } }
 
@@ -63,8 +65,8 @@ module UnifiedRubySDK
         # The provider's own web page for this task.
         field :web_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('web_url') } }
 
-        sig { params(agent_id: T.nilable(::String), completed_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), error: T.nilable(::String), files_changed: T.nilable(::Float), id: T.nilable(::String), instructions: T.nilable(::String), lines_added: T.nilable(::Float), lines_deleted: T.nilable(::Float), messages: T.nilable(T::Array[Models::Shared::GenaiContent]), model_id: T.nilable(::String), name: T.nilable(::String), organization_id: T.nilable(::String), pullrequest_url: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), repo_url: T.nilable(::String), source_branch_identifier: T.nilable(::String), started_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::GenaiTaskStatus), summary: T.nilable(::String), target_branch_identifier: T.nilable(::String), tokens_used: T.nilable(::Float), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), web_url: T.nilable(::String)).void }
-        def initialize(agent_id: nil, completed_at: nil, created_at: nil, error: nil, files_changed: nil, id: nil, instructions: nil, lines_added: nil, lines_deleted: nil, messages: nil, model_id: nil, name: nil, organization_id: nil, pullrequest_url: nil, raw: nil, repo_url: nil, source_branch_identifier: nil, started_at: nil, status: nil, summary: nil, target_branch_identifier: nil, tokens_used: nil, updated_at: nil, user_id: nil, web_url: nil)
+        sig { params(agent_id: T.nilable(::String), completed_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), error: T.nilable(::String), files_changed: T.nilable(::Float), id: T.nilable(::String), instructions: T.nilable(::String), lines_added: T.nilable(::Float), lines_deleted: T.nilable(::Float), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::GenaiTask1, ::String, ::Float, T::Boolean)])), messages: T.nilable(T::Array[Models::Shared::GenaiContent]), model_id: T.nilable(::String), name: T.nilable(::String), organization_id: T.nilable(::String), pullrequest_url: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), repo_url: T.nilable(::String), source_branch_identifier: T.nilable(::String), started_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::GenaiTaskStatus), summary: T.nilable(::String), target_branch_identifier: T.nilable(::String), tokens_used: T.nilable(::Float), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), web_url: T.nilable(::String)).void }
+        def initialize(agent_id: nil, completed_at: nil, created_at: nil, error: nil, files_changed: nil, id: nil, instructions: nil, lines_added: nil, lines_deleted: nil, mapped: nil, messages: nil, model_id: nil, name: nil, organization_id: nil, pullrequest_url: nil, raw: nil, repo_url: nil, source_branch_identifier: nil, started_at: nil, status: nil, summary: nil, target_branch_identifier: nil, tokens_used: nil, updated_at: nil, user_id: nil, web_url: nil)
           @agent_id = agent_id
           @completed_at = completed_at
           @created_at = created_at
@@ -74,6 +76,7 @@ module UnifiedRubySDK
           @instructions = instructions
           @lines_added = lines_added
           @lines_deleted = lines_deleted
+          @mapped = mapped
           @messages = messages
           @model_id = model_id
           @name = name
@@ -104,6 +107,7 @@ module UnifiedRubySDK
           return false unless @instructions == other.instructions
           return false unless @lines_added == other.lines_added
           return false unless @lines_deleted == other.lines_deleted
+          return false unless @mapped == other.mapped
           return false unless @messages == other.messages
           return false unless @model_id == other.model_id
           return false unless @name == other.name

@@ -30,6 +30,7 @@ module UnifiedRubySDK
           PLATFORM = new('platform')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

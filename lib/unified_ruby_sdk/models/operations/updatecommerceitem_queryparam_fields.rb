@@ -40,6 +40,7 @@ module UnifiedRubySDK
           LOCATION_ID = new('location_id')
           DURATION = new('duration')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

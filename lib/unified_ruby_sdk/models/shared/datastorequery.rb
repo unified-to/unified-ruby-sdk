@@ -14,6 +14,8 @@ module UnifiedRubySDK
 
 
         field :database_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('database_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::DatastoreQuery1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::DatastoreMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # What to run: a raw `sql` statement, or a structured query (select, filter, sort, limit/offset, aggregate)
@@ -25,9 +27,10 @@ module UnifiedRubySDK
 
         field :table_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('table_id') } }
 
-        sig { params(database_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::DatastoreMetadata]), query: T.nilable(Models::Shared::PropertyDatastoreQueryQuery), raw: T.nilable(T::Hash[::Symbol, ::Object]), response: T.nilable(Models::Shared::PropertyDatastoreQueryResponse), table_id: T.nilable(::String)).void }
-        def initialize(database_id: nil, metadata: nil, query: nil, raw: nil, response: nil, table_id: nil)
+        sig { params(database_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::DatastoreQuery1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::DatastoreMetadata]), query: T.nilable(Models::Shared::PropertyDatastoreQueryQuery), raw: T.nilable(T::Hash[::Symbol, ::Object]), response: T.nilable(Models::Shared::PropertyDatastoreQueryResponse), table_id: T.nilable(::String)).void }
+        def initialize(database_id: nil, mapped: nil, metadata: nil, query: nil, raw: nil, response: nil, table_id: nil)
           @database_id = database_id
+          @mapped = mapped
           @metadata = metadata
           @query = query
           @raw = raw
@@ -39,6 +42,7 @@ module UnifiedRubySDK
         def ==(other)
           return false unless other.is_a? self.class
           return false unless @database_id == other.database_id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @query == other.query
           return false unless @raw == other.raw

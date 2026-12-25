@@ -22,6 +22,7 @@ module UnifiedRubySDK
           MEMBERSHIP_STATUS = new('membership_status')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
           EMAILS = new('emails')
           TELEPHONES = new('telephones')
           ADDRESS = new('address')

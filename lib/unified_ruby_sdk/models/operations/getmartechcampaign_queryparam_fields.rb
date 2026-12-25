@@ -25,6 +25,7 @@ module UnifiedRubySDK
           SEND_AT = new('send_at')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

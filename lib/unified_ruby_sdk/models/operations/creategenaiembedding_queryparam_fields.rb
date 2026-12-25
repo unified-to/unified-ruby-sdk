@@ -19,6 +19,7 @@ module UnifiedRubySDK
           EMBEDDINGS = new('embeddings')
           TOKENS_USED = new('tokens_used')
           RAW = new('raw')
+          MAPPED = new('mapped')
           ID = new('id')
         end
       end

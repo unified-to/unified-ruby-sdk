@@ -26,6 +26,8 @@ module UnifiedRubySDK
         field :lines_changed, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lines_changed') } }
 
         field :lines_deleted, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lines_deleted') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::RepoCommit1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :message, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('message') } }
 
@@ -39,8 +41,8 @@ module UnifiedRubySDK
         # (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(repo_id: ::String, branch_id: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), lines_added: T.nilable(::Float), lines_changed: T.nilable(::Float), lines_deleted: T.nilable(::Float), message: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::RepoMetadata]), pullrequest_ids: T.nilable(T::Array[::String]), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
-        def initialize(repo_id:, branch_id: nil, created_at: nil, id: nil, lines_added: nil, lines_changed: nil, lines_deleted: nil, message: nil, metadata: nil, pullrequest_ids: nil, raw: nil, updated_at: nil, user_id: nil)
+        sig { params(repo_id: ::String, branch_id: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), lines_added: T.nilable(::Float), lines_changed: T.nilable(::Float), lines_deleted: T.nilable(::Float), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::RepoCommit1, ::String, ::Float, T::Boolean)])), message: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::RepoMetadata]), pullrequest_ids: T.nilable(T::Array[::String]), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
+        def initialize(repo_id:, branch_id: nil, created_at: nil, id: nil, lines_added: nil, lines_changed: nil, lines_deleted: nil, mapped: nil, message: nil, metadata: nil, pullrequest_ids: nil, raw: nil, updated_at: nil, user_id: nil)
           @repo_id = repo_id
           @branch_id = branch_id
           @created_at = created_at
@@ -48,6 +50,7 @@ module UnifiedRubySDK
           @lines_added = lines_added
           @lines_changed = lines_changed
           @lines_deleted = lines_deleted
+          @mapped = mapped
           @message = message
           @metadata = metadata
           @pullrequest_ids = pullrequest_ids
@@ -66,6 +69,7 @@ module UnifiedRubySDK
           return false unless @lines_added == other.lines_added
           return false unless @lines_changed == other.lines_changed
           return false unless @lines_deleted == other.lines_deleted
+          return false unless @mapped == other.mapped
           return false unless @message == other.message
           return false unless @metadata == other.metadata
           return false unless @pullrequest_ids == other.pullrequest_ids

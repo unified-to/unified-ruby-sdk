@@ -20,6 +20,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Shared or platform-managed audiences that cannot be edited
         field :is_read_only, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_read_only') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AdsAudience1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Customer lists: share of uploaded people the platform matched (0-100)
         field :match_rate_percent, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('match_rate_percent') } }
         # Days a person stays in the audience after being added
@@ -49,12 +51,13 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), is_read_only: T.nilable(T::Boolean), match_rate_percent: T.nilable(::Float), membership_duration_days: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), organization_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), size: T.nilable(::Float), size_max: T.nilable(::Float), size_min: T.nilable(::Float), source_audience_id: T.nilable(::String), status: T.nilable(Models::Shared::AdsAudienceStatus), targeting: T.nilable(Models::Shared::PropertyAdsAudienceTargeting), type: T.nilable(Models::Shared::AdsAudienceType), updated_at: T.nilable(::DateTime)).void }
-        def initialize(created_at: nil, description: nil, id: nil, is_read_only: nil, match_rate_percent: nil, membership_duration_days: nil, metadata: nil, name: nil, organization_id: nil, raw: nil, size: nil, size_max: nil, size_min: nil, source_audience_id: nil, status: nil, targeting: nil, type: nil, updated_at: nil)
+        sig { params(created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), is_read_only: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AdsAudience1, ::String, ::Float, T::Boolean)])), match_rate_percent: T.nilable(::Float), membership_duration_days: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), organization_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), size: T.nilable(::Float), size_max: T.nilable(::Float), size_min: T.nilable(::Float), source_audience_id: T.nilable(::String), status: T.nilable(Models::Shared::AdsAudienceStatus), targeting: T.nilable(Models::Shared::PropertyAdsAudienceTargeting), type: T.nilable(Models::Shared::AdsAudienceType), updated_at: T.nilable(::DateTime)).void }
+        def initialize(created_at: nil, description: nil, id: nil, is_read_only: nil, mapped: nil, match_rate_percent: nil, membership_duration_days: nil, metadata: nil, name: nil, organization_id: nil, raw: nil, size: nil, size_max: nil, size_min: nil, source_audience_id: nil, status: nil, targeting: nil, type: nil, updated_at: nil)
           @created_at = created_at
           @description = description
           @id = id
           @is_read_only = is_read_only
+          @mapped = mapped
           @match_rate_percent = match_rate_percent
           @membership_duration_days = membership_duration_days
           @metadata = metadata
@@ -78,6 +81,7 @@ module UnifiedRubySDK
           return false unless @description == other.description
           return false unless @id == other.id
           return false unless @is_read_only == other.is_read_only
+          return false unless @mapped == other.mapped
           return false unless @match_rate_percent == other.match_rate_percent
           return false unless @membership_duration_days == other.membership_duration_days
           return false unless @metadata == other.metadata

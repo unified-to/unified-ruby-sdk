@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :lineitems, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingPurchasereceiptLineitem)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lineitems') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AccountingPurchasereceipt1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # supplier delivery note / packing slip / memo — NOT a separate reference field
@@ -45,14 +47,15 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(attachments: T.nilable(T::Array[Models::Shared::AccountingAttachment]), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), id: T.nilable(::String), lineitems: T.nilable(T::Array[Models::Shared::AccountingPurchasereceiptLineitem]), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), notes: T.nilable(::String), organization_id: T.nilable(::String), posted_at: T.nilable(::DateTime), purchaseorder_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), receipt_number: T.nilable(::String), status: T.nilable(Models::Shared::AccountingPurchasereceiptStatus), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(attachments: nil, contact_id: nil, created_at: nil, currency: nil, id: nil, lineitems: nil, metadata: nil, notes: nil, organization_id: nil, posted_at: nil, purchaseorder_id: nil, raw: nil, receipt_number: nil, status: nil, total_amount: nil, updated_at: nil)
+        sig { params(attachments: T.nilable(T::Array[Models::Shared::AccountingAttachment]), contact_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), id: T.nilable(::String), lineitems: T.nilable(T::Array[Models::Shared::AccountingPurchasereceiptLineitem]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AccountingPurchasereceipt1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), notes: T.nilable(::String), organization_id: T.nilable(::String), posted_at: T.nilable(::DateTime), purchaseorder_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), receipt_number: T.nilable(::String), status: T.nilable(Models::Shared::AccountingPurchasereceiptStatus), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(attachments: nil, contact_id: nil, created_at: nil, currency: nil, id: nil, lineitems: nil, mapped: nil, metadata: nil, notes: nil, organization_id: nil, posted_at: nil, purchaseorder_id: nil, raw: nil, receipt_number: nil, status: nil, total_amount: nil, updated_at: nil)
           @attachments = attachments
           @contact_id = contact_id
           @created_at = created_at
           @currency = currency
           @id = id
           @lineitems = lineitems
+          @mapped = mapped
           @metadata = metadata
           @notes = notes
           @organization_id = organization_id
@@ -74,6 +77,7 @@ module UnifiedRubySDK
           return false unless @currency == other.currency
           return false unless @id == other.id
           return false unless @lineitems == other.lineitems
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @notes == other.notes
           return false unless @organization_id == other.organization_id

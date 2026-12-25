@@ -18,6 +18,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # The identifiers that link this event to a profile
         field :identifiers, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CdpIdentifier)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('identifiers') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::CdpEvent1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # The event payload/properties
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CdpMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The specific event name (eg. "Product Purchased")
@@ -35,11 +37,12 @@ module UnifiedRubySDK
         # The unified structural category of the event
         field :type, Crystalline::Nilable.new(Models::Shared::CdpEventType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::CdpEventType, true) } }
 
-        sig { params(created_at: T.nilable(::DateTime), id: T.nilable(::String), identifiers: T.nilable(T::Array[Models::Shared::CdpIdentifier]), metadata: T.nilable(T::Array[Models::Shared::CdpMetadata]), name: T.nilable(::String), occurred_at: T.nilable(::DateTime), profile_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), source: T.nilable(::String), source_id: T.nilable(::String), type: T.nilable(Models::Shared::CdpEventType)).void }
-        def initialize(created_at: nil, id: nil, identifiers: nil, metadata: nil, name: nil, occurred_at: nil, profile_id: nil, raw: nil, source: nil, source_id: nil, type: nil)
+        sig { params(created_at: T.nilable(::DateTime), id: T.nilable(::String), identifiers: T.nilable(T::Array[Models::Shared::CdpIdentifier]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::CdpEvent1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::CdpMetadata]), name: T.nilable(::String), occurred_at: T.nilable(::DateTime), profile_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), source: T.nilable(::String), source_id: T.nilable(::String), type: T.nilable(Models::Shared::CdpEventType)).void }
+        def initialize(created_at: nil, id: nil, identifiers: nil, mapped: nil, metadata: nil, name: nil, occurred_at: nil, profile_id: nil, raw: nil, source: nil, source_id: nil, type: nil)
           @created_at = created_at
           @id = id
           @identifiers = identifiers
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @occurred_at = occurred_at
@@ -56,6 +59,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @id == other.id
           return false unless @identifiers == other.identifiers
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @occurred_at == other.occurred_at

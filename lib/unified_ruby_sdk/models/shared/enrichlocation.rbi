@@ -22,6 +22,8 @@ class UnifiedRubySDK::Models::Shared::EnrichLocation
   def latitude=(str_); end
   def longitude(); end
   def longitude=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def raw(); end
   def raw=(str_); end
   def type(); end

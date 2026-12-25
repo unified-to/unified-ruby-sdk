@@ -36,6 +36,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :is_paid, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_paid') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HrisTimeoff1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # integration leave-type label before normalization
@@ -53,8 +55,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(user_id: ::String, approved_at: T.nilable(::DateTime), approver_user_id: T.nilable(::String), attachments: T.nilable(T::Array[Models::Shared::HrisAttachment]), comments: T.nilable(::String), company_id: T.nilable(::String), created_at: T.nilable(::DateTime), duration: T.nilable(::Float), duration_type: T.nilable(Models::Shared::DurationType), end_at: T.nilable(::DateTime), id: T.nilable(::String), is_paid: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), original_type: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reason: T.nilable(::String), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::HrisTimeoffStatus), type: T.nilable(Models::Shared::HrisTimeoffType), updated_at: T.nilable(::DateTime)).void }
-        def initialize(user_id:, approved_at: nil, approver_user_id: nil, attachments: nil, comments: nil, company_id: nil, created_at: nil, duration: nil, duration_type: nil, end_at: nil, id: nil, is_paid: nil, metadata: nil, original_type: nil, raw: nil, reason: nil, start_at: nil, status: nil, type: nil, updated_at: nil)
+        sig { params(user_id: ::String, approved_at: T.nilable(::DateTime), approver_user_id: T.nilable(::String), attachments: T.nilable(T::Array[Models::Shared::HrisAttachment]), comments: T.nilable(::String), company_id: T.nilable(::String), created_at: T.nilable(::DateTime), duration: T.nilable(::Float), duration_type: T.nilable(Models::Shared::DurationType), end_at: T.nilable(::DateTime), id: T.nilable(::String), is_paid: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HrisTimeoff1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), original_type: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reason: T.nilable(::String), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::HrisTimeoffStatus), type: T.nilable(Models::Shared::HrisTimeoffType), updated_at: T.nilable(::DateTime)).void }
+        def initialize(user_id:, approved_at: nil, approver_user_id: nil, attachments: nil, comments: nil, company_id: nil, created_at: nil, duration: nil, duration_type: nil, end_at: nil, id: nil, is_paid: nil, mapped: nil, metadata: nil, original_type: nil, raw: nil, reason: nil, start_at: nil, status: nil, type: nil, updated_at: nil)
           @user_id = user_id
           @approved_at = approved_at
           @approver_user_id = approver_user_id
@@ -67,6 +69,7 @@ module UnifiedRubySDK
           @end_at = end_at
           @id = id
           @is_paid = is_paid
+          @mapped = mapped
           @metadata = metadata
           @original_type = original_type
           @raw = raw
@@ -92,6 +95,7 @@ module UnifiedRubySDK
           return false unless @end_at == other.end_at
           return false unless @id == other.id
           return false unless @is_paid == other.is_paid
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @original_type == other.original_type
           return false unless @raw == other.raw

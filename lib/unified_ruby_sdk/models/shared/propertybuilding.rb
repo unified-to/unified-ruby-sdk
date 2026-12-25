@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :latitude, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('latitude') } }
         # longitude of the building
         field :longitude, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('longitude') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyBuilding1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PropertyMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # the building or community name
@@ -51,8 +53,8 @@ module UnifiedRubySDK
         # the year the building was built
         field :year_built, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('year_built') } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyPropertyBuildingAddress), created_at: T.nilable(::DateTime), description: T.nilable(::String), emails: T.nilable(T::Array[Models::Shared::PropertyEmail]), id: T.nilable(::String), image_urls: T.nilable(T::Array[::String]), is_active: T.nilable(T::Boolean), latitude: T.nilable(::Float), longitude: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[Models::Shared::PropertyTelephone]), timezone: T.nilable(::String), type: T.nilable(Models::Shared::PropertyBuildingType), unit_count: T.nilable(::Float), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String), year_built: T.nilable(::Float)).void }
-        def initialize(address: nil, created_at: nil, description: nil, emails: nil, id: nil, image_urls: nil, is_active: nil, latitude: nil, longitude: nil, metadata: nil, name: nil, raw: nil, telephones: nil, timezone: nil, type: nil, unit_count: nil, updated_at: nil, web_url: nil, year_built: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyPropertyBuildingAddress), created_at: T.nilable(::DateTime), description: T.nilable(::String), emails: T.nilable(T::Array[Models::Shared::PropertyEmail]), id: T.nilable(::String), image_urls: T.nilable(T::Array[::String]), is_active: T.nilable(T::Boolean), latitude: T.nilable(::Float), longitude: T.nilable(::Float), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyBuilding1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[Models::Shared::PropertyTelephone]), timezone: T.nilable(::String), type: T.nilable(Models::Shared::PropertyBuildingType), unit_count: T.nilable(::Float), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String), year_built: T.nilable(::Float)).void }
+        def initialize(address: nil, created_at: nil, description: nil, emails: nil, id: nil, image_urls: nil, is_active: nil, latitude: nil, longitude: nil, mapped: nil, metadata: nil, name: nil, raw: nil, telephones: nil, timezone: nil, type: nil, unit_count: nil, updated_at: nil, web_url: nil, year_built: nil)
           @address = address
           @created_at = created_at
           @description = description
@@ -62,6 +64,7 @@ module UnifiedRubySDK
           @is_active = is_active
           @latitude = latitude
           @longitude = longitude
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -86,6 +89,7 @@ module UnifiedRubySDK
           return false unless @is_active == other.is_active
           return false unless @latitude == other.latitude
           return false unless @longitude == other.longitude
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

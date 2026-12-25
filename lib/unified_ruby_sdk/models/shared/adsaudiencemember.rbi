@@ -38,6 +38,8 @@ class UnifiedRubySDK::Models::Shared::AdsAudiencemember
   def job_title=(str_); end
   def last_name(); end
   def last_name=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def member_count(); end
   def member_count=(str_); end
   def members(); end

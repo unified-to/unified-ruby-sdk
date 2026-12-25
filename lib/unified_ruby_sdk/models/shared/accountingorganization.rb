@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :is_elimination, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_elimination') } }
 
         field :legal_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('legal_name') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AccountingOrganization1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -51,8 +53,8 @@ module UnifiedRubySDK
 
         field :website, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('website') } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyAccountingOrganizationAddress), books_close_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), currency: T.nilable(::String), fiscal_year_end_month: T.nilable(::Float), id: T.nilable(::String), is_elimination: T.nilable(T::Boolean), legal_name: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), name: T.nilable(::String), organization_code: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), registration_number: T.nilable(::String), tax_number: T.nilable(::String), timezone: T.nilable(::String), type: T.nilable(Models::Shared::AccountingOrganizationType), updated_at: T.nilable(::DateTime), website: T.nilable(::String)).void }
-        def initialize(address: nil, books_close_at: nil, created_at: nil, currency: nil, fiscal_year_end_month: nil, id: nil, is_elimination: nil, legal_name: nil, metadata: nil, name: nil, organization_code: nil, parent_id: nil, raw: nil, registration_number: nil, tax_number: nil, timezone: nil, type: nil, updated_at: nil, website: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyAccountingOrganizationAddress), books_close_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), currency: T.nilable(::String), fiscal_year_end_month: T.nilable(::Float), id: T.nilable(::String), is_elimination: T.nilable(T::Boolean), legal_name: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AccountingOrganization1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), name: T.nilable(::String), organization_code: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), registration_number: T.nilable(::String), tax_number: T.nilable(::String), timezone: T.nilable(::String), type: T.nilable(Models::Shared::AccountingOrganizationType), updated_at: T.nilable(::DateTime), website: T.nilable(::String)).void }
+        def initialize(address: nil, books_close_at: nil, created_at: nil, currency: nil, fiscal_year_end_month: nil, id: nil, is_elimination: nil, legal_name: nil, mapped: nil, metadata: nil, name: nil, organization_code: nil, parent_id: nil, raw: nil, registration_number: nil, tax_number: nil, timezone: nil, type: nil, updated_at: nil, website: nil)
           @address = address
           @books_close_at = books_close_at
           @created_at = created_at
@@ -61,6 +63,7 @@ module UnifiedRubySDK
           @id = id
           @is_elimination = is_elimination
           @legal_name = legal_name
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @organization_code = organization_code
@@ -85,6 +88,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @is_elimination == other.is_elimination
           return false unless @legal_name == other.legal_name
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @organization_code == other.organization_code

@@ -36,6 +36,8 @@ module UnifiedRubySDK
         field :is_anonymous, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_anonymous') } }
         # The last name of the profile
         field :last_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_name') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::CdpProfile1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # The traits/attributes of the profile
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CdpMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The full name of the profile
@@ -53,8 +55,8 @@ module UnifiedRubySDK
         # The last date that this profile object was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyCdpProfileAddress), birthdate: T.nilable(::String), company: T.nilable(::String), consent: T.nilable(T::Array[Models::Shared::CdpConsent]), created_at: T.nilable(::DateTime), email: T.nilable(::String), first_name: T.nilable(::String), gender: T.nilable(Models::Shared::CdpProfileGender), id: T.nilable(::String), identifiers: T.nilable(T::Array[Models::Shared::CdpIdentifier]), is_anonymous: T.nilable(T::Boolean), last_name: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::CdpMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), segments: T.nilable(T::Array[Models::Shared::CdpProfileSegment]), source_id: T.nilable(::String), telephone: T.nilable(::String), title: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(address: nil, birthdate: nil, company: nil, consent: nil, created_at: nil, email: nil, first_name: nil, gender: nil, id: nil, identifiers: nil, is_anonymous: nil, last_name: nil, metadata: nil, name: nil, raw: nil, segments: nil, source_id: nil, telephone: nil, title: nil, updated_at: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyCdpProfileAddress), birthdate: T.nilable(::String), company: T.nilable(::String), consent: T.nilable(T::Array[Models::Shared::CdpConsent]), created_at: T.nilable(::DateTime), email: T.nilable(::String), first_name: T.nilable(::String), gender: T.nilable(Models::Shared::CdpProfileGender), id: T.nilable(::String), identifiers: T.nilable(T::Array[Models::Shared::CdpIdentifier]), is_anonymous: T.nilable(T::Boolean), last_name: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::CdpProfile1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::CdpMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), segments: T.nilable(T::Array[Models::Shared::CdpProfileSegment]), source_id: T.nilable(::String), telephone: T.nilable(::String), title: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(address: nil, birthdate: nil, company: nil, consent: nil, created_at: nil, email: nil, first_name: nil, gender: nil, id: nil, identifiers: nil, is_anonymous: nil, last_name: nil, mapped: nil, metadata: nil, name: nil, raw: nil, segments: nil, source_id: nil, telephone: nil, title: nil, updated_at: nil)
           @address = address
           @birthdate = birthdate
           @company = company
@@ -67,6 +69,7 @@ module UnifiedRubySDK
           @identifiers = identifiers
           @is_anonymous = is_anonymous
           @last_name = last_name
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -92,6 +95,7 @@ module UnifiedRubySDK
           return false unless @identifiers == other.identifiers
           return false unless @is_anonymous == other.is_anonymous
           return false unless @last_name == other.last_name
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :lineitems, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingTransactionLineItem)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lineitems') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AccountingTransaction1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :memo, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('memo') } }
 
@@ -65,8 +67,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(account_id: T.nilable(::String), category_ids: T.nilable(T::Array[::String]), contacts: T.nilable(T::Array[Models::Shared::AccountingTransactionContact]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), customer_message: T.nilable(::String), exchange_rate: T.nilable(::Float), id: T.nilable(::String), lineitems: T.nilable(T::Array[Models::Shared::AccountingTransactionLineItem]), memo: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), organization_id: T.nilable(::String), payment_method: T.nilable(::String), payment_terms: T.nilable(::String), project_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reconcile_status: T.nilable(Models::Shared::ReconcileStatus), reference: T.nilable(::String), split_account_id: T.nilable(::String), status: T.nilable(Models::Shared::AccountingTransactionStatus), sub_total_amount: T.nilable(::Float), tax_amount: T.nilable(::Float), total_amount: T.nilable(::Float), transaction_at: T.nilable(::DateTime), type: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(account_id: nil, category_ids: nil, contacts: nil, created_at: nil, currency: nil, customer_message: nil, exchange_rate: nil, id: nil, lineitems: nil, memo: nil, metadata: nil, organization_id: nil, payment_method: nil, payment_terms: nil, project_id: nil, raw: nil, reconcile_status: nil, reference: nil, split_account_id: nil, status: nil, sub_total_amount: nil, tax_amount: nil, total_amount: nil, transaction_at: nil, type: nil, updated_at: nil)
+        sig { params(account_id: T.nilable(::String), category_ids: T.nilable(T::Array[::String]), contacts: T.nilable(T::Array[Models::Shared::AccountingTransactionContact]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), customer_message: T.nilable(::String), exchange_rate: T.nilable(::Float), id: T.nilable(::String), lineitems: T.nilable(T::Array[Models::Shared::AccountingTransactionLineItem]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AccountingTransaction1, ::String, ::Float, T::Boolean)])), memo: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), organization_id: T.nilable(::String), payment_method: T.nilable(::String), payment_terms: T.nilable(::String), project_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reconcile_status: T.nilable(Models::Shared::ReconcileStatus), reference: T.nilable(::String), split_account_id: T.nilable(::String), status: T.nilable(Models::Shared::AccountingTransactionStatus), sub_total_amount: T.nilable(::Float), tax_amount: T.nilable(::Float), total_amount: T.nilable(::Float), transaction_at: T.nilable(::DateTime), type: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(account_id: nil, category_ids: nil, contacts: nil, created_at: nil, currency: nil, customer_message: nil, exchange_rate: nil, id: nil, lineitems: nil, mapped: nil, memo: nil, metadata: nil, organization_id: nil, payment_method: nil, payment_terms: nil, project_id: nil, raw: nil, reconcile_status: nil, reference: nil, split_account_id: nil, status: nil, sub_total_amount: nil, tax_amount: nil, total_amount: nil, transaction_at: nil, type: nil, updated_at: nil)
           @account_id = account_id
           @category_ids = category_ids
           @contacts = contacts
@@ -76,6 +78,7 @@ module UnifiedRubySDK
           @exchange_rate = exchange_rate
           @id = id
           @lineitems = lineitems
+          @mapped = mapped
           @memo = memo
           @metadata = metadata
           @organization_id = organization_id
@@ -107,6 +110,7 @@ module UnifiedRubySDK
           return false unless @exchange_rate == other.exchange_rate
           return false unless @id == other.id
           return false unless @lineitems == other.lineitems
+          return false unless @mapped == other.mapped
           return false unless @memo == other.memo
           return false unless @metadata == other.metadata
           return false unless @organization_id == other.organization_id

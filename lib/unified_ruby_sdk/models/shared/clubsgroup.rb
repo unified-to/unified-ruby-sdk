@@ -38,6 +38,8 @@ module UnifiedRubySDK
         field :is_private, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_private') } }
         # Whether the group is verified
         field :is_verified, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_verified') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ClubsGroup1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # The number of members in the group
         field :member_count, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('member_count') } }
         # The authenticated user's membership status
@@ -59,8 +61,8 @@ module UnifiedRubySDK
         # The group's vanity URL
         field :url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('url') } }
 
-        sig { params(activity_types: T.nilable(T::Array[::String]), address: T.nilable(Models::Shared::PropertyClubsGroupAddress), cover_image_url: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), following_count: T.nilable(::Float), group_type: T.nilable(Models::Shared::GroupType), id: T.nilable(::String), is_admin: T.nilable(T::Boolean), is_featured: T.nilable(T::Boolean), is_owner: T.nilable(T::Boolean), is_private: T.nilable(T::Boolean), is_verified: T.nilable(T::Boolean), member_count: T.nilable(::Float), membership_status: T.nilable(Models::Shared::MembershipStatus), metadata: T.nilable(T::Array[Models::Shared::ClubsMetadata]), name: T.nilable(::String), post_count: T.nilable(::Float), profile_image_url: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), sport_type: T.nilable(Models::Shared::SportType), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
-        def initialize(activity_types: nil, address: nil, cover_image_url: nil, created_at: nil, description: nil, following_count: nil, group_type: nil, id: nil, is_admin: nil, is_featured: nil, is_owner: nil, is_private: nil, is_verified: nil, member_count: nil, membership_status: nil, metadata: nil, name: nil, post_count: nil, profile_image_url: nil, raw: nil, sport_type: nil, updated_at: nil, url: nil)
+        sig { params(activity_types: T.nilable(T::Array[::String]), address: T.nilable(Models::Shared::PropertyClubsGroupAddress), cover_image_url: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), following_count: T.nilable(::Float), group_type: T.nilable(Models::Shared::GroupType), id: T.nilable(::String), is_admin: T.nilable(T::Boolean), is_featured: T.nilable(T::Boolean), is_owner: T.nilable(T::Boolean), is_private: T.nilable(T::Boolean), is_verified: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ClubsGroup1, ::String, ::Float, T::Boolean)])), member_count: T.nilable(::Float), membership_status: T.nilable(Models::Shared::MembershipStatus), metadata: T.nilable(T::Array[Models::Shared::ClubsMetadata]), name: T.nilable(::String), post_count: T.nilable(::Float), profile_image_url: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), sport_type: T.nilable(Models::Shared::SportType), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
+        def initialize(activity_types: nil, address: nil, cover_image_url: nil, created_at: nil, description: nil, following_count: nil, group_type: nil, id: nil, is_admin: nil, is_featured: nil, is_owner: nil, is_private: nil, is_verified: nil, mapped: nil, member_count: nil, membership_status: nil, metadata: nil, name: nil, post_count: nil, profile_image_url: nil, raw: nil, sport_type: nil, updated_at: nil, url: nil)
           @activity_types = activity_types
           @address = address
           @cover_image_url = cover_image_url
@@ -74,6 +76,7 @@ module UnifiedRubySDK
           @is_owner = is_owner
           @is_private = is_private
           @is_verified = is_verified
+          @mapped = mapped
           @member_count = member_count
           @membership_status = membership_status
           @metadata = metadata
@@ -102,6 +105,7 @@ module UnifiedRubySDK
           return false unless @is_owner == other.is_owner
           return false unless @is_private == other.is_private
           return false unless @is_verified == other.is_verified
+          return false unless @mapped == other.mapped
           return false unless @member_count == other.member_count
           return false unless @membership_status == other.membership_status
           return false unless @metadata == other.metadata

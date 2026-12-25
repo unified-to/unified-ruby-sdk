@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :is_unread, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_unread') } }
         # pointer to the Property Listing this conversation is about
         field :listing_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('listing_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyConversation1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # the messages in this conversation, oldest first
         field :messages, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PropertyMessage)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('messages') } }
         # custom field values
@@ -41,8 +43,8 @@ module UnifiedRubySDK
         # when the conversation was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(created_at: T.nilable(::DateTime), guest_email: T.nilable(::String), guest_id: T.nilable(::String), guest_name: T.nilable(::String), guest_phone: T.nilable(::String), id: T.nilable(::String), is_unread: T.nilable(T::Boolean), listing_id: T.nilable(::String), messages: T.nilable(T::Array[Models::Shared::PropertyMessage]), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), reservation_id: T.nilable(::String), source: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(created_at: nil, guest_email: nil, guest_id: nil, guest_name: nil, guest_phone: nil, id: nil, is_unread: nil, listing_id: nil, messages: nil, metadata: nil, raw: nil, reservation_id: nil, source: nil, updated_at: nil)
+        sig { params(created_at: T.nilable(::DateTime), guest_email: T.nilable(::String), guest_id: T.nilable(::String), guest_name: T.nilable(::String), guest_phone: T.nilable(::String), id: T.nilable(::String), is_unread: T.nilable(T::Boolean), listing_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyConversation1, ::String, ::Float, T::Boolean)])), messages: T.nilable(T::Array[Models::Shared::PropertyMessage]), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), reservation_id: T.nilable(::String), source: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(created_at: nil, guest_email: nil, guest_id: nil, guest_name: nil, guest_phone: nil, id: nil, is_unread: nil, listing_id: nil, mapped: nil, messages: nil, metadata: nil, raw: nil, reservation_id: nil, source: nil, updated_at: nil)
           @created_at = created_at
           @guest_email = guest_email
           @guest_id = guest_id
@@ -51,6 +53,7 @@ module UnifiedRubySDK
           @id = id
           @is_unread = is_unread
           @listing_id = listing_id
+          @mapped = mapped
           @messages = messages
           @metadata = metadata
           @raw = raw
@@ -70,6 +73,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @is_unread == other.is_unread
           return false unless @listing_id == other.listing_id
+          return false unless @mapped == other.mapped
           return false unless @messages == other.messages
           return false unless @metadata == other.metadata
           return false unless @raw == other.raw

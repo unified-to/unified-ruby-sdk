@@ -41,6 +41,7 @@ module UnifiedRubySDK
           SUMMARY = new('summary')
           FEES = new('fees')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

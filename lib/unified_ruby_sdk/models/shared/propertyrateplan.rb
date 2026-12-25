@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :is_active, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_active') } }
         # pointer to the Property Listing this rate plan belongs to
         field :listing_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('listing_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyRateplan1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # maximum length of stay, in nights
         field :max_nights, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('max_nights') } }
         # the meals included in the rate
@@ -49,8 +51,8 @@ module UnifiedRubySDK
         # when the rate plan was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(cancellation_policy: T.nilable(::String), code: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), is_active: T.nilable(T::Boolean), listing_id: T.nilable(::String), max_nights: T.nilable(::Float), meal_plan: T.nilable(Models::Shared::MealPlan), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), min_nights: T.nilable(::Float), name: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_price_amount: T.nilable(::Float), unittype_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(cancellation_policy: nil, code: nil, created_at: nil, currency: nil, description: nil, id: nil, is_active: nil, listing_id: nil, max_nights: nil, meal_plan: nil, metadata: nil, min_nights: nil, name: nil, parent_id: nil, raw: nil, start_price_amount: nil, unittype_id: nil, updated_at: nil)
+        sig { params(cancellation_policy: T.nilable(::String), code: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), is_active: T.nilable(T::Boolean), listing_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyRateplan1, ::String, ::Float, T::Boolean)])), max_nights: T.nilable(::Float), meal_plan: T.nilable(Models::Shared::MealPlan), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), min_nights: T.nilable(::Float), name: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_price_amount: T.nilable(::Float), unittype_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(cancellation_policy: nil, code: nil, created_at: nil, currency: nil, description: nil, id: nil, is_active: nil, listing_id: nil, mapped: nil, max_nights: nil, meal_plan: nil, metadata: nil, min_nights: nil, name: nil, parent_id: nil, raw: nil, start_price_amount: nil, unittype_id: nil, updated_at: nil)
           @cancellation_policy = cancellation_policy
           @code = code
           @created_at = created_at
@@ -59,6 +61,7 @@ module UnifiedRubySDK
           @id = id
           @is_active = is_active
           @listing_id = listing_id
+          @mapped = mapped
           @max_nights = max_nights
           @meal_plan = meal_plan
           @metadata = metadata
@@ -82,6 +85,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @is_active == other.is_active
           return false unless @listing_id == other.listing_id
+          return false unless @mapped == other.mapped
           return false unless @max_nights == other.max_nights
           return false unless @meal_plan == other.meal_plan
           return false unless @metadata == other.metadata

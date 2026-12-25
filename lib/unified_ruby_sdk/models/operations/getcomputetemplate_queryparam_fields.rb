@@ -30,6 +30,7 @@ module UnifiedRubySDK
           LAST_USED_AT = new('last_used_at')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

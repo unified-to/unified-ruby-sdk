@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # whether the matter is billable
         field :is_billable, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_billable') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::LegalMatter1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::LegalMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # the matter name
@@ -63,8 +65,8 @@ module UnifiedRubySDK
         # other HR Employees assigned to this matter
         field :user_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_ids') } }
 
-        sig { params(billing_method: T.nilable(Models::Shared::BillingMethod), client_reference: T.nilable(::String), closed_at: T.nilable(::DateTime), company_ids: T.nilable(T::Array[::String]), contact_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), is_billable: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::LegalMetadata]), name: T.nilable(::String), number: T.nilable(::String), opened_at: T.nilable(::DateTime), originating_user_id: T.nilable(::String), parties: T.nilable(T::Array[Models::Shared::LegalParty]), pending_at: T.nilable(::DateTime), practicearea_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), stage: T.nilable(::String), status: T.nilable(Models::Shared::LegalMatterStatus), statute_of_limitations_at: T.nilable(::DateTime), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), user_ids: T.nilable(T::Array[::String])).void }
-        def initialize(billing_method: nil, client_reference: nil, closed_at: nil, company_ids: nil, contact_ids: nil, created_at: nil, currency: nil, description: nil, id: nil, is_billable: nil, metadata: nil, name: nil, number: nil, opened_at: nil, originating_user_id: nil, parties: nil, pending_at: nil, practicearea_id: nil, raw: nil, stage: nil, status: nil, statute_of_limitations_at: nil, updated_at: nil, user_id: nil, user_ids: nil)
+        sig { params(billing_method: T.nilable(Models::Shared::BillingMethod), client_reference: T.nilable(::String), closed_at: T.nilable(::DateTime), company_ids: T.nilable(T::Array[::String]), contact_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), is_billable: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::LegalMatter1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::LegalMetadata]), name: T.nilable(::String), number: T.nilable(::String), opened_at: T.nilable(::DateTime), originating_user_id: T.nilable(::String), parties: T.nilable(T::Array[Models::Shared::LegalParty]), pending_at: T.nilable(::DateTime), practicearea_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), stage: T.nilable(::String), status: T.nilable(Models::Shared::LegalMatterStatus), statute_of_limitations_at: T.nilable(::DateTime), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), user_ids: T.nilable(T::Array[::String])).void }
+        def initialize(billing_method: nil, client_reference: nil, closed_at: nil, company_ids: nil, contact_ids: nil, created_at: nil, currency: nil, description: nil, id: nil, is_billable: nil, mapped: nil, metadata: nil, name: nil, number: nil, opened_at: nil, originating_user_id: nil, parties: nil, pending_at: nil, practicearea_id: nil, raw: nil, stage: nil, status: nil, statute_of_limitations_at: nil, updated_at: nil, user_id: nil, user_ids: nil)
           @billing_method = billing_method
           @client_reference = client_reference
           @closed_at = closed_at
@@ -75,6 +77,7 @@ module UnifiedRubySDK
           @description = description
           @id = id
           @is_billable = is_billable
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @number = number
@@ -105,6 +108,7 @@ module UnifiedRubySDK
           return false unless @description == other.description
           return false unless @id == other.id
           return false unless @is_billable == other.is_billable
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @number == other.number

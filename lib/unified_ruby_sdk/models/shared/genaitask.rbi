@@ -26,6 +26,8 @@ class UnifiedRubySDK::Models::Shared::GenaiTask
   def lines_added=(str_); end
   def lines_deleted(); end
   def lines_deleted=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def messages(); end
   def messages=(str_); end
   def model_id(); end

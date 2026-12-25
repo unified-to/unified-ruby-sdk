@@ -32,6 +32,8 @@ class UnifiedRubySDK::Models::Shared::VerificationPackage
   def id=(str_); end
   def info_url(); end
   def info_url=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def max_score(); end
   def max_score=(str_); end
   def metadata(); end

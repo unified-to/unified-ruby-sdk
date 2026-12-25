@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :due_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('due_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
         # Unique identifier for the goal
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HealthcareGoal1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HealthcareMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Human-readable description of the goal
@@ -43,14 +45,15 @@ module UnifiedRubySDK
         # When the goal record was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(achievement_status: T.nilable(Models::Shared::AchievementStatus), codes: T.nilable(T::Array[Models::Shared::HealthcareCode]), condition_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), due_at: T.nilable(::DateTime), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), name: T.nilable(::String), notes: T.nilable(::String), patient_id: T.nilable(::String), practitioner_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::HealthcareGoalStatus), updated_at: T.nilable(::DateTime)).void }
-        def initialize(achievement_status: nil, codes: nil, condition_ids: nil, created_at: nil, due_at: nil, id: nil, metadata: nil, name: nil, notes: nil, patient_id: nil, practitioner_id: nil, raw: nil, start_at: nil, status: nil, updated_at: nil)
+        sig { params(achievement_status: T.nilable(Models::Shared::AchievementStatus), codes: T.nilable(T::Array[Models::Shared::HealthcareCode]), condition_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), due_at: T.nilable(::DateTime), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HealthcareGoal1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), name: T.nilable(::String), notes: T.nilable(::String), patient_id: T.nilable(::String), practitioner_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::HealthcareGoalStatus), updated_at: T.nilable(::DateTime)).void }
+        def initialize(achievement_status: nil, codes: nil, condition_ids: nil, created_at: nil, due_at: nil, id: nil, mapped: nil, metadata: nil, name: nil, notes: nil, patient_id: nil, practitioner_id: nil, raw: nil, start_at: nil, status: nil, updated_at: nil)
           @achievement_status = achievement_status
           @codes = codes
           @condition_ids = condition_ids
           @created_at = created_at
           @due_at = due_at
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @notes = notes
@@ -71,6 +74,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @due_at == other.due_at
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @notes == other.notes

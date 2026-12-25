@@ -19,6 +19,7 @@ module UnifiedRubySDK
           AUDIENCE_COUNT_MAX = new('audience_count_max')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

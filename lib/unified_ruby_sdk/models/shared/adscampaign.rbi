@@ -44,6 +44,8 @@ class UnifiedRubySDK::Models::Shared::AdsCampaign
   def kpi=(str_); end
   def labels(); end
   def labels=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

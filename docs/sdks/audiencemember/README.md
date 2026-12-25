@@ -25,7 +25,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.audiencemember.create_ads_audiencemember(ads_audiencemember: Models::Shared::AdsAudiencemember.new(
   action: Models::Shared::Action::ADD,
   created_at: DateTime.iso8601('2021-05-06T13:32:24.653Z'),
-  id: '0f4b777f-bd33-4836-b6f6-39b44a717017',
+  id: '87407730-9a1f-4628-b584-ced4c3d1d456',
   is_hashed: false,
   member_count: 4.0,
   members: [
@@ -79,7 +79,7 @@ res = s.audiencemember.create_ads_audiencemember(ads_audiencemember: Models::Sha
     ),
   ],
   metadata: [],
-  updated_at: DateTime.iso8601('2025-07-09T23:45:27.761Z')
+  updated_at: DateTime.iso8601('2025-07-10T16:48:43.121Z')
 ), connection_id: '<id>')
 
 unless res.ads_audiencemember.nil?

@@ -42,6 +42,7 @@ module UnifiedRubySDK
           OPTIMIZATION_SCORE = new('optimization_score')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :gpu_model, Crystalline::Nilable.new(Models::Shared::GpuModel), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('gpu_model'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::GpuModel, true) } }
         # Unique identifier for the GPU or instance type (vendor SKU)
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ComputeGputype1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # System memory in MiB
         field :memory_mb, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('memory_mb') } }
 
@@ -47,8 +49,8 @@ module UnifiedRubySDK
         # When the GPU type was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(architecture: T.nilable(Models::Shared::Architecture), availability: T.nilable(T::Array[Models::Shared::ComputeAvailability]), cpu_count: T.nilable(::Float), created_at: T.nilable(::DateTime), disk_mb: T.nilable(::Float), gpu_count: T.nilable(::Float), gpu_manufacturer: T.nilable(Models::Shared::GpuManufacturer), gpu_memory_mb: T.nilable(::Float), gpu_model: T.nilable(Models::Shared::GpuModel), id: T.nilable(::String), memory_mb: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), prices: T.nilable(T::Array[Models::Shared::ComputePrice]), raw: T.nilable(T::Hash[::Symbol, ::Object]), sku: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(architecture: nil, availability: nil, cpu_count: nil, created_at: nil, disk_mb: nil, gpu_count: nil, gpu_manufacturer: nil, gpu_memory_mb: nil, gpu_model: nil, id: nil, memory_mb: nil, metadata: nil, name: nil, prices: nil, raw: nil, sku: nil, updated_at: nil)
+        sig { params(architecture: T.nilable(Models::Shared::Architecture), availability: T.nilable(T::Array[Models::Shared::ComputeAvailability]), cpu_count: T.nilable(::Float), created_at: T.nilable(::DateTime), disk_mb: T.nilable(::Float), gpu_count: T.nilable(::Float), gpu_manufacturer: T.nilable(Models::Shared::GpuManufacturer), gpu_memory_mb: T.nilable(::Float), gpu_model: T.nilable(Models::Shared::GpuModel), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ComputeGputype1, ::String, ::Float, T::Boolean)])), memory_mb: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), prices: T.nilable(T::Array[Models::Shared::ComputePrice]), raw: T.nilable(T::Hash[::Symbol, ::Object]), sku: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(architecture: nil, availability: nil, cpu_count: nil, created_at: nil, disk_mb: nil, gpu_count: nil, gpu_manufacturer: nil, gpu_memory_mb: nil, gpu_model: nil, id: nil, mapped: nil, memory_mb: nil, metadata: nil, name: nil, prices: nil, raw: nil, sku: nil, updated_at: nil)
           @architecture = architecture
           @availability = availability
           @cpu_count = cpu_count
@@ -59,6 +61,7 @@ module UnifiedRubySDK
           @gpu_memory_mb = gpu_memory_mb
           @gpu_model = gpu_model
           @id = id
+          @mapped = mapped
           @memory_mb = memory_mb
           @metadata = metadata
           @name = name
@@ -81,6 +84,7 @@ module UnifiedRubySDK
           return false unless @gpu_memory_mb == other.gpu_memory_mb
           return false unless @gpu_model == other.gpu_model
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @memory_mb == other.memory_mb
           return false unless @metadata == other.metadata
           return false unless @name == other.name

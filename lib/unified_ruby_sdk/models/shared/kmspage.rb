@@ -26,6 +26,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :is_active, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_active') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::KmsPage1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::KmsPageMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -43,8 +45,8 @@ module UnifiedRubySDK
 
         field :web_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('web_url') } }
 
-        sig { params(type: Models::Shared::KmsPageType, content: T.nilable(::String), created_at: T.nilable(::DateTime), download_url: T.nilable(::String), has_children: T.nilable(T::Boolean), id: T.nilable(::String), is_active: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::KmsPageMetadata]), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), space_id: T.nilable(::String), title: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), web_url: T.nilable(::String)).void }
-        def initialize(type:, content: nil, created_at: nil, download_url: nil, has_children: nil, id: nil, is_active: nil, metadata: nil, parent_id: nil, raw: nil, space_id: nil, title: nil, updated_at: nil, user_id: nil, web_url: nil)
+        sig { params(type: Models::Shared::KmsPageType, content: T.nilable(::String), created_at: T.nilable(::DateTime), download_url: T.nilable(::String), has_children: T.nilable(T::Boolean), id: T.nilable(::String), is_active: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::KmsPage1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::KmsPageMetadata]), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), space_id: T.nilable(::String), title: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), web_url: T.nilable(::String)).void }
+        def initialize(type:, content: nil, created_at: nil, download_url: nil, has_children: nil, id: nil, is_active: nil, mapped: nil, metadata: nil, parent_id: nil, raw: nil, space_id: nil, title: nil, updated_at: nil, user_id: nil, web_url: nil)
           @type = type
           @content = content
           @created_at = created_at
@@ -52,6 +54,7 @@ module UnifiedRubySDK
           @has_children = has_children
           @id = id
           @is_active = is_active
+          @mapped = mapped
           @metadata = metadata
           @parent_id = parent_id
           @raw = raw
@@ -72,6 +75,7 @@ module UnifiedRubySDK
           return false unless @has_children == other.has_children
           return false unless @id == other.id
           return false unless @is_active == other.is_active
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @parent_id == other.parent_id
           return false unless @raw == other.raw

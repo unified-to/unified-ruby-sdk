@@ -18,6 +18,8 @@ class UnifiedRubySDK::Models::Shared::AffiliateReport
   def id=(str_); end
   def item_id(); end
   def item_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def metrics(); end

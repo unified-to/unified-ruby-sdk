@@ -18,6 +18,8 @@ class UnifiedRubySDK::Models::Shared::GenaiAgent
   def instructions=(str_); end
   def is_active(); end
   def is_active=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def model_id(); end
   def model_id=(str_); end
   def name(); end

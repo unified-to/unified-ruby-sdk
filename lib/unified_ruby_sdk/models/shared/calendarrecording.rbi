@@ -18,6 +18,8 @@ class UnifiedRubySDK::Models::Shared::CalendarRecording
   def expires_at=(str_); end
   def id(); end
   def id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def media(); end
   def media=(str_); end
   def metadata(); end

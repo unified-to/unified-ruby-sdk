@@ -30,11 +30,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.practicearea.create_legal_practicearea(legal_practicearea: Models::Shared::LegalPracticearea.new(
   code: 'TLV',
   created_at: DateTime.iso8601('2023-01-28T21:00:26.264Z'),
-  id: '4e4dd8ca-e44c-4e93-b233-f80802677562',
+  id: '625371a7-90bc-4727-a64c-946028685328',
   metadata: [],
   name: 'advanced Law',
   type: Models::Shared::LegalPracticeareaType::EDUCATION,
-  updated_at: DateTime.iso8601('2025-10-10T23:22:56.982Z')
+  updated_at: DateTime.iso8601('2025-10-11T15:17:55.718Z')
 ), connection_id: '<id>')
 
 unless res.legal_practicearea.nil?
@@ -170,11 +170,11 @@ req = Models::Operations::PatchLegalPracticeareaRequest.new(
   legal_practicearea: Models::Shared::LegalPracticearea.new(
     code: 'TLV',
     created_at: DateTime.iso8601('2023-01-28T21:00:26.264Z'),
-    id: '34e50dae-580c-41ec-8233-e3d49c544105',
+    id: 'df66882d-3e95-4c2f-9d12-dea0e9eb490d',
     metadata: [],
     name: 'advanced Law',
     type: Models::Shared::LegalPracticeareaType::EDUCATION,
-    updated_at: DateTime.iso8601('2025-10-10T23:22:56.984Z')
+    updated_at: DateTime.iso8601('2025-10-11T15:17:55.722Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -266,11 +266,11 @@ req = Models::Operations::UpdateLegalPracticeareaRequest.new(
   legal_practicearea: Models::Shared::LegalPracticearea.new(
     code: 'TLV',
     created_at: DateTime.iso8601('2023-01-28T21:00:26.264Z'),
-    id: '34e50dae-580c-41ec-8233-e3d49c544105',
+    id: 'df66882d-3e95-4c2f-9d12-dea0e9eb490d',
     metadata: [],
     name: 'advanced Law',
     type: Models::Shared::LegalPracticeareaType::EDUCATION,
-    updated_at: DateTime.iso8601('2025-10-10T23:22:56.984Z')
+    updated_at: DateTime.iso8601('2025-10-11T15:17:55.722Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :filename, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('filename') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HrisDocument1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -35,14 +37,15 @@ module UnifiedRubySDK
         # pointer to the HR Employee object that owns this document (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(company_id: T.nilable(::String), created_at: T.nilable(::DateTime), document_data: T.nilable(::String), document_url: T.nilable(::String), filename: T.nilable(::String), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::HrisDocumentType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
-        def initialize(company_id: nil, created_at: nil, document_data: nil, document_url: nil, filename: nil, id: nil, metadata: nil, raw: nil, type: nil, updated_at: nil, user_id: nil)
+        sig { params(company_id: T.nilable(::String), created_at: T.nilable(::DateTime), document_data: T.nilable(::String), document_url: T.nilable(::String), filename: T.nilable(::String), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HrisDocument1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::HrisDocumentType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
+        def initialize(company_id: nil, created_at: nil, document_data: nil, document_url: nil, filename: nil, id: nil, mapped: nil, metadata: nil, raw: nil, type: nil, updated_at: nil, user_id: nil)
           @company_id = company_id
           @created_at = created_at
           @document_data = document_data
           @document_url = document_url
           @filename = filename
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @raw = raw
           @type = type
@@ -59,6 +62,7 @@ module UnifiedRubySDK
           return false unless @document_url == other.document_url
           return false unless @filename == other.filename
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @raw == other.raw
           return false unless @type == other.type

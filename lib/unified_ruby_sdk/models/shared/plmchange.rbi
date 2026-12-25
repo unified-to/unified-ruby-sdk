@@ -26,6 +26,8 @@ class UnifiedRubySDK::Models::Shared::PlmChange
   def id=(str_); end
   def implemented_at(); end
   def implemented_at=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

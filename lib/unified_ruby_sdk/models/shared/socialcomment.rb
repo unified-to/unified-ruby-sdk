@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :is_from_profile, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_from_profile') } }
         # True if the comment is hidden or held for moderation
         field :is_hidden, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_hidden') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::SocialComment1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metrics, Crystalline::Nilable.new(Models::Shared::PropertySocialCommentMetrics), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metrics') } }
         # Set when this comment is a reply; the id of the comment being replied to
@@ -45,8 +47,8 @@ module UnifiedRubySDK
         # Permalink to the comment, when available
         field :url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('url') } }
 
-        sig { params(author_avatar_url: T.nilable(::String), author_identifier: T.nilable(::String), author_name: T.nilable(::String), author_username: T.nilable(::String), content: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), is_deleted: T.nilable(T::Boolean), is_from_profile: T.nilable(T::Boolean), is_hidden: T.nilable(T::Boolean), metrics: T.nilable(Models::Shared::PropertySocialCommentMetrics), parent_id: T.nilable(::String), post_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
-        def initialize(author_avatar_url: nil, author_identifier: nil, author_name: nil, author_username: nil, content: nil, created_at: nil, id: nil, is_deleted: nil, is_from_profile: nil, is_hidden: nil, metrics: nil, parent_id: nil, post_id: nil, raw: nil, updated_at: nil, url: nil)
+        sig { params(author_avatar_url: T.nilable(::String), author_identifier: T.nilable(::String), author_name: T.nilable(::String), author_username: T.nilable(::String), content: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), is_deleted: T.nilable(T::Boolean), is_from_profile: T.nilable(T::Boolean), is_hidden: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::SocialComment1, ::String, ::Float, T::Boolean)])), metrics: T.nilable(Models::Shared::PropertySocialCommentMetrics), parent_id: T.nilable(::String), post_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
+        def initialize(author_avatar_url: nil, author_identifier: nil, author_name: nil, author_username: nil, content: nil, created_at: nil, id: nil, is_deleted: nil, is_from_profile: nil, is_hidden: nil, mapped: nil, metrics: nil, parent_id: nil, post_id: nil, raw: nil, updated_at: nil, url: nil)
           @author_avatar_url = author_avatar_url
           @author_identifier = author_identifier
           @author_name = author_name
@@ -57,6 +59,7 @@ module UnifiedRubySDK
           @is_deleted = is_deleted
           @is_from_profile = is_from_profile
           @is_hidden = is_hidden
+          @mapped = mapped
           @metrics = metrics
           @parent_id = parent_id
           @post_id = post_id
@@ -78,6 +81,7 @@ module UnifiedRubySDK
           return false unless @is_deleted == other.is_deleted
           return false unless @is_from_profile == other.is_from_profile
           return false unless @is_hidden == other.is_hidden
+          return false unless @mapped == other.mapped
           return false unless @metrics == other.metrics
           return false unless @parent_id == other.parent_id
           return false unless @post_id == other.post_id

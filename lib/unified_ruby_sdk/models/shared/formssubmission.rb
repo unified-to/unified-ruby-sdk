@@ -20,6 +20,8 @@ module UnifiedRubySDK
         field :created_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('created_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::FormsSubmission1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::FormsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -31,12 +33,13 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(answers: T::Array[Models::Shared::FormAnswer], form_id: ::String, created_at: T.nilable(::DateTime), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::FormsMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), respondent_email: T.nilable(::String), respondent_name: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(answers:, form_id:, created_at: nil, id: nil, metadata: nil, raw: nil, respondent_email: nil, respondent_name: nil, updated_at: nil)
+        sig { params(answers: T::Array[Models::Shared::FormAnswer], form_id: ::String, created_at: T.nilable(::DateTime), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::FormsSubmission1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::FormsMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), respondent_email: T.nilable(::String), respondent_name: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(answers:, form_id:, created_at: nil, id: nil, mapped: nil, metadata: nil, raw: nil, respondent_email: nil, respondent_name: nil, updated_at: nil)
           @answers = answers
           @form_id = form_id
           @created_at = created_at
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @raw = raw
           @respondent_email = respondent_email
@@ -51,6 +54,7 @@ module UnifiedRubySDK
           return false unless @form_id == other.form_id
           return false unless @created_at == other.created_at
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @raw == other.raw
           return false unless @respondent_email == other.respondent_email

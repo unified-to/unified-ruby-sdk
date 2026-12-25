@@ -28,6 +28,8 @@ class UnifiedRubySDK::Models::Shared::SocialComment
   def is_from_profile=(str_); end
   def is_hidden(); end
   def is_hidden=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metrics(); end
   def metrics=(str_); end
   def parent_id(); end

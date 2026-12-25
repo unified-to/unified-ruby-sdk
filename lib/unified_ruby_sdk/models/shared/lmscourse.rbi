@@ -30,6 +30,8 @@ class UnifiedRubySDK::Models::Shared::LmsCourse
   def is_private=(str_); end
   def languages(); end
   def languages=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def media(); end
   def media=(str_); end
   def metadata(); end

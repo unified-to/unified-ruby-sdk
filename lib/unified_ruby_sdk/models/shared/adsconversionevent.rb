@@ -56,6 +56,8 @@ module UnifiedRubySDK
         field :last_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_name') } }
         # Platform lead-form response the conversion came from (LinkedIn leadGenFormResponse, Meta lead_id) (reference to CrmLead)
         field :lead_identifier, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lead_identifier') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AdsConversionevent1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Platform event name, for custom events or when no category fits (e.g. Meta custom event name); overrides category
@@ -85,8 +87,8 @@ module UnifiedRubySDK
 
         field :value_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('value_amount') } }
 
-        sig { params(ad_personalization_consent: T.nilable(Models::Shared::AdsConversioneventAdPersonalizationConsent), ad_user_data_consent: T.nilable(Models::Shared::AdsConversioneventAdUserDataConsent), browser_identifier: T.nilable(::String), call_started_at: T.nilable(::DateTime), category: T.nilable(Models::Shared::AdsConversioneventCategory), click_identifier: T.nilable(::String), click_identifier_type: T.nilable(Models::Shared::ClickIdentifierType), company_name: T.nilable(::String), conversion_id: T.nilable(::String), country: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), emails: T.nilable(T::Array[::String]), event_identifier: T.nilable(::String), external_identifiers: T.nilable(T::Array[::String]), first_name: T.nilable(::String), id: T.nilable(::String), ip_address: T.nilable(::String), items: T.nilable(T::Array[Models::Shared::AdsConversioneventItem]), job_title: T.nilable(::String), last_name: T.nilable(::String), lead_identifier: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), occurred_at: T.nilable(::DateTime), order_identifier: T.nilable(::String), organization_id: T.nilable(::String), postal_code: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), source: T.nilable(Models::Shared::Source), source_url: T.nilable(::String), telephones: T.nilable(T::Array[::String]), type: T.nilable(Models::Shared::AdsConversioneventType), updated_at: T.nilable(::DateTime), user_agent: T.nilable(::String), value_amount: T.nilable(::Float)).void }
-        def initialize(ad_personalization_consent: nil, ad_user_data_consent: nil, browser_identifier: nil, call_started_at: nil, category: nil, click_identifier: nil, click_identifier_type: nil, company_name: nil, conversion_id: nil, country: nil, created_at: nil, currency: nil, emails: nil, event_identifier: nil, external_identifiers: nil, first_name: nil, id: nil, ip_address: nil, items: nil, job_title: nil, last_name: nil, lead_identifier: nil, metadata: nil, name: nil, occurred_at: nil, order_identifier: nil, organization_id: nil, postal_code: nil, raw: nil, source: nil, source_url: nil, telephones: nil, type: nil, updated_at: nil, user_agent: nil, value_amount: nil)
+        sig { params(ad_personalization_consent: T.nilable(Models::Shared::AdsConversioneventAdPersonalizationConsent), ad_user_data_consent: T.nilable(Models::Shared::AdsConversioneventAdUserDataConsent), browser_identifier: T.nilable(::String), call_started_at: T.nilable(::DateTime), category: T.nilable(Models::Shared::AdsConversioneventCategory), click_identifier: T.nilable(::String), click_identifier_type: T.nilable(Models::Shared::ClickIdentifierType), company_name: T.nilable(::String), conversion_id: T.nilable(::String), country: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), emails: T.nilable(T::Array[::String]), event_identifier: T.nilable(::String), external_identifiers: T.nilable(T::Array[::String]), first_name: T.nilable(::String), id: T.nilable(::String), ip_address: T.nilable(::String), items: T.nilable(T::Array[Models::Shared::AdsConversioneventItem]), job_title: T.nilable(::String), last_name: T.nilable(::String), lead_identifier: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AdsConversionevent1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), occurred_at: T.nilable(::DateTime), order_identifier: T.nilable(::String), organization_id: T.nilable(::String), postal_code: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), source: T.nilable(Models::Shared::Source), source_url: T.nilable(::String), telephones: T.nilable(T::Array[::String]), type: T.nilable(Models::Shared::AdsConversioneventType), updated_at: T.nilable(::DateTime), user_agent: T.nilable(::String), value_amount: T.nilable(::Float)).void }
+        def initialize(ad_personalization_consent: nil, ad_user_data_consent: nil, browser_identifier: nil, call_started_at: nil, category: nil, click_identifier: nil, click_identifier_type: nil, company_name: nil, conversion_id: nil, country: nil, created_at: nil, currency: nil, emails: nil, event_identifier: nil, external_identifiers: nil, first_name: nil, id: nil, ip_address: nil, items: nil, job_title: nil, last_name: nil, lead_identifier: nil, mapped: nil, metadata: nil, name: nil, occurred_at: nil, order_identifier: nil, organization_id: nil, postal_code: nil, raw: nil, source: nil, source_url: nil, telephones: nil, type: nil, updated_at: nil, user_agent: nil, value_amount: nil)
           @ad_personalization_consent = ad_personalization_consent
           @ad_user_data_consent = ad_user_data_consent
           @browser_identifier = browser_identifier
@@ -109,6 +111,7 @@ module UnifiedRubySDK
           @job_title = job_title
           @last_name = last_name
           @lead_identifier = lead_identifier
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @occurred_at = occurred_at
@@ -150,6 +153,7 @@ module UnifiedRubySDK
           return false unless @job_title == other.job_title
           return false unless @last_name == other.last_name
           return false unless @lead_identifier == other.lead_identifier
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @occurred_at == other.occurred_at

@@ -54,6 +54,8 @@ module UnifiedRubySDK
         field :latitude, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('latitude') } }
         # longitude of the listing
         field :longitude, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('longitude') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyListing1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # maximum length of stay, in nights
         field :max_nights, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('max_nights') } }
         # maximum number of guests
@@ -85,8 +87,8 @@ module UnifiedRubySDK
         # the listing URL
         field :web_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('web_url') } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyPropertyListingAddress), amenities: T.nilable(T::Array[::String]), bathrooms: T.nilable(::Float), bedrooms: T.nilable(::Float), beds: T.nilable(::Float), cancellation_policy: T.nilable(::String), channels: T.nilable(T::Array[Models::Shared::PropertyChannel]), check_in_end_time: T.nilable(::String), check_in_start_time: T.nilable(::String), check_out_time: T.nilable(::String), cleaning_fee_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), house_rules: T.nilable(::String), id: T.nilable(::String), image_urls: T.nilable(T::Array[::String]), internal_name: T.nilable(::String), is_active: T.nilable(T::Boolean), latitude: T.nilable(::Float), longitude: T.nilable(::Float), max_nights: T.nilable(::Float), max_occupancy: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), min_nights: T.nilable(::Float), name: T.nilable(::String), owner_user_ids: T.nilable(T::Array[::String]), rating: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), review_count: T.nilable(::Float), start_price_amount: T.nilable(::Float), timezone: T.nilable(::String), type: T.nilable(Models::Shared::PropertyListingType), unittype_ids: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String)).void }
-        def initialize(address: nil, amenities: nil, bathrooms: nil, bedrooms: nil, beds: nil, cancellation_policy: nil, channels: nil, check_in_end_time: nil, check_in_start_time: nil, check_out_time: nil, cleaning_fee_amount: nil, created_at: nil, currency: nil, description: nil, house_rules: nil, id: nil, image_urls: nil, internal_name: nil, is_active: nil, latitude: nil, longitude: nil, max_nights: nil, max_occupancy: nil, metadata: nil, min_nights: nil, name: nil, owner_user_ids: nil, rating: nil, raw: nil, review_count: nil, start_price_amount: nil, timezone: nil, type: nil, unittype_ids: nil, updated_at: nil, web_url: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyPropertyListingAddress), amenities: T.nilable(T::Array[::String]), bathrooms: T.nilable(::Float), bedrooms: T.nilable(::Float), beds: T.nilable(::Float), cancellation_policy: T.nilable(::String), channels: T.nilable(T::Array[Models::Shared::PropertyChannel]), check_in_end_time: T.nilable(::String), check_in_start_time: T.nilable(::String), check_out_time: T.nilable(::String), cleaning_fee_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), house_rules: T.nilable(::String), id: T.nilable(::String), image_urls: T.nilable(T::Array[::String]), internal_name: T.nilable(::String), is_active: T.nilable(T::Boolean), latitude: T.nilable(::Float), longitude: T.nilable(::Float), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyListing1, ::String, ::Float, T::Boolean)])), max_nights: T.nilable(::Float), max_occupancy: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), min_nights: T.nilable(::Float), name: T.nilable(::String), owner_user_ids: T.nilable(T::Array[::String]), rating: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), review_count: T.nilable(::Float), start_price_amount: T.nilable(::Float), timezone: T.nilable(::String), type: T.nilable(Models::Shared::PropertyListingType), unittype_ids: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String)).void }
+        def initialize(address: nil, amenities: nil, bathrooms: nil, bedrooms: nil, beds: nil, cancellation_policy: nil, channels: nil, check_in_end_time: nil, check_in_start_time: nil, check_out_time: nil, cleaning_fee_amount: nil, created_at: nil, currency: nil, description: nil, house_rules: nil, id: nil, image_urls: nil, internal_name: nil, is_active: nil, latitude: nil, longitude: nil, mapped: nil, max_nights: nil, max_occupancy: nil, metadata: nil, min_nights: nil, name: nil, owner_user_ids: nil, rating: nil, raw: nil, review_count: nil, start_price_amount: nil, timezone: nil, type: nil, unittype_ids: nil, updated_at: nil, web_url: nil)
           @address = address
           @amenities = amenities
           @bathrooms = bathrooms
@@ -108,6 +110,7 @@ module UnifiedRubySDK
           @is_active = is_active
           @latitude = latitude
           @longitude = longitude
+          @mapped = mapped
           @max_nights = max_nights
           @max_occupancy = max_occupancy
           @metadata = metadata
@@ -149,6 +152,7 @@ module UnifiedRubySDK
           return false unless @is_active == other.is_active
           return false unless @latitude == other.latitude
           return false unless @longitude == other.longitude
+          return false unless @mapped == other.mapped
           return false unless @max_nights == other.max_nights
           return false unless @max_occupancy == other.max_occupancy
           return false unless @metadata == other.metadata

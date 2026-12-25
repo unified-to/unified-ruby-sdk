@@ -36,6 +36,8 @@ module UnifiedRubySDK
         field :location_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('location_id') } }
         # device manufacturer
         field :manufacturer, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('manufacturer') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HrisDevice1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # device model
@@ -55,8 +57,8 @@ module UnifiedRubySDK
         # device version
         field :version, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('version') } }
 
-        sig { params(admin_user_ids: T.nilable(T::Array[::String]), asset_tag: T.nilable(::String), created_at: T.nilable(::DateTime), has_antivirus: T.nilable(T::Boolean), has_firewall: T.nilable(T::Boolean), has_hd_encrypted: T.nilable(T::Boolean), has_password_manager: T.nilable(T::Boolean), has_screenlock: T.nilable(T::Boolean), id: T.nilable(::String), is_missing: T.nilable(T::Boolean), location_id: T.nilable(::String), manufacturer: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), model: T.nilable(::String), name: T.nilable(::String), os: T.nilable(::String), os_version: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), user_ids: T.nilable(T::Array[::String]), version: T.nilable(::String)).void }
-        def initialize(admin_user_ids: nil, asset_tag: nil, created_at: nil, has_antivirus: nil, has_firewall: nil, has_hd_encrypted: nil, has_password_manager: nil, has_screenlock: nil, id: nil, is_missing: nil, location_id: nil, manufacturer: nil, metadata: nil, model: nil, name: nil, os: nil, os_version: nil, raw: nil, updated_at: nil, user_ids: nil, version: nil)
+        sig { params(admin_user_ids: T.nilable(T::Array[::String]), asset_tag: T.nilable(::String), created_at: T.nilable(::DateTime), has_antivirus: T.nilable(T::Boolean), has_firewall: T.nilable(T::Boolean), has_hd_encrypted: T.nilable(T::Boolean), has_password_manager: T.nilable(T::Boolean), has_screenlock: T.nilable(T::Boolean), id: T.nilable(::String), is_missing: T.nilable(T::Boolean), location_id: T.nilable(::String), manufacturer: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HrisDevice1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), model: T.nilable(::String), name: T.nilable(::String), os: T.nilable(::String), os_version: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), user_ids: T.nilable(T::Array[::String]), version: T.nilable(::String)).void }
+        def initialize(admin_user_ids: nil, asset_tag: nil, created_at: nil, has_antivirus: nil, has_firewall: nil, has_hd_encrypted: nil, has_password_manager: nil, has_screenlock: nil, id: nil, is_missing: nil, location_id: nil, manufacturer: nil, mapped: nil, metadata: nil, model: nil, name: nil, os: nil, os_version: nil, raw: nil, updated_at: nil, user_ids: nil, version: nil)
           @admin_user_ids = admin_user_ids
           @asset_tag = asset_tag
           @created_at = created_at
@@ -69,6 +71,7 @@ module UnifiedRubySDK
           @is_missing = is_missing
           @location_id = location_id
           @manufacturer = manufacturer
+          @mapped = mapped
           @metadata = metadata
           @model = model
           @name = name
@@ -95,6 +98,7 @@ module UnifiedRubySDK
           return false unless @is_missing == other.is_missing
           return false unless @location_id == other.location_id
           return false unless @manufacturer == other.manufacturer
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @model == other.model
           return false unless @name == other.name

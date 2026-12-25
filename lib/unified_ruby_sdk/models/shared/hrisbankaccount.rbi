@@ -34,6 +34,8 @@ class UnifiedRubySDK::Models::Shared::HrisBankaccount
   def id=(str_); end
   def is_primary(); end
   def is_primary=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

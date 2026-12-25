@@ -22,6 +22,7 @@ module UnifiedRubySDK
           PRICE_CURRENCY = new('price_currency')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

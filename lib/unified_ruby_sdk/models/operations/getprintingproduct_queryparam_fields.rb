@@ -27,6 +27,7 @@ module UnifiedRubySDK
           VARIANTS = new('variants')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

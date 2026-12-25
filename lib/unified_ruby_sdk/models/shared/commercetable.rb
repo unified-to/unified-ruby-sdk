@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :layout, Crystalline::Nilable.new(Models::Shared::PropertyCommerceTableLayout), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('layout') } }
         # reference to a commerce_location (the restaurant/site) (reference to CommerceLocation)
         field :location_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('location_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::CommerceTable1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CommerceMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # display label of the table, e.g. "Table 1" or "Patio 4"
@@ -49,8 +51,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(capacity: T.nilable(::Float), created_at: T.nilable(::DateTime), description: T.nilable(::String), floorplan_identifier: T.nilable(::String), floorplan_name: T.nilable(::String), guest_count: T.nilable(::Float), id: T.nilable(::String), is_active: T.nilable(T::Boolean), layout: T.nilable(Models::Shared::PropertyCommerceTableLayout), location_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::CommerceMetadata]), name: T.nilable(::String), number: T.nilable(::String), occupied_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), salesorder_ids: T.nilable(T::Array[::String]), status: T.nilable(Models::Shared::CommerceTableStatus), updated_at: T.nilable(::DateTime)).void }
-        def initialize(capacity: nil, created_at: nil, description: nil, floorplan_identifier: nil, floorplan_name: nil, guest_count: nil, id: nil, is_active: nil, layout: nil, location_id: nil, metadata: nil, name: nil, number: nil, occupied_at: nil, raw: nil, salesorder_ids: nil, status: nil, updated_at: nil)
+        sig { params(capacity: T.nilable(::Float), created_at: T.nilable(::DateTime), description: T.nilable(::String), floorplan_identifier: T.nilable(::String), floorplan_name: T.nilable(::String), guest_count: T.nilable(::Float), id: T.nilable(::String), is_active: T.nilable(T::Boolean), layout: T.nilable(Models::Shared::PropertyCommerceTableLayout), location_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::CommerceTable1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::CommerceMetadata]), name: T.nilable(::String), number: T.nilable(::String), occupied_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), salesorder_ids: T.nilable(T::Array[::String]), status: T.nilable(Models::Shared::CommerceTableStatus), updated_at: T.nilable(::DateTime)).void }
+        def initialize(capacity: nil, created_at: nil, description: nil, floorplan_identifier: nil, floorplan_name: nil, guest_count: nil, id: nil, is_active: nil, layout: nil, location_id: nil, mapped: nil, metadata: nil, name: nil, number: nil, occupied_at: nil, raw: nil, salesorder_ids: nil, status: nil, updated_at: nil)
           @capacity = capacity
           @created_at = created_at
           @description = description
@@ -61,6 +63,7 @@ module UnifiedRubySDK
           @is_active = is_active
           @layout = layout
           @location_id = location_id
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @number = number
@@ -84,6 +87,7 @@ module UnifiedRubySDK
           return false unless @is_active == other.is_active
           return false unless @layout == other.layout
           return false unless @location_id == other.location_id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @number == other.number

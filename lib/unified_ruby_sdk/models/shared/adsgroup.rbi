@@ -64,6 +64,8 @@ class UnifiedRubySDK::Models::Shared::AdsGroup
   def insertionorder_id=(str_); end
   def language_locale(); end
   def language_locale=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

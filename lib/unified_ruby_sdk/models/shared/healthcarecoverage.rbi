@@ -22,6 +22,8 @@ class UnifiedRubySDK::Models::Shared::HealthcareCoverage
   def id=(str_); end
   def identifiers(); end
   def identifiers=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def member_identifier(); end
   def member_identifier=(str_); end
   def metadata(); end

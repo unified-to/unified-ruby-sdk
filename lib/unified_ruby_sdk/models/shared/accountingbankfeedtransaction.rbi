@@ -30,6 +30,8 @@ class UnifiedRubySDK::Models::Shared::AccountingBankfeedtransaction
   def id=(str_); end
   def is_pending(); end
   def is_pending=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def merchant_name(); end
   def merchant_name=(str_); end
   def metadata(); end

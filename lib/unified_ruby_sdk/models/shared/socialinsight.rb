@@ -18,6 +18,8 @@ module UnifiedRubySDK
         field :date, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('date'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
         # Unique identifier for the insight data point
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::SocialInsight1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::SocialMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The metric being reported
@@ -33,11 +35,12 @@ module UnifiedRubySDK
         # The metric value
         field :value, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('value') } }
 
-        sig { params(created_at: T.nilable(::DateTime), date: T.nilable(::DateTime), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::SocialMetadata]), metric: T.nilable(Models::Shared::Metric), period: T.nilable(Models::Shared::Period), post_id: T.nilable(::String), profile_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), value: T.nilable(::Float)).void }
-        def initialize(created_at: nil, date: nil, id: nil, metadata: nil, metric: nil, period: nil, post_id: nil, profile_id: nil, raw: nil, value: nil)
+        sig { params(created_at: T.nilable(::DateTime), date: T.nilable(::DateTime), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::SocialInsight1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::SocialMetadata]), metric: T.nilable(Models::Shared::Metric), period: T.nilable(Models::Shared::Period), post_id: T.nilable(::String), profile_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), value: T.nilable(::Float)).void }
+        def initialize(created_at: nil, date: nil, id: nil, mapped: nil, metadata: nil, metric: nil, period: nil, post_id: nil, profile_id: nil, raw: nil, value: nil)
           @created_at = created_at
           @date = date
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @metric = metric
           @period = period
@@ -53,6 +56,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @date == other.date
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @metric == other.metric
           return false unless @period == other.period

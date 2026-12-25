@@ -31,6 +31,7 @@ module UnifiedRubySDK
           IS_INCLUSIVE_OF_TAX = new('is_inclusive_of_tax')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

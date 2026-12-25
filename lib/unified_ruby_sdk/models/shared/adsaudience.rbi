@@ -16,6 +16,8 @@ class UnifiedRubySDK::Models::Shared::AdsAudience
   def id=(str_); end
   def is_read_only(); end
   def is_read_only=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def match_rate_percent(); end
   def match_rate_percent=(str_); end
   def membership_duration_days(); end

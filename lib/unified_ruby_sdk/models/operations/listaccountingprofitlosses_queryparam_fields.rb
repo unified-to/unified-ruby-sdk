@@ -27,6 +27,7 @@ module UnifiedRubySDK
           COST_OF_GOODS_SOLD_SECTIONS = new('cost_of_goods_sold_sections')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

@@ -30,6 +30,8 @@ class UnifiedRubySDK::Models::Shared::HrisJob
   def job_level=(str_); end
   def locations(); end
   def locations=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

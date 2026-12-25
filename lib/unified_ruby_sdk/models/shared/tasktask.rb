@@ -34,6 +34,8 @@ module UnifiedRubySDK
         field :has_children, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('has_children') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::TaskTask1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::TaskMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The task's title
@@ -71,8 +73,8 @@ module UnifiedRubySDK
 
         field :url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('url') } }
 
-        sig { params(assigned_user_ids: T.nilable(T::Array[::String]), attachment_ids: T.nilable(T::Array[::String]), completed_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), creator_user_id: T.nilable(::String), due_at: T.nilable(::DateTime), end_at: T.nilable(::DateTime), follower_user_ids: T.nilable(T::Array[::String]), group_ids: T.nilable(T::Array[::String]), has_children: T.nilable(T::Boolean), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::TaskMetadata]), name: T.nilable(::String), notes: T.nilable(::String), original_status: T.nilable(::String), parent_id: T.nilable(::String), priority: T.nilable(::String), progress: T.nilable(::Float), project_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::TaskTaskStatus), story_points: T.nilable(::Float), tags: T.nilable(T::Array[::String]), time_spent: T.nilable(::Float), time_spent_unit: T.nilable(::String), type: T.nilable(::String), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
-        def initialize(assigned_user_ids: nil, attachment_ids: nil, completed_at: nil, created_at: nil, creator_user_id: nil, due_at: nil, end_at: nil, follower_user_ids: nil, group_ids: nil, has_children: nil, id: nil, metadata: nil, name: nil, notes: nil, original_status: nil, parent_id: nil, priority: nil, progress: nil, project_id: nil, raw: nil, start_at: nil, status: nil, story_points: nil, tags: nil, time_spent: nil, time_spent_unit: nil, type: nil, updated_at: nil, url: nil)
+        sig { params(assigned_user_ids: T.nilable(T::Array[::String]), attachment_ids: T.nilable(T::Array[::String]), completed_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), creator_user_id: T.nilable(::String), due_at: T.nilable(::DateTime), end_at: T.nilable(::DateTime), follower_user_ids: T.nilable(T::Array[::String]), group_ids: T.nilable(T::Array[::String]), has_children: T.nilable(T::Boolean), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::TaskTask1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::TaskMetadata]), name: T.nilable(::String), notes: T.nilable(::String), original_status: T.nilable(::String), parent_id: T.nilable(::String), priority: T.nilable(::String), progress: T.nilable(::Float), project_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::TaskTaskStatus), story_points: T.nilable(::Float), tags: T.nilable(T::Array[::String]), time_spent: T.nilable(::Float), time_spent_unit: T.nilable(::String), type: T.nilable(::String), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
+        def initialize(assigned_user_ids: nil, attachment_ids: nil, completed_at: nil, created_at: nil, creator_user_id: nil, due_at: nil, end_at: nil, follower_user_ids: nil, group_ids: nil, has_children: nil, id: nil, mapped: nil, metadata: nil, name: nil, notes: nil, original_status: nil, parent_id: nil, priority: nil, progress: nil, project_id: nil, raw: nil, start_at: nil, status: nil, story_points: nil, tags: nil, time_spent: nil, time_spent_unit: nil, type: nil, updated_at: nil, url: nil)
           @assigned_user_ids = assigned_user_ids
           @attachment_ids = attachment_ids
           @completed_at = completed_at
@@ -84,6 +86,7 @@ module UnifiedRubySDK
           @group_ids = group_ids
           @has_children = has_children
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @notes = notes
@@ -118,6 +121,7 @@ module UnifiedRubySDK
           return false unless @group_ids == other.group_ids
           return false unless @has_children == other.has_children
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @notes == other.notes

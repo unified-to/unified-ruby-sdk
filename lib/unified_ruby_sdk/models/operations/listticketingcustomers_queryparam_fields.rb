@@ -19,6 +19,7 @@ module UnifiedRubySDK
           TAGS = new('tags')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
           UNIFIED_PERSON_IDS = new('__unified_person_ids')
         end
       end

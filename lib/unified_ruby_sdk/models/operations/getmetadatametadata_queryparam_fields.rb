@@ -22,6 +22,7 @@ module UnifiedRubySDK
           OBJECTS = new('objects')
           IS_REQUIRED = new('is_required')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

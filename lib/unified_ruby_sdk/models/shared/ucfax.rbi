@@ -20,6 +20,8 @@ class UnifiedRubySDK::Models::Shared::UcFax
   def from_telephone=(str_); end
   def id(); end
   def id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def media_url(); end
   def media_url=(str_); end
   def metadata(); end

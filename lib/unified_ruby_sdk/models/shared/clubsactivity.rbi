@@ -62,6 +62,8 @@ class UnifiedRubySDK::Models::Shared::ClubsActivity
   def map_polyline=(str_); end
   def map_summary_polyline(); end
   def map_summary_polyline=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def max_heartrate(); end
   def max_heartrate=(str_); end
   def max_speed(); end

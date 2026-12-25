@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Shared::QmsInspection
   def lifecycle_state=(str_); end
   def lot_number(); end
   def lot_number=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

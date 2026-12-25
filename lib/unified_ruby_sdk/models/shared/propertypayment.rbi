@@ -20,6 +20,8 @@ class UnifiedRubySDK::Models::Shared::PropertyPayment
   def id=(str_); end
   def lease_id(); end
   def lease_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def method(); end

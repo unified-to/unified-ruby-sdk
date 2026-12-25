@@ -28,6 +28,7 @@ module UnifiedRubySDK
           IS_PUBLIC = new('is_public')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :is_ai_generated, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_ai_generated') } }
         # Whether the document is an unsigned draft awaiting clinician review and sign-off (e.g. FHIR docStatus preliminary)
         field :is_draft, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_draft') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HealthcareDocument1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HealthcareMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # MIME type of the document content (e.g. text/plain, application/pdf)
@@ -53,8 +55,8 @@ module UnifiedRubySDK
         # When the document record was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(authored_at: T.nilable(::DateTime), codes: T.nilable(T::Array[Models::Shared::HealthcareCode]), created_at: T.nilable(::DateTime), document_data: T.nilable(::String), document_url: T.nilable(::String), encounter_id: T.nilable(::String), filename: T.nilable(::String), id: T.nilable(::String), is_ai_generated: T.nilable(T::Boolean), is_draft: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), mime_type: T.nilable(::String), name: T.nilable(::String), patient_id: T.nilable(::String), practitioner_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::HealthcareDocumentStatus), text: T.nilable(::String), type: T.nilable(Models::Shared::HealthcareDocumentType), updated_at: T.nilable(::DateTime)).void }
-        def initialize(authored_at: nil, codes: nil, created_at: nil, document_data: nil, document_url: nil, encounter_id: nil, filename: nil, id: nil, is_ai_generated: nil, is_draft: nil, metadata: nil, mime_type: nil, name: nil, patient_id: nil, practitioner_id: nil, raw: nil, status: nil, text: nil, type: nil, updated_at: nil)
+        sig { params(authored_at: T.nilable(::DateTime), codes: T.nilable(T::Array[Models::Shared::HealthcareCode]), created_at: T.nilable(::DateTime), document_data: T.nilable(::String), document_url: T.nilable(::String), encounter_id: T.nilable(::String), filename: T.nilable(::String), id: T.nilable(::String), is_ai_generated: T.nilable(T::Boolean), is_draft: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HealthcareDocument1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), mime_type: T.nilable(::String), name: T.nilable(::String), patient_id: T.nilable(::String), practitioner_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::HealthcareDocumentStatus), text: T.nilable(::String), type: T.nilable(Models::Shared::HealthcareDocumentType), updated_at: T.nilable(::DateTime)).void }
+        def initialize(authored_at: nil, codes: nil, created_at: nil, document_data: nil, document_url: nil, encounter_id: nil, filename: nil, id: nil, is_ai_generated: nil, is_draft: nil, mapped: nil, metadata: nil, mime_type: nil, name: nil, patient_id: nil, practitioner_id: nil, raw: nil, status: nil, text: nil, type: nil, updated_at: nil)
           @authored_at = authored_at
           @codes = codes
           @created_at = created_at
@@ -65,6 +67,7 @@ module UnifiedRubySDK
           @id = id
           @is_ai_generated = is_ai_generated
           @is_draft = is_draft
+          @mapped = mapped
           @metadata = metadata
           @mime_type = mime_type
           @name = name
@@ -90,6 +93,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @is_ai_generated == other.is_ai_generated
           return false unless @is_draft == other.is_draft
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @mime_type == other.mime_type
           return false unless @name == other.name

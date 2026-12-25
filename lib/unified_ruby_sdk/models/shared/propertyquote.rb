@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :line_items, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PropertyLineitem)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('line_items') } }
         # pointer to the Property Listing to price
         field :listing_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('listing_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyQuote1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # promotion or coupon code to apply
         field :promotion_code, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('promotion_code') } }
         # pointer to the Property Rateplan to price the stay with
@@ -45,8 +47,8 @@ module UnifiedRubySDK
         # pointer to the Property Unittype (room type) to price
         field :unittype_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('unittype_id') } }
 
-        sig { params(adults: T.nilable(::Float), children: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), deposit_amount: T.nilable(::Float), end_at: T.nilable(::DateTime), guests: T.nilable(::Float), id: T.nilable(::String), line_items: T.nilable(T::Array[Models::Shared::PropertyLineitem]), listing_id: T.nilable(::String), promotion_code: T.nilable(::String), rateplan_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), total_amount: T.nilable(::Float), unittype_id: T.nilable(::String)).void }
-        def initialize(adults: nil, children: nil, created_at: nil, currency: nil, deposit_amount: nil, end_at: nil, guests: nil, id: nil, line_items: nil, listing_id: nil, promotion_code: nil, rateplan_id: nil, raw: nil, start_at: nil, total_amount: nil, unittype_id: nil)
+        sig { params(adults: T.nilable(::Float), children: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), deposit_amount: T.nilable(::Float), end_at: T.nilable(::DateTime), guests: T.nilable(::Float), id: T.nilable(::String), line_items: T.nilable(T::Array[Models::Shared::PropertyLineitem]), listing_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyQuote1, ::String, ::Float, T::Boolean)])), promotion_code: T.nilable(::String), rateplan_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), total_amount: T.nilable(::Float), unittype_id: T.nilable(::String)).void }
+        def initialize(adults: nil, children: nil, created_at: nil, currency: nil, deposit_amount: nil, end_at: nil, guests: nil, id: nil, line_items: nil, listing_id: nil, mapped: nil, promotion_code: nil, rateplan_id: nil, raw: nil, start_at: nil, total_amount: nil, unittype_id: nil)
           @adults = adults
           @children = children
           @created_at = created_at
@@ -57,6 +59,7 @@ module UnifiedRubySDK
           @id = id
           @line_items = line_items
           @listing_id = listing_id
+          @mapped = mapped
           @promotion_code = promotion_code
           @rateplan_id = rateplan_id
           @raw = raw
@@ -78,6 +81,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @line_items == other.line_items
           return false unless @listing_id == other.listing_id
+          return false unless @mapped == other.mapped
           return false unless @promotion_code == other.promotion_code
           return false unless @rateplan_id == other.rateplan_id
           return false unless @raw == other.raw

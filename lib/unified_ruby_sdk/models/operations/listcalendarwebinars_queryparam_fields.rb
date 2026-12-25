@@ -45,6 +45,7 @@ module UnifiedRubySDK
           HAS_RECORDING = new('has_recording')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

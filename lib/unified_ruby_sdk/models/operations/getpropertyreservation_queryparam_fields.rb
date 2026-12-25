@@ -43,6 +43,7 @@ module UnifiedRubySDK
           RATEPLAN_IDS = new('rateplan_ids')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

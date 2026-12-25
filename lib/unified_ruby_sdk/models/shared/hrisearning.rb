@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :hours, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('hours') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HrisEarning1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -51,8 +53,8 @@ module UnifiedRubySDK
         # employee ID (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(amount: T.nilable(::Float), company_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), end_at: T.nilable(::DateTime), frequency: T.nilable(Models::Shared::HrisEarningFrequency), hours: T.nilable(::Float), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), notes: T.nilable(::String), paycode_id: T.nilable(::String), payroll_id: T.nilable(::String), payslip_id: T.nilable(::String), rate_amount: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::HrisEarningStatus), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
-        def initialize(amount: nil, company_id: nil, created_at: nil, currency: nil, end_at: nil, frequency: nil, hours: nil, id: nil, metadata: nil, notes: nil, paycode_id: nil, payroll_id: nil, payslip_id: nil, rate_amount: nil, raw: nil, start_at: nil, status: nil, updated_at: nil, user_id: nil)
+        sig { params(amount: T.nilable(::Float), company_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), end_at: T.nilable(::DateTime), frequency: T.nilable(Models::Shared::HrisEarningFrequency), hours: T.nilable(::Float), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HrisEarning1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), notes: T.nilable(::String), paycode_id: T.nilable(::String), payroll_id: T.nilable(::String), payslip_id: T.nilable(::String), rate_amount: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::HrisEarningStatus), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
+        def initialize(amount: nil, company_id: nil, created_at: nil, currency: nil, end_at: nil, frequency: nil, hours: nil, id: nil, mapped: nil, metadata: nil, notes: nil, paycode_id: nil, payroll_id: nil, payslip_id: nil, rate_amount: nil, raw: nil, start_at: nil, status: nil, updated_at: nil, user_id: nil)
           @amount = amount
           @company_id = company_id
           @created_at = created_at
@@ -61,6 +63,7 @@ module UnifiedRubySDK
           @frequency = frequency
           @hours = hours
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @notes = notes
           @paycode_id = paycode_id
@@ -85,6 +88,7 @@ module UnifiedRubySDK
           return false unless @frequency == other.frequency
           return false unless @hours == other.hours
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @notes == other.notes
           return false unless @paycode_id == other.paycode_id

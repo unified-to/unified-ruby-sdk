@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :issue_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('issue_ids') } }
         # Vendor's own state or workflow step name
         field :lifecycle_state, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lifecycle_state') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::QmsAudit1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::QmsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -59,8 +61,8 @@ module UnifiedRubySDK
         # Lead auditor (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(closed_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), description: T.nilable(::String), end_at: T.nilable(::DateTime), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), issue_ids: T.nilable(T::Array[::String]), lifecycle_state: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::QmsMetadata]), name: T.nilable(::String), number: T.nilable(::String), original_type: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), scheduled_at: T.nilable(::DateTime), scope: T.nilable(::String), standard: T.nilable(::String), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::QmsAuditStatus), supplier_name: T.nilable(::String), type: T.nilable(Models::Shared::QmsAuditType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
-        def initialize(closed_at: nil, created_at: nil, description: nil, end_at: nil, file_ids: nil, id: nil, issue_ids: nil, lifecycle_state: nil, metadata: nil, name: nil, number: nil, original_type: nil, raw: nil, scheduled_at: nil, scope: nil, standard: nil, start_at: nil, status: nil, supplier_name: nil, type: nil, updated_at: nil, url: nil, user_id: nil)
+        sig { params(closed_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), description: T.nilable(::String), end_at: T.nilable(::DateTime), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), issue_ids: T.nilable(T::Array[::String]), lifecycle_state: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::QmsAudit1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::QmsMetadata]), name: T.nilable(::String), number: T.nilable(::String), original_type: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), scheduled_at: T.nilable(::DateTime), scope: T.nilable(::String), standard: T.nilable(::String), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::QmsAuditStatus), supplier_name: T.nilable(::String), type: T.nilable(Models::Shared::QmsAuditType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
+        def initialize(closed_at: nil, created_at: nil, description: nil, end_at: nil, file_ids: nil, id: nil, issue_ids: nil, lifecycle_state: nil, mapped: nil, metadata: nil, name: nil, number: nil, original_type: nil, raw: nil, scheduled_at: nil, scope: nil, standard: nil, start_at: nil, status: nil, supplier_name: nil, type: nil, updated_at: nil, url: nil, user_id: nil)
           @closed_at = closed_at
           @created_at = created_at
           @description = description
@@ -69,6 +71,7 @@ module UnifiedRubySDK
           @id = id
           @issue_ids = issue_ids
           @lifecycle_state = lifecycle_state
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @number = number
@@ -97,6 +100,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @issue_ids == other.issue_ids
           return false unless @lifecycle_state == other.lifecycle_state
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @number == other.number

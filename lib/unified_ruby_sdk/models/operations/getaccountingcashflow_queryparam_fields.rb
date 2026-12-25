@@ -27,6 +27,7 @@ module UnifiedRubySDK
           FINANCING_SECTIONS = new('financing_sections')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

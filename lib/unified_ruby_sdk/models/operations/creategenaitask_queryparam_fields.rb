@@ -35,6 +35,7 @@ module UnifiedRubySDK
           AGENT_ID = new('agent_id')
           ORGANIZATION_ID = new('organization_id')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

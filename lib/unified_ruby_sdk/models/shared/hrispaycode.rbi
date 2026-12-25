@@ -28,6 +28,8 @@ class UnifiedRubySDK::Models::Shared::HrisPaycode
   def is_pre_tax=(str_); end
   def is_retirement_eligible(); end
   def is_retirement_eligible=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

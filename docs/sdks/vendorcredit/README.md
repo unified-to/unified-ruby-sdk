@@ -32,7 +32,7 @@ res = s.vendorcredit.create_accounting_vendorcredit(accounting_vendorcredit: Mod
   balance_amount: 0.0,
   created_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
   currency: 'USD',
-  id: '6e7b35df-a921-4e8f-bbd6-13cc1d803404',
+  id: '7858aa72-7b3d-4b91-aaae-1e34d235c66b',
   issued_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
   lineitems: [],
   metadata: [],
@@ -40,7 +40,7 @@ res = s.vendorcredit.create_accounting_vendorcredit(accounting_vendorcredit: Mod
   posted_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
   status: Models::Shared::AccountingVendorcreditStatus::AUTHORIZED,
   total_amount: 0.0,
-  updated_at: DateTime.iso8601('2023-10-11T13:09:22.122Z')
+  updated_at: DateTime.iso8601('2023-10-11T16:12:16.564Z')
 ), connection_id: '<id>')
 
 unless res.accounting_vendorcredit.nil?
@@ -178,7 +178,7 @@ req = Models::Operations::PatchAccountingVendorcreditRequest.new(
     balance_amount: 0.0,
     created_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     currency: 'USD',
-    id: '3ee9fe16-08c1-40a2-8d4d-3930598dae43',
+    id: '8f31250c-ea2e-4c3b-8ad0-c3912f7cdc65',
     issued_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     lineitems: [],
     metadata: [],
@@ -186,7 +186,7 @@ req = Models::Operations::PatchAccountingVendorcreditRequest.new(
     posted_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     status: Models::Shared::AccountingVendorcreditStatus::AUTHORIZED,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-11T13:09:22.124Z')
+    updated_at: DateTime.iso8601('2023-10-11T16:12:16.568Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -280,7 +280,7 @@ req = Models::Operations::UpdateAccountingVendorcreditRequest.new(
     balance_amount: 0.0,
     created_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     currency: 'USD',
-    id: '3ee9fe16-08c1-40a2-8d4d-3930598dae43',
+    id: '8f31250c-ea2e-4c3b-8ad0-c3912f7cdc65',
     issued_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     lineitems: [],
     metadata: [],
@@ -288,7 +288,7 @@ req = Models::Operations::UpdateAccountingVendorcreditRequest.new(
     posted_at: DateTime.iso8601('2023-04-15T21:14:08.197Z'),
     status: Models::Shared::AccountingVendorcreditStatus::AUTHORIZED,
     total_amount: 0.0,
-    updated_at: DateTime.iso8601('2023-10-11T13:09:22.124Z')
+    updated_at: DateTime.iso8601('2023-10-11T16:12:16.568Z')
   ),
   connection_id: '<id>',
   id: '<id>'

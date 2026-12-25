@@ -20,6 +20,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # The instance the snapshot was taken from
         field :instance_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('instance_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ComputeSnapshot1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Vendor labels, tags and metadata
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::ComputeMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Display name of the snapshot
@@ -37,12 +39,13 @@ module UnifiedRubySDK
         # The volume the snapshot was taken from
         field :volume_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('volume_id') } }
 
-        sig { params(created_at: T.nilable(::DateTime), expires_at: T.nilable(::DateTime), id: T.nilable(::String), instance_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), size_mb: T.nilable(::Float), status: T.nilable(Models::Shared::ComputeSnapshotStatus), type: T.nilable(Models::Shared::ComputeSnapshotType), updated_at: T.nilable(::DateTime), volume_id: T.nilable(::String)).void }
-        def initialize(created_at: nil, expires_at: nil, id: nil, instance_id: nil, metadata: nil, name: nil, raw: nil, size_mb: nil, status: nil, type: nil, updated_at: nil, volume_id: nil)
+        sig { params(created_at: T.nilable(::DateTime), expires_at: T.nilable(::DateTime), id: T.nilable(::String), instance_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ComputeSnapshot1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), size_mb: T.nilable(::Float), status: T.nilable(Models::Shared::ComputeSnapshotStatus), type: T.nilable(Models::Shared::ComputeSnapshotType), updated_at: T.nilable(::DateTime), volume_id: T.nilable(::String)).void }
+        def initialize(created_at: nil, expires_at: nil, id: nil, instance_id: nil, mapped: nil, metadata: nil, name: nil, raw: nil, size_mb: nil, status: nil, type: nil, updated_at: nil, volume_id: nil)
           @created_at = created_at
           @expires_at = expires_at
           @id = id
           @instance_id = instance_id
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -60,6 +63,7 @@ module UnifiedRubySDK
           return false unless @expires_at == other.expires_at
           return false unless @id == other.id
           return false unless @instance_id == other.instance_id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

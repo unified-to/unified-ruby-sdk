@@ -46,6 +46,7 @@ module UnifiedRubySDK
           PAID_AMOUNT = new('paid_amount')
           BALANCE_AMOUNT = new('balance_amount')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

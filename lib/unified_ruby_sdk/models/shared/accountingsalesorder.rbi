@@ -42,6 +42,8 @@ class UnifiedRubySDK::Models::Shared::AccountingSalesorder
   def lineitems=(str_); end
   def location_id(); end
   def location_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def order_number(); end

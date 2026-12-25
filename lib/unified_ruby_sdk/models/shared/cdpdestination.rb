@@ -20,6 +20,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Whether the destination is active/enabled
         field :is_enabled, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_enabled') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::CdpDestination1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CdpMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The name of the outbound activation destination
@@ -33,12 +35,13 @@ module UnifiedRubySDK
         # The last date that this destination object was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(created_at: T.nilable(::DateTime), direction: T.nilable(Models::Shared::Direction), id: T.nilable(::String), is_enabled: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::CdpMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), slug: T.nilable(::String), type: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(created_at: nil, direction: nil, id: nil, is_enabled: nil, metadata: nil, name: nil, raw: nil, slug: nil, type: nil, updated_at: nil)
+        sig { params(created_at: T.nilable(::DateTime), direction: T.nilable(Models::Shared::Direction), id: T.nilable(::String), is_enabled: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::CdpDestination1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::CdpMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), slug: T.nilable(::String), type: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(created_at: nil, direction: nil, id: nil, is_enabled: nil, mapped: nil, metadata: nil, name: nil, raw: nil, slug: nil, type: nil, updated_at: nil)
           @created_at = created_at
           @direction = direction
           @id = id
           @is_enabled = is_enabled
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -54,6 +57,7 @@ module UnifiedRubySDK
           return false unless @direction == other.direction
           return false unless @id == other.id
           return false unless @is_enabled == other.is_enabled
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

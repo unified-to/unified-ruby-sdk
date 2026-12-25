@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :is_active, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_active') } }
         # Carrier logo URL
         field :logo_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('logo_url') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ShippingCarrier1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::ShippingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The name of the carrier
@@ -33,13 +35,14 @@ module UnifiedRubySDK
         # Carrier website
         field :website_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('website_url') } }
 
-        sig { params(code: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), is_active: T.nilable(T::Boolean), logo_url: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::ShippingMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), website_url: T.nilable(::String)).void }
-        def initialize(code: nil, created_at: nil, id: nil, is_active: nil, logo_url: nil, metadata: nil, name: nil, raw: nil, updated_at: nil, website_url: nil)
+        sig { params(code: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), is_active: T.nilable(T::Boolean), logo_url: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ShippingCarrier1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::ShippingMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), website_url: T.nilable(::String)).void }
+        def initialize(code: nil, created_at: nil, id: nil, is_active: nil, logo_url: nil, mapped: nil, metadata: nil, name: nil, raw: nil, updated_at: nil, website_url: nil)
           @code = code
           @created_at = created_at
           @id = id
           @is_active = is_active
           @logo_url = logo_url
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -55,6 +58,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @is_active == other.is_active
           return false unless @logo_url == other.logo_url
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

@@ -54,6 +54,8 @@ class UnifiedRubySDK::Models::Shared::AdsAd
   def logo_creative_id=(str_); end
   def long_headline(); end
   def long_headline=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

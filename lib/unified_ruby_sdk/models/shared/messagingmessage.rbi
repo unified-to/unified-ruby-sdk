@@ -28,6 +28,8 @@ class UnifiedRubySDK::Models::Shared::MessagingMessage
   def id=(str_); end
   def is_unread(); end
   def is_unread=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def mentioned_members(); end
   def mentioned_members=(str_); end
   def message(); end

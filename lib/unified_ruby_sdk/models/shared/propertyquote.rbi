@@ -28,6 +28,8 @@ class UnifiedRubySDK::Models::Shared::PropertyQuote
   def line_items=(str_); end
   def listing_id(); end
   def listing_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def promotion_code(); end
   def promotion_code=(str_); end
   def rateplan_id(); end

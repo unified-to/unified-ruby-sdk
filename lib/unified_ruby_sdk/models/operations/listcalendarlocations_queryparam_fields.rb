@@ -20,6 +20,7 @@ module UnifiedRubySDK
           TIMEZONE = new('timezone')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :is_negative, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_negative') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AdsKeywordPatch1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :match_type, Crystalline::Nilable.new(Models::Shared::AdsKeywordPatchMatchType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('match_type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AdsKeywordPatchMatchType, true) } }
 
@@ -47,8 +49,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(approval_status: T.nilable(Models::Shared::AdsKeywordPatchApprovalStatus), bid_amount: T.nilable(::Float), campaign_id: T.nilable(::String), created_at: T.nilable(::DateTime), effective_status: T.nilable(Models::Shared::AdsKeywordPatchEffectiveStatus), final_url: T.nilable(::String), group_id: T.nilable(::String), id: T.nilable(::String), is_negative: T.nilable(T::Boolean), match_type: T.nilable(Models::Shared::AdsKeywordPatchMatchType), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), organization_id: T.nilable(::String), quality_score: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::AdsKeywordPatchStatus), text: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(approval_status: nil, bid_amount: nil, campaign_id: nil, created_at: nil, effective_status: nil, final_url: nil, group_id: nil, id: nil, is_negative: nil, match_type: nil, metadata: nil, organization_id: nil, quality_score: nil, raw: nil, status: nil, text: nil, updated_at: nil)
+        sig { params(approval_status: T.nilable(Models::Shared::AdsKeywordPatchApprovalStatus), bid_amount: T.nilable(::Float), campaign_id: T.nilable(::String), created_at: T.nilable(::DateTime), effective_status: T.nilable(Models::Shared::AdsKeywordPatchEffectiveStatus), final_url: T.nilable(::String), group_id: T.nilable(::String), id: T.nilable(::String), is_negative: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AdsKeywordPatch1, ::String, ::Float, T::Boolean)])), match_type: T.nilable(Models::Shared::AdsKeywordPatchMatchType), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), organization_id: T.nilable(::String), quality_score: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::AdsKeywordPatchStatus), text: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(approval_status: nil, bid_amount: nil, campaign_id: nil, created_at: nil, effective_status: nil, final_url: nil, group_id: nil, id: nil, is_negative: nil, mapped: nil, match_type: nil, metadata: nil, organization_id: nil, quality_score: nil, raw: nil, status: nil, text: nil, updated_at: nil)
           @approval_status = approval_status
           @bid_amount = bid_amount
           @campaign_id = campaign_id
@@ -58,6 +60,7 @@ module UnifiedRubySDK
           @group_id = group_id
           @id = id
           @is_negative = is_negative
+          @mapped = mapped
           @match_type = match_type
           @metadata = metadata
           @organization_id = organization_id
@@ -80,6 +83,7 @@ module UnifiedRubySDK
           return false unless @group_id == other.group_id
           return false unless @id == other.id
           return false unless @is_negative == other.is_negative
+          return false unless @mapped == other.mapped
           return false unless @match_type == other.match_type
           return false unless @metadata == other.metadata
           return false unless @organization_id == other.organization_id

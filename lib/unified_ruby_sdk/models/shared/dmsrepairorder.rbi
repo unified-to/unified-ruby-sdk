@@ -42,6 +42,8 @@ class UnifiedRubySDK::Models::Shared::DmsRepairorder
   def jobs=(str_); end
   def labor_amount(); end
   def labor_amount=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def misc_amount(); end

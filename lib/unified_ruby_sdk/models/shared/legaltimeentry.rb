@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :is_billable, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_billable') } }
         # whether the time entry has been billed
         field :is_billed, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_billed') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::LegalTimeentry1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # pointer to the Legal Matter this time is recorded against
         field :matter_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('matter_id') } }
         # custom field values
@@ -51,8 +53,8 @@ module UnifiedRubySDK
         # date the work was performed (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :worked_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('worked_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(activity_code: T.nilable(::String), billable_minutes: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), invoice_id: T.nilable(::String), is_billable: T.nilable(T::Boolean), is_billed: T.nilable(T::Boolean), matter_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::LegalMetadata]), minutes: T.nilable(::Float), rate_amount: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), task_code: T.nilable(::String), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), worked_at: T.nilable(::DateTime)).void }
-        def initialize(activity_code: nil, billable_minutes: nil, created_at: nil, currency: nil, description: nil, id: nil, invoice_id: nil, is_billable: nil, is_billed: nil, matter_id: nil, metadata: nil, minutes: nil, rate_amount: nil, raw: nil, task_code: nil, total_amount: nil, updated_at: nil, user_id: nil, worked_at: nil)
+        sig { params(activity_code: T.nilable(::String), billable_minutes: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), invoice_id: T.nilable(::String), is_billable: T.nilable(T::Boolean), is_billed: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::LegalTimeentry1, ::String, ::Float, T::Boolean)])), matter_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::LegalMetadata]), minutes: T.nilable(::Float), rate_amount: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), task_code: T.nilable(::String), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), worked_at: T.nilable(::DateTime)).void }
+        def initialize(activity_code: nil, billable_minutes: nil, created_at: nil, currency: nil, description: nil, id: nil, invoice_id: nil, is_billable: nil, is_billed: nil, mapped: nil, matter_id: nil, metadata: nil, minutes: nil, rate_amount: nil, raw: nil, task_code: nil, total_amount: nil, updated_at: nil, user_id: nil, worked_at: nil)
           @activity_code = activity_code
           @billable_minutes = billable_minutes
           @created_at = created_at
@@ -62,6 +64,7 @@ module UnifiedRubySDK
           @invoice_id = invoice_id
           @is_billable = is_billable
           @is_billed = is_billed
+          @mapped = mapped
           @matter_id = matter_id
           @metadata = metadata
           @minutes = minutes
@@ -86,6 +89,7 @@ module UnifiedRubySDK
           return false unless @invoice_id == other.invoice_id
           return false unless @is_billable == other.is_billable
           return false unless @is_billed == other.is_billed
+          return false unless @mapped == other.mapped
           return false unless @matter_id == other.matter_id
           return false unless @metadata == other.metadata
           return false unless @minutes == other.minutes

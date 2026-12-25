@@ -29,6 +29,7 @@ module UnifiedRubySDK
           NOTES = new('notes')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

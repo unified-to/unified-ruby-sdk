@@ -31,6 +31,7 @@ module UnifiedRubySDK
           IS_MISSING = new('is_missing')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

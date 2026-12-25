@@ -25,6 +25,7 @@ module UnifiedRubySDK
           COMMIT_IDS = new('commit_ids')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

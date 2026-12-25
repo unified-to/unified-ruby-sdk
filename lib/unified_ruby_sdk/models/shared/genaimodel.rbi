@@ -18,6 +18,8 @@ class UnifiedRubySDK::Models::Shared::GenaiModel
   def has_vision=(str_); end
   def id(); end
   def id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def max_tokens(); end
   def max_tokens=(str_); end
   def name(); end

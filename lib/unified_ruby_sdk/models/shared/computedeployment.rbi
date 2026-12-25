@@ -26,6 +26,8 @@ class UnifiedRubySDK::Models::Shared::ComputeDeployment
   def id=(str_); end
   def image(); end
   def image=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def raw(); end

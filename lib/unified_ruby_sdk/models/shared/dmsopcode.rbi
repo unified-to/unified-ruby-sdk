@@ -30,6 +30,8 @@ class UnifiedRubySDK::Models::Shared::DmsOpcode
   def labor_rate_amount=(str_); end
   def make(); end
   def make=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def oem_code(); end

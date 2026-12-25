@@ -20,6 +20,7 @@ module UnifiedRubySDK
           TOKENS_USED = new('tokens_used')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

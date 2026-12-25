@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :issue_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('issue_ids') } }
         # Vendor's own state or workflow step name
         field :lifecycle_state, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lifecycle_state') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::QmsAction1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::QmsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -59,8 +61,8 @@ module UnifiedRubySDK
         # When the effectiveness check was completed (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :verified_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('verified_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(affected_items: T.nilable(T::Array[Models::Shared::QmsAffectedItem]), closed_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), description: T.nilable(::String), due_at: T.nilable(::DateTime), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), issue_ids: T.nilable(T::Array[::String]), lifecycle_state: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::QmsMetadata]), name: T.nilable(::String), number: T.nilable(::String), original_type: T.nilable(::String), priority: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), root_cause: T.nilable(::String), status: T.nilable(Models::Shared::QmsActionStatus), supplier_name: T.nilable(::String), type: T.nilable(Models::Shared::QmsActionType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String), verified_at: T.nilable(::DateTime)).void }
-        def initialize(affected_items: nil, closed_at: nil, created_at: nil, description: nil, due_at: nil, file_ids: nil, id: nil, issue_ids: nil, lifecycle_state: nil, metadata: nil, name: nil, number: nil, original_type: nil, priority: nil, raw: nil, root_cause: nil, status: nil, supplier_name: nil, type: nil, updated_at: nil, url: nil, user_id: nil, verified_at: nil)
+        sig { params(affected_items: T.nilable(T::Array[Models::Shared::QmsAffectedItem]), closed_at: T.nilable(::DateTime), created_at: T.nilable(::DateTime), description: T.nilable(::String), due_at: T.nilable(::DateTime), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), issue_ids: T.nilable(T::Array[::String]), lifecycle_state: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::QmsAction1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::QmsMetadata]), name: T.nilable(::String), number: T.nilable(::String), original_type: T.nilable(::String), priority: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), root_cause: T.nilable(::String), status: T.nilable(Models::Shared::QmsActionStatus), supplier_name: T.nilable(::String), type: T.nilable(Models::Shared::QmsActionType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String), verified_at: T.nilable(::DateTime)).void }
+        def initialize(affected_items: nil, closed_at: nil, created_at: nil, description: nil, due_at: nil, file_ids: nil, id: nil, issue_ids: nil, lifecycle_state: nil, mapped: nil, metadata: nil, name: nil, number: nil, original_type: nil, priority: nil, raw: nil, root_cause: nil, status: nil, supplier_name: nil, type: nil, updated_at: nil, url: nil, user_id: nil, verified_at: nil)
           @affected_items = affected_items
           @closed_at = closed_at
           @created_at = created_at
@@ -70,6 +72,7 @@ module UnifiedRubySDK
           @id = id
           @issue_ids = issue_ids
           @lifecycle_state = lifecycle_state
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @number = number
@@ -98,6 +101,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @issue_ids == other.issue_ids
           return false unless @lifecycle_state == other.lifecycle_state
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @number == other.number

@@ -12,6 +12,8 @@ class UnifiedRubySDK::Models::Shared::GenaiPrompt
   def has_thread=(str_); end
   def id(); end
   def id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def max_tokens(); end
   def max_tokens=(str_); end
   def mcp_authorization_token(); end

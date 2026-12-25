@@ -14,6 +14,8 @@ class UnifiedRubySDK::Models::Shared::PropertyAvailability
   def end_at=(str_); end
   def listing_id(); end
   def listing_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def max_nights(); end
   def max_nights=(str_); end
   def min_nights(); end

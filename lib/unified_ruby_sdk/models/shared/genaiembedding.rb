@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :encoding_format, Crystalline::Nilable.new(Models::Shared::EncodingFormat), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('encoding_format'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::EncodingFormat, true) } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::GenaiEmbedding1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :max_tokens, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('max_tokens') } }
 
@@ -33,13 +35,14 @@ module UnifiedRubySDK
         # 'SEARCH_DOC' | 'SEARCH_QUERY' | 'CLUSTERING' | 'CLASSIFICATION';
         field :type, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('type') } }
 
-        sig { params(content: T.nilable(T::Array[Models::Shared::GenaiEmbeddingContent]), dimension: T.nilable(::Float), embeddings: T.nilable(::String), encoding_format: T.nilable(Models::Shared::EncodingFormat), id: T.nilable(::String), max_tokens: T.nilable(::Float), model_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), tokens_used: T.nilable(::Float), type: T.nilable(::String)).void }
-        def initialize(content: nil, dimension: nil, embeddings: nil, encoding_format: nil, id: nil, max_tokens: nil, model_id: nil, raw: nil, tokens_used: nil, type: nil)
+        sig { params(content: T.nilable(T::Array[Models::Shared::GenaiEmbeddingContent]), dimension: T.nilable(::Float), embeddings: T.nilable(::String), encoding_format: T.nilable(Models::Shared::EncodingFormat), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::GenaiEmbedding1, ::String, ::Float, T::Boolean)])), max_tokens: T.nilable(::Float), model_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), tokens_used: T.nilable(::Float), type: T.nilable(::String)).void }
+        def initialize(content: nil, dimension: nil, embeddings: nil, encoding_format: nil, id: nil, mapped: nil, max_tokens: nil, model_id: nil, raw: nil, tokens_used: nil, type: nil)
           @content = content
           @dimension = dimension
           @embeddings = embeddings
           @encoding_format = encoding_format
           @id = id
+          @mapped = mapped
           @max_tokens = max_tokens
           @model_id = model_id
           @raw = raw
@@ -55,6 +58,7 @@ module UnifiedRubySDK
           return false unless @embeddings == other.embeddings
           return false unless @encoding_format == other.encoding_format
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @max_tokens == other.max_tokens
           return false unless @model_id == other.model_id
           return false unless @raw == other.raw

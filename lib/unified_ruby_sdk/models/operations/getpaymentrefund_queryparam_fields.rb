@@ -24,6 +24,7 @@ module UnifiedRubySDK
           TENDER_TYPE = new('tender_type')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

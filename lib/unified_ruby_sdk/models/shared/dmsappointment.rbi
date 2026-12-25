@@ -20,6 +20,8 @@ class UnifiedRubySDK::Models::Shared::DmsAppointment
   def end_at=(str_); end
   def id(); end
   def id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def notes(); end

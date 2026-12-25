@@ -38,6 +38,8 @@ module UnifiedRubySDK
         field :instructions, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::UcCallInstruction)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('instructions') } }
 
         field :is_private, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_private') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::UcCall1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::UcMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Agent notes on the call (wrap-up or disposition notes)
@@ -67,8 +69,8 @@ module UnifiedRubySDK
 
         field :user_phone, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_phone') } }
 
-        sig { params(answer_at: T.nilable(::DateTime), contact_id: T.nilable(::String), contacts: T.nilable(T::Array[Models::Shared::UcContact]), conversation_identifier: T.nilable(::String), cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), disposition: T.nilable(::String), duration_seconds: T.nilable(::Float), end_at: T.nilable(::DateTime), id: T.nilable(::String), instructions: T.nilable(T::Array[Models::Shared::UcCallInstruction]), is_private: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::UcMetadata]), notes: T.nilable(::String), parent_id: T.nilable(::String), queue_identifier: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::UcCallStatus), tags: T.nilable(T::Array[::String]), telephone: T.nilable(Models::Shared::PropertyUcCallTelephone), type: T.nilable(Models::Shared::UcCallType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), user_name: T.nilable(::String), user_phone: T.nilable(::String)).void }
-        def initialize(answer_at: nil, contact_id: nil, contacts: nil, conversation_identifier: nil, cost_amount: nil, created_at: nil, currency: nil, disposition: nil, duration_seconds: nil, end_at: nil, id: nil, instructions: nil, is_private: nil, metadata: nil, notes: nil, parent_id: nil, queue_identifier: nil, raw: nil, start_at: nil, status: nil, tags: nil, telephone: nil, type: nil, updated_at: nil, user_id: nil, user_name: nil, user_phone: nil)
+        sig { params(answer_at: T.nilable(::DateTime), contact_id: T.nilable(::String), contacts: T.nilable(T::Array[Models::Shared::UcContact]), conversation_identifier: T.nilable(::String), cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), disposition: T.nilable(::String), duration_seconds: T.nilable(::Float), end_at: T.nilable(::DateTime), id: T.nilable(::String), instructions: T.nilable(T::Array[Models::Shared::UcCallInstruction]), is_private: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::UcCall1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::UcMetadata]), notes: T.nilable(::String), parent_id: T.nilable(::String), queue_identifier: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::UcCallStatus), tags: T.nilable(T::Array[::String]), telephone: T.nilable(Models::Shared::PropertyUcCallTelephone), type: T.nilable(Models::Shared::UcCallType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), user_name: T.nilable(::String), user_phone: T.nilable(::String)).void }
+        def initialize(answer_at: nil, contact_id: nil, contacts: nil, conversation_identifier: nil, cost_amount: nil, created_at: nil, currency: nil, disposition: nil, duration_seconds: nil, end_at: nil, id: nil, instructions: nil, is_private: nil, mapped: nil, metadata: nil, notes: nil, parent_id: nil, queue_identifier: nil, raw: nil, start_at: nil, status: nil, tags: nil, telephone: nil, type: nil, updated_at: nil, user_id: nil, user_name: nil, user_phone: nil)
           @answer_at = answer_at
           @contact_id = contact_id
           @contacts = contacts
@@ -82,6 +84,7 @@ module UnifiedRubySDK
           @id = id
           @instructions = instructions
           @is_private = is_private
+          @mapped = mapped
           @metadata = metadata
           @notes = notes
           @parent_id = parent_id
@@ -114,6 +117,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @instructions == other.instructions
           return false unless @is_private == other.is_private
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @notes == other.notes
           return false unless @parent_id == other.parent_id

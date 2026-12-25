@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :is_unread, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_unread') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyMessagingEventMessage1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # for email systems, this field represents the CC value
         field :mentioned_members, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::MessagingMember)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mentioned_members') } }
         # The message body as plain text
@@ -59,8 +61,8 @@ module UnifiedRubySDK
 
         field :web_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('web_url') } }
 
-        sig { params(attachments: T.nilable(T::Array[Models::Shared::MessagingAttachment]), author_member: T.nilable(Models::Shared::PropertyMessagingEventMessageAuthorMember), buttons: T.nilable(T::Array[Models::Shared::MessagingButton]), channels: T.nilable(T::Array[Models::Shared::MessagingReference]), created_at: T.nilable(::DateTime), destination_members: T.nilable(T::Array[Models::Shared::MessagingMember]), has_children: T.nilable(T::Boolean), hidden_members: T.nilable(T::Array[Models::Shared::MessagingMember]), id: T.nilable(::String), is_unread: T.nilable(T::Boolean), mentioned_members: T.nilable(T::Array[Models::Shared::MessagingMember]), message: T.nilable(::String), message_html: T.nilable(::String), message_markdown: T.nilable(::String), message_thread_identifier: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::MessagingMetadata]), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reactions: T.nilable(T::Array[Models::Shared::MessagingReaction]), reference: T.nilable(::String), subject: T.nilable(::String), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String)).void }
-        def initialize(attachments: nil, author_member: nil, buttons: nil, channels: nil, created_at: nil, destination_members: nil, has_children: nil, hidden_members: nil, id: nil, is_unread: nil, mentioned_members: nil, message: nil, message_html: nil, message_markdown: nil, message_thread_identifier: nil, metadata: nil, parent_id: nil, raw: nil, reactions: nil, reference: nil, subject: nil, updated_at: nil, web_url: nil)
+        sig { params(attachments: T.nilable(T::Array[Models::Shared::MessagingAttachment]), author_member: T.nilable(Models::Shared::PropertyMessagingEventMessageAuthorMember), buttons: T.nilable(T::Array[Models::Shared::MessagingButton]), channels: T.nilable(T::Array[Models::Shared::MessagingReference]), created_at: T.nilable(::DateTime), destination_members: T.nilable(T::Array[Models::Shared::MessagingMember]), has_children: T.nilable(T::Boolean), hidden_members: T.nilable(T::Array[Models::Shared::MessagingMember]), id: T.nilable(::String), is_unread: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyMessagingEventMessage1, ::String, ::Float, T::Boolean)])), mentioned_members: T.nilable(T::Array[Models::Shared::MessagingMember]), message: T.nilable(::String), message_html: T.nilable(::String), message_markdown: T.nilable(::String), message_thread_identifier: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::MessagingMetadata]), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reactions: T.nilable(T::Array[Models::Shared::MessagingReaction]), reference: T.nilable(::String), subject: T.nilable(::String), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String)).void }
+        def initialize(attachments: nil, author_member: nil, buttons: nil, channels: nil, created_at: nil, destination_members: nil, has_children: nil, hidden_members: nil, id: nil, is_unread: nil, mapped: nil, mentioned_members: nil, message: nil, message_html: nil, message_markdown: nil, message_thread_identifier: nil, metadata: nil, parent_id: nil, raw: nil, reactions: nil, reference: nil, subject: nil, updated_at: nil, web_url: nil)
           @attachments = attachments
           @author_member = author_member
           @buttons = buttons
@@ -71,6 +73,7 @@ module UnifiedRubySDK
           @hidden_members = hidden_members
           @id = id
           @is_unread = is_unread
+          @mapped = mapped
           @mentioned_members = mentioned_members
           @message = message
           @message_html = message_html
@@ -99,6 +102,7 @@ module UnifiedRubySDK
           return false unless @hidden_members == other.hidden_members
           return false unless @id == other.id
           return false unless @is_unread == other.is_unread
+          return false unless @mapped == other.mapped
           return false unless @mentioned_members == other.mentioned_members
           return false unless @message == other.message
           return false unless @message_html == other.message_html

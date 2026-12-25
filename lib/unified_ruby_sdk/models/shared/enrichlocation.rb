@@ -26,6 +26,8 @@ module UnifiedRubySDK
         field :latitude, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('latitude') } }
         # The longitude of the location, in decimal degrees (WGS 84)
         field :longitude, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('longitude') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::EnrichLocation1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # The raw data returned by the integration for this location
         field :raw, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::Object)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('raw') } }
         # How precisely the result matches: a rooftop or interpolated address, an intersection, a street, or a postal code, city, region, country or place
@@ -33,8 +35,8 @@ module UnifiedRubySDK
         # The last date that this location object was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyEnrichLocationAddress), confidence: T.nilable(::Float), created_at: T.nilable(::DateTime), formatted_address: T.nilable(::String), id: T.nilable(::String), latitude: T.nilable(::Float), longitude: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::EnrichLocationType), updated_at: T.nilable(::DateTime)).void }
-        def initialize(address: nil, confidence: nil, created_at: nil, formatted_address: nil, id: nil, latitude: nil, longitude: nil, raw: nil, type: nil, updated_at: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyEnrichLocationAddress), confidence: T.nilable(::Float), created_at: T.nilable(::DateTime), formatted_address: T.nilable(::String), id: T.nilable(::String), latitude: T.nilable(::Float), longitude: T.nilable(::Float), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::EnrichLocation1, ::String, ::Float, T::Boolean)])), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::EnrichLocationType), updated_at: T.nilable(::DateTime)).void }
+        def initialize(address: nil, confidence: nil, created_at: nil, formatted_address: nil, id: nil, latitude: nil, longitude: nil, mapped: nil, raw: nil, type: nil, updated_at: nil)
           @address = address
           @confidence = confidence
           @created_at = created_at
@@ -42,6 +44,7 @@ module UnifiedRubySDK
           @id = id
           @latitude = latitude
           @longitude = longitude
+          @mapped = mapped
           @raw = raw
           @type = type
           @updated_at = updated_at
@@ -57,6 +60,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @latitude == other.latitude
           return false unless @longitude == other.longitude
+          return false unless @mapped == other.mapped
           return false unless @raw == other.raw
           return false unless @type == other.type
           return false unless @updated_at == other.updated_at

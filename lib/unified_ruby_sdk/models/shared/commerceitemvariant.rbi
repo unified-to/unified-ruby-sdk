@@ -30,6 +30,8 @@ class UnifiedRubySDK::Models::Shared::CommerceItemvariant
   def items=(str_); end
   def length(); end
   def length=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def media(); end
   def media=(str_); end
   def metadata(); end

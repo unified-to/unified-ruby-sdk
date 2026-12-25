@@ -25,6 +25,7 @@ module UnifiedRubySDK
           TYPE = new('type')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
           CONVERSATION_IDENTIFIER = new('conversation_identifier')
           STATUS = new('status')
           ANSWER_AT = new('answer_at')

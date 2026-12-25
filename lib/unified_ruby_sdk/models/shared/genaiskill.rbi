@@ -14,6 +14,8 @@ class UnifiedRubySDK::Models::Shared::GenaiSkill
   def description=(str_); end
   def id(); end
   def id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def name(); end
   def name=(str_); end
   def raw(); end

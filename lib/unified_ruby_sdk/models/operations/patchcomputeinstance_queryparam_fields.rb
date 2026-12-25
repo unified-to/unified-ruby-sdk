@@ -51,6 +51,7 @@ module UnifiedRubySDK
           TERMINATED_AT = new('terminated_at')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

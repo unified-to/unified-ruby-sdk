@@ -33,6 +33,7 @@ module UnifiedRubySDK
           IS_AI_GENERATED = new('is_ai_generated')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

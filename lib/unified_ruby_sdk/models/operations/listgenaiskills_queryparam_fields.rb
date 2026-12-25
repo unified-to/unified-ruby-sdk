@@ -17,6 +17,7 @@ module UnifiedRubySDK
           DESCRIPTION = new('description')
           VERSION = new('version')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

@@ -48,10 +48,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.task.create_genai_task(genai_task: Models::Shared::GenaiTask.new(
-  completed_at: DateTime.iso8601('2025-11-22T23:38:12.950Z'),
+  completed_at: DateTime.iso8601('2025-11-23T18:35:26.587Z'),
   created_at: DateTime.iso8601('2020-10-25T20:19:33.247Z'),
   files_changed: 19.0,
-  id: '71f3084d-cb60-465d-9c63-89ea3c7952be',
+  id: 'b44e217e-d8ab-42b2-b573-b174af9c4fe9',
   instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
   lines_added: 244.0,
   lines_deleted: 118.0,
@@ -66,12 +66,12 @@ res = s.task.create_genai_task(genai_task: Models::Shared::GenaiTask.new(
   pullrequest_url: 'https://github.com/felicity.rowe61/eek-save/pull/383',
   repo_url: 'https://github.com/felicity.rowe61/eek-save',
   source_branch_identifier: 'main',
-  started_at: DateTime.iso8601('2024-06-28T13:52:46.161Z'),
+  started_at: DateTime.iso8601('2024-06-29T03:35:42.861Z'),
   status: Models::Shared::GenaiTaskStatus::BLOCKED,
   summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
   target_branch_identifier: 'agent/eek-save',
   tokens_used: 2165.0,
-  updated_at: DateTime.iso8601('2023-03-23T06:32:57.222Z'),
+  updated_at: DateTime.iso8601('2023-03-23T15:31:43.942Z'),
   web_url: 'https://monstrous-honesty.net'
 ), connection_id: '<id>')
 
@@ -119,10 +119,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.task.create_task_comment(task_comment: Models::Shared::TaskComment.new(
   created_at: DateTime.iso8601('2019-10-12T20:33:37.879Z'),
   has_children: false,
-  id: '6463d39e-3d1d-4b96-b04b-38d3ad2ee2ef',
+  id: '9e798cf9-6987-45f1-b338-83c95afc113b',
   metadata: [],
   text: 'Tabernus circumvenio demens placeat.',
-  updated_at: DateTime.iso8601('2021-10-21T07:45:43.159Z')
+  updated_at: DateTime.iso8601('2021-10-21T14:13:53.279Z')
 ), connection_id: '<id>')
 
 unless res.task_comment.nil?
@@ -171,14 +171,14 @@ res = s.task.create_task_project(task_project: Models::Shared::TaskProject.new(
   description: 'Curiositas.',
   has_children: false,
   has_tasks: false,
-  id: '6e64468a-2d10-467a-81ad-163727dc90e4',
+  id: '91bd2bb9-6ad1-431e-bb1f-1f8ad50339ec',
   metadata: [
     Models::Shared::TaskMetadata.new(
       extra_data: {
 
       },
       format: Models::Shared::TaskMetadataFormat::TEXT,
-      id: 'ed10acb2-e3d3-4560-ae1c-578377d31ea3',
+      id: 'e6558030-a794-44c7-a6c3-9853827309a4',
       namespace: 'custom',
       slug: 'vox',
       value: 'decens'
@@ -188,14 +188,14 @@ res = s.task.create_task_project(task_project: Models::Shared::TaskProject.new(
 
       },
       format: Models::Shared::TaskMetadataFormat::TEXT,
-      id: 'fbe0d1f7-3b4c-4074-a7c9-4da8c888a6ce',
+      id: 'e6cf4b1e-b554-4d36-8b2f-7eadbde283d7',
       namespace: 'custom',
       slug: 'uterque',
       value: 'benevolentia'
     ),
   ],
   name: 'Baby',
-  updated_at: DateTime.iso8601('2023-10-17T09:20:36.116Z')
+  updated_at: DateTime.iso8601('2023-10-17T11:25:24.994Z')
 ), connection_id: '<id>')
 
 unless res.task_project.nil?
@@ -242,16 +242,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.task.create_task_task(task_task: Models::Shared::TaskTask.new(
   attachment_ids: [],
   created_at: DateTime.iso8601('2019-01-31T08:34:55.626Z'),
-  due_at: DateTime.iso8601('2025-11-04T21:41:27.312Z'),
+  due_at: DateTime.iso8601('2025-11-05T17:09:47.151Z'),
   has_children: true,
-  id: '2b6a5df7-6860-4f23-b447-f59de5b3f8e2',
+  id: '0ee943b0-826a-4a16-9f2d-38201ac7d9c5',
   metadata: [],
   name: 'We need to connect the bluetooth IP sensor!',
   notes: 'Neque thymbra titulus absconditus peccatus crustulum tollo cometes. Vacuus eos cedo spero somnus utpote coadunatio denuncio adopto autus. Atrocitas vulnero concido rerum cura aveho torqueo tempore. Vomer tempore suscipit tutis clibanus valetudo vulnero pauper caput.',
   original_status: 'To Do',
   priority: 'MEDIUM',
   progress: 33.0,
-  start_at: DateTime.iso8601('2025-10-07T11:49:58.350Z'),
+  start_at: DateTime.iso8601('2025-10-08T07:18:18.189Z'),
   status: Models::Shared::TaskTaskStatus::OPENED,
   story_points: 0.0,
   tags: [
@@ -261,7 +261,7 @@ res = s.task.create_task_task(task_task: Models::Shared::TaskTask.new(
   time_spent: 5359.0,
   time_spent_unit: 'SECONDS',
   type: 'antiquus',
-  updated_at: DateTime.iso8601('2022-05-03T10:41:20.399Z'),
+  updated_at: DateTime.iso8601('2022-05-03T20:09:57.622Z'),
   url: 'https://knotty-heroine.info'
 ), connection_id: '<id>')
 
@@ -744,10 +744,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchGenaiTaskRequest.new(
   genai_task: Models::Shared::GenaiTask.new(
-    completed_at: DateTime.iso8601('2025-11-22T23:38:12.954Z'),
+    completed_at: DateTime.iso8601('2025-11-23T18:35:26.592Z'),
     created_at: DateTime.iso8601('2020-10-25T20:19:33.247Z'),
     files_changed: 19.0,
-    id: 'b1954475-0bca-4bbd-915f-ac25091e5e80',
+    id: '996aefa7-1bf8-492f-97be-80be6fffa737',
     instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
     lines_added: 244.0,
     lines_deleted: 118.0,
@@ -762,12 +762,12 @@ req = Models::Operations::PatchGenaiTaskRequest.new(
     pullrequest_url: 'https://github.com/felicity.rowe61/eek-save/pull/383',
     repo_url: 'https://github.com/felicity.rowe61/eek-save',
     source_branch_identifier: 'main',
-    started_at: DateTime.iso8601('2024-06-28T13:52:46.164Z'),
+    started_at: DateTime.iso8601('2024-06-29T03:35:42.864Z'),
     status: Models::Shared::GenaiTaskStatus::BLOCKED,
     summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
     target_branch_identifier: 'agent/eek-save',
     tokens_used: 2165.0,
-    updated_at: DateTime.iso8601('2023-03-23T06:32:57.224Z'),
+    updated_at: DateTime.iso8601('2023-03-23T15:31:43.944Z'),
     web_url: 'https://monstrous-honesty.net'
   ),
   connection_id: '<id>',
@@ -818,10 +818,10 @@ req = Models::Operations::PatchTaskCommentRequest.new(
   task_comment: Models::Shared::TaskComment.new(
     created_at: DateTime.iso8601('2019-10-12T20:33:37.879Z'),
     has_children: false,
-    id: 'aee7cb4d-a930-4655-8f9b-ee64b276f60e',
+    id: 'c726dcb0-192b-4a24-9460-baefb1fe8173',
     metadata: [],
     text: 'Tabernus circumvenio demens placeat.',
-    updated_at: DateTime.iso8601('2021-10-21T07:45:43.160Z')
+    updated_at: DateTime.iso8601('2021-10-21T14:13:53.280Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -873,14 +873,14 @@ req = Models::Operations::PatchTaskProjectRequest.new(
     description: 'Curiositas.',
     has_children: false,
     has_tasks: false,
-    id: '63cc5fa3-0885-4e33-aaf2-c81b270faf92',
+    id: 'd3ab84ed-767f-46e3-8bfd-77cbe987b25b',
     metadata: [
       Models::Shared::TaskMetadata.new(
         extra_data: {
 
         },
         format: Models::Shared::TaskMetadataFormat::TEXT,
-        id: 'b0a9cdcf-1341-4ad1-b0af-d7f50877c95a',
+        id: '6c9dbf20-280a-4bb7-8e1a-71aad653baf5',
         namespace: 'custom',
         slug: 'vox',
         value: 'decens'
@@ -890,14 +890,14 @@ req = Models::Operations::PatchTaskProjectRequest.new(
 
         },
         format: Models::Shared::TaskMetadataFormat::TEXT,
-        id: 'd3c6a1f9-4f93-4ea7-b512-4da05a0f1a1e',
+        id: '669d619a-4411-416b-b015-ececaf73abca',
         namespace: 'custom',
         slug: 'uterque',
         value: 'benevolentia'
       ),
     ],
     name: 'Baby',
-    updated_at: DateTime.iso8601('2023-10-17T09:20:36.117Z')
+    updated_at: DateTime.iso8601('2023-10-17T11:25:24.995Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -947,16 +947,16 @@ req = Models::Operations::PatchTaskTaskRequest.new(
   task_task: Models::Shared::TaskTask.new(
     attachment_ids: [],
     created_at: DateTime.iso8601('2019-01-31T08:34:55.626Z'),
-    due_at: DateTime.iso8601('2025-11-04T21:41:27.316Z'),
+    due_at: DateTime.iso8601('2025-11-05T17:09:47.161Z'),
     has_children: true,
-    id: '6c7f165f-6de5-4781-884d-0e17651e0834',
+    id: 'ca2ef57c-f343-4a33-a47b-24f1999762db',
     metadata: [],
     name: 'We need to connect the bluetooth IP sensor!',
     notes: 'Neque thymbra titulus absconditus peccatus crustulum tollo cometes. Vacuus eos cedo spero somnus utpote coadunatio denuncio adopto autus. Atrocitas vulnero concido rerum cura aveho torqueo tempore. Vomer tempore suscipit tutis clibanus valetudo vulnero pauper caput.',
     original_status: 'To Do',
     priority: 'MEDIUM',
     progress: 33.0,
-    start_at: DateTime.iso8601('2025-10-07T11:49:58.354Z'),
+    start_at: DateTime.iso8601('2025-10-08T07:18:18.199Z'),
     status: Models::Shared::TaskTaskStatus::OPENED,
     story_points: 0.0,
     tags: [
@@ -966,7 +966,7 @@ req = Models::Operations::PatchTaskTaskRequest.new(
     time_spent: 5359.0,
     time_spent_unit: 'SECONDS',
     type: 'antiquus',
-    updated_at: DateTime.iso8601('2022-05-03T10:41:20.401Z'),
+    updated_at: DateTime.iso8601('2022-05-03T20:09:57.626Z'),
     url: 'https://knotty-heroine.info'
   ),
   connection_id: '<id>',
@@ -1183,10 +1183,10 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateGenaiTaskRequest.new(
   genai_task: Models::Shared::GenaiTask.new(
-    completed_at: DateTime.iso8601('2025-11-22T23:38:12.954Z'),
+    completed_at: DateTime.iso8601('2025-11-23T18:35:26.592Z'),
     created_at: DateTime.iso8601('2020-10-25T20:19:33.247Z'),
     files_changed: 19.0,
-    id: 'b1954475-0bca-4bbd-915f-ac25091e5e80',
+    id: '996aefa7-1bf8-492f-97be-80be6fffa737',
     instructions: 'Angustus cubo cupio abundans admoveo sumptus.',
     lines_added: 244.0,
     lines_deleted: 118.0,
@@ -1201,12 +1201,12 @@ req = Models::Operations::UpdateGenaiTaskRequest.new(
     pullrequest_url: 'https://github.com/felicity.rowe61/eek-save/pull/383',
     repo_url: 'https://github.com/felicity.rowe61/eek-save',
     source_branch_identifier: 'main',
-    started_at: DateTime.iso8601('2024-06-28T13:52:46.164Z'),
+    started_at: DateTime.iso8601('2024-06-29T03:35:42.864Z'),
     status: Models::Shared::GenaiTaskStatus::BLOCKED,
     summary: 'Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.',
     target_branch_identifier: 'agent/eek-save',
     tokens_used: 2165.0,
-    updated_at: DateTime.iso8601('2023-03-23T06:32:57.224Z'),
+    updated_at: DateTime.iso8601('2023-03-23T15:31:43.944Z'),
     web_url: 'https://monstrous-honesty.net'
   ),
   connection_id: '<id>',
@@ -1257,10 +1257,10 @@ req = Models::Operations::UpdateTaskCommentRequest.new(
   task_comment: Models::Shared::TaskComment.new(
     created_at: DateTime.iso8601('2019-10-12T20:33:37.879Z'),
     has_children: false,
-    id: 'aee7cb4d-a930-4655-8f9b-ee64b276f60e',
+    id: 'c726dcb0-192b-4a24-9460-baefb1fe8173',
     metadata: [],
     text: 'Tabernus circumvenio demens placeat.',
-    updated_at: DateTime.iso8601('2021-10-21T07:45:43.160Z')
+    updated_at: DateTime.iso8601('2021-10-21T14:13:53.280Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1312,14 +1312,14 @@ req = Models::Operations::UpdateTaskProjectRequest.new(
     description: 'Curiositas.',
     has_children: false,
     has_tasks: false,
-    id: '63cc5fa3-0885-4e33-aaf2-c81b270faf92',
+    id: 'd3ab84ed-767f-46e3-8bfd-77cbe987b25b',
     metadata: [
       Models::Shared::TaskMetadata.new(
         extra_data: {
 
         },
         format: Models::Shared::TaskMetadataFormat::TEXT,
-        id: 'b0a9cdcf-1341-4ad1-b0af-d7f50877c95a',
+        id: '6c9dbf20-280a-4bb7-8e1a-71aad653baf5',
         namespace: 'custom',
         slug: 'vox',
         value: 'decens'
@@ -1329,14 +1329,14 @@ req = Models::Operations::UpdateTaskProjectRequest.new(
 
         },
         format: Models::Shared::TaskMetadataFormat::TEXT,
-        id: 'd3c6a1f9-4f93-4ea7-b512-4da05a0f1a1e',
+        id: '669d619a-4411-416b-b015-ececaf73abca',
         namespace: 'custom',
         slug: 'uterque',
         value: 'benevolentia'
       ),
     ],
     name: 'Baby',
-    updated_at: DateTime.iso8601('2023-10-17T09:20:36.117Z')
+    updated_at: DateTime.iso8601('2023-10-17T11:25:24.995Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1386,16 +1386,16 @@ req = Models::Operations::UpdateTaskTaskRequest.new(
   task_task: Models::Shared::TaskTask.new(
     attachment_ids: [],
     created_at: DateTime.iso8601('2019-01-31T08:34:55.626Z'),
-    due_at: DateTime.iso8601('2025-11-04T21:41:27.316Z'),
+    due_at: DateTime.iso8601('2025-11-05T17:09:47.161Z'),
     has_children: true,
-    id: '6c7f165f-6de5-4781-884d-0e17651e0834',
+    id: 'ca2ef57c-f343-4a33-a47b-24f1999762db',
     metadata: [],
     name: 'We need to connect the bluetooth IP sensor!',
     notes: 'Neque thymbra titulus absconditus peccatus crustulum tollo cometes. Vacuus eos cedo spero somnus utpote coadunatio denuncio adopto autus. Atrocitas vulnero concido rerum cura aveho torqueo tempore. Vomer tempore suscipit tutis clibanus valetudo vulnero pauper caput.',
     original_status: 'To Do',
     priority: 'MEDIUM',
     progress: 33.0,
-    start_at: DateTime.iso8601('2025-10-07T11:49:58.354Z'),
+    start_at: DateTime.iso8601('2025-10-08T07:18:18.199Z'),
     status: Models::Shared::TaskTaskStatus::OPENED,
     story_points: 0.0,
     tags: [
@@ -1405,7 +1405,7 @@ req = Models::Operations::UpdateTaskTaskRequest.new(
     time_spent: 5359.0,
     time_spent_unit: 'SECONDS',
     type: 'antiquus',
-    updated_at: DateTime.iso8601('2022-05-03T10:41:20.401Z'),
+    updated_at: DateTime.iso8601('2022-05-03T20:09:57.626Z'),
     url: 'https://knotty-heroine.info'
   ),
   connection_id: '<id>',

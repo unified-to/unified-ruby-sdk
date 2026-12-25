@@ -37,6 +37,7 @@ module UnifiedRubySDK
           METADATA = new('metadata')
           ROOMS = new('rooms')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

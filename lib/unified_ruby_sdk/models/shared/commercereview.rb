@@ -42,6 +42,8 @@ module UnifiedRubySDK
         field :item_variant_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('item_variant_id') } }
         # (reference to CommerceLocation)
         field :location_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('location_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::CommerceReview1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Photosvideos attached to the review
         field :media, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CommerceItemMedia)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('media') } }
 
@@ -63,8 +65,8 @@ module UnifiedRubySDK
 
         field :verified_purchase, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('verified_purchase') } }
 
-        sig { params(author_avatar_url: T.nilable(::String), author_email: T.nilable(::String), author_location: T.nilable(::String), author_name: T.nilable(::String), comments: T.nilable(T::Array[Models::Shared::CommerceReviewComment]), content: T.nilable(::String), created_at: T.nilable(::DateTime), helpful_votes: T.nilable(::Float), id: T.nilable(::String), is_featured: T.nilable(T::Boolean), is_public: T.nilable(T::Boolean), is_verified: T.nilable(T::Boolean), item_id: T.nilable(::String), item_variant_id: T.nilable(::String), location_id: T.nilable(::String), media: T.nilable(T::Array[Models::Shared::CommerceItemMedia]), metadata: T.nilable(T::Array[Models::Shared::CommerceMetadata]), rating: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::CommerceReviewStatus), title: T.nilable(::String), unhelpful_votes: T.nilable(::Float), updated_at: T.nilable(::DateTime), url: T.nilable(::String), verified_purchase: T.nilable(T::Boolean)).void }
-        def initialize(author_avatar_url: nil, author_email: nil, author_location: nil, author_name: nil, comments: nil, content: nil, created_at: nil, helpful_votes: nil, id: nil, is_featured: nil, is_public: nil, is_verified: nil, item_id: nil, item_variant_id: nil, location_id: nil, media: nil, metadata: nil, rating: nil, raw: nil, status: nil, title: nil, unhelpful_votes: nil, updated_at: nil, url: nil, verified_purchase: nil)
+        sig { params(author_avatar_url: T.nilable(::String), author_email: T.nilable(::String), author_location: T.nilable(::String), author_name: T.nilable(::String), comments: T.nilable(T::Array[Models::Shared::CommerceReviewComment]), content: T.nilable(::String), created_at: T.nilable(::DateTime), helpful_votes: T.nilable(::Float), id: T.nilable(::String), is_featured: T.nilable(T::Boolean), is_public: T.nilable(T::Boolean), is_verified: T.nilable(T::Boolean), item_id: T.nilable(::String), item_variant_id: T.nilable(::String), location_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::CommerceReview1, ::String, ::Float, T::Boolean)])), media: T.nilable(T::Array[Models::Shared::CommerceItemMedia]), metadata: T.nilable(T::Array[Models::Shared::CommerceMetadata]), rating: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::CommerceReviewStatus), title: T.nilable(::String), unhelpful_votes: T.nilable(::Float), updated_at: T.nilable(::DateTime), url: T.nilable(::String), verified_purchase: T.nilable(T::Boolean)).void }
+        def initialize(author_avatar_url: nil, author_email: nil, author_location: nil, author_name: nil, comments: nil, content: nil, created_at: nil, helpful_votes: nil, id: nil, is_featured: nil, is_public: nil, is_verified: nil, item_id: nil, item_variant_id: nil, location_id: nil, mapped: nil, media: nil, metadata: nil, rating: nil, raw: nil, status: nil, title: nil, unhelpful_votes: nil, updated_at: nil, url: nil, verified_purchase: nil)
           @author_avatar_url = author_avatar_url
           @author_email = author_email
           @author_location = author_location
@@ -80,6 +82,7 @@ module UnifiedRubySDK
           @item_id = item_id
           @item_variant_id = item_variant_id
           @location_id = location_id
+          @mapped = mapped
           @media = media
           @metadata = metadata
           @rating = rating
@@ -110,6 +113,7 @@ module UnifiedRubySDK
           return false unless @item_id == other.item_id
           return false unless @item_variant_id == other.item_variant_id
           return false unless @location_id == other.location_id
+          return false unless @mapped == other.mapped
           return false unless @media == other.media
           return false unless @metadata == other.metadata
           return false unless @rating == other.rating

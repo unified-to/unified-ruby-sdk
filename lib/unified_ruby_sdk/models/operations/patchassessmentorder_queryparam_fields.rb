@@ -52,6 +52,7 @@ module UnifiedRubySDK
           RESPONSE_ATTRIBUTES = new('response_attributes')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

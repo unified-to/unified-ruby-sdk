@@ -21,6 +21,7 @@ module UnifiedRubySDK
           IS_VISIBLE = new('is_visible')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

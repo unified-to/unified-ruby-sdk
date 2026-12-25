@@ -42,6 +42,7 @@ module UnifiedRubySDK
           LABELS = new('labels')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
           HEADLINES = new('headlines')
           DESCRIPTIONS = new('descriptions')
           HAS_END_CARD = new('has_end_card')

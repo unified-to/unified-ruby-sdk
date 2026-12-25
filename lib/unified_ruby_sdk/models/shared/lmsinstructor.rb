@@ -26,6 +26,8 @@ module UnifiedRubySDK
         field :image_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('image_url') } }
 
         field :last_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_name') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::LmsInstructor1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::LmsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -39,8 +41,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(unified_person_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::LmsEmail]), first_name: T.nilable(::String), id: T.nilable(::String), image_url: T.nilable(::String), last_name: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::LmsMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[Models::Shared::LmsTelephone]), title: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(unified_person_ids: nil, created_at: nil, emails: nil, first_name: nil, id: nil, image_url: nil, last_name: nil, metadata: nil, name: nil, raw: nil, telephones: nil, title: nil, updated_at: nil)
+        sig { params(unified_person_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::LmsEmail]), first_name: T.nilable(::String), id: T.nilable(::String), image_url: T.nilable(::String), last_name: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::LmsInstructor1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::LmsMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[Models::Shared::LmsTelephone]), title: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(unified_person_ids: nil, created_at: nil, emails: nil, first_name: nil, id: nil, image_url: nil, last_name: nil, mapped: nil, metadata: nil, name: nil, raw: nil, telephones: nil, title: nil, updated_at: nil)
           @unified_person_ids = unified_person_ids
           @created_at = created_at
           @emails = emails
@@ -48,6 +50,7 @@ module UnifiedRubySDK
           @id = id
           @image_url = image_url
           @last_name = last_name
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -66,6 +69,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @image_url == other.image_url
           return false unless @last_name == other.last_name
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

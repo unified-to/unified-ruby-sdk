@@ -26,6 +26,8 @@ class UnifiedRubySDK::Models::Shared::CrmEvent
   def id=(str_); end
   def lead_ids(); end
   def lead_ids=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def marketing_email(); end
   def marketing_email=(str_); end
   def meeting(); end

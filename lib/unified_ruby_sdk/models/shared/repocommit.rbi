@@ -22,6 +22,8 @@ class UnifiedRubySDK::Models::Shared::RepoCommit
   def lines_changed=(str_); end
   def lines_deleted(); end
   def lines_deleted=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def message(); end
   def message=(str_); end
   def metadata(); end

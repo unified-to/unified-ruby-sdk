@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :instructors, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::LmsReference)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('instructors') } }
 
         field :languages, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('languages') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::LmsClass1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :media, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::LmsMedia)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('media') } }
 
@@ -37,14 +39,15 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(course_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), instructors: T.nilable(T::Array[Models::Shared::LmsReference]), languages: T.nilable(T::Array[::String]), media: T.nilable(T::Array[Models::Shared::LmsMedia]), metadata: T.nilable(T::Array[Models::Shared::LmsMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), students: T.nilable(T::Array[Models::Shared::LmsReference]), updated_at: T.nilable(::DateTime)).void }
-        def initialize(course_id: nil, created_at: nil, description: nil, id: nil, instructors: nil, languages: nil, media: nil, metadata: nil, name: nil, raw: nil, students: nil, updated_at: nil)
+        sig { params(course_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), instructors: T.nilable(T::Array[Models::Shared::LmsReference]), languages: T.nilable(T::Array[::String]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::LmsClass1, ::String, ::Float, T::Boolean)])), media: T.nilable(T::Array[Models::Shared::LmsMedia]), metadata: T.nilable(T::Array[Models::Shared::LmsMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), students: T.nilable(T::Array[Models::Shared::LmsReference]), updated_at: T.nilable(::DateTime)).void }
+        def initialize(course_id: nil, created_at: nil, description: nil, id: nil, instructors: nil, languages: nil, mapped: nil, media: nil, metadata: nil, name: nil, raw: nil, students: nil, updated_at: nil)
           @course_id = course_id
           @created_at = created_at
           @description = description
           @id = id
           @instructors = instructors
           @languages = languages
+          @mapped = mapped
           @media = media
           @metadata = metadata
           @name = name
@@ -62,6 +65,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @instructors == other.instructors
           return false unless @languages == other.languages
+          return false unless @mapped == other.mapped
           return false unless @media == other.media
           return false unless @metadata == other.metadata
           return false unless @name == other.name

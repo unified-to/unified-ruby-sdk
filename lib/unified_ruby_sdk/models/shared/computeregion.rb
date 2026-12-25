@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Free-text location (eg. city or state)
         field :location, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('location') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ComputeRegion1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::ComputeMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Display name of the region
@@ -31,13 +33,14 @@ module UnifiedRubySDK
         # When the region was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(country: T.nilable(::String), created_at: T.nilable(::DateTime), gpu_models: T.nilable(T::Array[Models::Shared::PropertyComputeRegionGpuModels]), id: T.nilable(::String), location: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime)).void }
-        def initialize(country: nil, created_at: nil, gpu_models: nil, id: nil, location: nil, metadata: nil, name: nil, raw: nil, updated_at: nil)
+        sig { params(country: T.nilable(::String), created_at: T.nilable(::DateTime), gpu_models: T.nilable(T::Array[Models::Shared::PropertyComputeRegionGpuModels]), id: T.nilable(::String), location: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ComputeRegion1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime)).void }
+        def initialize(country: nil, created_at: nil, gpu_models: nil, id: nil, location: nil, mapped: nil, metadata: nil, name: nil, raw: nil, updated_at: nil)
           @country = country
           @created_at = created_at
           @gpu_models = gpu_models
           @id = id
           @location = location
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -52,6 +55,7 @@ module UnifiedRubySDK
           return false unless @gpu_models == other.gpu_models
           return false unless @id == other.id
           return false unless @location == other.location
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

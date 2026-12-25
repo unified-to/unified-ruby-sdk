@@ -36,6 +36,8 @@ class UnifiedRubySDK::Models::Shared::AnalyticsSession
   def is_conversion=(str_); end
   def landing_page(); end
   def landing_page=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def medium(); end
   def medium=(str_); end
   def metadata(); end

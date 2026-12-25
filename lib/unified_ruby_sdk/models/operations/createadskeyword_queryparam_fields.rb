@@ -27,6 +27,7 @@ module UnifiedRubySDK
           FINAL_URL = new('final_url')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

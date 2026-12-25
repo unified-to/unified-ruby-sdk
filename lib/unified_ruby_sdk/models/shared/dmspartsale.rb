@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :lines, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::DmsPartline)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lines') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::DmsPartsale1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::DmsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -63,8 +65,8 @@ module UnifiedRubySDK
         # The DmsVehicle the parts were sold for
         field :vehicle_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('vehicle_id') } }
 
-        sig { params(closed_at: T.nilable(::DateTime), contact_id: T.nilable(::String), cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), discount_amount: T.nilable(::Float), freight_amount: T.nilable(::Float), id: T.nilable(::String), lines: T.nilable(T::Array[Models::Shared::DmsPartline]), metadata: T.nilable(T::Array[Models::Shared::DmsMetadata]), notes: T.nilable(::String), number: T.nilable(::String), pay_type: T.nilable(Models::Shared::DmsPartsalePayType), purchase_order_number: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), salesperson_user_id: T.nilable(::String), shipped_at: T.nilable(::DateTime), shipping_address: T.nilable(Models::Shared::PropertyDmsPartsaleShippingAddress), status: T.nilable(Models::Shared::DmsPartsaleStatus), subtotal_amount: T.nilable(::Float), tax_amount: T.nilable(::Float), total_amount: T.nilable(::Float), type: T.nilable(Models::Shared::DmsPartsaleType), updated_at: T.nilable(::DateTime), vehicle_id: T.nilable(::String)).void }
-        def initialize(closed_at: nil, contact_id: nil, cost_amount: nil, created_at: nil, currency: nil, discount_amount: nil, freight_amount: nil, id: nil, lines: nil, metadata: nil, notes: nil, number: nil, pay_type: nil, purchase_order_number: nil, raw: nil, salesperson_user_id: nil, shipped_at: nil, shipping_address: nil, status: nil, subtotal_amount: nil, tax_amount: nil, total_amount: nil, type: nil, updated_at: nil, vehicle_id: nil)
+        sig { params(closed_at: T.nilable(::DateTime), contact_id: T.nilable(::String), cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), discount_amount: T.nilable(::Float), freight_amount: T.nilable(::Float), id: T.nilable(::String), lines: T.nilable(T::Array[Models::Shared::DmsPartline]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::DmsPartsale1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::DmsMetadata]), notes: T.nilable(::String), number: T.nilable(::String), pay_type: T.nilable(Models::Shared::DmsPartsalePayType), purchase_order_number: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), salesperson_user_id: T.nilable(::String), shipped_at: T.nilable(::DateTime), shipping_address: T.nilable(Models::Shared::PropertyDmsPartsaleShippingAddress), status: T.nilable(Models::Shared::DmsPartsaleStatus), subtotal_amount: T.nilable(::Float), tax_amount: T.nilable(::Float), total_amount: T.nilable(::Float), type: T.nilable(Models::Shared::DmsPartsaleType), updated_at: T.nilable(::DateTime), vehicle_id: T.nilable(::String)).void }
+        def initialize(closed_at: nil, contact_id: nil, cost_amount: nil, created_at: nil, currency: nil, discount_amount: nil, freight_amount: nil, id: nil, lines: nil, mapped: nil, metadata: nil, notes: nil, number: nil, pay_type: nil, purchase_order_number: nil, raw: nil, salesperson_user_id: nil, shipped_at: nil, shipping_address: nil, status: nil, subtotal_amount: nil, tax_amount: nil, total_amount: nil, type: nil, updated_at: nil, vehicle_id: nil)
           @closed_at = closed_at
           @contact_id = contact_id
           @cost_amount = cost_amount
@@ -74,6 +76,7 @@ module UnifiedRubySDK
           @freight_amount = freight_amount
           @id = id
           @lines = lines
+          @mapped = mapped
           @metadata = metadata
           @notes = notes
           @number = number
@@ -104,6 +107,7 @@ module UnifiedRubySDK
           return false unless @freight_amount == other.freight_amount
           return false unless @id == other.id
           return false unless @lines == other.lines
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @notes == other.notes
           return false unless @number == other.number

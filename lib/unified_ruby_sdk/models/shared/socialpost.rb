@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :is_ai_generated, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_ai_generated') } }
         # Language code of the post content
         field :language, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('language') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::SocialPost1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Media assets attached to the post
         field :media, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::SocialMedia)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('media') } }
 
@@ -59,8 +61,8 @@ module UnifiedRubySDK
         # Who can see the post
         field :visibility, Crystalline::Nilable.new(Models::Shared::SocialPostVisibility), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('visibility'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::SocialPostVisibility, true) } }
 
-        sig { params(body: T.nilable(::String), call_to_action: T.nilable(Models::Shared::PropertySocialPostCallToAction), created_at: T.nilable(::DateTime), error_message: T.nilable(::String), first_comment: T.nilable(::String), id: T.nilable(::String), is_ai_generated: T.nilable(T::Boolean), language: T.nilable(::String), media: T.nilable(T::Array[Models::Shared::SocialMedia]), metadata: T.nilable(T::Array[Models::Shared::SocialMetadata]), metrics: T.nilable(Models::Shared::PropertySocialPostMetrics), parent_id: T.nilable(::String), platform: T.nilable(Models::Shared::Platform), profile_id: T.nilable(::String), published_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), scheduled_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::SocialPostStatus), title: T.nilable(::String), type: T.nilable(Models::Shared::SocialPostType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), visibility: T.nilable(Models::Shared::SocialPostVisibility)).void }
-        def initialize(body: nil, call_to_action: nil, created_at: nil, error_message: nil, first_comment: nil, id: nil, is_ai_generated: nil, language: nil, media: nil, metadata: nil, metrics: nil, parent_id: nil, platform: nil, profile_id: nil, published_at: nil, raw: nil, scheduled_at: nil, status: nil, title: nil, type: nil, updated_at: nil, url: nil, visibility: nil)
+        sig { params(body: T.nilable(::String), call_to_action: T.nilable(Models::Shared::PropertySocialPostCallToAction), created_at: T.nilable(::DateTime), error_message: T.nilable(::String), first_comment: T.nilable(::String), id: T.nilable(::String), is_ai_generated: T.nilable(T::Boolean), language: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::SocialPost1, ::String, ::Float, T::Boolean)])), media: T.nilable(T::Array[Models::Shared::SocialMedia]), metadata: T.nilable(T::Array[Models::Shared::SocialMetadata]), metrics: T.nilable(Models::Shared::PropertySocialPostMetrics), parent_id: T.nilable(::String), platform: T.nilable(Models::Shared::Platform), profile_id: T.nilable(::String), published_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), scheduled_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::SocialPostStatus), title: T.nilable(::String), type: T.nilable(Models::Shared::SocialPostType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), visibility: T.nilable(Models::Shared::SocialPostVisibility)).void }
+        def initialize(body: nil, call_to_action: nil, created_at: nil, error_message: nil, first_comment: nil, id: nil, is_ai_generated: nil, language: nil, mapped: nil, media: nil, metadata: nil, metrics: nil, parent_id: nil, platform: nil, profile_id: nil, published_at: nil, raw: nil, scheduled_at: nil, status: nil, title: nil, type: nil, updated_at: nil, url: nil, visibility: nil)
           @body = body
           @call_to_action = call_to_action
           @created_at = created_at
@@ -69,6 +71,7 @@ module UnifiedRubySDK
           @id = id
           @is_ai_generated = is_ai_generated
           @language = language
+          @mapped = mapped
           @media = media
           @metadata = metadata
           @metrics = metrics
@@ -97,6 +100,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @is_ai_generated == other.is_ai_generated
           return false unless @language == other.language
+          return false unless @mapped == other.mapped
           return false unless @media == other.media
           return false unless @metadata == other.metadata
           return false unless @metrics == other.metrics

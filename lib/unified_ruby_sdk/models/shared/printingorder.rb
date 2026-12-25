@@ -26,6 +26,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :lineitems, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PrintingLineitem)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lineitems') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PrintingOrder1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PrintingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Raw data from integration
@@ -49,8 +51,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(created_at: T.nilable(::DateTime), currency: T.nilable(::String), customer_identifier: T.nilable(::String), discount_amount: T.nilable(::Float), external_identifier: T.nilable(::String), id: T.nilable(::String), lineitems: T.nilable(T::Array[Models::Shared::PrintingLineitem]), metadata: T.nilable(T::Array[Models::Shared::PrintingMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), shipments: T.nilable(T::Array[Models::Shared::PrintingShipment]), shipping_address: T.nilable(Models::Shared::PropertyPrintingOrderShippingAddress), shipping_amount: T.nilable(::Float), shipping_method: T.nilable(::String), status: T.nilable(Models::Shared::PrintingOrderStatus), subtotal_amount: T.nilable(::Float), tax_amount: T.nilable(::Float), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(created_at: nil, currency: nil, customer_identifier: nil, discount_amount: nil, external_identifier: nil, id: nil, lineitems: nil, metadata: nil, raw: nil, shipments: nil, shipping_address: nil, shipping_amount: nil, shipping_method: nil, status: nil, subtotal_amount: nil, tax_amount: nil, total_amount: nil, updated_at: nil)
+        sig { params(created_at: T.nilable(::DateTime), currency: T.nilable(::String), customer_identifier: T.nilable(::String), discount_amount: T.nilable(::Float), external_identifier: T.nilable(::String), id: T.nilable(::String), lineitems: T.nilable(T::Array[Models::Shared::PrintingLineitem]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PrintingOrder1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PrintingMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), shipments: T.nilable(T::Array[Models::Shared::PrintingShipment]), shipping_address: T.nilable(Models::Shared::PropertyPrintingOrderShippingAddress), shipping_amount: T.nilable(::Float), shipping_method: T.nilable(::String), status: T.nilable(Models::Shared::PrintingOrderStatus), subtotal_amount: T.nilable(::Float), tax_amount: T.nilable(::Float), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(created_at: nil, currency: nil, customer_identifier: nil, discount_amount: nil, external_identifier: nil, id: nil, lineitems: nil, mapped: nil, metadata: nil, raw: nil, shipments: nil, shipping_address: nil, shipping_amount: nil, shipping_method: nil, status: nil, subtotal_amount: nil, tax_amount: nil, total_amount: nil, updated_at: nil)
           @created_at = created_at
           @currency = currency
           @customer_identifier = customer_identifier
@@ -58,6 +60,7 @@ module UnifiedRubySDK
           @external_identifier = external_identifier
           @id = id
           @lineitems = lineitems
+          @mapped = mapped
           @metadata = metadata
           @raw = raw
           @shipments = shipments
@@ -81,6 +84,7 @@ module UnifiedRubySDK
           return false unless @external_identifier == other.external_identifier
           return false unless @id == other.id
           return false unless @lineitems == other.lineitems
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @raw == other.raw
           return false unless @shipments == other.shipments

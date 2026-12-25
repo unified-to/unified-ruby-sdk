@@ -42,6 +42,8 @@ module UnifiedRubySDK
         field :is_promotion_up_to, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_promotion_up_to') } }
         # PRICE, PROMOTION: BCP 47 language tag
         field :language, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('language') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AdsAsset1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -89,8 +91,8 @@ module UnifiedRubySDK
 
         field :width, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('width') } }
 
-        sig { params(campaign_ids: T.nilable(T::Array[::String]), content: T.nilable(::String), country: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), descriptions: T.nilable(T::Array[::String]), end_at: T.nilable(::DateTime), file_size: T.nilable(::Float), final_url: T.nilable(::String), group_ids: T.nilable(T::Array[::String]), height: T.nilable(::Float), id: T.nilable(::String), is_organization_level: T.nilable(T::Boolean), is_promotion_up_to: T.nilable(T::Boolean), language: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), mime_type: T.nilable(::String), name: T.nilable(::String), organization_id: T.nilable(::String), price_offerings: T.nilable(T::Array[Models::Shared::AdsAssetPriceOffering]), price_qualifier: T.nilable(Models::Shared::PriceQualifier), price_type: T.nilable(Models::Shared::PriceType), promotion_code: T.nilable(::String), promotion_discount_amount: T.nilable(::Float), promotion_min_order_amount: T.nilable(::Float), promotion_occasion: T.nilable(::String), promotion_percent_off: T.nilable(::Float), promotion_target: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), snippet_header: T.nilable(::String), snippet_values: T.nilable(T::Array[::String]), start_at: T.nilable(::DateTime), telephone: T.nilable(::String), text: T.nilable(::String), type: T.nilable(Models::Shared::AdsAssetType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), width: T.nilable(::Float)).void }
-        def initialize(campaign_ids: nil, content: nil, country: nil, created_at: nil, currency: nil, descriptions: nil, end_at: nil, file_size: nil, final_url: nil, group_ids: nil, height: nil, id: nil, is_organization_level: nil, is_promotion_up_to: nil, language: nil, metadata: nil, mime_type: nil, name: nil, organization_id: nil, price_offerings: nil, price_qualifier: nil, price_type: nil, promotion_code: nil, promotion_discount_amount: nil, promotion_min_order_amount: nil, promotion_occasion: nil, promotion_percent_off: nil, promotion_target: nil, raw: nil, snippet_header: nil, snippet_values: nil, start_at: nil, telephone: nil, text: nil, type: nil, updated_at: nil, url: nil, width: nil)
+        sig { params(campaign_ids: T.nilable(T::Array[::String]), content: T.nilable(::String), country: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), descriptions: T.nilable(T::Array[::String]), end_at: T.nilable(::DateTime), file_size: T.nilable(::Float), final_url: T.nilable(::String), group_ids: T.nilable(T::Array[::String]), height: T.nilable(::Float), id: T.nilable(::String), is_organization_level: T.nilable(T::Boolean), is_promotion_up_to: T.nilable(T::Boolean), language: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AdsAsset1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), mime_type: T.nilable(::String), name: T.nilable(::String), organization_id: T.nilable(::String), price_offerings: T.nilable(T::Array[Models::Shared::AdsAssetPriceOffering]), price_qualifier: T.nilable(Models::Shared::PriceQualifier), price_type: T.nilable(Models::Shared::PriceType), promotion_code: T.nilable(::String), promotion_discount_amount: T.nilable(::Float), promotion_min_order_amount: T.nilable(::Float), promotion_occasion: T.nilable(::String), promotion_percent_off: T.nilable(::Float), promotion_target: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), snippet_header: T.nilable(::String), snippet_values: T.nilable(T::Array[::String]), start_at: T.nilable(::DateTime), telephone: T.nilable(::String), text: T.nilable(::String), type: T.nilable(Models::Shared::AdsAssetType), updated_at: T.nilable(::DateTime), url: T.nilable(::String), width: T.nilable(::Float)).void }
+        def initialize(campaign_ids: nil, content: nil, country: nil, created_at: nil, currency: nil, descriptions: nil, end_at: nil, file_size: nil, final_url: nil, group_ids: nil, height: nil, id: nil, is_organization_level: nil, is_promotion_up_to: nil, language: nil, mapped: nil, metadata: nil, mime_type: nil, name: nil, organization_id: nil, price_offerings: nil, price_qualifier: nil, price_type: nil, promotion_code: nil, promotion_discount_amount: nil, promotion_min_order_amount: nil, promotion_occasion: nil, promotion_percent_off: nil, promotion_target: nil, raw: nil, snippet_header: nil, snippet_values: nil, start_at: nil, telephone: nil, text: nil, type: nil, updated_at: nil, url: nil, width: nil)
           @campaign_ids = campaign_ids
           @content = content
           @country = country
@@ -106,6 +108,7 @@ module UnifiedRubySDK
           @is_organization_level = is_organization_level
           @is_promotion_up_to = is_promotion_up_to
           @language = language
+          @mapped = mapped
           @metadata = metadata
           @mime_type = mime_type
           @name = name
@@ -149,6 +152,7 @@ module UnifiedRubySDK
           return false unless @is_organization_level == other.is_organization_level
           return false unless @is_promotion_up_to == other.is_promotion_up_to
           return false unless @language == other.language
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @mime_type == other.mime_type
           return false unless @name == other.name

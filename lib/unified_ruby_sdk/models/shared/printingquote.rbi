@@ -18,6 +18,8 @@ class UnifiedRubySDK::Models::Shared::PrintingQuote
   def id=(str_); end
   def lineitems(); end
   def lineitems=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def raw(); end

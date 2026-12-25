@@ -27,6 +27,7 @@ module UnifiedRubySDK
           CONVERSATION_IDENTIFIER = new('conversation_identifier')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

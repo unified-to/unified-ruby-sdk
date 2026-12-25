@@ -36,6 +36,8 @@ class UnifiedRubySDK::Models::Shared::DmsVehiclesale
   def id=(str_); end
   def lead_id(); end
   def lead_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def notes(); end

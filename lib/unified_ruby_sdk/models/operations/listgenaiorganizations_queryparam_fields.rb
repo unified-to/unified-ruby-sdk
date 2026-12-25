@@ -17,6 +17,7 @@ module UnifiedRubySDK
           DESCRIPTION = new('description')
           IS_ACTIVE = new('is_active')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

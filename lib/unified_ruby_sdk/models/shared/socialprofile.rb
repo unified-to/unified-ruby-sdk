@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :is_verified, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_verified') } }
         # Free-text location/locale string
         field :location, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('location') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::SocialProfile1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::SocialMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Audience metrics for the profile
@@ -53,8 +55,8 @@ module UnifiedRubySDK
         # External website linked from the profile
         field :website_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('website_url') } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertySocialProfileAddress), avatar_url: T.nilable(::String), category: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), is_private: T.nilable(T::Boolean), is_verified: T.nilable(T::Boolean), location: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::SocialMetadata]), metrics: T.nilable(Models::Shared::PropertySocialProfileMetrics), name: T.nilable(::String), parent_id: T.nilable(::String), phone: T.nilable(::String), platform: T.nilable(Models::Shared::SocialProfilePlatform), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), url: T.nilable(::String), username: T.nilable(::String), website_url: T.nilable(::String)).void }
-        def initialize(address: nil, avatar_url: nil, category: nil, created_at: nil, description: nil, id: nil, is_private: nil, is_verified: nil, location: nil, metadata: nil, metrics: nil, name: nil, parent_id: nil, phone: nil, platform: nil, raw: nil, updated_at: nil, url: nil, username: nil, website_url: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertySocialProfileAddress), avatar_url: T.nilable(::String), category: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), is_private: T.nilable(T::Boolean), is_verified: T.nilable(T::Boolean), location: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::SocialProfile1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::SocialMetadata]), metrics: T.nilable(Models::Shared::PropertySocialProfileMetrics), name: T.nilable(::String), parent_id: T.nilable(::String), phone: T.nilable(::String), platform: T.nilable(Models::Shared::SocialProfilePlatform), raw: T.nilable(T::Hash[::Symbol, ::Object]), updated_at: T.nilable(::DateTime), url: T.nilable(::String), username: T.nilable(::String), website_url: T.nilable(::String)).void }
+        def initialize(address: nil, avatar_url: nil, category: nil, created_at: nil, description: nil, id: nil, is_private: nil, is_verified: nil, location: nil, mapped: nil, metadata: nil, metrics: nil, name: nil, parent_id: nil, phone: nil, platform: nil, raw: nil, updated_at: nil, url: nil, username: nil, website_url: nil)
           @address = address
           @avatar_url = avatar_url
           @category = category
@@ -64,6 +66,7 @@ module UnifiedRubySDK
           @is_private = is_private
           @is_verified = is_verified
           @location = location
+          @mapped = mapped
           @metadata = metadata
           @metrics = metrics
           @name = name
@@ -89,6 +92,7 @@ module UnifiedRubySDK
           return false unless @is_private == other.is_private
           return false unless @is_verified == other.is_verified
           return false unless @location == other.location
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @metrics == other.metrics
           return false unless @name == other.name

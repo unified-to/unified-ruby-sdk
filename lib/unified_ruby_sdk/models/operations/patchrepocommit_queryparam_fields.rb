@@ -23,6 +23,7 @@ module UnifiedRubySDK
           LINES_CHANGED = new('lines_changed')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

@@ -38,6 +38,8 @@ class UnifiedRubySDK::Models::Shared::HrisPayslip
   def hours=(str_); end
   def id(); end
   def id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def net_amount(); end

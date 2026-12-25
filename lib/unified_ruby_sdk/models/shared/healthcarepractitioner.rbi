@@ -34,6 +34,8 @@ class UnifiedRubySDK::Models::Shared::HealthcarePractitioner
   def last_name=(str_); end
   def location_ids(); end
   def location_ids=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

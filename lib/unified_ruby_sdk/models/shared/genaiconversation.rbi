@@ -14,6 +14,8 @@ class UnifiedRubySDK::Models::Shared::GenaiConversation
   def created_at=(str_); end
   def id(); end
   def id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def messages(); end
   def messages=(str_); end
   def metadata(); end

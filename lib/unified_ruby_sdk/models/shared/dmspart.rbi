@@ -32,6 +32,8 @@ class UnifiedRubySDK::Models::Shared::DmsPart
   def list_price_amount=(str_); end
   def manufacturer_code(); end
   def manufacturer_code=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def max_stock_quantity(); end
   def max_stock_quantity=(str_); end
   def metadata(); end

@@ -22,6 +22,8 @@ class UnifiedRubySDK::Models::Shared::AtsApplication
   def id=(str_); end
   def job_id(); end
   def job_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def offers(); end

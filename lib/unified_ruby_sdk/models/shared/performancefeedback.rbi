@@ -18,6 +18,8 @@ class UnifiedRubySDK::Models::Shared::PerformanceFeedback
   def id=(str_); end
   def is_visible(); end
   def is_visible=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def message(); end
   def message=(str_); end
   def metadata(); end

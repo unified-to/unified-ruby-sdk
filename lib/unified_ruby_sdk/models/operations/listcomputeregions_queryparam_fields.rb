@@ -19,6 +19,7 @@ module UnifiedRubySDK
           GPU_MODELS = new('gpu_models')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

@@ -25,6 +25,7 @@ module UnifiedRubySDK
           SERVICE_CODE = new('service_code')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

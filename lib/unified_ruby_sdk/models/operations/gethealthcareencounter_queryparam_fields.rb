@@ -25,6 +25,7 @@ module UnifiedRubySDK
           END_AT = new('end_at')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

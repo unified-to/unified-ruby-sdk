@@ -37,6 +37,7 @@ module UnifiedRubySDK
           UTM_TERM = new('utm_term')
           UTM_CONTENT = new('utm_content')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

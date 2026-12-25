@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :lineitems, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PrintingLineitem)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lineitems') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PrintingQuote1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PrintingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Raw data from integration
@@ -43,13 +45,14 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(created_at: T.nilable(::DateTime), currency: T.nilable(::String), discount_amount: T.nilable(::Float), id: T.nilable(::String), lineitems: T.nilable(T::Array[Models::Shared::PrintingLineitem]), metadata: T.nilable(T::Array[Models::Shared::PrintingMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), shipping_address: T.nilable(Models::Shared::PropertyPrintingQuoteShippingAddress), shipping_amount: T.nilable(::Float), shipping_method: T.nilable(::String), shipping_options: T.nilable(T::Array[Models::Shared::PrintingShippingoption]), subtotal_amount: T.nilable(::Float), tax_amount: T.nilable(::Float), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(created_at: nil, currency: nil, discount_amount: nil, id: nil, lineitems: nil, metadata: nil, raw: nil, shipping_address: nil, shipping_amount: nil, shipping_method: nil, shipping_options: nil, subtotal_amount: nil, tax_amount: nil, total_amount: nil, updated_at: nil)
+        sig { params(created_at: T.nilable(::DateTime), currency: T.nilable(::String), discount_amount: T.nilable(::Float), id: T.nilable(::String), lineitems: T.nilable(T::Array[Models::Shared::PrintingLineitem]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PrintingQuote1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PrintingMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), shipping_address: T.nilable(Models::Shared::PropertyPrintingQuoteShippingAddress), shipping_amount: T.nilable(::Float), shipping_method: T.nilable(::String), shipping_options: T.nilable(T::Array[Models::Shared::PrintingShippingoption]), subtotal_amount: T.nilable(::Float), tax_amount: T.nilable(::Float), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(created_at: nil, currency: nil, discount_amount: nil, id: nil, lineitems: nil, mapped: nil, metadata: nil, raw: nil, shipping_address: nil, shipping_amount: nil, shipping_method: nil, shipping_options: nil, subtotal_amount: nil, tax_amount: nil, total_amount: nil, updated_at: nil)
           @created_at = created_at
           @currency = currency
           @discount_amount = discount_amount
           @id = id
           @lineitems = lineitems
+          @mapped = mapped
           @metadata = metadata
           @raw = raw
           @shipping_address = shipping_address
@@ -70,6 +73,7 @@ module UnifiedRubySDK
           return false unless @discount_amount == other.discount_amount
           return false unless @id == other.id
           return false unless @lineitems == other.lineitems
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @raw == other.raw
           return false unless @shipping_address == other.shipping_address

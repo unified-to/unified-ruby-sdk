@@ -26,6 +26,8 @@ class UnifiedRubySDK::Models::Shared::AccountingTransaction
   def id=(str_); end
   def lineitems(); end
   def lineitems=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def memo(); end
   def memo=(str_); end
   def metadata(); end

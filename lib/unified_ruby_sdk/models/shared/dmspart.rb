@@ -36,6 +36,8 @@ module UnifiedRubySDK
         field :list_price_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('list_price_amount') } }
         # Make, brand or line code the part number belongs to
         field :manufacturer_code, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('manufacturer_code') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::DmsPart1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Maximum stocking level
         field :max_stock_quantity, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('max_stock_quantity') } }
 
@@ -65,8 +67,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(bin_locations: T.nilable(T::Array[::String]), category: T.nilable(::String), cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), is_active: T.nilable(T::Boolean), last_received_at: T.nilable(::DateTime), last_sold_at: T.nilable(::DateTime), list_price_amount: T.nilable(::Float), manufacturer_code: T.nilable(::String), max_stock_quantity: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::DmsMetadata]), min_stock_quantity: T.nilable(::Float), pack_quantity: T.nilable(::Float), part_number: T.nilable(::String), quantity_available: T.nilable(::Float), quantity_on_hand: T.nilable(::Float), quantity_on_order: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), source_code: T.nilable(::String), superseded_by_part_number: T.nilable(::String), supplier_code: T.nilable(::String), trade_price_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(bin_locations: nil, category: nil, cost_amount: nil, created_at: nil, currency: nil, description: nil, id: nil, is_active: nil, last_received_at: nil, last_sold_at: nil, list_price_amount: nil, manufacturer_code: nil, max_stock_quantity: nil, metadata: nil, min_stock_quantity: nil, pack_quantity: nil, part_number: nil, quantity_available: nil, quantity_on_hand: nil, quantity_on_order: nil, raw: nil, source_code: nil, superseded_by_part_number: nil, supplier_code: nil, trade_price_amount: nil, updated_at: nil)
+        sig { params(bin_locations: T.nilable(T::Array[::String]), category: T.nilable(::String), cost_amount: T.nilable(::Float), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), is_active: T.nilable(T::Boolean), last_received_at: T.nilable(::DateTime), last_sold_at: T.nilable(::DateTime), list_price_amount: T.nilable(::Float), manufacturer_code: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::DmsPart1, ::String, ::Float, T::Boolean)])), max_stock_quantity: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::DmsMetadata]), min_stock_quantity: T.nilable(::Float), pack_quantity: T.nilable(::Float), part_number: T.nilable(::String), quantity_available: T.nilable(::Float), quantity_on_hand: T.nilable(::Float), quantity_on_order: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), source_code: T.nilable(::String), superseded_by_part_number: T.nilable(::String), supplier_code: T.nilable(::String), trade_price_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(bin_locations: nil, category: nil, cost_amount: nil, created_at: nil, currency: nil, description: nil, id: nil, is_active: nil, last_received_at: nil, last_sold_at: nil, list_price_amount: nil, manufacturer_code: nil, mapped: nil, max_stock_quantity: nil, metadata: nil, min_stock_quantity: nil, pack_quantity: nil, part_number: nil, quantity_available: nil, quantity_on_hand: nil, quantity_on_order: nil, raw: nil, source_code: nil, superseded_by_part_number: nil, supplier_code: nil, trade_price_amount: nil, updated_at: nil)
           @bin_locations = bin_locations
           @category = category
           @cost_amount = cost_amount
@@ -79,6 +81,7 @@ module UnifiedRubySDK
           @last_sold_at = last_sold_at
           @list_price_amount = list_price_amount
           @manufacturer_code = manufacturer_code
+          @mapped = mapped
           @max_stock_quantity = max_stock_quantity
           @metadata = metadata
           @min_stock_quantity = min_stock_quantity
@@ -110,6 +113,7 @@ module UnifiedRubySDK
           return false unless @last_sold_at == other.last_sold_at
           return false unless @list_price_amount == other.list_price_amount
           return false unless @manufacturer_code == other.manufacturer_code
+          return false unless @mapped == other.mapped
           return false unless @max_stock_quantity == other.max_stock_quantity
           return false unless @metadata == other.metadata
           return false unless @min_stock_quantity == other.min_stock_quantity

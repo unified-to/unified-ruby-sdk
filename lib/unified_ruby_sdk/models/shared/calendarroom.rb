@@ -34,6 +34,8 @@ module UnifiedRubySDK
         field :is_bookable, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_bookable') } }
 
         field :location_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('location_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::CalendarRoom1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CalendarMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -49,8 +51,8 @@ module UnifiedRubySDK
 
         field :web_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('web_url') } }
 
-        sig { params(calendar_id: T.nilable(::String), capacity: T.nilable(::Float), created_at: T.nilable(::DateTime), description: T.nilable(::String), email: T.nilable(::String), features: T.nilable(T::Array[::String]), floor: T.nilable(::String), id: T.nilable(::String), is_active: T.nilable(T::Boolean), is_bookable: T.nilable(T::Boolean), location_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::CalendarMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), timezone: T.nilable(::String), type: T.nilable(Models::Shared::CalendarRoomType), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String)).void }
-        def initialize(calendar_id: nil, capacity: nil, created_at: nil, description: nil, email: nil, features: nil, floor: nil, id: nil, is_active: nil, is_bookable: nil, location_id: nil, metadata: nil, name: nil, raw: nil, timezone: nil, type: nil, updated_at: nil, web_url: nil)
+        sig { params(calendar_id: T.nilable(::String), capacity: T.nilable(::Float), created_at: T.nilable(::DateTime), description: T.nilable(::String), email: T.nilable(::String), features: T.nilable(T::Array[::String]), floor: T.nilable(::String), id: T.nilable(::String), is_active: T.nilable(T::Boolean), is_bookable: T.nilable(T::Boolean), location_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::CalendarRoom1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::CalendarMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), timezone: T.nilable(::String), type: T.nilable(Models::Shared::CalendarRoomType), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String)).void }
+        def initialize(calendar_id: nil, capacity: nil, created_at: nil, description: nil, email: nil, features: nil, floor: nil, id: nil, is_active: nil, is_bookable: nil, location_id: nil, mapped: nil, metadata: nil, name: nil, raw: nil, timezone: nil, type: nil, updated_at: nil, web_url: nil)
           @calendar_id = calendar_id
           @capacity = capacity
           @created_at = created_at
@@ -62,6 +64,7 @@ module UnifiedRubySDK
           @is_active = is_active
           @is_bookable = is_bookable
           @location_id = location_id
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -85,6 +88,7 @@ module UnifiedRubySDK
           return false unless @is_active == other.is_active
           return false unless @is_bookable == other.is_bookable
           return false unless @location_id == other.location_id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

@@ -23,6 +23,7 @@ module UnifiedRubySDK
           FEES = new('fees')
           LOGO_URL = new('logo_url')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

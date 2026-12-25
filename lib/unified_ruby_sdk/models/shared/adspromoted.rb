@@ -16,6 +16,8 @@ module UnifiedRubySDK
         field :id, ::String, { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id'), required: true } }
         # Promoted entity types for ads_promoted list endpoint
         field :type, Models::Shared::AdsPromotedType, { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('type'), required: true, 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::AdsPromotedType, false) } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AdsPromoted1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -23,10 +25,11 @@ module UnifiedRubySDK
 
         field :raw, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::Object)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('raw') } }
 
-        sig { params(id: ::String, type: Models::Shared::AdsPromotedType, metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object])).void }
-        def initialize(id:, type:, metadata: nil, name: nil, raw: nil)
+        sig { params(id: ::String, type: Models::Shared::AdsPromotedType, mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AdsPromoted1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object])).void }
+        def initialize(id:, type:, mapped: nil, metadata: nil, name: nil, raw: nil)
           @id = id
           @type = type
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -37,6 +40,7 @@ module UnifiedRubySDK
           return false unless other.is_a? self.class
           return false unless @id == other.id
           return false unless @type == other.type
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

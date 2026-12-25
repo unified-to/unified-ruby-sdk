@@ -30,6 +30,7 @@ module UnifiedRubySDK
           METADATA = new('metadata')
           ORIGINAL_STATUS = new('original_status')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

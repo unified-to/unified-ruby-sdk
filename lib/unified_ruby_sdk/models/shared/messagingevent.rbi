@@ -18,6 +18,8 @@ class UnifiedRubySDK::Models::Shared::MessagingEvent
   def id=(str_); end
   def is_replacing_original(); end
   def is_replacing_original=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def message(); end
   def message=(str_); end
   def metadata(); end

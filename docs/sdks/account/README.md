@@ -33,7 +33,7 @@ res = s.account.create_accounting_account(accounting_account: Models::Shared::Ac
   currency: 'CAD',
   customer_defined_code: '6170',
   description: 'Comedo vilitas harum cupiditate animus quo iste.',
-  id: '675657c7-00e5-45e7-acbb-ecb2d39dd937',
+  id: 'edb0d2e3-0423-41cd-a625-31ad3cf590e1',
   is_payable: false,
   metadata: [],
   name: 'Savings Account',
@@ -46,7 +46,7 @@ res = s.account.create_accounting_account(accounting_account: Models::Shared::Ac
     ),
   ],
   type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-  updated_at: DateTime.iso8601('2023-08-23T03:54:23.924Z')
+  updated_at: DateTime.iso8601('2023-08-23T09:45:13.028Z')
 ), connection_id: '<id>')
 
 unless res.accounting_account.nil?
@@ -185,7 +185,7 @@ req = Models::Operations::PatchAccountingAccountRequest.new(
     currency: 'CAD',
     customer_defined_code: '6170',
     description: 'Comedo vilitas harum cupiditate animus quo iste.',
-    id: '0b798da1-7eaf-4566-9d38-7a8652f716e0',
+    id: 'cfce40c3-1cdb-48a2-8126-d71161f33cdf',
     is_payable: false,
     metadata: [],
     name: 'Savings Account',
@@ -198,7 +198,7 @@ req = Models::Operations::PatchAccountingAccountRequest.new(
       ),
     ],
     type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-    updated_at: DateTime.iso8601('2023-08-23T03:54:23.925Z')
+    updated_at: DateTime.iso8601('2023-08-23T09:45:13.030Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -293,7 +293,7 @@ req = Models::Operations::UpdateAccountingAccountRequest.new(
     currency: 'CAD',
     customer_defined_code: '6170',
     description: 'Comedo vilitas harum cupiditate animus quo iste.',
-    id: '0b798da1-7eaf-4566-9d38-7a8652f716e0',
+    id: 'cfce40c3-1cdb-48a2-8126-d71161f33cdf',
     is_payable: false,
     metadata: [],
     name: 'Savings Account',
@@ -306,7 +306,7 @@ req = Models::Operations::UpdateAccountingAccountRequest.new(
       ),
     ],
     type: Models::Shared::Type::ACCOUNTS_RECEIVABLE,
-    updated_at: DateTime.iso8601('2023-08-23T03:54:23.925Z')
+    updated_at: DateTime.iso8601('2023-08-23T09:45:13.030Z')
   ),
   connection_id: '<id>',
   id: '<id>'

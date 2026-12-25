@@ -32,6 +32,7 @@ module UnifiedRubySDK
           HOLDER_NAME = new('holder_name')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

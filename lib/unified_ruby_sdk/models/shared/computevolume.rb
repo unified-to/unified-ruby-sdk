@@ -20,6 +20,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Instances the volume is mounted on
         field :instance_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('instance_ids') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ComputeVolume1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Vendor labels, tags and metadata
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::ComputeMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Display name of the volume
@@ -39,12 +41,13 @@ module UnifiedRubySDK
         # Used space in MiB
         field :used_mb, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('used_mb') } }
 
-        sig { params(availability_zone: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), instance_ids: T.nilable(T::Array[::String]), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), region_id: T.nilable(::String), size_mb: T.nilable(::Float), status: T.nilable(Models::Shared::ComputeVolumeStatus), type: T.nilable(Models::Shared::ComputeVolumeType), updated_at: T.nilable(::DateTime), used_mb: T.nilable(::Float)).void }
-        def initialize(availability_zone: nil, created_at: nil, id: nil, instance_ids: nil, metadata: nil, name: nil, raw: nil, region_id: nil, size_mb: nil, status: nil, type: nil, updated_at: nil, used_mb: nil)
+        sig { params(availability_zone: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), instance_ids: T.nilable(T::Array[::String]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ComputeVolume1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), region_id: T.nilable(::String), size_mb: T.nilable(::Float), status: T.nilable(Models::Shared::ComputeVolumeStatus), type: T.nilable(Models::Shared::ComputeVolumeType), updated_at: T.nilable(::DateTime), used_mb: T.nilable(::Float)).void }
+        def initialize(availability_zone: nil, created_at: nil, id: nil, instance_ids: nil, mapped: nil, metadata: nil, name: nil, raw: nil, region_id: nil, size_mb: nil, status: nil, type: nil, updated_at: nil, used_mb: nil)
           @availability_zone = availability_zone
           @created_at = created_at
           @id = id
           @instance_ids = instance_ids
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -63,6 +66,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @id == other.id
           return false unless @instance_ids == other.instance_ids
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

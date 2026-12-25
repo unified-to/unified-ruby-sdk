@@ -52,6 +52,7 @@ module UnifiedRubySDK
           SERVICE_START_AT = new('service_start_at')
           SERVICE_END_AT = new('service_end_at')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

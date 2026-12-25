@@ -34,6 +34,8 @@ module UnifiedRubySDK
         field :is_owner, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_owner') } }
         # The member's last name (a single initial for Strava)
         field :last_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_name') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ClubsMember1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # The member's membership status
         field :membership_status, Crystalline::Nilable.new(Models::Shared::ClubsMemberMembershipStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('membership_status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::ClubsMemberMembershipStatus, true) } }
 
@@ -47,8 +49,8 @@ module UnifiedRubySDK
         # The last date that this member was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyClubsMemberAddress), created_at: T.nilable(::DateTime), date_of_birth: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::ClubsEmail]), first_name: T.nilable(::String), gender: T.nilable(Models::Shared::ClubsMemberGender), group_id: T.nilable(::String), id: T.nilable(::String), is_admin: T.nilable(T::Boolean), is_owner: T.nilable(T::Boolean), last_name: T.nilable(::String), membership_status: T.nilable(Models::Shared::ClubsMemberMembershipStatus), metadata: T.nilable(T::Array[Models::Shared::ClubsMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[Models::Shared::ClubsTelephone]), updated_at: T.nilable(::DateTime)).void }
-        def initialize(address: nil, created_at: nil, date_of_birth: nil, emails: nil, first_name: nil, gender: nil, group_id: nil, id: nil, is_admin: nil, is_owner: nil, last_name: nil, membership_status: nil, metadata: nil, name: nil, raw: nil, telephones: nil, updated_at: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyClubsMemberAddress), created_at: T.nilable(::DateTime), date_of_birth: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::ClubsEmail]), first_name: T.nilable(::String), gender: T.nilable(Models::Shared::ClubsMemberGender), group_id: T.nilable(::String), id: T.nilable(::String), is_admin: T.nilable(T::Boolean), is_owner: T.nilable(T::Boolean), last_name: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ClubsMember1, ::String, ::Float, T::Boolean)])), membership_status: T.nilable(Models::Shared::ClubsMemberMembershipStatus), metadata: T.nilable(T::Array[Models::Shared::ClubsMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[Models::Shared::ClubsTelephone]), updated_at: T.nilable(::DateTime)).void }
+        def initialize(address: nil, created_at: nil, date_of_birth: nil, emails: nil, first_name: nil, gender: nil, group_id: nil, id: nil, is_admin: nil, is_owner: nil, last_name: nil, mapped: nil, membership_status: nil, metadata: nil, name: nil, raw: nil, telephones: nil, updated_at: nil)
           @address = address
           @created_at = created_at
           @date_of_birth = date_of_birth
@@ -60,6 +62,7 @@ module UnifiedRubySDK
           @is_admin = is_admin
           @is_owner = is_owner
           @last_name = last_name
+          @mapped = mapped
           @membership_status = membership_status
           @metadata = metadata
           @name = name
@@ -82,6 +85,7 @@ module UnifiedRubySDK
           return false unless @is_admin == other.is_admin
           return false unless @is_owner == other.is_owner
           return false unless @last_name == other.last_name
+          return false unless @mapped == other.mapped
           return false unless @membership_status == other.membership_status
           return false unless @metadata == other.metadata
           return false unless @name == other.name

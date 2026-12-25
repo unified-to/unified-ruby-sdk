@@ -44,6 +44,8 @@ module UnifiedRubySDK
         field :language, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('language') } }
         # Family name of the patient
         field :last_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('last_name') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HealthcarePatient1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Marital status of the patient
         field :marital_status, Crystalline::Nilable.new(Models::Shared::MaritalStatus), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('marital_status'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::MaritalStatus, true) } }
         # Custom field values
@@ -61,8 +63,8 @@ module UnifiedRubySDK
         # When the patient record was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(unified_person_ids: T.nilable(T::Array[::String]), address: T.nilable(Models::Shared::PropertyHealthcarePatientAddress), birthdate: T.nilable(::String), contacts: T.nilable(T::Array[Models::Shared::HealthcarePatientContact]), created_at: T.nilable(::DateTime), deceased_at: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::HealthcareEmail]), ethnicities: T.nilable(T::Array[Models::Shared::HealthcareCode]), first_name: T.nilable(::String), gender: T.nilable(Models::Shared::HealthcarePatientGender), id: T.nilable(::String), identifiers: T.nilable(T::Array[Models::Shared::HealthcareIdentifier]), is_active: T.nilable(T::Boolean), is_deceased: T.nilable(T::Boolean), language: T.nilable(::String), last_name: T.nilable(::String), marital_status: T.nilable(Models::Shared::MaritalStatus), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), name: T.nilable(::String), practitioner_ids: T.nilable(T::Array[::String]), races: T.nilable(T::Array[Models::Shared::HealthcareCode]), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[Models::Shared::HealthcareTelephone]), updated_at: T.nilable(::DateTime)).void }
-        def initialize(unified_person_ids: nil, address: nil, birthdate: nil, contacts: nil, created_at: nil, deceased_at: nil, emails: nil, ethnicities: nil, first_name: nil, gender: nil, id: nil, identifiers: nil, is_active: nil, is_deceased: nil, language: nil, last_name: nil, marital_status: nil, metadata: nil, name: nil, practitioner_ids: nil, races: nil, raw: nil, telephones: nil, updated_at: nil)
+        sig { params(unified_person_ids: T.nilable(T::Array[::String]), address: T.nilable(Models::Shared::PropertyHealthcarePatientAddress), birthdate: T.nilable(::String), contacts: T.nilable(T::Array[Models::Shared::HealthcarePatientContact]), created_at: T.nilable(::DateTime), deceased_at: T.nilable(::DateTime), emails: T.nilable(T::Array[Models::Shared::HealthcareEmail]), ethnicities: T.nilable(T::Array[Models::Shared::HealthcareCode]), first_name: T.nilable(::String), gender: T.nilable(Models::Shared::HealthcarePatientGender), id: T.nilable(::String), identifiers: T.nilable(T::Array[Models::Shared::HealthcareIdentifier]), is_active: T.nilable(T::Boolean), is_deceased: T.nilable(T::Boolean), language: T.nilable(::String), last_name: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HealthcarePatient1, ::String, ::Float, T::Boolean)])), marital_status: T.nilable(Models::Shared::MaritalStatus), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), name: T.nilable(::String), practitioner_ids: T.nilable(T::Array[::String]), races: T.nilable(T::Array[Models::Shared::HealthcareCode]), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephones: T.nilable(T::Array[Models::Shared::HealthcareTelephone]), updated_at: T.nilable(::DateTime)).void }
+        def initialize(unified_person_ids: nil, address: nil, birthdate: nil, contacts: nil, created_at: nil, deceased_at: nil, emails: nil, ethnicities: nil, first_name: nil, gender: nil, id: nil, identifiers: nil, is_active: nil, is_deceased: nil, language: nil, last_name: nil, mapped: nil, marital_status: nil, metadata: nil, name: nil, practitioner_ids: nil, races: nil, raw: nil, telephones: nil, updated_at: nil)
           @unified_person_ids = unified_person_ids
           @address = address
           @birthdate = birthdate
@@ -79,6 +81,7 @@ module UnifiedRubySDK
           @is_deceased = is_deceased
           @language = language
           @last_name = last_name
+          @mapped = mapped
           @marital_status = marital_status
           @metadata = metadata
           @name = name
@@ -108,6 +111,7 @@ module UnifiedRubySDK
           return false unless @is_deceased == other.is_deceased
           return false unless @language == other.language
           return false unless @last_name == other.last_name
+          return false unless @mapped == other.mapped
           return false unless @marital_status == other.marital_status
           return false unless @metadata == other.metadata
           return false unless @name == other.name

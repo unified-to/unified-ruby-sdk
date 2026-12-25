@@ -46,6 +46,8 @@ class UnifiedRubySDK::Models::Shared::PropertyReservation
   def line_items=(str_); end
   def listing_id(); end
   def listing_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def nights(); end

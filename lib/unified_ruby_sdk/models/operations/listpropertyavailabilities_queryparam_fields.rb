@@ -23,6 +23,7 @@ module UnifiedRubySDK
           RESERVATION_IDS = new('reservation_ids')
           RATEPLAN_ID = new('rateplan_id')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

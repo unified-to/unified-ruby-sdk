@@ -18,6 +18,8 @@ module UnifiedRubySDK
         field :created_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('created_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::UcScorecard1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::UcMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # name of the scorecard template that was filled in
@@ -39,11 +41,12 @@ module UnifiedRubySDK
         # the user being reviewed; reference to HrisEmployee (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(call_id: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::UcMetadata]), name: T.nilable(::String), questions: T.nilable(T::Array[Models::Shared::UcScorecardQuestion]), raw: T.nilable(T::Hash[::Symbol, ::Object]), reviewed_at: T.nilable(::DateTime), reviewer_user_id: T.nilable(::String), score: T.nilable(::Float), scorecardtemplate_id: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
-        def initialize(call_id: nil, created_at: nil, id: nil, metadata: nil, name: nil, questions: nil, raw: nil, reviewed_at: nil, reviewer_user_id: nil, score: nil, scorecardtemplate_id: nil, updated_at: nil, user_id: nil)
+        sig { params(call_id: T.nilable(::String), created_at: T.nilable(::DateTime), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::UcScorecard1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::UcMetadata]), name: T.nilable(::String), questions: T.nilable(T::Array[Models::Shared::UcScorecardQuestion]), raw: T.nilable(T::Hash[::Symbol, ::Object]), reviewed_at: T.nilable(::DateTime), reviewer_user_id: T.nilable(::String), score: T.nilable(::Float), scorecardtemplate_id: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
+        def initialize(call_id: nil, created_at: nil, id: nil, mapped: nil, metadata: nil, name: nil, questions: nil, raw: nil, reviewed_at: nil, reviewer_user_id: nil, score: nil, scorecardtemplate_id: nil, updated_at: nil, user_id: nil)
           @call_id = call_id
           @created_at = created_at
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @questions = questions
@@ -62,6 +65,7 @@ module UnifiedRubySDK
           return false unless @call_id == other.call_id
           return false unless @created_at == other.created_at
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @questions == other.questions

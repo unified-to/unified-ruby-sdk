@@ -40,6 +40,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # The CRM Lead this sale came from (reference to CrmLead)
         field :lead_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lead_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::DmsVehiclesale1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::DmsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -79,8 +81,8 @@ module UnifiedRubySDK
         # Vehicles sold
         field :vehicles, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::DmsVehiclesaleVehicle)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('vehicles') } }
 
-        sig { params(back_gross_amount: T.nilable(::Float), company_ids: T.nilable(T::Array[::String]), contact_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), delivered_at: T.nilable(::DateTime), down_payment_amount: T.nilable(::Float), fees: T.nilable(T::Array[Models::Shared::DmsVehiclesaleFee]), finance: T.nilable(Models::Shared::PropertyDmsVehiclesaleFinance), finance_manager_user_ids: T.nilable(T::Array[::String]), finance_type: T.nilable(Models::Shared::FinanceType), front_gross_amount: T.nilable(::Float), id: T.nilable(::String), lead_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::DmsMetadata]), notes: T.nilable(::String), number: T.nilable(::String), posted_at: T.nilable(::DateTime), products: T.nilable(T::Array[Models::Shared::DmsVehiclesaleProduct]), raw: T.nilable(T::Hash[::Symbol, ::Object]), rebate_amount: T.nilable(::Float), sales_manager_user_id: T.nilable(::String), salesperson_user_ids: T.nilable(T::Array[::String]), sold_at: T.nilable(::DateTime), source: T.nilable(::String), status: T.nilable(Models::Shared::DmsVehiclesaleStatus), tax_amount: T.nilable(::Float), taxes: T.nilable(T::Array[Models::Shared::DmsVehiclesaleTax]), total_amount: T.nilable(::Float), trade_ins: T.nilable(T::Array[Models::Shared::DmsVehiclesaleTradein]), type: T.nilable(Models::Shared::DmsVehiclesaleType), updated_at: T.nilable(::DateTime), vehicles: T.nilable(T::Array[Models::Shared::DmsVehiclesaleVehicle])).void }
-        def initialize(back_gross_amount: nil, company_ids: nil, contact_ids: nil, created_at: nil, currency: nil, delivered_at: nil, down_payment_amount: nil, fees: nil, finance: nil, finance_manager_user_ids: nil, finance_type: nil, front_gross_amount: nil, id: nil, lead_id: nil, metadata: nil, notes: nil, number: nil, posted_at: nil, products: nil, raw: nil, rebate_amount: nil, sales_manager_user_id: nil, salesperson_user_ids: nil, sold_at: nil, source: nil, status: nil, tax_amount: nil, taxes: nil, total_amount: nil, trade_ins: nil, type: nil, updated_at: nil, vehicles: nil)
+        sig { params(back_gross_amount: T.nilable(::Float), company_ids: T.nilable(T::Array[::String]), contact_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), delivered_at: T.nilable(::DateTime), down_payment_amount: T.nilable(::Float), fees: T.nilable(T::Array[Models::Shared::DmsVehiclesaleFee]), finance: T.nilable(Models::Shared::PropertyDmsVehiclesaleFinance), finance_manager_user_ids: T.nilable(T::Array[::String]), finance_type: T.nilable(Models::Shared::FinanceType), front_gross_amount: T.nilable(::Float), id: T.nilable(::String), lead_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::DmsVehiclesale1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::DmsMetadata]), notes: T.nilable(::String), number: T.nilable(::String), posted_at: T.nilable(::DateTime), products: T.nilable(T::Array[Models::Shared::DmsVehiclesaleProduct]), raw: T.nilable(T::Hash[::Symbol, ::Object]), rebate_amount: T.nilable(::Float), sales_manager_user_id: T.nilable(::String), salesperson_user_ids: T.nilable(T::Array[::String]), sold_at: T.nilable(::DateTime), source: T.nilable(::String), status: T.nilable(Models::Shared::DmsVehiclesaleStatus), tax_amount: T.nilable(::Float), taxes: T.nilable(T::Array[Models::Shared::DmsVehiclesaleTax]), total_amount: T.nilable(::Float), trade_ins: T.nilable(T::Array[Models::Shared::DmsVehiclesaleTradein]), type: T.nilable(Models::Shared::DmsVehiclesaleType), updated_at: T.nilable(::DateTime), vehicles: T.nilable(T::Array[Models::Shared::DmsVehiclesaleVehicle])).void }
+        def initialize(back_gross_amount: nil, company_ids: nil, contact_ids: nil, created_at: nil, currency: nil, delivered_at: nil, down_payment_amount: nil, fees: nil, finance: nil, finance_manager_user_ids: nil, finance_type: nil, front_gross_amount: nil, id: nil, lead_id: nil, mapped: nil, metadata: nil, notes: nil, number: nil, posted_at: nil, products: nil, raw: nil, rebate_amount: nil, sales_manager_user_id: nil, salesperson_user_ids: nil, sold_at: nil, source: nil, status: nil, tax_amount: nil, taxes: nil, total_amount: nil, trade_ins: nil, type: nil, updated_at: nil, vehicles: nil)
           @back_gross_amount = back_gross_amount
           @company_ids = company_ids
           @contact_ids = contact_ids
@@ -95,6 +97,7 @@ module UnifiedRubySDK
           @front_gross_amount = front_gross_amount
           @id = id
           @lead_id = lead_id
+          @mapped = mapped
           @metadata = metadata
           @notes = notes
           @number = number
@@ -133,6 +136,7 @@ module UnifiedRubySDK
           return false unless @front_gross_amount == other.front_gross_amount
           return false unless @id == other.id
           return false unless @lead_id == other.lead_id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @notes == other.notes
           return false unless @number == other.number

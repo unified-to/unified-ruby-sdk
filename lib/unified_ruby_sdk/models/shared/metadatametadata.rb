@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # When true, this metadata slug is required for create for this integration.
         field :is_required, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_required') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::MetadataMetadata1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :objects, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, ::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('objects') } }
 
@@ -37,14 +39,15 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(name: ::String, object_type: ::String, created_at: T.nilable(::DateTime), format: T.nilable(Models::Shared::MetadataMetadataFormat), id: T.nilable(::String), is_required: T.nilable(T::Boolean), objects: T.nilable(T::Hash[::Symbol, ::String]), options: T.nilable(T::Array[::String]), original_format: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), slug: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(name:, object_type:, created_at: nil, format: nil, id: nil, is_required: nil, objects: nil, options: nil, original_format: nil, raw: nil, slug: nil, updated_at: nil)
+        sig { params(name: ::String, object_type: ::String, created_at: T.nilable(::DateTime), format: T.nilable(Models::Shared::MetadataMetadataFormat), id: T.nilable(::String), is_required: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::MetadataMetadata1, ::String, ::Float, T::Boolean)])), objects: T.nilable(T::Hash[::Symbol, ::String]), options: T.nilable(T::Array[::String]), original_format: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), slug: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(name:, object_type:, created_at: nil, format: nil, id: nil, is_required: nil, mapped: nil, objects: nil, options: nil, original_format: nil, raw: nil, slug: nil, updated_at: nil)
           @name = name
           @object_type = object_type
           @created_at = created_at
           @format = format
           @id = id
           @is_required = is_required
+          @mapped = mapped
           @objects = objects
           @options = options
           @original_format = original_format
@@ -62,6 +65,7 @@ module UnifiedRubySDK
           return false unless @format == other.format
           return false unless @id == other.id
           return false unless @is_required == other.is_required
+          return false unless @mapped == other.mapped
           return false unless @objects == other.objects
           return false unless @options == other.options
           return false unless @original_format == other.original_format

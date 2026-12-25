@@ -54,6 +54,7 @@ module UnifiedRubySDK
           PR_COUNT = new('pr_count')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

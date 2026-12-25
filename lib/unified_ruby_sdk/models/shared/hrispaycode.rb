@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :is_pre_tax, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_pre_tax') } }
         # true when earnings under this code count as retirement-plan compensation
         field :is_retirement_eligible, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_retirement_eligible') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HrisPaycode1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -43,8 +45,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(code: T.nilable(::String), company_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), detail_type: T.nilable(Models::Shared::DetailType), id: T.nilable(::String), is_active: T.nilable(T::Boolean), is_employer: T.nilable(T::Boolean), is_pre_tax: T.nilable(T::Boolean), is_retirement_eligible: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::HrisPaycodeType), updated_at: T.nilable(::DateTime)).void }
-        def initialize(code: nil, company_id: nil, created_at: nil, description: nil, detail_type: nil, id: nil, is_active: nil, is_employer: nil, is_pre_tax: nil, is_retirement_eligible: nil, metadata: nil, name: nil, raw: nil, type: nil, updated_at: nil)
+        sig { params(code: T.nilable(::String), company_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), detail_type: T.nilable(Models::Shared::DetailType), id: T.nilable(::String), is_active: T.nilable(T::Boolean), is_employer: T.nilable(T::Boolean), is_pre_tax: T.nilable(T::Boolean), is_retirement_eligible: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HrisPaycode1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::HrisPaycodeType), updated_at: T.nilable(::DateTime)).void }
+        def initialize(code: nil, company_id: nil, created_at: nil, description: nil, detail_type: nil, id: nil, is_active: nil, is_employer: nil, is_pre_tax: nil, is_retirement_eligible: nil, mapped: nil, metadata: nil, name: nil, raw: nil, type: nil, updated_at: nil)
           @code = code
           @company_id = company_id
           @created_at = created_at
@@ -55,6 +57,7 @@ module UnifiedRubySDK
           @is_employer = is_employer
           @is_pre_tax = is_pre_tax
           @is_retirement_eligible = is_retirement_eligible
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -75,6 +78,7 @@ module UnifiedRubySDK
           return false unless @is_employer == other.is_employer
           return false unless @is_pre_tax == other.is_pre_tax
           return false unless @is_retirement_eligible == other.is_retirement_eligible
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

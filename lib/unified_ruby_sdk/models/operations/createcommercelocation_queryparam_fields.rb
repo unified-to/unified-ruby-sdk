@@ -32,6 +32,7 @@ module UnifiedRubySDK
           MEDIA = new('media')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
           CATEGORIES = new('categories')
         end
       end

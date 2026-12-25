@@ -28,6 +28,8 @@ class UnifiedRubySDK::Models::Shared::ComputeGputype
   def gpu_model=(str_); end
   def id(); end
   def id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def memory_mb(); end
   def memory_mb=(str_); end
   def metadata(); end

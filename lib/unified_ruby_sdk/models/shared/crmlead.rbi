@@ -34,6 +34,8 @@ class UnifiedRubySDK::Models::Shared::CrmLead
   def last_name=(str_); end
   def link_urls(); end
   def link_urls=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

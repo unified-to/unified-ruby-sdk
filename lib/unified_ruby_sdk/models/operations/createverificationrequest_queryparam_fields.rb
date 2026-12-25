@@ -36,6 +36,7 @@ module UnifiedRubySDK
           RESPONSE_SOURCE = new('response_source')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

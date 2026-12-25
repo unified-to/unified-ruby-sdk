@@ -26,6 +26,7 @@ module UnifiedRubySDK
           LINE_ITEMS = new('line_items')
           RATEPLAN_ID = new('rateplan_id')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

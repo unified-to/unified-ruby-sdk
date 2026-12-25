@@ -19,6 +19,7 @@ module UnifiedRubySDK
           USER = new('user')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
           IS_REPLACING_ORIGINAL = new('is_replacing_original')
         end
       end

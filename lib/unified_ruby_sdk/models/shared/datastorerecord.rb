@@ -20,6 +20,8 @@ module UnifiedRubySDK
         field :database_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('database_id') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::DatastoreRecord1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::DatastoreMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -31,12 +33,13 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(fields_: T::Hash[::Symbol, Models::Shared::DatastoreFieldValue], created_at: T.nilable(::DateTime), database_id: T.nilable(::String), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::DatastoreMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), row_number: T.nilable(::Float), table_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(fields_:, created_at: nil, database_id: nil, id: nil, metadata: nil, raw: nil, row_number: nil, table_id: nil, updated_at: nil)
+        sig { params(fields_: T::Hash[::Symbol, Models::Shared::DatastoreFieldValue], created_at: T.nilable(::DateTime), database_id: T.nilable(::String), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::DatastoreRecord1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::DatastoreMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), row_number: T.nilable(::Float), table_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(fields_:, created_at: nil, database_id: nil, id: nil, mapped: nil, metadata: nil, raw: nil, row_number: nil, table_id: nil, updated_at: nil)
           @fields_ = fields_
           @created_at = created_at
           @database_id = database_id
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @raw = raw
           @row_number = row_number
@@ -51,6 +54,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @database_id == other.database_id
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @raw == other.raw
           return false unless @row_number == other.row_number

@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :image_urls, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('image_urls') } }
         # False when the product is discontinued
         field :is_active, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_active') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PrintingProduct1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PrintingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Manufacturer model name or number
@@ -47,8 +49,8 @@ module UnifiedRubySDK
 
         field :variants, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PrintingProductVariant)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('variants') } }
 
-        sig { params(brand: T.nilable(::String), category: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), image_urls: T.nilable(T::Array[::String]), is_active: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::PrintingMetadata]), model: T.nilable(::String), name: T.nilable(::String), placements: T.nilable(T::Array[Models::Shared::PrintingPlacement]), production_days: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), techniques: T.nilable(T::Array[Models::Shared::PrintingTechnique]), updated_at: T.nilable(::DateTime), variants: T.nilable(T::Array[Models::Shared::PrintingProductVariant])).void }
-        def initialize(brand: nil, category: nil, created_at: nil, currency: nil, description: nil, id: nil, image_urls: nil, is_active: nil, metadata: nil, model: nil, name: nil, placements: nil, production_days: nil, raw: nil, techniques: nil, updated_at: nil, variants: nil)
+        sig { params(brand: T.nilable(::String), category: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), image_urls: T.nilable(T::Array[::String]), is_active: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PrintingProduct1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PrintingMetadata]), model: T.nilable(::String), name: T.nilable(::String), placements: T.nilable(T::Array[Models::Shared::PrintingPlacement]), production_days: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), techniques: T.nilable(T::Array[Models::Shared::PrintingTechnique]), updated_at: T.nilable(::DateTime), variants: T.nilable(T::Array[Models::Shared::PrintingProductVariant])).void }
+        def initialize(brand: nil, category: nil, created_at: nil, currency: nil, description: nil, id: nil, image_urls: nil, is_active: nil, mapped: nil, metadata: nil, model: nil, name: nil, placements: nil, production_days: nil, raw: nil, techniques: nil, updated_at: nil, variants: nil)
           @brand = brand
           @category = category
           @created_at = created_at
@@ -57,6 +59,7 @@ module UnifiedRubySDK
           @id = id
           @image_urls = image_urls
           @is_active = is_active
+          @mapped = mapped
           @metadata = metadata
           @model = model
           @name = name
@@ -79,6 +82,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @image_urls == other.image_urls
           return false unless @is_active == other.is_active
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @model == other.model
           return false unless @name == other.name

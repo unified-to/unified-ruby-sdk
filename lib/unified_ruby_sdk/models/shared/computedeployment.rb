@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Container image deployed, for image-based services
         field :image, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('image') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ComputeDeployment1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Vendor labels, tags and metadata
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::ComputeMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Raw data from integration
@@ -47,8 +49,8 @@ module UnifiedRubySDK
         # URL where this deployment is served
         field :url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('url') } }
 
-        sig { params(branch: T.nilable(::String), commit_identifier: T.nilable(::String), commit_message: T.nilable(::String), created_at: T.nilable(::DateTime), environment: T.nilable(Models::Shared::Environment), error: T.nilable(::String), finished_at: T.nilable(::DateTime), id: T.nilable(::String), image: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), service_id: T.nilable(::String), started_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::ComputeDeploymentStatus), trigger: T.nilable(Models::Shared::Trigger), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
-        def initialize(branch: nil, commit_identifier: nil, commit_message: nil, created_at: nil, environment: nil, error: nil, finished_at: nil, id: nil, image: nil, metadata: nil, raw: nil, service_id: nil, started_at: nil, status: nil, trigger: nil, updated_at: nil, url: nil)
+        sig { params(branch: T.nilable(::String), commit_identifier: T.nilable(::String), commit_message: T.nilable(::String), created_at: T.nilable(::DateTime), environment: T.nilable(Models::Shared::Environment), error: T.nilable(::String), finished_at: T.nilable(::DateTime), id: T.nilable(::String), image: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ComputeDeployment1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), service_id: T.nilable(::String), started_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::ComputeDeploymentStatus), trigger: T.nilable(Models::Shared::Trigger), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
+        def initialize(branch: nil, commit_identifier: nil, commit_message: nil, created_at: nil, environment: nil, error: nil, finished_at: nil, id: nil, image: nil, mapped: nil, metadata: nil, raw: nil, service_id: nil, started_at: nil, status: nil, trigger: nil, updated_at: nil, url: nil)
           @branch = branch
           @commit_identifier = commit_identifier
           @commit_message = commit_message
@@ -58,6 +60,7 @@ module UnifiedRubySDK
           @finished_at = finished_at
           @id = id
           @image = image
+          @mapped = mapped
           @metadata = metadata
           @raw = raw
           @service_id = service_id
@@ -80,6 +83,7 @@ module UnifiedRubySDK
           return false unless @finished_at == other.finished_at
           return false unless @id == other.id
           return false unless @image == other.image
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @raw == other.raw
           return false unless @service_id == other.service_id

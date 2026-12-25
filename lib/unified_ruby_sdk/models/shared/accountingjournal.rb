@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :is_inclusive_of_tax, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_inclusive_of_tax') } }
         # new field name
         field :lineitems, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingJournalLineitem)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lineitems') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AccountingJournal1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -55,8 +57,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(attachments: T.nilable(T::Array[Models::Shared::AccountingAttachment]), category_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), exchange_rate: T.nilable(::Float), id: T.nilable(::String), is_inclusive_of_tax: T.nilable(T::Boolean), lineitems: T.nilable(T::Array[Models::Shared::AccountingJournalLineitem]), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), organization_id: T.nilable(::String), posted_at: T.nilable(::DateTime), project_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reference: T.nilable(::String), source: T.nilable(::String), status: T.nilable(Models::Shared::AccountingJournalStatus), tax_amount: T.nilable(::Float), taxrate_id: T.nilable(::String), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(attachments: nil, category_ids: nil, created_at: nil, currency: nil, description: nil, exchange_rate: nil, id: nil, is_inclusive_of_tax: nil, lineitems: nil, metadata: nil, organization_id: nil, posted_at: nil, project_id: nil, raw: nil, reference: nil, source: nil, status: nil, tax_amount: nil, taxrate_id: nil, total_amount: nil, updated_at: nil)
+        sig { params(attachments: T.nilable(T::Array[Models::Shared::AccountingAttachment]), category_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), exchange_rate: T.nilable(::Float), id: T.nilable(::String), is_inclusive_of_tax: T.nilable(T::Boolean), lineitems: T.nilable(T::Array[Models::Shared::AccountingJournalLineitem]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AccountingJournal1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), organization_id: T.nilable(::String), posted_at: T.nilable(::DateTime), project_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reference: T.nilable(::String), source: T.nilable(::String), status: T.nilable(Models::Shared::AccountingJournalStatus), tax_amount: T.nilable(::Float), taxrate_id: T.nilable(::String), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(attachments: nil, category_ids: nil, created_at: nil, currency: nil, description: nil, exchange_rate: nil, id: nil, is_inclusive_of_tax: nil, lineitems: nil, mapped: nil, metadata: nil, organization_id: nil, posted_at: nil, project_id: nil, raw: nil, reference: nil, source: nil, status: nil, tax_amount: nil, taxrate_id: nil, total_amount: nil, updated_at: nil)
           @attachments = attachments
           @category_ids = category_ids
           @created_at = created_at
@@ -66,6 +68,7 @@ module UnifiedRubySDK
           @id = id
           @is_inclusive_of_tax = is_inclusive_of_tax
           @lineitems = lineitems
+          @mapped = mapped
           @metadata = metadata
           @organization_id = organization_id
           @posted_at = posted_at
@@ -92,6 +95,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @is_inclusive_of_tax == other.is_inclusive_of_tax
           return false unless @lineitems == other.lineitems
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @organization_id == other.organization_id
           return false unless @posted_at == other.posted_at

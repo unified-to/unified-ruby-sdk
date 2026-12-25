@@ -20,6 +20,7 @@ module UnifiedRubySDK
           DESCRIPTION = new('description')
           EMAIL = new('email')
           RAW = new('raw')
+          MAPPED = new('mapped')
           CALENDAR_ID = new('calendar_id')
           FLOOR = new('floor')
           TIMEZONE = new('timezone')

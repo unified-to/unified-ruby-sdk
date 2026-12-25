@@ -30,6 +30,7 @@ module UnifiedRubySDK
           DOSE_UNIT = new('dose_unit')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

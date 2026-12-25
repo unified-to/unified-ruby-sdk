@@ -28,6 +28,8 @@ class UnifiedRubySDK::Models::Shared::LegalMatter
   def id=(str_); end
   def is_billable(); end
   def is_billable=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

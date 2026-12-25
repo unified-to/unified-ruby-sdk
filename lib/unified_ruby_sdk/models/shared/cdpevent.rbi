@@ -14,6 +14,8 @@ class UnifiedRubySDK::Models::Shared::CdpEvent
   def id=(str_); end
   def identifiers(); end
   def identifiers=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

@@ -40,6 +40,8 @@ module UnifiedRubySDK
         field :industry, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('industry') } }
         # Preferred language for the job, in ISO 639-1 format (e.g., U.S. English is en-us)
         field :language_locale, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('language_locale') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AtsJob1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AtsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -75,8 +77,8 @@ module UnifiedRubySDK
         # User id of the job owner in the ATS (references an HRIS employee) (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(addresses: T.nilable(T::Array[Models::Shared::AtsAddress]), closed_at: T.nilable(::DateTime), company_id: T.nilable(::String), compensation: T.nilable(T::Array[Models::Shared::AtsCompensation]), created_at: T.nilable(::DateTime), description: T.nilable(::String), employment_type: T.nilable(Models::Shared::EmploymentType), fees: T.nilable(T::Array[Models::Shared::AtsFee]), groups: T.nilable(T::Array[Models::Shared::AtsGroup]), hiring_manager_ids: T.nilable(T::Array[::String]), hiring_managers: T.nilable(T::Array[Models::Shared::AtsReference]), id: T.nilable(::String), industry: T.nilable(::String), language_locale: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AtsMetadata]), minimum_degree: T.nilable(::String), minimum_experience_years: T.nilable(::Float), name: T.nilable(::String), number_of_openings: T.nilable(::Float), openings: T.nilable(T::Array[Models::Shared::AtsJobOpening]), postings: T.nilable(T::Array[Models::Shared::AtsJobPosting]), public_job_urls: T.nilable(T::Array[::String]), questions: T.nilable(T::Array[Models::Shared::AtsJobQuestion]), raw: T.nilable(T::Hash[::Symbol, ::Object]), recruiter_ids: T.nilable(T::Array[::String]), remote: T.nilable(T::Boolean), skills: T.nilable(T::Array[::String]), status: T.nilable(Models::Shared::AtsJobStatus), summary: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
-        def initialize(addresses: nil, closed_at: nil, company_id: nil, compensation: nil, created_at: nil, description: nil, employment_type: nil, fees: nil, groups: nil, hiring_manager_ids: nil, hiring_managers: nil, id: nil, industry: nil, language_locale: nil, metadata: nil, minimum_degree: nil, minimum_experience_years: nil, name: nil, number_of_openings: nil, openings: nil, postings: nil, public_job_urls: nil, questions: nil, raw: nil, recruiter_ids: nil, remote: nil, skills: nil, status: nil, summary: nil, updated_at: nil, user_id: nil)
+        sig { params(addresses: T.nilable(T::Array[Models::Shared::AtsAddress]), closed_at: T.nilable(::DateTime), company_id: T.nilable(::String), compensation: T.nilable(T::Array[Models::Shared::AtsCompensation]), created_at: T.nilable(::DateTime), description: T.nilable(::String), employment_type: T.nilable(Models::Shared::EmploymentType), fees: T.nilable(T::Array[Models::Shared::AtsFee]), groups: T.nilable(T::Array[Models::Shared::AtsGroup]), hiring_manager_ids: T.nilable(T::Array[::String]), hiring_managers: T.nilable(T::Array[Models::Shared::AtsReference]), id: T.nilable(::String), industry: T.nilable(::String), language_locale: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AtsJob1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AtsMetadata]), minimum_degree: T.nilable(::String), minimum_experience_years: T.nilable(::Float), name: T.nilable(::String), number_of_openings: T.nilable(::Float), openings: T.nilable(T::Array[Models::Shared::AtsJobOpening]), postings: T.nilable(T::Array[Models::Shared::AtsJobPosting]), public_job_urls: T.nilable(T::Array[::String]), questions: T.nilable(T::Array[Models::Shared::AtsJobQuestion]), raw: T.nilable(T::Hash[::Symbol, ::Object]), recruiter_ids: T.nilable(T::Array[::String]), remote: T.nilable(T::Boolean), skills: T.nilable(T::Array[::String]), status: T.nilable(Models::Shared::AtsJobStatus), summary: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
+        def initialize(addresses: nil, closed_at: nil, company_id: nil, compensation: nil, created_at: nil, description: nil, employment_type: nil, fees: nil, groups: nil, hiring_manager_ids: nil, hiring_managers: nil, id: nil, industry: nil, language_locale: nil, mapped: nil, metadata: nil, minimum_degree: nil, minimum_experience_years: nil, name: nil, number_of_openings: nil, openings: nil, postings: nil, public_job_urls: nil, questions: nil, raw: nil, recruiter_ids: nil, remote: nil, skills: nil, status: nil, summary: nil, updated_at: nil, user_id: nil)
           @addresses = addresses
           @closed_at = closed_at
           @company_id = company_id
@@ -91,6 +93,7 @@ module UnifiedRubySDK
           @id = id
           @industry = industry
           @language_locale = language_locale
+          @mapped = mapped
           @metadata = metadata
           @minimum_degree = minimum_degree
           @minimum_experience_years = minimum_experience_years
@@ -127,6 +130,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @industry == other.industry
           return false unless @language_locale == other.language_locale
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @minimum_degree == other.minimum_degree
           return false unless @minimum_experience_years == other.minimum_experience_years

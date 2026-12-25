@@ -20,6 +20,8 @@ class UnifiedRubySDK::Models::Shared::MetadataMetadata
   def id=(str_); end
   def is_required(); end
   def is_required=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def objects(); end
   def objects=(str_); end
   def options(); end

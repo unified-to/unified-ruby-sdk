@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :info_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('info_url') } }
         # Integration types that support this package
         field :integration_types, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('integration_types') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AssessmentPackage1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Maximum possible score if this assessment returns a score
         field :max_score, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('max_score') } }
 
@@ -53,8 +55,8 @@ module UnifiedRubySDK
         # Workspace ID that this package belongs to (reference to KmsSpace)
         field :workspace_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('workspace_id') } }
 
-        sig { params(type: Models::Shared::AssessmentPackageType, aliases: T.nilable(T::Array[::String]), connection_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), has_redirect_url: T.nilable(T::Boolean), has_target_url: T.nilable(T::Boolean), id: T.nilable(::String), info_url: T.nilable(::String), integration_types: T.nilable(T::Array[::String]), max_score: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::AssessmentMetadata]), name: T.nilable(::String), needs_ip_address: T.nilable(T::Boolean), parameters: T.nilable(T::Array[Models::Shared::AssessmentParameter]), raw: T.nilable(T::Hash[::Symbol, ::Object]), regions: T.nilable(T::Array[Models::Shared::AssessmentPackageRegion]), tags: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), workspace_id: T.nilable(::String)).void }
-        def initialize(type:, aliases: nil, connection_id: nil, created_at: nil, description: nil, has_redirect_url: nil, has_target_url: nil, id: nil, info_url: nil, integration_types: nil, max_score: nil, metadata: nil, name: nil, needs_ip_address: nil, parameters: nil, raw: nil, regions: nil, tags: nil, updated_at: nil, workspace_id: nil)
+        sig { params(type: Models::Shared::AssessmentPackageType, aliases: T.nilable(T::Array[::String]), connection_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), has_redirect_url: T.nilable(T::Boolean), has_target_url: T.nilable(T::Boolean), id: T.nilable(::String), info_url: T.nilable(::String), integration_types: T.nilable(T::Array[::String]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AssessmentPackage1, ::String, ::Float, T::Boolean)])), max_score: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::AssessmentMetadata]), name: T.nilable(::String), needs_ip_address: T.nilable(T::Boolean), parameters: T.nilable(T::Array[Models::Shared::AssessmentParameter]), raw: T.nilable(T::Hash[::Symbol, ::Object]), regions: T.nilable(T::Array[Models::Shared::AssessmentPackageRegion]), tags: T.nilable(T::Array[::String]), updated_at: T.nilable(::DateTime), workspace_id: T.nilable(::String)).void }
+        def initialize(type:, aliases: nil, connection_id: nil, created_at: nil, description: nil, has_redirect_url: nil, has_target_url: nil, id: nil, info_url: nil, integration_types: nil, mapped: nil, max_score: nil, metadata: nil, name: nil, needs_ip_address: nil, parameters: nil, raw: nil, regions: nil, tags: nil, updated_at: nil, workspace_id: nil)
           @type = type
           @aliases = aliases
           @connection_id = connection_id
@@ -65,6 +67,7 @@ module UnifiedRubySDK
           @id = id
           @info_url = info_url
           @integration_types = integration_types
+          @mapped = mapped
           @max_score = max_score
           @metadata = metadata
           @name = name
@@ -90,6 +93,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @info_url == other.info_url
           return false unless @integration_types == other.integration_types
+          return false unless @mapped == other.mapped
           return false unless @max_score == other.max_score
           return false unless @metadata == other.metadata
           return false unless @name == other.name

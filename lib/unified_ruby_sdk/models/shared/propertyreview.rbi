@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Shared::PropertyReview
   def is_public=(str_); end
   def listing_id(); end
   def listing_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def private_feedback(); end

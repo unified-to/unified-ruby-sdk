@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :has_collaborated, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('has_collaborated') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AffiliatePartner1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AffiliateMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Performance metrics, e.g. followers, revenue (GMV), units sold
@@ -37,13 +39,14 @@ module UnifiedRubySDK
         # Handle of the partner on the platform
         field :username, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('username') } }
 
-        sig { params(avatar_url: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), has_collaborated: T.nilable(T::Boolean), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AffiliateMetadata]), metrics: T.nilable(T::Array[Models::Shared::AffiliateMetric]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), region: T.nilable(::String), updated_at: T.nilable(::DateTime), username: T.nilable(::String)).void }
-        def initialize(avatar_url: nil, created_at: nil, description: nil, has_collaborated: nil, id: nil, metadata: nil, metrics: nil, name: nil, raw: nil, region: nil, updated_at: nil, username: nil)
+        sig { params(avatar_url: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), has_collaborated: T.nilable(T::Boolean), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AffiliatePartner1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AffiliateMetadata]), metrics: T.nilable(T::Array[Models::Shared::AffiliateMetric]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), region: T.nilable(::String), updated_at: T.nilable(::DateTime), username: T.nilable(::String)).void }
+        def initialize(avatar_url: nil, created_at: nil, description: nil, has_collaborated: nil, id: nil, mapped: nil, metadata: nil, metrics: nil, name: nil, raw: nil, region: nil, updated_at: nil, username: nil)
           @avatar_url = avatar_url
           @created_at = created_at
           @description = description
           @has_collaborated = has_collaborated
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @metrics = metrics
           @name = name
@@ -61,6 +64,7 @@ module UnifiedRubySDK
           return false unless @description == other.description
           return false unless @has_collaborated == other.has_collaborated
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @metrics == other.metrics
           return false unless @name == other.name

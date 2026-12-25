@@ -30,6 +30,7 @@ module UnifiedRubySDK
           ATTACHMENTS = new('attachments')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

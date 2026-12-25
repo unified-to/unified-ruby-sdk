@@ -42,6 +42,7 @@ module UnifiedRubySDK
           AD_STRENGTH = new('ad_strength')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
           EFFECTIVE_STATUS = new('effective_status')
         end
       end

@@ -19,6 +19,7 @@ module UnifiedRubySDK
           HAS_QUESTIONS = new('has_questions')
           HAS_VISION = new('has_vision')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

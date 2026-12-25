@@ -27,6 +27,7 @@ module UnifiedRubySDK
           COUNTRY = new('country')
           REGION = new('region')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

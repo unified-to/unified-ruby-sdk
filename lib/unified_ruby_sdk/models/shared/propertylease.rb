@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # whether the lease is month-to-month
         field :is_month_to_month, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_month_to_month') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyLease1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PropertyMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # the move-in date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
@@ -55,8 +57,8 @@ module UnifiedRubySDK
         # when the lease was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(balance_amount: T.nilable(::Float), building_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), deposit_amount: T.nilable(::Float), end_at: T.nilable(::DateTime), id: T.nilable(::String), is_month_to_month: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), move_in_at: T.nilable(::DateTime), move_out_at: T.nilable(::DateTime), notes: T.nilable(::String), notice_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), rent_amount: T.nilable(::Float), resident_ids: T.nilable(T::Array[::String]), signed_at: T.nilable(::DateTime), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::PropertyLeaseStatus), unit_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(balance_amount: nil, building_id: nil, created_at: nil, currency: nil, deposit_amount: nil, end_at: nil, id: nil, is_month_to_month: nil, metadata: nil, move_in_at: nil, move_out_at: nil, notes: nil, notice_at: nil, raw: nil, rent_amount: nil, resident_ids: nil, signed_at: nil, start_at: nil, status: nil, unit_id: nil, updated_at: nil)
+        sig { params(balance_amount: T.nilable(::Float), building_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), deposit_amount: T.nilable(::Float), end_at: T.nilable(::DateTime), id: T.nilable(::String), is_month_to_month: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyLease1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), move_in_at: T.nilable(::DateTime), move_out_at: T.nilable(::DateTime), notes: T.nilable(::String), notice_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), rent_amount: T.nilable(::Float), resident_ids: T.nilable(T::Array[::String]), signed_at: T.nilable(::DateTime), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::PropertyLeaseStatus), unit_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(balance_amount: nil, building_id: nil, created_at: nil, currency: nil, deposit_amount: nil, end_at: nil, id: nil, is_month_to_month: nil, mapped: nil, metadata: nil, move_in_at: nil, move_out_at: nil, notes: nil, notice_at: nil, raw: nil, rent_amount: nil, resident_ids: nil, signed_at: nil, start_at: nil, status: nil, unit_id: nil, updated_at: nil)
           @balance_amount = balance_amount
           @building_id = building_id
           @created_at = created_at
@@ -65,6 +67,7 @@ module UnifiedRubySDK
           @end_at = end_at
           @id = id
           @is_month_to_month = is_month_to_month
+          @mapped = mapped
           @metadata = metadata
           @move_in_at = move_in_at
           @move_out_at = move_out_at
@@ -91,6 +94,7 @@ module UnifiedRubySDK
           return false unless @end_at == other.end_at
           return false unless @id == other.id
           return false unless @is_month_to_month == other.is_month_to_month
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @move_in_at == other.move_in_at
           return false unless @move_out_at == other.move_out_at

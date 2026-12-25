@@ -28,6 +28,7 @@ module UnifiedRubySDK
           SENDER_PHONE = new('sender_phone')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

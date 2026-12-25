@@ -34,6 +34,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :is_active, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_active') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AccountingPaymentterm1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AccountingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # term label, e.g. "Net 30"
@@ -47,8 +49,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(category: T.nilable(Models::Shared::Category), created_at: T.nilable(::DateTime), day_of_month_due: T.nilable(::Float), description: T.nilable(::String), discount_day_of_month: T.nilable(::Float), discount_days: T.nilable(::Float), discount_percent: T.nilable(::Float), due_days: T.nilable(::Float), due_next_month_days: T.nilable(::Float), id: T.nilable(::String), is_active: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), name: T.nilable(::String), organization_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::AccountingPaymenttermType), updated_at: T.nilable(::DateTime)).void }
-        def initialize(category: nil, created_at: nil, day_of_month_due: nil, description: nil, discount_day_of_month: nil, discount_days: nil, discount_percent: nil, due_days: nil, due_next_month_days: nil, id: nil, is_active: nil, metadata: nil, name: nil, organization_id: nil, raw: nil, type: nil, updated_at: nil)
+        sig { params(category: T.nilable(Models::Shared::Category), created_at: T.nilable(::DateTime), day_of_month_due: T.nilable(::Float), description: T.nilable(::String), discount_day_of_month: T.nilable(::Float), discount_days: T.nilable(::Float), discount_percent: T.nilable(::Float), due_days: T.nilable(::Float), due_next_month_days: T.nilable(::Float), id: T.nilable(::String), is_active: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AccountingPaymentterm1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AccountingMetadata]), name: T.nilable(::String), organization_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::AccountingPaymenttermType), updated_at: T.nilable(::DateTime)).void }
+        def initialize(category: nil, created_at: nil, day_of_month_due: nil, description: nil, discount_day_of_month: nil, discount_days: nil, discount_percent: nil, due_days: nil, due_next_month_days: nil, id: nil, is_active: nil, mapped: nil, metadata: nil, name: nil, organization_id: nil, raw: nil, type: nil, updated_at: nil)
           @category = category
           @created_at = created_at
           @day_of_month_due = day_of_month_due
@@ -60,6 +62,7 @@ module UnifiedRubySDK
           @due_next_month_days = due_next_month_days
           @id = id
           @is_active = is_active
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @organization_id = organization_id
@@ -82,6 +85,7 @@ module UnifiedRubySDK
           return false unless @due_next_month_days == other.due_next_month_days
           return false unless @id == other.id
           return false unless @is_active == other.is_active
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @organization_id == other.organization_id

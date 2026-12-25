@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :is_public, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_public') } }
         # pointer to the Property Listing that was reviewed
         field :listing_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('listing_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyReview1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PropertyMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # private feedback for the host
@@ -49,8 +51,8 @@ module UnifiedRubySDK
         # when the review was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(author_name: T.nilable(::String), category_ratings: T.nilable(T::Array[Models::Shared::PropertyCategoryrating]), content: T.nilable(::String), created_at: T.nilable(::DateTime), guest_id: T.nilable(::String), id: T.nilable(::String), is_public: T.nilable(T::Boolean), listing_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), private_feedback: T.nilable(::String), rating: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), reservation_id: T.nilable(::String), responded_at: T.nilable(::DateTime), response: T.nilable(::String), source: T.nilable(::String), title: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(author_name: nil, category_ratings: nil, content: nil, created_at: nil, guest_id: nil, id: nil, is_public: nil, listing_id: nil, metadata: nil, private_feedback: nil, rating: nil, raw: nil, reservation_id: nil, responded_at: nil, response: nil, source: nil, title: nil, updated_at: nil)
+        sig { params(author_name: T.nilable(::String), category_ratings: T.nilable(T::Array[Models::Shared::PropertyCategoryrating]), content: T.nilable(::String), created_at: T.nilable(::DateTime), guest_id: T.nilable(::String), id: T.nilable(::String), is_public: T.nilable(T::Boolean), listing_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyReview1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), private_feedback: T.nilable(::String), rating: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), reservation_id: T.nilable(::String), responded_at: T.nilable(::DateTime), response: T.nilable(::String), source: T.nilable(::String), title: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(author_name: nil, category_ratings: nil, content: nil, created_at: nil, guest_id: nil, id: nil, is_public: nil, listing_id: nil, mapped: nil, metadata: nil, private_feedback: nil, rating: nil, raw: nil, reservation_id: nil, responded_at: nil, response: nil, source: nil, title: nil, updated_at: nil)
           @author_name = author_name
           @category_ratings = category_ratings
           @content = content
@@ -59,6 +61,7 @@ module UnifiedRubySDK
           @id = id
           @is_public = is_public
           @listing_id = listing_id
+          @mapped = mapped
           @metadata = metadata
           @private_feedback = private_feedback
           @rating = rating
@@ -82,6 +85,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @is_public == other.is_public
           return false unless @listing_id == other.listing_id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @private_feedback == other.private_feedback
           return false unless @rating == other.rating

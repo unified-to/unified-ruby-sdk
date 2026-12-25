@@ -14,6 +14,8 @@ module UnifiedRubySDK
 
         # One answer per question, matched by id.
         field :answers, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::GenaiAnswer)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('answers') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::GenaiDecision1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # The state to evaluate the questions against, in order; each message has a role and its content
         field :messages, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::GenaiContent)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('messages') } }
         # The ID of the decision model to use (a GenaiModel ID with has_questions)
@@ -25,9 +27,10 @@ module UnifiedRubySDK
 
         field :tokens_used, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('tokens_used') } }
 
-        sig { params(answers: T.nilable(T::Array[Models::Shared::GenaiAnswer]), messages: T.nilable(T::Array[Models::Shared::GenaiContent]), model_id: T.nilable(::String), questions: T.nilable(T::Array[Models::Shared::GenaiQuestion]), raw: T.nilable(T::Hash[::Symbol, ::Object]), tokens_used: T.nilable(::Float)).void }
-        def initialize(answers: nil, messages: nil, model_id: nil, questions: nil, raw: nil, tokens_used: nil)
+        sig { params(answers: T.nilable(T::Array[Models::Shared::GenaiAnswer]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::GenaiDecision1, ::String, ::Float, T::Boolean)])), messages: T.nilable(T::Array[Models::Shared::GenaiContent]), model_id: T.nilable(::String), questions: T.nilable(T::Array[Models::Shared::GenaiQuestion]), raw: T.nilable(T::Hash[::Symbol, ::Object]), tokens_used: T.nilable(::Float)).void }
+        def initialize(answers: nil, mapped: nil, messages: nil, model_id: nil, questions: nil, raw: nil, tokens_used: nil)
           @answers = answers
+          @mapped = mapped
           @messages = messages
           @model_id = model_id
           @questions = questions
@@ -39,6 +42,7 @@ module UnifiedRubySDK
         def ==(other)
           return false unless other.is_a? self.class
           return false unless @answers == other.answers
+          return false unless @mapped == other.mapped
           return false unless @messages == other.messages
           return false unless @model_id == other.model_id
           return false unless @questions == other.questions

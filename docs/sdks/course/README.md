@@ -36,7 +36,7 @@ res = s.course.create_lms_course(lms_course: Models::Shared::LmsCourse.new(
   currency: 'DZD',
   description: 'Aut.',
   duration_minutes: 148.0,
-  id: 'e1aa387a-f040-4e90-9313-990d8a76130d',
+  id: '3983e26d-d089-41bc-a18b-a1c932cce554',
   instructors: [],
   is_active: true,
   is_private: false,
@@ -63,14 +63,14 @@ res = s.course.create_lms_course(lms_course: Models::Shared::LmsCourse.new(
   name: 'vinco',
   price_amount: 84.0,
   provider_name: 'Roberts Group',
-  published_at: DateTime.iso8601('2022-11-07T01:45:03.871Z'),
+  published_at: DateTime.iso8601('2022-11-07T02:13:26.586Z'),
   skills: [
     'aveho',
     'via',
   ],
   students: [],
   time_estimate_minutes: 100.0,
-  updated_at: DateTime.iso8601('2023-02-15T05:46:54.074Z')
+  updated_at: DateTime.iso8601('2023-02-15T07:45:04.448Z')
 ), connection_id: '<id>')
 
 unless res.lms_course.nil?
@@ -212,7 +212,7 @@ req = Models::Operations::PatchLmsCourseRequest.new(
     currency: 'DZD',
     description: 'Aut.',
     duration_minutes: 148.0,
-    id: '6cd2e65c-a35f-40bb-8623-7107638fa3d5',
+    id: '7dbcba07-e757-46ba-8a54-9a592e4315e3',
     instructors: [],
     is_active: true,
     is_private: false,
@@ -239,14 +239,14 @@ req = Models::Operations::PatchLmsCourseRequest.new(
     name: 'vinco',
     price_amount: 84.0,
     provider_name: 'Roberts Group',
-    published_at: DateTime.iso8601('2022-11-07T01:45:03.871Z'),
+    published_at: DateTime.iso8601('2022-11-07T02:13:26.586Z'),
     skills: [
       'aveho',
       'via',
     ],
     students: [],
     time_estimate_minutes: 100.0,
-    updated_at: DateTime.iso8601('2023-02-15T05:46:54.074Z')
+    updated_at: DateTime.iso8601('2023-02-15T07:45:04.448Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -344,7 +344,7 @@ req = Models::Operations::UpdateLmsCourseRequest.new(
     currency: 'DZD',
     description: 'Aut.',
     duration_minutes: 148.0,
-    id: '6cd2e65c-a35f-40bb-8623-7107638fa3d5',
+    id: '7dbcba07-e757-46ba-8a54-9a592e4315e3',
     instructors: [],
     is_active: true,
     is_private: false,
@@ -371,14 +371,14 @@ req = Models::Operations::UpdateLmsCourseRequest.new(
     name: 'vinco',
     price_amount: 84.0,
     provider_name: 'Roberts Group',
-    published_at: DateTime.iso8601('2022-11-07T01:45:03.871Z'),
+    published_at: DateTime.iso8601('2022-11-07T02:13:26.586Z'),
     skills: [
       'aveho',
       'via',
     ],
     students: [],
     time_estimate_minutes: 100.0,
-    updated_at: DateTime.iso8601('2023-02-15T05:46:54.074Z')
+    updated_at: DateTime.iso8601('2023-02-15T07:45:04.448Z')
   ),
   connection_id: '<id>',
   id: '<id>'

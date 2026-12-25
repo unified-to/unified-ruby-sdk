@@ -55,6 +55,7 @@ module UnifiedRubySDK
           METADATA = new('metadata')
           VIN_DECODED = new('vin_decoded')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

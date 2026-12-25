@@ -42,6 +42,8 @@ module UnifiedRubySDK
         field :hours, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('hours') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HrisPayslip1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -69,8 +71,8 @@ module UnifiedRubySDK
         # year-to-date hours paid as of this payslip
         field :ytd_hours, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('ytd_hours') } }
 
-        sig { params(company_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), deduction: T.nilable(Models::Shared::PropertyHrisPayslipDeduction), deduction_amount: T.nilable(::Float), details: T.nilable(T::Array[Models::Shared::HrisPayslipDetail]), employee_tax_amount: T.nilable(::Float), employer_contribution_amount: T.nilable(::Float), employer_tax_amount: T.nilable(::Float), end_at: T.nilable(::DateTime), gross_amount: T.nilable(::Float), gross_ytd_amount: T.nilable(::Float), group_id: T.nilable(::String), hours: T.nilable(::Float), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), net_amount: T.nilable(::Float), net_ytd_amount: T.nilable(::Float), paid_at: T.nilable(::DateTime), payment_reference: T.nilable(::String), payment_type: T.nilable(Models::Shared::PaymentType), payroll_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), type: T.nilable(Models::Shared::HrisPayslipType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), ytd_hours: T.nilable(::Float)).void }
-        def initialize(company_id: nil, created_at: nil, currency: nil, deduction: nil, deduction_amount: nil, details: nil, employee_tax_amount: nil, employer_contribution_amount: nil, employer_tax_amount: nil, end_at: nil, gross_amount: nil, gross_ytd_amount: nil, group_id: nil, hours: nil, id: nil, metadata: nil, net_amount: nil, net_ytd_amount: nil, paid_at: nil, payment_reference: nil, payment_type: nil, payroll_id: nil, raw: nil, start_at: nil, type: nil, updated_at: nil, user_id: nil, ytd_hours: nil)
+        sig { params(company_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), deduction: T.nilable(Models::Shared::PropertyHrisPayslipDeduction), deduction_amount: T.nilable(::Float), details: T.nilable(T::Array[Models::Shared::HrisPayslipDetail]), employee_tax_amount: T.nilable(::Float), employer_contribution_amount: T.nilable(::Float), employer_tax_amount: T.nilable(::Float), end_at: T.nilable(::DateTime), gross_amount: T.nilable(::Float), gross_ytd_amount: T.nilable(::Float), group_id: T.nilable(::String), hours: T.nilable(::Float), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HrisPayslip1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), net_amount: T.nilable(::Float), net_ytd_amount: T.nilable(::Float), paid_at: T.nilable(::DateTime), payment_reference: T.nilable(::String), payment_type: T.nilable(Models::Shared::PaymentType), payroll_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), start_at: T.nilable(::DateTime), type: T.nilable(Models::Shared::HrisPayslipType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String), ytd_hours: T.nilable(::Float)).void }
+        def initialize(company_id: nil, created_at: nil, currency: nil, deduction: nil, deduction_amount: nil, details: nil, employee_tax_amount: nil, employer_contribution_amount: nil, employer_tax_amount: nil, end_at: nil, gross_amount: nil, gross_ytd_amount: nil, group_id: nil, hours: nil, id: nil, mapped: nil, metadata: nil, net_amount: nil, net_ytd_amount: nil, paid_at: nil, payment_reference: nil, payment_type: nil, payroll_id: nil, raw: nil, start_at: nil, type: nil, updated_at: nil, user_id: nil, ytd_hours: nil)
           @company_id = company_id
           @created_at = created_at
           @currency = currency
@@ -86,6 +88,7 @@ module UnifiedRubySDK
           @group_id = group_id
           @hours = hours
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @net_amount = net_amount
           @net_ytd_amount = net_ytd_amount
@@ -119,6 +122,7 @@ module UnifiedRubySDK
           return false unless @group_id == other.group_id
           return false unless @hours == other.hours
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @net_amount == other.net_amount
           return false unless @net_ytd_amount == other.net_ytd_amount

@@ -34,6 +34,8 @@ module UnifiedRubySDK
         field :labor_rate_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('labor_rate_amount') } }
         # Vehicle make the operation applies to
         field :make, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('make') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::DmsOpcode1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::DmsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Manufacturer labor operation code
@@ -53,8 +55,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(category: T.nilable(::String), code: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), estimated_hours: T.nilable(::Float), flat_rate_hours: T.nilable(::Float), id: T.nilable(::String), is_active: T.nilable(T::Boolean), labor_rate_amount: T.nilable(::Float), make: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::DmsMetadata]), oem_code: T.nilable(::String), parts: T.nilable(T::Array[Models::Shared::DmsPartline]), pay_type: T.nilable(Models::Shared::DmsOpcodePayType), price_amount: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), skill_code: T.nilable(::String), type: T.nilable(Models::Shared::DmsOpcodeType), updated_at: T.nilable(::DateTime)).void }
-        def initialize(category: nil, code: nil, created_at: nil, currency: nil, description: nil, estimated_hours: nil, flat_rate_hours: nil, id: nil, is_active: nil, labor_rate_amount: nil, make: nil, metadata: nil, oem_code: nil, parts: nil, pay_type: nil, price_amount: nil, raw: nil, skill_code: nil, type: nil, updated_at: nil)
+        sig { params(category: T.nilable(::String), code: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), estimated_hours: T.nilable(::Float), flat_rate_hours: T.nilable(::Float), id: T.nilable(::String), is_active: T.nilable(T::Boolean), labor_rate_amount: T.nilable(::Float), make: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::DmsOpcode1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::DmsMetadata]), oem_code: T.nilable(::String), parts: T.nilable(T::Array[Models::Shared::DmsPartline]), pay_type: T.nilable(Models::Shared::DmsOpcodePayType), price_amount: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), skill_code: T.nilable(::String), type: T.nilable(Models::Shared::DmsOpcodeType), updated_at: T.nilable(::DateTime)).void }
+        def initialize(category: nil, code: nil, created_at: nil, currency: nil, description: nil, estimated_hours: nil, flat_rate_hours: nil, id: nil, is_active: nil, labor_rate_amount: nil, make: nil, mapped: nil, metadata: nil, oem_code: nil, parts: nil, pay_type: nil, price_amount: nil, raw: nil, skill_code: nil, type: nil, updated_at: nil)
           @category = category
           @code = code
           @created_at = created_at
@@ -66,6 +68,7 @@ module UnifiedRubySDK
           @is_active = is_active
           @labor_rate_amount = labor_rate_amount
           @make = make
+          @mapped = mapped
           @metadata = metadata
           @oem_code = oem_code
           @parts = parts
@@ -91,6 +94,7 @@ module UnifiedRubySDK
           return false unless @is_active == other.is_active
           return false unless @labor_rate_amount == other.labor_rate_amount
           return false unless @make == other.make
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @oem_code == other.oem_code
           return false unless @parts == other.parts

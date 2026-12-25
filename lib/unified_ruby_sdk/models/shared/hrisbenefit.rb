@@ -38,6 +38,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :is_active, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_active') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HrisBenefit1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # e.g. "401(k) Plan"
@@ -53,8 +55,8 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(code: T.nilable(::String), company_id: T.nilable(::String), coverage_level: T.nilable(Models::Shared::CoverageLevel), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), employer_contribution_amount: T.nilable(::Float), employer_contribution_category: T.nilable(Models::Shared::EmployerContributionCategory), employer_contribution_max_amount: T.nilable(::Float), employer_contribution_type: T.nilable(Models::Shared::EmployerContributionType), frequency: T.nilable(Models::Shared::HrisBenefitFrequency), id: T.nilable(::String), is_active: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), retirement_plan_type: T.nilable(Models::Shared::RetirementPlanType), tax: T.nilable(Models::Shared::Tax), type: T.nilable(Models::Shared::HrisBenefitType), updated_at: T.nilable(::DateTime)).void }
-        def initialize(code: nil, company_id: nil, coverage_level: nil, created_at: nil, currency: nil, description: nil, employer_contribution_amount: nil, employer_contribution_category: nil, employer_contribution_max_amount: nil, employer_contribution_type: nil, frequency: nil, id: nil, is_active: nil, metadata: nil, name: nil, raw: nil, retirement_plan_type: nil, tax: nil, type: nil, updated_at: nil)
+        sig { params(code: T.nilable(::String), company_id: T.nilable(::String), coverage_level: T.nilable(Models::Shared::CoverageLevel), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), employer_contribution_amount: T.nilable(::Float), employer_contribution_category: T.nilable(Models::Shared::EmployerContributionCategory), employer_contribution_max_amount: T.nilable(::Float), employer_contribution_type: T.nilable(Models::Shared::EmployerContributionType), frequency: T.nilable(Models::Shared::HrisBenefitFrequency), id: T.nilable(::String), is_active: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HrisBenefit1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), retirement_plan_type: T.nilable(Models::Shared::RetirementPlanType), tax: T.nilable(Models::Shared::Tax), type: T.nilable(Models::Shared::HrisBenefitType), updated_at: T.nilable(::DateTime)).void }
+        def initialize(code: nil, company_id: nil, coverage_level: nil, created_at: nil, currency: nil, description: nil, employer_contribution_amount: nil, employer_contribution_category: nil, employer_contribution_max_amount: nil, employer_contribution_type: nil, frequency: nil, id: nil, is_active: nil, mapped: nil, metadata: nil, name: nil, raw: nil, retirement_plan_type: nil, tax: nil, type: nil, updated_at: nil)
           @code = code
           @company_id = company_id
           @coverage_level = coverage_level
@@ -68,6 +70,7 @@ module UnifiedRubySDK
           @frequency = frequency
           @id = id
           @is_active = is_active
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -93,6 +96,7 @@ module UnifiedRubySDK
           return false unless @frequency == other.frequency
           return false unless @id == other.id
           return false unless @is_active == other.is_active
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

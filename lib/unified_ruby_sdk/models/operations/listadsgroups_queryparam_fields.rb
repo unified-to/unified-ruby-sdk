@@ -43,6 +43,7 @@ module UnifiedRubySDK
           CREATIVE_SELECTION = new('creative_selection')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
           DELIVERY_TYPE = new('delivery_type')
           PRIORITY = new('priority')
           COST_TYPE = new('cost_type')

@@ -34,6 +34,8 @@ class UnifiedRubySDK::Models::Shared::ClubsGroup
   def is_private=(str_); end
   def is_verified(); end
   def is_verified=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def member_count(); end
   def member_count=(str_); end
   def membership_status(); end

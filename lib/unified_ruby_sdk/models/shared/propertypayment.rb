@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # pointer to the Property Lease
         field :lease_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lease_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyPayment1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PropertyMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # the payment method
@@ -47,14 +49,15 @@ module UnifiedRubySDK
         # when the payment was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(building_id: T.nilable(::String), charge_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), id: T.nilable(::String), lease_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), method: T.nilable(Models::Shared::Method), notes: T.nilable(::String), paid_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), reference: T.nilable(::String), resident_id: T.nilable(::String), status: T.nilable(Models::Shared::PropertyPaymentStatus), total_amount: T.nilable(::Float), unit_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(building_id: nil, charge_ids: nil, created_at: nil, currency: nil, id: nil, lease_id: nil, metadata: nil, method: nil, notes: nil, paid_at: nil, raw: nil, reference: nil, resident_id: nil, status: nil, total_amount: nil, unit_id: nil, updated_at: nil)
+        sig { params(building_id: T.nilable(::String), charge_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), id: T.nilable(::String), lease_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyPayment1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), method: T.nilable(Models::Shared::Method), notes: T.nilable(::String), paid_at: T.nilable(::DateTime), raw: T.nilable(T::Hash[::Symbol, ::Object]), reference: T.nilable(::String), resident_id: T.nilable(::String), status: T.nilable(Models::Shared::PropertyPaymentStatus), total_amount: T.nilable(::Float), unit_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(building_id: nil, charge_ids: nil, created_at: nil, currency: nil, id: nil, lease_id: nil, mapped: nil, metadata: nil, method: nil, notes: nil, paid_at: nil, raw: nil, reference: nil, resident_id: nil, status: nil, total_amount: nil, unit_id: nil, updated_at: nil)
           @building_id = building_id
           @charge_ids = charge_ids
           @created_at = created_at
           @currency = currency
           @id = id
           @lease_id = lease_id
+          @mapped = mapped
           @metadata = metadata
           @method = method
           @notes = notes
@@ -77,6 +80,7 @@ module UnifiedRubySDK
           return false unless @currency == other.currency
           return false unless @id == other.id
           return false unless @lease_id == other.lease_id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @method == other.method
           return false unless @notes == other.notes

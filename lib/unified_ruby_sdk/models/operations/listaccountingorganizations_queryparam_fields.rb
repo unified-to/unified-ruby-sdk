@@ -29,6 +29,7 @@ module UnifiedRubySDK
           METADATA = new('metadata')
           REGISTRATION_NUMBER = new('registration_number')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

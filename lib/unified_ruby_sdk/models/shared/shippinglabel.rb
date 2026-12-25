@@ -26,6 +26,8 @@ module UnifiedRubySDK
         field :label_format, Crystalline::Nilable.new(Models::Shared::LabelFormat), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('label_format'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::LabelFormat, true) } }
         # URL to download the label
         field :label_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('label_url') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ShippingLabel1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::ShippingMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # Rate used for this label; points to ShippingRate
@@ -43,8 +45,8 @@ module UnifiedRubySDK
         # The last date that this label object was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(created_at: T.nilable(::DateTime), id: T.nilable(::String), is_voided: T.nilable(T::Boolean), label_cost: T.nilable(::Float), label_cost_currency: T.nilable(::String), label_format: T.nilable(Models::Shared::LabelFormat), label_url: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::ShippingMetadata]), rate_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), service_code: T.nilable(::String), shipment_id: T.nilable(::String), status: T.nilable(Models::Shared::ShippingLabelStatus), tracking_number: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(created_at: nil, id: nil, is_voided: nil, label_cost: nil, label_cost_currency: nil, label_format: nil, label_url: nil, metadata: nil, rate_id: nil, raw: nil, service_code: nil, shipment_id: nil, status: nil, tracking_number: nil, updated_at: nil)
+        sig { params(created_at: T.nilable(::DateTime), id: T.nilable(::String), is_voided: T.nilable(T::Boolean), label_cost: T.nilable(::Float), label_cost_currency: T.nilable(::String), label_format: T.nilable(Models::Shared::LabelFormat), label_url: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ShippingLabel1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::ShippingMetadata]), rate_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), service_code: T.nilable(::String), shipment_id: T.nilable(::String), status: T.nilable(Models::Shared::ShippingLabelStatus), tracking_number: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(created_at: nil, id: nil, is_voided: nil, label_cost: nil, label_cost_currency: nil, label_format: nil, label_url: nil, mapped: nil, metadata: nil, rate_id: nil, raw: nil, service_code: nil, shipment_id: nil, status: nil, tracking_number: nil, updated_at: nil)
           @created_at = created_at
           @id = id
           @is_voided = is_voided
@@ -52,6 +54,7 @@ module UnifiedRubySDK
           @label_cost_currency = label_cost_currency
           @label_format = label_format
           @label_url = label_url
+          @mapped = mapped
           @metadata = metadata
           @rate_id = rate_id
           @raw = raw
@@ -72,6 +75,7 @@ module UnifiedRubySDK
           return false unless @label_cost_currency == other.label_cost_currency
           return false unless @label_format == other.label_format
           return false unless @label_url == other.label_url
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @rate_id == other.rate_id
           return false unless @raw == other.raw

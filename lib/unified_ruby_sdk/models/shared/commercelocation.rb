@@ -36,6 +36,8 @@ module UnifiedRubySDK
         field :location_type, Crystalline::Nilable.new(Models::Shared::LocationType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('location_type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::LocationType, true) } }
 
         field :longitude, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('longitude') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::CommerceLocation1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :media, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::CommerceItemMedia)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('media') } }
 
@@ -59,8 +61,8 @@ module UnifiedRubySDK
 
         field :web_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('web_url') } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyCommerceLocationAddress), categories: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), image_url: T.nilable(::String), is_active: T.nilable(T::Boolean), language_locale: T.nilable(::String), latitude: T.nilable(::Float), location_type: T.nilable(Models::Shared::LocationType), longitude: T.nilable(::Float), media: T.nilable(T::Array[Models::Shared::CommerceItemMedia]), metadata: T.nilable(T::Array[Models::Shared::CommerceMetadata]), name: T.nilable(::String), parent_id: T.nilable(::String), price_level: T.nilable(::String), rating: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), review_count: T.nilable(::Float), telephones: T.nilable(T::Array[Models::Shared::CommerceTelephone]), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String)).void }
-        def initialize(address: nil, categories: nil, created_at: nil, currency: nil, description: nil, id: nil, image_url: nil, is_active: nil, language_locale: nil, latitude: nil, location_type: nil, longitude: nil, media: nil, metadata: nil, name: nil, parent_id: nil, price_level: nil, rating: nil, raw: nil, review_count: nil, telephones: nil, updated_at: nil, web_url: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyCommerceLocationAddress), categories: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), id: T.nilable(::String), image_url: T.nilable(::String), is_active: T.nilable(T::Boolean), language_locale: T.nilable(::String), latitude: T.nilable(::Float), location_type: T.nilable(Models::Shared::LocationType), longitude: T.nilable(::Float), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::CommerceLocation1, ::String, ::Float, T::Boolean)])), media: T.nilable(T::Array[Models::Shared::CommerceItemMedia]), metadata: T.nilable(T::Array[Models::Shared::CommerceMetadata]), name: T.nilable(::String), parent_id: T.nilable(::String), price_level: T.nilable(::String), rating: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), review_count: T.nilable(::Float), telephones: T.nilable(T::Array[Models::Shared::CommerceTelephone]), updated_at: T.nilable(::DateTime), web_url: T.nilable(::String)).void }
+        def initialize(address: nil, categories: nil, created_at: nil, currency: nil, description: nil, id: nil, image_url: nil, is_active: nil, language_locale: nil, latitude: nil, location_type: nil, longitude: nil, mapped: nil, media: nil, metadata: nil, name: nil, parent_id: nil, price_level: nil, rating: nil, raw: nil, review_count: nil, telephones: nil, updated_at: nil, web_url: nil)
           @address = address
           @categories = categories
           @created_at = created_at
@@ -73,6 +75,7 @@ module UnifiedRubySDK
           @latitude = latitude
           @location_type = location_type
           @longitude = longitude
+          @mapped = mapped
           @media = media
           @metadata = metadata
           @name = name
@@ -101,6 +104,7 @@ module UnifiedRubySDK
           return false unless @latitude == other.latitude
           return false unless @location_type == other.location_type
           return false unless @longitude == other.longitude
+          return false unless @mapped == other.mapped
           return false unless @media == other.media
           return false unless @metadata == other.metadata
           return false unless @name == other.name

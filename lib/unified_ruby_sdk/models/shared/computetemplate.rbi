@@ -32,6 +32,8 @@ class UnifiedRubySDK::Models::Shared::ComputeTemplate
   def is_public=(str_); end
   def last_used_at(); end
   def last_used_at=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def memory_mb(); end
   def memory_mb=(str_); end
   def metadata(); end

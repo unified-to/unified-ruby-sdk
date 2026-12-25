@@ -16,6 +16,7 @@ module UnifiedRubySDK
           ORGANIZATION_ID = new('organization_id')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
           RECEIPT_NUMBER = new('receipt_number')
           REFERENCE = new('reference')
           CONTACT_ID = new('contact_id')

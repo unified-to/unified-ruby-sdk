@@ -39,7 +39,7 @@ res = s.member.create_martech_member(marketing_member: Models::Shared::Marketing
     ),
   ],
   first_name: 'Jeremy',
-  id: '669806ee-fcbb-49b8-98cd-93cb0e15108c',
+  id: '6918caec-f18d-4d25-8249-f93b802b90fc',
   last_name: 'Franecki',
   metadata: [],
   name: 'Jeremy Franecki',
@@ -48,7 +48,7 @@ res = s.member.create_martech_member(marketing_member: Models::Shared::Marketing
     'deleniti',
     'subvenio',
   ],
-  updated_at: DateTime.iso8601('2025-08-23T14:19:00.571Z')
+  updated_at: DateTime.iso8601('2025-08-24T06:46:31.385Z')
 ), connection_id: '<id>')
 
 unless res.marketing_member.nil?
@@ -278,7 +278,7 @@ req = Models::Operations::PatchMartechMemberRequest.new(
       ),
     ],
     first_name: 'Jeremy',
-    id: 'fc59e423-ed83-4065-8335-a3dcac6a508c',
+    id: '082f6032-aa7e-415e-b9ab-721fde47cbc3',
     last_name: 'Franecki',
     metadata: [],
     name: 'Jeremy Franecki',
@@ -287,7 +287,7 @@ req = Models::Operations::PatchMartechMemberRequest.new(
       'deleniti',
       'subvenio',
     ],
-    updated_at: DateTime.iso8601('2025-08-23T14:19:00.574Z')
+    updated_at: DateTime.iso8601('2025-08-24T06:46:31.391Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -386,7 +386,7 @@ req = Models::Operations::UpdateMartechMemberRequest.new(
       ),
     ],
     first_name: 'Jeremy',
-    id: 'fc59e423-ed83-4065-8335-a3dcac6a508c',
+    id: '082f6032-aa7e-415e-b9ab-721fde47cbc3',
     last_name: 'Franecki',
     metadata: [],
     name: 'Jeremy Franecki',
@@ -395,7 +395,7 @@ req = Models::Operations::UpdateMartechMemberRequest.new(
       'deleniti',
       'subvenio',
     ],
-    updated_at: DateTime.iso8601('2025-08-23T14:19:00.574Z')
+    updated_at: DateTime.iso8601('2025-08-24T06:46:31.391Z')
   ),
   connection_id: '<id>',
   id: '<id>'

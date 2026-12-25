@@ -30,6 +30,8 @@ module UnifiedRubySDK
         field :event_type, Crystalline::Nilable.new(Models::Shared::EventType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('event_type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::EventType, true) } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AnalyticsEvent1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Hash.new(::Symbol, Models::Shared::PropertyAnalyticsEventMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -67,8 +69,8 @@ module UnifiedRubySDK
         # points to AnalyticsVisitor
         field :visitor_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('visitor_id') } }
 
-        sig { params(browser: T.nilable(::String), city: T.nilable(::String), country: T.nilable(::String), country_code: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), device: T.nilable(::String), event_type: T.nilable(Models::Shared::EventType), id: T.nilable(::String), metadata: T.nilable(T::Hash[::Symbol, Models::Shared::PropertyAnalyticsEventMetadata]), name: T.nilable(::String), os: T.nilable(::String), page_referrer: T.nilable(::String), page_title: T.nilable(::String), page_url: T.nilable(::String), property_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), region: T.nilable(::String), session_id: T.nilable(::String), updated_at: T.nilable(::DateTime), utm_campaign: T.nilable(::String), utm_content: T.nilable(::String), utm_medium: T.nilable(::String), utm_source: T.nilable(::String), utm_term: T.nilable(::String), value: T.nilable(::Float), visitor_id: T.nilable(::String)).void }
-        def initialize(browser: nil, city: nil, country: nil, country_code: nil, created_at: nil, currency: nil, device: nil, event_type: nil, id: nil, metadata: nil, name: nil, os: nil, page_referrer: nil, page_title: nil, page_url: nil, property_id: nil, raw: nil, region: nil, session_id: nil, updated_at: nil, utm_campaign: nil, utm_content: nil, utm_medium: nil, utm_source: nil, utm_term: nil, value: nil, visitor_id: nil)
+        sig { params(browser: T.nilable(::String), city: T.nilable(::String), country: T.nilable(::String), country_code: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), device: T.nilable(::String), event_type: T.nilable(Models::Shared::EventType), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AnalyticsEvent1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Hash[::Symbol, Models::Shared::PropertyAnalyticsEventMetadata]), name: T.nilable(::String), os: T.nilable(::String), page_referrer: T.nilable(::String), page_title: T.nilable(::String), page_url: T.nilable(::String), property_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), region: T.nilable(::String), session_id: T.nilable(::String), updated_at: T.nilable(::DateTime), utm_campaign: T.nilable(::String), utm_content: T.nilable(::String), utm_medium: T.nilable(::String), utm_source: T.nilable(::String), utm_term: T.nilable(::String), value: T.nilable(::Float), visitor_id: T.nilable(::String)).void }
+        def initialize(browser: nil, city: nil, country: nil, country_code: nil, created_at: nil, currency: nil, device: nil, event_type: nil, id: nil, mapped: nil, metadata: nil, name: nil, os: nil, page_referrer: nil, page_title: nil, page_url: nil, property_id: nil, raw: nil, region: nil, session_id: nil, updated_at: nil, utm_campaign: nil, utm_content: nil, utm_medium: nil, utm_source: nil, utm_term: nil, value: nil, visitor_id: nil)
           @browser = browser
           @city = city
           @country = country
@@ -78,6 +80,7 @@ module UnifiedRubySDK
           @device = device
           @event_type = event_type
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @os = os
@@ -110,6 +113,7 @@ module UnifiedRubySDK
           return false unless @device == other.device
           return false unless @event_type == other.event_type
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @os == other.os

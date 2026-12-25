@@ -30,6 +30,8 @@ class UnifiedRubySDK::Models::Shared::TaskTask
   def has_children=(str_); end
   def id(); end
   def id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

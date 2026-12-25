@@ -32,6 +32,8 @@ class UnifiedRubySDK::Models::Shared::AffiliateConversion
   def item_name=(str_); end
   def item_variant_id(); end
   def item_variant_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def partner_id(); end

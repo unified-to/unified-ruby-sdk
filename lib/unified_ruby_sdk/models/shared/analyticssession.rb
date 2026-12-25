@@ -40,6 +40,8 @@ module UnifiedRubySDK
         field :is_conversion, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_conversion') } }
         # Session attributes
         field :landing_page, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('landing_page') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AnalyticsSession1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :medium, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('medium') } }
 
@@ -61,8 +63,8 @@ module UnifiedRubySDK
 
         field :visitor_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('visitor_id') } }
 
-        sig { params(browser: T.nilable(::String), campaign: T.nilable(::String), city: T.nilable(::String), country: T.nilable(::String), created_at: T.nilable(::DateTime), device: T.nilable(::String), duration_seconds: T.nilable(::Float), end_at: T.nilable(::DateTime), events_count: T.nilable(::Float), exit_page: T.nilable(::String), id: T.nilable(::String), is_bounce: T.nilable(T::Boolean), is_conversion: T.nilable(T::Boolean), landing_page: T.nilable(::String), medium: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AnalyticsMetadata]), os: T.nilable(::String), page_views: T.nilable(::Float), property_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), source: T.nilable(::String), start_at: T.nilable(::DateTime), updated_at: T.nilable(::DateTime), visitor_id: T.nilable(::String)).void }
-        def initialize(browser: nil, campaign: nil, city: nil, country: nil, created_at: nil, device: nil, duration_seconds: nil, end_at: nil, events_count: nil, exit_page: nil, id: nil, is_bounce: nil, is_conversion: nil, landing_page: nil, medium: nil, metadata: nil, os: nil, page_views: nil, property_id: nil, raw: nil, source: nil, start_at: nil, updated_at: nil, visitor_id: nil)
+        sig { params(browser: T.nilable(::String), campaign: T.nilable(::String), city: T.nilable(::String), country: T.nilable(::String), created_at: T.nilable(::DateTime), device: T.nilable(::String), duration_seconds: T.nilable(::Float), end_at: T.nilable(::DateTime), events_count: T.nilable(::Float), exit_page: T.nilable(::String), id: T.nilable(::String), is_bounce: T.nilable(T::Boolean), is_conversion: T.nilable(T::Boolean), landing_page: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AnalyticsSession1, ::String, ::Float, T::Boolean)])), medium: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::AnalyticsMetadata]), os: T.nilable(::String), page_views: T.nilable(::Float), property_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), source: T.nilable(::String), start_at: T.nilable(::DateTime), updated_at: T.nilable(::DateTime), visitor_id: T.nilable(::String)).void }
+        def initialize(browser: nil, campaign: nil, city: nil, country: nil, created_at: nil, device: nil, duration_seconds: nil, end_at: nil, events_count: nil, exit_page: nil, id: nil, is_bounce: nil, is_conversion: nil, landing_page: nil, mapped: nil, medium: nil, metadata: nil, os: nil, page_views: nil, property_id: nil, raw: nil, source: nil, start_at: nil, updated_at: nil, visitor_id: nil)
           @browser = browser
           @campaign = campaign
           @city = city
@@ -77,6 +79,7 @@ module UnifiedRubySDK
           @is_bounce = is_bounce
           @is_conversion = is_conversion
           @landing_page = landing_page
+          @mapped = mapped
           @medium = medium
           @metadata = metadata
           @os = os
@@ -106,6 +109,7 @@ module UnifiedRubySDK
           return false unless @is_bounce == other.is_bounce
           return false unless @is_conversion == other.is_conversion
           return false unless @landing_page == other.landing_page
+          return false unless @mapped == other.mapped
           return false unless @medium == other.medium
           return false unless @metadata == other.metadata
           return false unless @os == other.os

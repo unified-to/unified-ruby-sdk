@@ -32,6 +32,8 @@ class UnifiedRubySDK::Models::Shared::HrisTimeoff
   def id=(str_); end
   def is_paid(); end
   def is_paid=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def original_type(); end

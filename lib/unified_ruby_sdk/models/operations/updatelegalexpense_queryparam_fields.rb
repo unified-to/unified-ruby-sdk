@@ -29,6 +29,7 @@ module UnifiedRubySDK
           EXPENSE_CODE = new('expense_code')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

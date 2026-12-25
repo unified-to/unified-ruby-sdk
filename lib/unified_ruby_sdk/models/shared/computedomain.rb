@@ -18,6 +18,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Whether this is the service's primary domain
         field :is_primary, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_primary') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ComputeDomain1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::ComputeMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The hostname (eg. app.example.com)
@@ -33,11 +35,12 @@ module UnifiedRubySDK
         # When the domain was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(created_at: T.nilable(::DateTime), id: T.nilable(::String), is_primary: T.nilable(T::Boolean), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), redirect_url: T.nilable(::String), service_id: T.nilable(::String), status: T.nilable(Models::Shared::ComputeDomainStatus), updated_at: T.nilable(::DateTime)).void }
-        def initialize(created_at: nil, id: nil, is_primary: nil, metadata: nil, name: nil, raw: nil, redirect_url: nil, service_id: nil, status: nil, updated_at: nil)
+        sig { params(created_at: T.nilable(::DateTime), id: T.nilable(::String), is_primary: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ComputeDomain1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::ComputeMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), redirect_url: T.nilable(::String), service_id: T.nilable(::String), status: T.nilable(Models::Shared::ComputeDomainStatus), updated_at: T.nilable(::DateTime)).void }
+        def initialize(created_at: nil, id: nil, is_primary: nil, mapped: nil, metadata: nil, name: nil, raw: nil, redirect_url: nil, service_id: nil, status: nil, updated_at: nil)
           @created_at = created_at
           @id = id
           @is_primary = is_primary
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -53,6 +56,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @id == other.id
           return false unless @is_primary == other.is_primary
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

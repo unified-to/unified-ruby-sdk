@@ -23,6 +23,7 @@ module UnifiedRubySDK
           USER_ID = new('user_id')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

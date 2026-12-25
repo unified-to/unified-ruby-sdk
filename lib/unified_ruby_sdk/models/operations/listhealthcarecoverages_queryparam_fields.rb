@@ -29,6 +29,7 @@ module UnifiedRubySDK
           IDENTIFIERS = new('identifiers')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

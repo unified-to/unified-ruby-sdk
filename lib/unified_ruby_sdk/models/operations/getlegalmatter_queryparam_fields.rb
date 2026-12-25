@@ -35,6 +35,7 @@ module UnifiedRubySDK
           STATUTE_OF_LIMITATIONS_AT = new('statute_of_limitations_at')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

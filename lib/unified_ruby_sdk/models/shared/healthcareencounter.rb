@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Where the encounter took place
         field :location_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('location_id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HealthcareEncounter1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Custom field values
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HealthcareMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The patient seen in the encounter
@@ -43,14 +45,15 @@ module UnifiedRubySDK
         # When the encounter record was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(appointment_id: T.nilable(::String), condition_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), end_at: T.nilable(::DateTime), id: T.nilable(::String), location_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), patient_id: T.nilable(::String), practitioner_ids: T.nilable(T::Array[::String]), raw: T.nilable(T::Hash[::Symbol, ::Object]), reasons: T.nilable(T::Array[Models::Shared::HealthcareCode]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::HealthcareEncounterStatus), type: T.nilable(Models::Shared::HealthcareEncounterType), updated_at: T.nilable(::DateTime)).void }
-        def initialize(appointment_id: nil, condition_ids: nil, created_at: nil, end_at: nil, id: nil, location_id: nil, metadata: nil, patient_id: nil, practitioner_ids: nil, raw: nil, reasons: nil, start_at: nil, status: nil, type: nil, updated_at: nil)
+        sig { params(appointment_id: T.nilable(::String), condition_ids: T.nilable(T::Array[::String]), created_at: T.nilable(::DateTime), end_at: T.nilable(::DateTime), id: T.nilable(::String), location_id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HealthcareEncounter1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), patient_id: T.nilable(::String), practitioner_ids: T.nilable(T::Array[::String]), raw: T.nilable(T::Hash[::Symbol, ::Object]), reasons: T.nilable(T::Array[Models::Shared::HealthcareCode]), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::HealthcareEncounterStatus), type: T.nilable(Models::Shared::HealthcareEncounterType), updated_at: T.nilable(::DateTime)).void }
+        def initialize(appointment_id: nil, condition_ids: nil, created_at: nil, end_at: nil, id: nil, location_id: nil, mapped: nil, metadata: nil, patient_id: nil, practitioner_ids: nil, raw: nil, reasons: nil, start_at: nil, status: nil, type: nil, updated_at: nil)
           @appointment_id = appointment_id
           @condition_ids = condition_ids
           @created_at = created_at
           @end_at = end_at
           @id = id
           @location_id = location_id
+          @mapped = mapped
           @metadata = metadata
           @patient_id = patient_id
           @practitioner_ids = practitioner_ids
@@ -71,6 +74,7 @@ module UnifiedRubySDK
           return false unless @end_at == other.end_at
           return false unless @id == other.id
           return false unless @location_id == other.location_id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @patient_id == other.patient_id
           return false unless @practitioner_ids == other.practitioner_ids

@@ -22,6 +22,8 @@ class UnifiedRubySDK::Models::Shared::PlmBomline
   def id=(str_); end
   def line_number(); end
   def line_number=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def notes(); end
   def notes=(str_); end
   def parent_part_id(); end

@@ -34,6 +34,8 @@ class UnifiedRubySDK::Models::Shared::AnalyticsVisitor
   def last_name=(str_); end
   def last_seen_at(); end
   def last_seen_at=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :is_active, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_active') } }
 
         field :manager_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('manager_ids') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HrisGroup1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The name of the group (e.g. a team or department)
@@ -43,14 +45,15 @@ module UnifiedRubySDK
 
         field :user_ids, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_ids') } }
 
-        sig { params(company_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), is_active: T.nilable(T::Boolean), manager_ids: T.nilable(T::Array[::String]), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), next_paid_at: T.nilable(::DateTime), parent_id: T.nilable(::String), pay_frequency: T.nilable(Models::Shared::HrisGroupPayFrequency), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::HrisGroupType), updated_at: T.nilable(::DateTime), user_ids: T.nilable(T::Array[::String])).void }
-        def initialize(company_id: nil, created_at: nil, description: nil, id: nil, is_active: nil, manager_ids: nil, metadata: nil, name: nil, next_paid_at: nil, parent_id: nil, pay_frequency: nil, raw: nil, type: nil, updated_at: nil, user_ids: nil)
+        sig { params(company_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), id: T.nilable(::String), is_active: T.nilable(T::Boolean), manager_ids: T.nilable(T::Array[::String]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HrisGroup1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), name: T.nilable(::String), next_paid_at: T.nilable(::DateTime), parent_id: T.nilable(::String), pay_frequency: T.nilable(Models::Shared::HrisGroupPayFrequency), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::HrisGroupType), updated_at: T.nilable(::DateTime), user_ids: T.nilable(T::Array[::String])).void }
+        def initialize(company_id: nil, created_at: nil, description: nil, id: nil, is_active: nil, manager_ids: nil, mapped: nil, metadata: nil, name: nil, next_paid_at: nil, parent_id: nil, pay_frequency: nil, raw: nil, type: nil, updated_at: nil, user_ids: nil)
           @company_id = company_id
           @created_at = created_at
           @description = description
           @id = id
           @is_active = is_active
           @manager_ids = manager_ids
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @next_paid_at = next_paid_at
@@ -71,6 +74,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @is_active == other.is_active
           return false unless @manager_ids == other.manager_ids
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @next_paid_at == other.next_paid_at

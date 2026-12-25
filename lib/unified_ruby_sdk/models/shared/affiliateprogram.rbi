@@ -22,6 +22,8 @@ class UnifiedRubySDK::Models::Shared::AffiliateProgram
   def id=(str_); end
   def item_ids(); end
   def item_ids=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def metrics(); end

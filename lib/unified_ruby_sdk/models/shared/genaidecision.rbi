@@ -10,6 +10,8 @@ end
 class UnifiedRubySDK::Models::Shared::GenaiDecision
   def answers(); end
   def answers=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def messages(); end
   def messages=(str_); end
   def model_id(); end

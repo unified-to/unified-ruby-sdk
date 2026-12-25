@@ -33,6 +33,7 @@ module UnifiedRubySDK
           ACTIVITY_TYPES = new('activity_types')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

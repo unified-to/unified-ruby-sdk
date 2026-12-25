@@ -34,6 +34,8 @@ class UnifiedRubySDK::Models::Shared::UcCall
   def instructions=(str_); end
   def is_private(); end
   def is_private=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def notes(); end

@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Shared::PropertyConversation
   def is_unread=(str_); end
   def listing_id(); end
   def listing_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def messages(); end
   def messages=(str_); end
   def metadata(); end

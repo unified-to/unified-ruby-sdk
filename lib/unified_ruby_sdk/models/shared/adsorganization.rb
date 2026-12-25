@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Manager/agency chain, top-most manager first, closest manager last (SA360 manager/sub_manager)
         field :managers, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsManager)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('managers') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::AdsOrganization1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::AdsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -37,13 +39,14 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(account_number: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), id: T.nilable(::String), managers: T.nilable(T::Array[Models::Shared::AdsManager]), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::AdsOrganizationStatus), timezone: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(account_number: nil, created_at: nil, currency: nil, id: nil, managers: nil, metadata: nil, name: nil, parent_id: nil, raw: nil, status: nil, timezone: nil, updated_at: nil)
+        sig { params(account_number: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), id: T.nilable(::String), managers: T.nilable(T::Array[Models::Shared::AdsManager]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::AdsOrganization1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::AdsMetadata]), name: T.nilable(::String), parent_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), status: T.nilable(Models::Shared::AdsOrganizationStatus), timezone: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(account_number: nil, created_at: nil, currency: nil, id: nil, managers: nil, mapped: nil, metadata: nil, name: nil, parent_id: nil, raw: nil, status: nil, timezone: nil, updated_at: nil)
           @account_number = account_number
           @created_at = created_at
           @currency = currency
           @id = id
           @managers = managers
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @parent_id = parent_id
@@ -61,6 +64,7 @@ module UnifiedRubySDK
           return false unless @currency == other.currency
           return false unless @id == other.id
           return false unless @managers == other.managers
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @parent_id == other.parent_id

@@ -26,6 +26,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
         # Business identifiers for the coverage
         field :identifiers, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HealthcareIdentifier)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('identifiers') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HealthcareCoverage1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Member/subscriber number on the insurance card
         field :member_identifier, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('member_identifier') } }
         # Custom field values
@@ -51,8 +53,8 @@ module UnifiedRubySDK
         # When the coverage record was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(codes: T.nilable(T::Array[Models::Shared::HealthcareCode]), created_at: T.nilable(::DateTime), end_at: T.nilable(::DateTime), group_identifier: T.nilable(::String), group_name: T.nilable(::String), id: T.nilable(::String), identifiers: T.nilable(T::Array[Models::Shared::HealthcareIdentifier]), member_identifier: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), patient_id: T.nilable(::String), payer_name: T.nilable(::String), plan_name: T.nilable(::String), priority: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), relationship: T.nilable(Models::Shared::Relationship), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::HealthcareCoverageStatus), subscriber_name: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(codes: nil, created_at: nil, end_at: nil, group_identifier: nil, group_name: nil, id: nil, identifiers: nil, member_identifier: nil, metadata: nil, patient_id: nil, payer_name: nil, plan_name: nil, priority: nil, raw: nil, relationship: nil, start_at: nil, status: nil, subscriber_name: nil, updated_at: nil)
+        sig { params(codes: T.nilable(T::Array[Models::Shared::HealthcareCode]), created_at: T.nilable(::DateTime), end_at: T.nilable(::DateTime), group_identifier: T.nilable(::String), group_name: T.nilable(::String), id: T.nilable(::String), identifiers: T.nilable(T::Array[Models::Shared::HealthcareIdentifier]), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HealthcareCoverage1, ::String, ::Float, T::Boolean)])), member_identifier: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::HealthcareMetadata]), patient_id: T.nilable(::String), payer_name: T.nilable(::String), plan_name: T.nilable(::String), priority: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), relationship: T.nilable(Models::Shared::Relationship), start_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::HealthcareCoverageStatus), subscriber_name: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(codes: nil, created_at: nil, end_at: nil, group_identifier: nil, group_name: nil, id: nil, identifiers: nil, mapped: nil, member_identifier: nil, metadata: nil, patient_id: nil, payer_name: nil, plan_name: nil, priority: nil, raw: nil, relationship: nil, start_at: nil, status: nil, subscriber_name: nil, updated_at: nil)
           @codes = codes
           @created_at = created_at
           @end_at = end_at
@@ -60,6 +62,7 @@ module UnifiedRubySDK
           @group_name = group_name
           @id = id
           @identifiers = identifiers
+          @mapped = mapped
           @member_identifier = member_identifier
           @metadata = metadata
           @patient_id = patient_id
@@ -84,6 +87,7 @@ module UnifiedRubySDK
           return false unless @group_name == other.group_name
           return false unless @id == other.id
           return false unless @identifiers == other.identifiers
+          return false unless @mapped == other.mapped
           return false unless @member_identifier == other.member_identifier
           return false unless @metadata == other.metadata
           return false unless @patient_id == other.patient_id

@@ -40,6 +40,8 @@ module UnifiedRubySDK
         field :image_urls, Crystalline::Nilable.new(Crystalline::Array.new(::String)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('image_urls') } }
         # whether the unit is available to lease
         field :is_available, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_available') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PropertyUnit1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # the market rent per month
         field :market_rent_amount, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('market_rent_amount') } }
         # custom field values
@@ -57,8 +59,8 @@ module UnifiedRubySDK
         # when the unit was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyPropertyUnitAddress), amenities: T.nilable(T::Array[::String]), available_at: T.nilable(::DateTime), bathrooms: T.nilable(::Float), bedrooms: T.nilable(::Float), building_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), deposit_amount: T.nilable(::Float), description: T.nilable(::String), floor: T.nilable(::String), id: T.nilable(::String), image_urls: T.nilable(T::Array[::String]), is_available: T.nilable(T::Boolean), market_rent_amount: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), square_feet: T.nilable(::Float), status: T.nilable(Models::Shared::PropertyUnitStatus), unittype_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
-        def initialize(address: nil, amenities: nil, available_at: nil, bathrooms: nil, bedrooms: nil, building_id: nil, created_at: nil, currency: nil, deposit_amount: nil, description: nil, floor: nil, id: nil, image_urls: nil, is_available: nil, market_rent_amount: nil, metadata: nil, name: nil, raw: nil, square_feet: nil, status: nil, unittype_id: nil, updated_at: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyPropertyUnitAddress), amenities: T.nilable(T::Array[::String]), available_at: T.nilable(::DateTime), bathrooms: T.nilable(::Float), bedrooms: T.nilable(::Float), building_id: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), deposit_amount: T.nilable(::Float), description: T.nilable(::String), floor: T.nilable(::String), id: T.nilable(::String), image_urls: T.nilable(T::Array[::String]), is_available: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PropertyUnit1, ::String, ::Float, T::Boolean)])), market_rent_amount: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::PropertyMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), square_feet: T.nilable(::Float), status: T.nilable(Models::Shared::PropertyUnitStatus), unittype_id: T.nilable(::String), updated_at: T.nilable(::DateTime)).void }
+        def initialize(address: nil, amenities: nil, available_at: nil, bathrooms: nil, bedrooms: nil, building_id: nil, created_at: nil, currency: nil, deposit_amount: nil, description: nil, floor: nil, id: nil, image_urls: nil, is_available: nil, mapped: nil, market_rent_amount: nil, metadata: nil, name: nil, raw: nil, square_feet: nil, status: nil, unittype_id: nil, updated_at: nil)
           @address = address
           @amenities = amenities
           @available_at = available_at
@@ -73,6 +75,7 @@ module UnifiedRubySDK
           @id = id
           @image_urls = image_urls
           @is_available = is_available
+          @mapped = mapped
           @market_rent_amount = market_rent_amount
           @metadata = metadata
           @name = name
@@ -100,6 +103,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @image_urls == other.image_urls
           return false unless @is_available == other.is_available
+          return false unless @mapped == other.mapped
           return false unless @market_rent_amount == other.market_rent_amount
           return false unless @metadata == other.metadata
           return false unless @name == other.name

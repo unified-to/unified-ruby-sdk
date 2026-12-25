@@ -31,6 +31,7 @@ module UnifiedRubySDK
           COMPANY_ID = new('company_id')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

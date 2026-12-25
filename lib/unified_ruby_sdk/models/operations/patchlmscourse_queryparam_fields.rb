@@ -32,6 +32,7 @@ module UnifiedRubySDK
           TIME_ESTIMATE_MINUTES = new('time_estimate_minutes')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

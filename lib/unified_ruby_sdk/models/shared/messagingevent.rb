@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
 
         field :is_replacing_original, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_replacing_original') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::MessagingEvent1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :message, Crystalline::Nilable.new(Models::Shared::PropertyMessagingEventMessage), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('message') } }
 
@@ -33,13 +35,14 @@ module UnifiedRubySDK
 
         field :user, Crystalline::Nilable.new(Models::Shared::PropertyMessagingEventUser), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user') } }
 
-        sig { params(button: T.nilable(Models::Shared::PropertyMessagingEventButton), channel: T.nilable(Models::Shared::PropertyMessagingEventChannel), created_at: T.nilable(::DateTime), id: T.nilable(::String), is_replacing_original: T.nilable(T::Boolean), message: T.nilable(Models::Shared::PropertyMessagingEventMessage), metadata: T.nilable(T::Array[Models::Shared::MessagingMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::MessagingEventType), user: T.nilable(Models::Shared::PropertyMessagingEventUser)).void }
-        def initialize(button: nil, channel: nil, created_at: nil, id: nil, is_replacing_original: nil, message: nil, metadata: nil, raw: nil, type: nil, user: nil)
+        sig { params(button: T.nilable(Models::Shared::PropertyMessagingEventButton), channel: T.nilable(Models::Shared::PropertyMessagingEventChannel), created_at: T.nilable(::DateTime), id: T.nilable(::String), is_replacing_original: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::MessagingEvent1, ::String, ::Float, T::Boolean)])), message: T.nilable(Models::Shared::PropertyMessagingEventMessage), metadata: T.nilable(T::Array[Models::Shared::MessagingMetadata]), raw: T.nilable(T::Hash[::Symbol, ::Object]), type: T.nilable(Models::Shared::MessagingEventType), user: T.nilable(Models::Shared::PropertyMessagingEventUser)).void }
+        def initialize(button: nil, channel: nil, created_at: nil, id: nil, is_replacing_original: nil, mapped: nil, message: nil, metadata: nil, raw: nil, type: nil, user: nil)
           @button = button
           @channel = channel
           @created_at = created_at
           @id = id
           @is_replacing_original = is_replacing_original
+          @mapped = mapped
           @message = message
           @metadata = metadata
           @raw = raw
@@ -55,6 +58,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @id == other.id
           return false unless @is_replacing_original == other.is_replacing_original
+          return false unless @mapped == other.mapped
           return false unless @message == other.message
           return false unless @metadata == other.metadata
           return false unless @raw == other.raw

@@ -30,6 +30,7 @@ module UnifiedRubySDK
           CATEGORY_IDS = new('category_ids')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

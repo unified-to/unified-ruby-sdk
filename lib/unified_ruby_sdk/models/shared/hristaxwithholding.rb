@@ -46,6 +46,8 @@ module UnifiedRubySDK
         field :jurisdiction, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('jurisdiction') } }
 
         field :jurisdiction_type, Crystalline::Nilable.new(Models::Shared::JurisdictionType), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('jurisdiction_type'), 'decoder': ::UnifiedRubySDK::Utils.open_enum_from_string(Models::Shared::JurisdictionType, true) } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::HrisTaxwithholding1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::HrisMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # W-4 step 4b: deductions amount
@@ -65,8 +67,8 @@ module UnifiedRubySDK
         # employee ID (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(allowances: T.nilable(::Float), claim_amount: T.nilable(::Float), company_id: T.nilable(::String), country: T.nilable(::String), created_at: T.nilable(::DateTime), dependents_amount: T.nilable(::Float), effective_at: T.nilable(::DateTime), extra_withholding_amount: T.nilable(::Float), extra_withholding_percent: T.nilable(::Float), filing_status: T.nilable(Models::Shared::FilingStatus), form: T.nilable(Models::Shared::Form), has_multiple_jobs: T.nilable(T::Boolean), id: T.nilable(::String), is_exempt: T.nilable(T::Boolean), is_resident: T.nilable(T::Boolean), jurisdiction: T.nilable(::String), jurisdiction_type: T.nilable(Models::Shared::JurisdictionType), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), other_deductions_amount: T.nilable(::Float), other_income_amount: T.nilable(::Float), override_amount: T.nilable(::Float), override_type: T.nilable(Models::Shared::OverrideType), raw: T.nilable(T::Hash[::Symbol, ::Object]), tax_code: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
-        def initialize(allowances: nil, claim_amount: nil, company_id: nil, country: nil, created_at: nil, dependents_amount: nil, effective_at: nil, extra_withholding_amount: nil, extra_withholding_percent: nil, filing_status: nil, form: nil, has_multiple_jobs: nil, id: nil, is_exempt: nil, is_resident: nil, jurisdiction: nil, jurisdiction_type: nil, metadata: nil, other_deductions_amount: nil, other_income_amount: nil, override_amount: nil, override_type: nil, raw: nil, tax_code: nil, updated_at: nil, user_id: nil)
+        sig { params(allowances: T.nilable(::Float), claim_amount: T.nilable(::Float), company_id: T.nilable(::String), country: T.nilable(::String), created_at: T.nilable(::DateTime), dependents_amount: T.nilable(::Float), effective_at: T.nilable(::DateTime), extra_withholding_amount: T.nilable(::Float), extra_withholding_percent: T.nilable(::Float), filing_status: T.nilable(Models::Shared::FilingStatus), form: T.nilable(Models::Shared::Form), has_multiple_jobs: T.nilable(T::Boolean), id: T.nilable(::String), is_exempt: T.nilable(T::Boolean), is_resident: T.nilable(T::Boolean), jurisdiction: T.nilable(::String), jurisdiction_type: T.nilable(Models::Shared::JurisdictionType), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::HrisTaxwithholding1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::HrisMetadata]), other_deductions_amount: T.nilable(::Float), other_income_amount: T.nilable(::Float), override_amount: T.nilable(::Float), override_type: T.nilable(Models::Shared::OverrideType), raw: T.nilable(T::Hash[::Symbol, ::Object]), tax_code: T.nilable(::String), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
+        def initialize(allowances: nil, claim_amount: nil, company_id: nil, country: nil, created_at: nil, dependents_amount: nil, effective_at: nil, extra_withholding_amount: nil, extra_withholding_percent: nil, filing_status: nil, form: nil, has_multiple_jobs: nil, id: nil, is_exempt: nil, is_resident: nil, jurisdiction: nil, jurisdiction_type: nil, mapped: nil, metadata: nil, other_deductions_amount: nil, other_income_amount: nil, override_amount: nil, override_type: nil, raw: nil, tax_code: nil, updated_at: nil, user_id: nil)
           @allowances = allowances
           @claim_amount = claim_amount
           @company_id = company_id
@@ -84,6 +86,7 @@ module UnifiedRubySDK
           @is_resident = is_resident
           @jurisdiction = jurisdiction
           @jurisdiction_type = jurisdiction_type
+          @mapped = mapped
           @metadata = metadata
           @other_deductions_amount = other_deductions_amount
           @other_income_amount = other_income_amount
@@ -115,6 +118,7 @@ module UnifiedRubySDK
           return false unless @is_resident == other.is_resident
           return false unless @jurisdiction == other.jurisdiction
           return false unless @jurisdiction_type == other.jurisdiction_type
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @other_deductions_amount == other.other_deductions_amount
           return false unless @other_income_amount == other.other_income_amount

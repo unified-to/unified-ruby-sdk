@@ -30,6 +30,7 @@ module UnifiedRubySDK
           VALID_REGIONS = new('valid_regions')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

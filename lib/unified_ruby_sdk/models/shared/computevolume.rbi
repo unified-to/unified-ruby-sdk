@@ -16,6 +16,8 @@ class UnifiedRubySDK::Models::Shared::ComputeVolume
   def id=(str_); end
   def instance_ids(); end
   def instance_ids=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def name(); end

@@ -38,6 +38,8 @@ class UnifiedRubySDK::Models::Shared::CommerceReview
   def item_variant_id=(str_); end
   def location_id(); end
   def location_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def media(); end
   def media=(str_); end
   def metadata(); end

@@ -22,6 +22,8 @@ module UnifiedRubySDK
         field :has_vision, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('has_vision') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::GenaiModel1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # The maximum number of tokens that the model can process in a single response. This limits ensures computational efficiency and resource management.
         field :max_tokens, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('max_tokens') } }
 
@@ -31,13 +33,14 @@ module UnifiedRubySDK
 
         field :web_url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('web_url') } }
 
-        sig { params(description: T.nilable(::String), has_questions: T.nilable(T::Boolean), has_temperature: T.nilable(T::Boolean), has_vision: T.nilable(T::Boolean), id: T.nilable(::String), max_tokens: T.nilable(::Float), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), web_url: T.nilable(::String)).void }
-        def initialize(description: nil, has_questions: nil, has_temperature: nil, has_vision: nil, id: nil, max_tokens: nil, name: nil, raw: nil, web_url: nil)
+        sig { params(description: T.nilable(::String), has_questions: T.nilable(T::Boolean), has_temperature: T.nilable(T::Boolean), has_vision: T.nilable(T::Boolean), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::GenaiModel1, ::String, ::Float, T::Boolean)])), max_tokens: T.nilable(::Float), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), web_url: T.nilable(::String)).void }
+        def initialize(description: nil, has_questions: nil, has_temperature: nil, has_vision: nil, id: nil, mapped: nil, max_tokens: nil, name: nil, raw: nil, web_url: nil)
           @description = description
           @has_questions = has_questions
           @has_temperature = has_temperature
           @has_vision = has_vision
           @id = id
+          @mapped = mapped
           @max_tokens = max_tokens
           @name = name
           @raw = raw
@@ -52,6 +55,7 @@ module UnifiedRubySDK
           return false unless @has_temperature == other.has_temperature
           return false unless @has_vision == other.has_vision
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @max_tokens == other.max_tokens
           return false unless @name == other.name
           return false unless @raw == other.raw

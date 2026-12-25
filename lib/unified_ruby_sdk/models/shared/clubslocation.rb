@@ -24,6 +24,8 @@ module UnifiedRubySDK
         field :latitude, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('latitude') } }
         # The longitude
         field :longitude, Crystalline::Nilable.new(::Float), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('longitude') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::ClubsLocation1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::ClubsMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
         # The location name
@@ -37,14 +39,15 @@ module UnifiedRubySDK
         # A URL for the location
         field :url, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('url') } }
 
-        sig { params(address: T.nilable(Models::Shared::PropertyClubsLocationAddress), created_at: T.nilable(::DateTime), group_id: T.nilable(::String), id: T.nilable(::String), latitude: T.nilable(::Float), longitude: T.nilable(::Float), metadata: T.nilable(T::Array[Models::Shared::ClubsMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephone: T.nilable(::String), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
-        def initialize(address: nil, created_at: nil, group_id: nil, id: nil, latitude: nil, longitude: nil, metadata: nil, name: nil, raw: nil, telephone: nil, updated_at: nil, url: nil)
+        sig { params(address: T.nilable(Models::Shared::PropertyClubsLocationAddress), created_at: T.nilable(::DateTime), group_id: T.nilable(::String), id: T.nilable(::String), latitude: T.nilable(::Float), longitude: T.nilable(::Float), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::ClubsLocation1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::ClubsMetadata]), name: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), telephone: T.nilable(::String), updated_at: T.nilable(::DateTime), url: T.nilable(::String)).void }
+        def initialize(address: nil, created_at: nil, group_id: nil, id: nil, latitude: nil, longitude: nil, mapped: nil, metadata: nil, name: nil, raw: nil, telephone: nil, updated_at: nil, url: nil)
           @address = address
           @created_at = created_at
           @group_id = group_id
           @id = id
           @latitude = latitude
           @longitude = longitude
+          @mapped = mapped
           @metadata = metadata
           @name = name
           @raw = raw
@@ -62,6 +65,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @latitude == other.latitude
           return false unless @longitude == other.longitude
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @name == other.name
           return false unless @raw == other.raw

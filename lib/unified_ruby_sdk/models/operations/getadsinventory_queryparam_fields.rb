@@ -20,6 +20,7 @@ module UnifiedRubySDK
           SIZES = new('sizes')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

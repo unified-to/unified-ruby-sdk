@@ -32,6 +32,8 @@ class UnifiedRubySDK::Models::Shared::PropertyUnittype
   def image_urls=(str_); end
   def listing_id(); end
   def listing_id=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def max_nights(); end
   def max_nights=(str_); end
   def max_occupancy(); end

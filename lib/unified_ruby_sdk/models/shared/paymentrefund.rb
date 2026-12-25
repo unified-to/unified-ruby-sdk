@@ -18,6 +18,8 @@ module UnifiedRubySDK
         field :currency, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('currency') } }
 
         field :id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('id') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PaymentRefund1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
 
         field :metadata, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::PaymentMetadata)), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('metadata') } }
 
@@ -41,11 +43,12 @@ module UnifiedRubySDK
         # (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)
         field :updated_at, Crystalline::Nilable.new(::DateTime), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('updated_at'), 'decoder': ::UnifiedRubySDK::Utils.datetime_from_iso_format(true) } }
 
-        sig { params(created_at: T.nilable(::DateTime), currency: T.nilable(::String), id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PaymentMetadata]), notes: T.nilable(::String), payment_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reason: T.nilable(Models::Shared::Reason), reference: T.nilable(::String), refunded_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::PaymentRefundStatus), tender_type: T.nilable(Models::Shared::PaymentRefundTenderType), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
-        def initialize(created_at: nil, currency: nil, id: nil, metadata: nil, notes: nil, payment_id: nil, raw: nil, reason: nil, reference: nil, refunded_at: nil, status: nil, tender_type: nil, total_amount: nil, updated_at: nil)
+        sig { params(created_at: T.nilable(::DateTime), currency: T.nilable(::String), id: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PaymentRefund1, ::String, ::Float, T::Boolean)])), metadata: T.nilable(T::Array[Models::Shared::PaymentMetadata]), notes: T.nilable(::String), payment_id: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), reason: T.nilable(Models::Shared::Reason), reference: T.nilable(::String), refunded_at: T.nilable(::DateTime), status: T.nilable(Models::Shared::PaymentRefundStatus), tender_type: T.nilable(Models::Shared::PaymentRefundTenderType), total_amount: T.nilable(::Float), updated_at: T.nilable(::DateTime)).void }
+        def initialize(created_at: nil, currency: nil, id: nil, mapped: nil, metadata: nil, notes: nil, payment_id: nil, raw: nil, reason: nil, reference: nil, refunded_at: nil, status: nil, tender_type: nil, total_amount: nil, updated_at: nil)
           @created_at = created_at
           @currency = currency
           @id = id
+          @mapped = mapped
           @metadata = metadata
           @notes = notes
           @payment_id = payment_id
@@ -65,6 +68,7 @@ module UnifiedRubySDK
           return false unless @created_at == other.created_at
           return false unless @currency == other.currency
           return false unless @id == other.id
+          return false unless @mapped == other.mapped
           return false unless @metadata == other.metadata
           return false unless @notes == other.notes
           return false unless @payment_id == other.payment_id

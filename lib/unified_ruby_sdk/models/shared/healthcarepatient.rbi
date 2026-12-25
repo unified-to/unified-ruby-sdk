@@ -40,6 +40,8 @@ class UnifiedRubySDK::Models::Shared::HealthcarePatient
   def language=(str_); end
   def last_name(); end
   def last_name=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def marital_status(); end
   def marital_status=(str_); end
   def metadata(); end

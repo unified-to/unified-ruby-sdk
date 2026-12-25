@@ -42,6 +42,8 @@ class UnifiedRubySDK::Models::Shared::EnrichCompany
   def linkedin_url=(str_); end
   def logo_url(); end
   def logo_url=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def naics_code(); end
   def naics_code=(str_); end
   def name(); end

@@ -23,6 +23,7 @@ module UnifiedRubySDK
           ORGANIZATION_ID = new('organization_id')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

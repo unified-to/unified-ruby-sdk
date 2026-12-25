@@ -48,6 +48,7 @@ module UnifiedRubySDK
           IS_ORGANIZATION_LEVEL = new('is_organization_level')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

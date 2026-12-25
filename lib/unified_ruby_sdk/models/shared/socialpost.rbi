@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Shared::SocialPost
   def is_ai_generated=(str_); end
   def language(); end
   def language=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def media(); end
   def media=(str_); end
   def metadata(); end

@@ -32,6 +32,8 @@ module UnifiedRubySDK
         field :is_billable, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_billable') } }
         # whether the expense has been billed
         field :is_billed, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_billed') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::LegalExpense1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # pointer to the Legal Matter this expense is recorded against
         field :matter_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('matter_id') } }
         # custom field values
@@ -51,8 +53,8 @@ module UnifiedRubySDK
         # HR Employee who incurred or recorded the expense (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(category: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), expense_code: T.nilable(::String), id: T.nilable(::String), incurred_at: T.nilable(::DateTime), invoice_id: T.nilable(::String), is_billable: T.nilable(T::Boolean), is_billed: T.nilable(T::Boolean), matter_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::LegalMetadata]), price_amount: T.nilable(::Float), quantity: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), total_amount: T.nilable(::Float), type: T.nilable(Models::Shared::LegalExpenseType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
-        def initialize(category: nil, created_at: nil, currency: nil, description: nil, expense_code: nil, id: nil, incurred_at: nil, invoice_id: nil, is_billable: nil, is_billed: nil, matter_id: nil, metadata: nil, price_amount: nil, quantity: nil, raw: nil, total_amount: nil, type: nil, updated_at: nil, user_id: nil)
+        sig { params(category: T.nilable(::String), created_at: T.nilable(::DateTime), currency: T.nilable(::String), description: T.nilable(::String), expense_code: T.nilable(::String), id: T.nilable(::String), incurred_at: T.nilable(::DateTime), invoice_id: T.nilable(::String), is_billable: T.nilable(T::Boolean), is_billed: T.nilable(T::Boolean), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::LegalExpense1, ::String, ::Float, T::Boolean)])), matter_id: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::LegalMetadata]), price_amount: T.nilable(::Float), quantity: T.nilable(::Float), raw: T.nilable(T::Hash[::Symbol, ::Object]), total_amount: T.nilable(::Float), type: T.nilable(Models::Shared::LegalExpenseType), updated_at: T.nilable(::DateTime), user_id: T.nilable(::String)).void }
+        def initialize(category: nil, created_at: nil, currency: nil, description: nil, expense_code: nil, id: nil, incurred_at: nil, invoice_id: nil, is_billable: nil, is_billed: nil, mapped: nil, matter_id: nil, metadata: nil, price_amount: nil, quantity: nil, raw: nil, total_amount: nil, type: nil, updated_at: nil, user_id: nil)
           @category = category
           @created_at = created_at
           @currency = currency
@@ -63,6 +65,7 @@ module UnifiedRubySDK
           @invoice_id = invoice_id
           @is_billable = is_billable
           @is_billed = is_billed
+          @mapped = mapped
           @matter_id = matter_id
           @metadata = metadata
           @price_amount = price_amount
@@ -87,6 +90,7 @@ module UnifiedRubySDK
           return false unless @invoice_id == other.invoice_id
           return false unless @is_billable == other.is_billable
           return false unless @is_billed == other.is_billed
+          return false unless @mapped == other.mapped
           return false unless @matter_id == other.matter_id
           return false unless @metadata == other.metadata
           return false unless @price_amount == other.price_amount

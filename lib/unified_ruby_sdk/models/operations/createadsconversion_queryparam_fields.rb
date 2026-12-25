@@ -26,6 +26,7 @@ module UnifiedRubySDK
           IS_PRIMARY = new('is_primary')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
           PROMOTED_ID = new('promoted_id')
           URL_RULES = new('url_rules')
         end

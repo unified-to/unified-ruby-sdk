@@ -24,6 +24,8 @@ class UnifiedRubySDK::Models::Shared::ComputeService
   def image=(str_); end
   def instance_count(); end
   def instance_count=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def max_instance_count(); end
   def max_instance_count=(str_); end
   def metadata(); end

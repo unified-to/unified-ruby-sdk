@@ -41,6 +41,7 @@ module UnifiedRubySDK
           NET_AMOUNT = new('net_amount')
           METADATA = new('metadata')
           RAW = new('raw')
+          MAPPED = new('mapped')
         end
       end
     end

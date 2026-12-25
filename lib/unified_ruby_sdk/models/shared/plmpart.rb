@@ -28,6 +28,8 @@ module UnifiedRubySDK
         field :is_assembly, Crystalline::Nilable.new(Crystalline::Boolean.new), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('is_assembly') } }
         # Vendor's own lifecycle state or phase name
         field :lifecycle_state, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('lifecycle_state') } }
+        # Values from this connection's saved field mappings, keyed by the mapping's name
+        field :mapped, Crystalline::Nilable.new(Crystalline::Union.new(Crystalline::Hash.new(::Symbol, ::Object), ::String, ::Float, Crystalline::Boolean.new, Crystalline::Array.new(Crystalline::Union.new(Models::Shared::PlmPart1, ::String, ::Float, Crystalline::Boolean.new)))), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('mapped') } }
         # Vendor ID shared by every revision of the same part (Windchill WTPartMaster, Aras config_id); not a unified object
         field :master_identifier, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('master_identifier') } }
 
@@ -57,8 +59,8 @@ module UnifiedRubySDK
         # Owner or creator (reference to HrisEmployee)
         field :user_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::UnifiedRubySDK::Utils.field_name('user_id') } }
 
-        sig { params(category_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), document_ids: T.nilable(T::Array[::String]), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), is_assembly: T.nilable(T::Boolean), lifecycle_state: T.nilable(::String), master_identifier: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PlmMetadata]), name: T.nilable(::String), number: T.nilable(::String), original_type: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), revision: T.nilable(::String), source: T.nilable(Models::Shared::PlmPartSource), status: T.nilable(Models::Shared::PlmPartStatus), type: T.nilable(Models::Shared::PlmPartType), unit_of_measure: T.nilable(::String), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
-        def initialize(category_id: nil, created_at: nil, description: nil, document_ids: nil, file_ids: nil, id: nil, is_assembly: nil, lifecycle_state: nil, master_identifier: nil, metadata: nil, name: nil, number: nil, original_type: nil, raw: nil, revision: nil, source: nil, status: nil, type: nil, unit_of_measure: nil, updated_at: nil, url: nil, user_id: nil)
+        sig { params(category_id: T.nilable(::String), created_at: T.nilable(::DateTime), description: T.nilable(::String), document_ids: T.nilable(T::Array[::String]), file_ids: T.nilable(T::Array[::String]), id: T.nilable(::String), is_assembly: T.nilable(T::Boolean), lifecycle_state: T.nilable(::String), mapped: T.nilable(T.any(T::Hash[::Symbol, ::Object], ::String, ::Float, T::Boolean, T::Array[T.any(Models::Shared::PlmPart1, ::String, ::Float, T::Boolean)])), master_identifier: T.nilable(::String), metadata: T.nilable(T::Array[Models::Shared::PlmMetadata]), name: T.nilable(::String), number: T.nilable(::String), original_type: T.nilable(::String), raw: T.nilable(T::Hash[::Symbol, ::Object]), revision: T.nilable(::String), source: T.nilable(Models::Shared::PlmPartSource), status: T.nilable(Models::Shared::PlmPartStatus), type: T.nilable(Models::Shared::PlmPartType), unit_of_measure: T.nilable(::String), updated_at: T.nilable(::DateTime), url: T.nilable(::String), user_id: T.nilable(::String)).void }
+        def initialize(category_id: nil, created_at: nil, description: nil, document_ids: nil, file_ids: nil, id: nil, is_assembly: nil, lifecycle_state: nil, mapped: nil, master_identifier: nil, metadata: nil, name: nil, number: nil, original_type: nil, raw: nil, revision: nil, source: nil, status: nil, type: nil, unit_of_measure: nil, updated_at: nil, url: nil, user_id: nil)
           @category_id = category_id
           @created_at = created_at
           @description = description
@@ -67,6 +69,7 @@ module UnifiedRubySDK
           @id = id
           @is_assembly = is_assembly
           @lifecycle_state = lifecycle_state
+          @mapped = mapped
           @master_identifier = master_identifier
           @metadata = metadata
           @name = name
@@ -94,6 +97,7 @@ module UnifiedRubySDK
           return false unless @id == other.id
           return false unless @is_assembly == other.is_assembly
           return false unless @lifecycle_state == other.lifecycle_state
+          return false unless @mapped == other.mapped
           return false unless @master_identifier == other.master_identifier
           return false unless @metadata == other.metadata
           return false unless @name == other.name

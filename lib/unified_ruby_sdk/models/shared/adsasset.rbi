@@ -38,6 +38,8 @@ class UnifiedRubySDK::Models::Shared::AdsAsset
   def is_promotion_up_to=(str_); end
   def language(); end
   def language=(str_); end
+  def mapped(); end
+  def mapped=(str_); end
   def metadata(); end
   def metadata=(str_); end
   def mime_type(); end
