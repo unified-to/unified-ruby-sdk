@@ -31,7 +31,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.verification.create_verification_request(verification_request: Models::Shared::VerificationRequest.new(
   created_at: DateTime.iso8601('2023-11-20T08:17:29.950Z'),
-  id: '54c4c741-00b7-44fd-ac10-9a45b4f08f17',
+  id: '0105c1d6-5175-476c-af03-86e9c1eba211',
   metadata: [],
   parameters: [],
   profile_addresses: [],
@@ -41,7 +41,7 @@ res = s.verification.create_verification_request(verification_request: Models::S
   response_download_urls: [],
   response_source: 'Centralized value-added infrastructure',
   response_status: Models::Shared::VerificationRequestResponseStatus::PENDING,
-  updated_at: DateTime.iso8601('2023-12-29T13:02:25.151Z')
+  updated_at: DateTime.iso8601('2023-12-29T13:50:17.712Z')
 ), connection_id: '<id>')
 
 unless res.verification_request.nil?
@@ -263,7 +263,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchVerificationRequestRequest.new(
   verification_request: Models::Shared::VerificationRequest.new(
     created_at: DateTime.iso8601('2023-11-20T08:17:29.950Z'),
-    id: '5bb2e72f-15eb-4ef3-8f50-c4f6dd45910c',
+    id: 'b8739597-e346-422e-8be7-7502ac92f146',
     metadata: [],
     parameters: [],
     profile_addresses: [],
@@ -273,7 +273,7 @@ req = Models::Operations::PatchVerificationRequestRequest.new(
     response_download_urls: [],
     response_source: 'Centralized value-added infrastructure',
     response_status: Models::Shared::VerificationRequestResponseStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-12-29T13:02:25.152Z')
+    updated_at: DateTime.iso8601('2023-12-29T13:50:17.712Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -364,7 +364,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateVerificationRequestRequest.new(
   verification_request: Models::Shared::VerificationRequest.new(
     created_at: DateTime.iso8601('2023-11-20T08:17:29.950Z'),
-    id: '5bb2e72f-15eb-4ef3-8f50-c4f6dd45910c',
+    id: 'b8739597-e346-422e-8be7-7502ac92f146',
     metadata: [],
     parameters: [],
     profile_addresses: [],
@@ -374,7 +374,7 @@ req = Models::Operations::UpdateVerificationRequestRequest.new(
     response_download_urls: [],
     response_source: 'Centralized value-added infrastructure',
     response_status: Models::Shared::VerificationRequestResponseStatus::PENDING,
-    updated_at: DateTime.iso8601('2023-12-29T13:02:25.152Z')
+    updated_at: DateTime.iso8601('2023-12-29T13:50:17.712Z')
   ),
   connection_id: '<id>',
   id: '<id>'

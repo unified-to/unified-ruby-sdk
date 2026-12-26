@@ -37,13 +37,13 @@ res = s.benefit.create_hris_benefit(hris_benefit: Models::Shared::HrisBenefit.ne
   employer_contribution_max_amount: 179_093.0,
   employer_contribution_type: Models::Shared::EmployerContributionType::PERCENTAGE,
   frequency: Models::Shared::HrisBenefitFrequency::MONTH,
-  id: '222c4541-77bc-4368-ad25-10060b875176',
+  id: '967e6c66-19f4-43ca-8192-fe01a2843c1e',
   is_active: false,
   metadata: [],
   name: 'Unbranded Wooden Keyboard',
   tax: Models::Shared::Tax::PRE_TAX,
   type: Models::Shared::HrisBenefitType::EMPLOYER_TAX_CONTRIBUTION,
-  updated_at: DateTime.iso8601('2025-08-14T23:50:13.612Z')
+  updated_at: DateTime.iso8601('2025-08-15T18:03:43.746Z')
 ), connection_id: '<id>')
 
 unless res.hris_benefit.nil?
@@ -186,13 +186,13 @@ req = Models::Operations::PatchHrisBenefitRequest.new(
     employer_contribution_max_amount: 179_093.0,
     employer_contribution_type: Models::Shared::EmployerContributionType::PERCENTAGE,
     frequency: Models::Shared::HrisBenefitFrequency::MONTH,
-    id: 'c4494889-d2a0-4746-84f4-c1093c437909',
+    id: '74ee0add-dff0-4f87-9b21-1d9b0776f061',
     is_active: false,
     metadata: [],
     name: 'Unbranded Wooden Keyboard',
     tax: Models::Shared::Tax::PRE_TAX,
     type: Models::Shared::HrisBenefitType::EMPLOYER_TAX_CONTRIBUTION,
-    updated_at: DateTime.iso8601('2025-08-14T23:50:13.618Z')
+    updated_at: DateTime.iso8601('2025-08-15T18:03:43.751Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -291,13 +291,13 @@ req = Models::Operations::UpdateHrisBenefitRequest.new(
     employer_contribution_max_amount: 179_093.0,
     employer_contribution_type: Models::Shared::EmployerContributionType::PERCENTAGE,
     frequency: Models::Shared::HrisBenefitFrequency::MONTH,
-    id: 'c4494889-d2a0-4746-84f4-c1093c437909',
+    id: '74ee0add-dff0-4f87-9b21-1d9b0776f061',
     is_active: false,
     metadata: [],
     name: 'Unbranded Wooden Keyboard',
     tax: Models::Shared::Tax::PRE_TAX,
     type: Models::Shared::HrisBenefitType::EMPLOYER_TAX_CONTRIBUTION,
-    updated_at: DateTime.iso8601('2025-08-14T23:50:13.618Z')
+    updated_at: DateTime.iso8601('2025-08-15T18:03:43.751Z')
   ),
   connection_id: '<id>',
   id: '<id>'

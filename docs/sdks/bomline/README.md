@@ -30,11 +30,11 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.bomline.create_plm_bomline(plm_bomline: Models::Shared::PlmBomline.new(
   created_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
   effective_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
-  id: '276834ed-0b5e-4910-a729-5f6d232cd9eb',
+  id: '757aa137-8d4c-45c3-9629-0baae201f546',
   quantity: 7.0,
   reference_designators: [],
   unit_of_measure: 'EA',
-  updated_at: DateTime.iso8601('2023-04-29T06:08:21.369Z')
+  updated_at: DateTime.iso8601('2023-04-29T11:21:38.580Z')
 ), connection_id: '<id>')
 
 unless res.plm_bomline.nil?
@@ -170,11 +170,11 @@ req = Models::Operations::PatchPlmBomlineRequest.new(
   plm_bomline: Models::Shared::PlmBomline.new(
     created_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
     effective_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
-    id: 'e6dcc9f0-3cd7-4344-a032-196111e5d277',
+    id: 'd6188730-d568-4ee8-ae60-745c9be1e58c',
     quantity: 7.0,
     reference_designators: [],
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2023-04-29T06:08:21.370Z')
+    updated_at: DateTime.iso8601('2023-04-29T11:21:38.580Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -266,11 +266,11 @@ req = Models::Operations::UpdatePlmBomlineRequest.new(
   plm_bomline: Models::Shared::PlmBomline.new(
     created_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
     effective_at: DateTime.iso8601('2022-04-02T07:09:29.598Z'),
-    id: 'e6dcc9f0-3cd7-4344-a032-196111e5d277',
+    id: 'd6188730-d568-4ee8-ae60-745c9be1e58c',
     quantity: 7.0,
     reference_designators: [],
     unit_of_measure: 'EA',
-    updated_at: DateTime.iso8601('2023-04-29T06:08:21.370Z')
+    updated_at: DateTime.iso8601('2023-04-29T11:21:38.580Z')
   ),
   connection_id: '<id>',
   id: '<id>'

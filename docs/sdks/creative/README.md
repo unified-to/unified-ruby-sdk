@@ -29,7 +29,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.creative.create_ads_creative(ads_creative: Models::Shared::AdsCreative.new(
   created_at: DateTime.iso8601('2020-02-17T11:24:51.093Z'),
-  id: 'cd997d14-e274-42f1-96cb-adf6fdd63e50',
+  id: '38e5e0a1-fede-4ab6-b1fd-6fd894993053',
   labels: [
     'ventosus',
     'in',
@@ -38,7 +38,7 @@ res = s.creative.create_ads_creative(ads_creative: Models::Shared::AdsCreative.n
   metadata: [],
   name: 'Sauer, Stiedemann and Bauch',
   status: Models::Shared::AdsCreativeStatus::PAUSED,
-  updated_at: DateTime.iso8601('2021-07-10T23:31:44.749Z')
+  updated_at: DateTime.iso8601('2021-07-11T04:12:53.642Z')
 ), connection_id: '<id>')
 
 unless res.ads_creative.nil?
@@ -173,7 +173,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAdsCreativeRequest.new(
   ads_creative: Models::Shared::AdsCreative.new(
     created_at: DateTime.iso8601('2020-02-17T11:24:51.093Z'),
-    id: 'b7020af4-75d3-4c0d-89ab-c10966651fa1',
+    id: '141ce28c-2849-4c49-9285-d9f9edd96330',
     labels: [
       'ventosus',
       'in',
@@ -182,7 +182,7 @@ req = Models::Operations::PatchAdsCreativeRequest.new(
     metadata: [],
     name: 'Sauer, Stiedemann and Bauch',
     status: Models::Shared::AdsCreativeStatus::PAUSED,
-    updated_at: DateTime.iso8601('2021-07-10T23:31:44.753Z')
+    updated_at: DateTime.iso8601('2021-07-11T04:12:53.645Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -273,7 +273,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAdsCreativeRequest.new(
   ads_creative: Models::Shared::AdsCreative.new(
     created_at: DateTime.iso8601('2020-02-17T11:24:51.093Z'),
-    id: 'b7020af4-75d3-4c0d-89ab-c10966651fa1',
+    id: '141ce28c-2849-4c49-9285-d9f9edd96330',
     labels: [
       'ventosus',
       'in',
@@ -282,7 +282,7 @@ req = Models::Operations::UpdateAdsCreativeRequest.new(
     metadata: [],
     name: 'Sauer, Stiedemann and Bauch',
     status: Models::Shared::AdsCreativeStatus::PAUSED,
-    updated_at: DateTime.iso8601('2021-07-10T23:31:44.753Z')
+    updated_at: DateTime.iso8601('2021-07-11T04:12:53.645Z')
   ),
   connection_id: '<id>',
   id: '<id>'

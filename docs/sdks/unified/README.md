@@ -7,11 +7,13 @@
 * [create_unified_connection](#create_unified_connection) - Create connection
 * [create_unified_connection_reauth](#create_unified_connection_reauth) - Create a re-authorization token for a connection
 * [create_unified_environment](#create_unified_environment) - Create new environments
+* [create_unified_fieldmapping](#create_unified_fieldmapping) - Create field mappings for an integration and object
 * [create_unified_secretsmanager](#create_unified_secretsmanager) - Create secrets manager
 * [create_unified_webhook](#create_unified_webhook) - Create webhook subscription
 * [create_unified_workspaceintegration](#create_unified_workspaceintegration) - Create workspace integration
 * [get_unified_apicall](#get_unified_apicall) - Retrieve specific API Call by its ID
 * [get_unified_connection](#get_unified_connection) - Retrieve connection
+* [get_unified_fieldmapping](#get_unified_fieldmapping) - Retrieve field mappings
 * [get_unified_integration_auth](#get_unified_integration_auth) - Authorize or re-authorize a connection
 * [get_unified_issue](#get_unified_issue) - Retrieve support issue
 * [get_unified_person](#get_unified_person) - Retrieve a person by ID
@@ -22,6 +24,7 @@
 * [list_unified_apicallusages](#list_unified_apicallusages) - Returns API call usage
 * [list_unified_connections](#list_unified_connections) - List all connections
 * [list_unified_environments](#list_unified_environments) - Returns all environments
+* [list_unified_fieldmappings](#list_unified_fieldmappings) - List field mappings
 * [list_unified_integration_workspaces](#list_unified_integration_workspaces) - Returns all activated integrations in a workspace
 * [list_unified_integrations](#list_unified_integrations) - Returns all integrations
 * [list_unified_issues](#list_unified_issues) - List support issues
@@ -33,6 +36,7 @@
 * [list_unified_webhooks](#list_unified_webhooks) - Returns all registered webhooks
 * [list_unified_workspaceintegrations](#list_unified_workspaceintegrations) - List workspace integrations
 * [patch_unified_connection](#patch_unified_connection) - Update connection
+* [patch_unified_fieldmapping](#patch_unified_fieldmapping) - Update field mappings
 * [patch_unified_secretsmanager](#patch_unified_secretsmanager) - Update secrets manager
 * [patch_unified_webhook](#patch_unified_webhook) - Update webhook subscription
 * [patch_unified_webhook_resume](#patch_unified_webhook_resume) - Resume an unhealthy webhook subscription
@@ -40,11 +44,13 @@
 * [patch_unified_workspaceintegration](#patch_unified_workspaceintegration) - Update workspace integration
 * [remove_unified_connection](#remove_unified_connection) - Remove connection
 * [remove_unified_environment](#remove_unified_environment) - Remove an environment
+* [remove_unified_fieldmapping](#remove_unified_fieldmapping) - Remove field mappings
 * [remove_unified_person](#remove_unified_person) - Erase email addresses from the unified persons
 * [remove_unified_secretsmanager](#remove_unified_secretsmanager) - Remove secrets manager
 * [remove_unified_webhook](#remove_unified_webhook) - Remove webhook subscription
 * [remove_unified_workspaceintegration](#remove_unified_workspaceintegration) - Remove workspace integration
 * [update_unified_connection](#update_unified_connection) - Update connection
+* [update_unified_fieldmapping](#update_unified_fieldmapping) - Update field mappings
 * [update_unified_secretsmanager](#update_unified_secretsmanager) - Update secrets manager
 * [update_unified_webhook](#update_unified_webhook) - Update webhook subscription
 * [update_unified_webhook_resume](#update_unified_webhook_resume) - Resume an unhealthy webhook subscription
@@ -172,6 +178,57 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::CreateUnifiedEnvironmentResponse)](../../models/operations/createunifiedenvironmentresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## create_unified_fieldmapping
+
+Create field mappings for an integration and object
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="createUnifiedFieldmapping" method="post" path="/unified/fieldmapping" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Shared::Fieldmapping.new(
+  integration_type: '<value>',
+  mappings: [
+    Models::Shared::FieldmappingMapping.new(
+      name: '<value>',
+      source: '<value>'
+    ),
+  ],
+  object_type: Models::Shared::FieldmappingObjectType::HRIS_EMPLOYEE
+)
+res = s.unified.create_unified_fieldmapping(request: req)
+
+unless res.fieldmapping.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                           | Type                                                                | Required                                                            | Description                                                         |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| `request`                                                           | [Models::Shared::Fieldmapping](../../models/shared/fieldmapping.md) | :heavy_check_mark:                                                  | The request object to use for the request.                          |
+
+### Response
+
+**[T.nilable(Models::Operations::CreateUnifiedFieldmappingResponse)](../../models/operations/createunifiedfieldmappingresponse.md)**
 
 ### Errors
 
@@ -392,6 +449,46 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::GetUnifiedConnectionResponse)](../../models/operations/getunifiedconnectionresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## get_unified_fieldmapping
+
+Retrieve field mappings
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="getUnifiedFieldmapping" method="get" path="/unified/fieldmapping/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.unified.get_unified_fieldmapping(id: '<id>')
+
+unless res.fieldmapping.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter              | Type                   | Required               | Description            |
+| ---------------------- | ---------------------- | ---------------------- | ---------------------- |
+| `id`                   | *::String*             | :heavy_check_mark:     | ID of the Fieldmapping |
+
+### Response
+
+**[T.nilable(Models::Operations::GetUnifiedFieldmappingResponse)](../../models/operations/getunifiedfieldmappingresponse.md)**
 
 ### Errors
 
@@ -798,6 +895,48 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::ListUnifiedEnvironmentsResponse)](../../models/operations/listunifiedenvironmentsresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## list_unified_fieldmappings
+
+List field mappings
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="listUnifiedFieldmappings" method="get" path="/unified/fieldmapping" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+
+req = Models::Operations::ListUnifiedFieldmappingsRequest.new
+res = s.unified.list_unified_fieldmappings(request: req)
+
+unless res.fieldmappings.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                                                                         | Type                                                                                                              | Required                                                                                                          | Description                                                                                                       |
+| ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                         | [Models::Operations::ListUnifiedFieldmappingsRequest](../../models/operations/listunifiedfieldmappingsrequest.md) | :heavy_check_mark:                                                                                                | The request object to use for the request.                                                                        |
+
+### Response
+
+**[T.nilable(Models::Operations::ListUnifiedFieldmappingsResponse)](../../models/operations/listunifiedfieldmappingsresponse.md)**
 
 ### Errors
 
@@ -1263,6 +1402,51 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## patch_unified_fieldmapping
+
+Update field mappings
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="patchUnifiedFieldmapping" method="patch" path="/unified/fieldmapping/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.unified.patch_unified_fieldmapping(fieldmapping: Models::Shared::Fieldmapping.new(
+  integration_type: '<value>',
+  mappings: [],
+  object_type: Models::Shared::FieldmappingObjectType::FORMS_FORM
+), id: '<id>')
+
+unless res.fieldmapping.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                           | Type                                                                | Required                                                            | Description                                                         |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| `fieldmapping`                                                      | [Models::Shared::Fieldmapping](../../models/shared/fieldmapping.md) | :heavy_check_mark:                                                  | N/A                                                                 |
+| `id`                                                                | *::String*                                                          | :heavy_check_mark:                                                  | ID of the Fieldmapping                                              |
+
+### Response
+
+**[T.nilable(Models::Operations::PatchUnifiedFieldmappingResponse)](../../models/operations/patchunifiedfieldmappingresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## patch_unified_secretsmanager
 
 Update secrets manager
@@ -1557,6 +1741,46 @@ end
 | ---------------- | ---------------- | ---------------- |
 | Errors::APIError | 4XX, 5XX         | \*/\*            |
 
+## remove_unified_fieldmapping
+
+Remove field mappings
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="removeUnifiedFieldmapping" method="delete" path="/unified/fieldmapping/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.unified.remove_unified_fieldmapping(id: '<id>')
+
+if res.status_code == 200
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter              | Type                   | Required               | Description            |
+| ---------------------- | ---------------------- | ---------------------- | ---------------------- |
+| `id`                   | *::String*             | :heavy_check_mark:     | ID of the Fieldmapping |
+
+### Response
+
+**[T.nilable(Models::Operations::RemoveUnifiedFieldmappingResponse)](../../models/operations/removeunifiedfieldmappingresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
 ## remove_unified_person
 
 Erase email addresses from the unified persons
@@ -1757,6 +1981,51 @@ end
 ### Response
 
 **[T.nilable(Models::Operations::UpdateUnifiedConnectionResponse)](../../models/operations/updateunifiedconnectionresponse.md)**
+
+### Errors
+
+| Error Type       | Status Code      | Content Type     |
+| ---------------- | ---------------- | ---------------- |
+| Errors::APIError | 4XX, 5XX         | \*/\*            |
+
+## update_unified_fieldmapping
+
+Update field mappings
+
+### Example Usage
+
+<!-- UsageSnippet language="ruby" operationID="updateUnifiedFieldmapping" method="put" path="/unified/fieldmapping/{id}" -->
+```ruby
+require 'unified_ruby_sdk'
+
+Models = ::UnifiedRubySDK::Models
+s = ::UnifiedRubySDK::UnifiedTo.new(
+  security: Models::Shared::Security.new(
+    jwt: '<YOUR_API_KEY_HERE>'
+  )
+)
+res = s.unified.update_unified_fieldmapping(fieldmapping: Models::Shared::Fieldmapping.new(
+  integration_type: '<value>',
+  mappings: [],
+  object_type: Models::Shared::FieldmappingObjectType::GENAI_EMBEDDING
+), id: '<id>')
+
+unless res.fieldmapping.nil?
+  # handle response
+end
+
+```
+
+### Parameters
+
+| Parameter                                                           | Type                                                                | Required                                                            | Description                                                         |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| `fieldmapping`                                                      | [Models::Shared::Fieldmapping](../../models/shared/fieldmapping.md) | :heavy_check_mark:                                                  | N/A                                                                 |
+| `id`                                                                | *::String*                                                          | :heavy_check_mark:                                                  | ID of the Fieldmapping                                              |
+
+### Response
+
+**[T.nilable(Models::Operations::UpdateUnifiedFieldmappingResponse)](../../models/operations/updateunifiedfieldmappingresponse.md)**
 
 ### Errors
 

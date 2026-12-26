@@ -39,7 +39,7 @@ res = s.printing.create_printing_file(printing_file: Models::Shared::PrintingFil
   created_at: DateTime.iso8601('2020-10-22T04:25:39.825Z'),
   dpi: 300.0,
   height: 5400.0,
-  id: '87424a71-167d-461f-beb0-6af944f18665',
+  id: '886081fe-21d6-44b1-b3e6-efbc3d909f45',
   metadata: [],
   mime_type: 'image/jpeg',
   name: 'blond-ecliptic.jpg',
@@ -96,7 +96,7 @@ res = s.printing.create_printing_order(printing_order: Models::Shared::PrintingO
   created_at: DateTime.iso8601('2022-03-14T11:16:15.147Z'),
   currency: 'USD',
   discount_amount: 0.0,
-  id: '688db664-2fc8-4a72-85b5-62c5d429a900',
+  id: '66314022-665f-4b2d-8bf0-1e2b97f3f478',
   lineitems: [
     Models::Shared::PrintingLineitem.new(
       files: [
@@ -146,7 +146,7 @@ res = s.printing.create_printing_order(printing_order: Models::Shared::PrintingO
   subtotal_amount: 62.78,
   tax_amount: 5.02,
   total_amount: 72.49,
-  updated_at: DateTime.iso8601('2025-02-09T15:40:15.777Z')
+  updated_at: DateTime.iso8601('2025-02-10T05:40:53.421Z')
 ), connection_id: '<id>')
 
 unless res.printing_order.nil?
@@ -194,7 +194,7 @@ res = s.printing.create_printing_quote(printing_quote: Models::Shared::PrintingQ
   created_at: DateTime.iso8601('2019-01-02T03:42:06.944Z'),
   currency: 'USD',
   discount_amount: 0.0,
-  id: '2535e097-5d78-48de-a79e-28dad195556a',
+  id: 'cc6546eb-f1ef-4624-acc2-9e82873481a9',
   lineitems: [
     Models::Shared::PrintingLineitem.new(
       files: [
@@ -660,7 +660,7 @@ req = Models::Operations::PatchPrintingOrderRequest.new(
     created_at: DateTime.iso8601('2022-03-14T11:16:15.147Z'),
     currency: 'USD',
     discount_amount: 0.0,
-    id: '25bc0f92-87b1-4a4c-b904-40421087883e',
+    id: '0c3b9085-7e25-481e-a91f-0ddabce40d84',
     lineitems: [
       Models::Shared::PrintingLineitem.new(
         files: [
@@ -710,7 +710,7 @@ req = Models::Operations::PatchPrintingOrderRequest.new(
     subtotal_amount: 62.78,
     tax_amount: 5.02,
     total_amount: 72.49,
-    updated_at: DateTime.iso8601('2025-02-09T15:40:15.787Z')
+    updated_at: DateTime.iso8601('2025-02-10T05:40:53.429Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -803,7 +803,7 @@ req = Models::Operations::UpdatePrintingOrderRequest.new(
     created_at: DateTime.iso8601('2022-03-14T11:16:15.147Z'),
     currency: 'USD',
     discount_amount: 0.0,
-    id: '25bc0f92-87b1-4a4c-b904-40421087883e',
+    id: '0c3b9085-7e25-481e-a91f-0ddabce40d84',
     lineitems: [
       Models::Shared::PrintingLineitem.new(
         files: [
@@ -853,7 +853,7 @@ req = Models::Operations::UpdatePrintingOrderRequest.new(
     subtotal_amount: 62.78,
     tax_amount: 5.02,
     total_amount: 72.49,
-    updated_at: DateTime.iso8601('2025-02-09T15:40:15.787Z')
+    updated_at: DateTime.iso8601('2025-02-10T05:40:53.429Z')
   ),
   connection_id: '<id>',
   id: '<id>'

@@ -53,16 +53,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.uc.create_uc_call(uc_call: Models::Shared::UcCall.new(
-  answer_at: DateTime.iso8601('2025-06-20T20:33:22.582Z'),
+  answer_at: DateTime.iso8601('2025-06-21T10:06:14.893Z'),
   contacts: [],
-  conversation_identifier: '0c292a0a-a050-4235-a5b5-62f616d73b8f',
+  conversation_identifier: '6714f871-d5eb-4ba8-bddc-d9cfd1a51066',
   cost_amount: 2.7016,
   created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
   currency: 'USD',
   disposition: 'CALLBACK',
   duration_seconds: 2132.0,
-  end_at: DateTime.iso8601('2024-06-19T13:33:05.755Z'),
-  id: '0c292a0a-a050-4235-a5b5-62f616d73b8f',
+  end_at: DateTime.iso8601('2024-06-19T20:49:06.013Z'),
+  id: '6714f871-d5eb-4ba8-bddc-d9cfd1a51066',
   is_private: false,
   metadata: [
     Models::Shared::UcMetadata.new(
@@ -70,7 +70,7 @@ res = s.uc.create_uc_call(uc_call: Models::Shared::UcCall.new(
 
       },
       format: Models::Shared::UcMetadataFormat::TEXT,
-      id: '17447fdd-2a13-4ed1-a69c-3bb4ad665ef5',
+      id: 'c73560a3-13aa-4f17-a8fc-8aa9c536cf96',
       namespace: 'custom',
       slug: 'custom_field',
       value: 'curo'
@@ -78,7 +78,7 @@ res = s.uc.create_uc_call(uc_call: Models::Shared::UcCall.new(
   ],
   notes: 'Torrens est arbor audentia laboriosam.',
   queue_identifier: 'YvIYeD8s',
-  start_at: DateTime.iso8601('2023-12-29T13:07:56.557Z'),
+  start_at: DateTime.iso8601('2023-12-29T17:25:56.043Z'),
   status: Models::Shared::UcCallStatus::IN_PROGRESS,
   tags: [
     'ratione',
@@ -88,7 +88,7 @@ res = s.uc.create_uc_call(uc_call: Models::Shared::UcCall.new(
     type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
   ),
   type: Models::Shared::UcCallType::INBOUND,
-  updated_at: DateTime.iso8601('2023-08-08T13:41:51.597Z'),
+  updated_at: DateTime.iso8601('2023-08-08T15:32:44.812Z'),
   user_phone: '1-894-431-7163 x39343'
 ), connection_id: '<id>')
 
@@ -136,9 +136,9 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.uc.create_uc_comment(uc_comment: Models::Shared::UcComment.new(
   content: 'Aestivus odit ducimus nulla talis.',
   created_at: '2023-04-02T23:42:31.571Z',
-  id: '9a983a6a-7297-4103-ba48-9fcffb7b45c0',
+  id: 'bc427e2e-ff17-4ece-8bdf-0b29a0190670',
   metadata: [],
-  updated_at: '2024-02-25T10:15:11.381Z'
+  updated_at: '2024-02-25T15:48:11.826Z'
 ), connection_id: '<id>')
 
 unless res.uc_comment.nil?
@@ -192,7 +192,7 @@ res = s.uc.create_uc_contact(uc_contact: Models::Shared::UcContact.new(
     ),
   ],
   first_name: 'Norval',
-  id: '0aac87b2-69ce-4cd9-ae08-8357ee96ebde',
+  id: 'c899011a-578d-4751-8391-8f1f74776f2d',
   last_name: 'Brekke',
   metadata: [],
   name: 'Norval Brekke',
@@ -211,7 +211,7 @@ res = s.uc.create_uc_contact(uc_contact: Models::Shared::UcContact.new(
     ),
   ],
   title: 'Internal Creative Director',
-  updated_at: DateTime.iso8601('2024-01-15T14:59:17.135Z')
+  updated_at: DateTime.iso8601('2024-01-16T04:32:44.825Z')
 ), connection_id: '<id>')
 
 unless res.uc_contact.nil?
@@ -260,14 +260,14 @@ res = s.uc.create_uc_fax(uc_fax: Models::Shared::UcFax.new(
   created_at: DateTime.iso8601('2022-10-25T13:37:51.431Z'),
   currency: 'USD',
   from_telephone: '+15108540908',
-  id: '4498064b-be1c-4cef-af81-dd99fa218fca',
+  id: '59f9f83c-e020-4513-bfb0-a76d0bacd5af',
   media_url: 'https://pitiful-stranger.net/',
   metadata: [],
   pages: 10.0,
   status: Models::Shared::UcFaxStatus::DELIVERED,
   to_telephone: '+13999866972',
   type: Models::Shared::UcFaxType::INBOUND,
-  updated_at: DateTime.iso8601('2023-04-21T09:09:28.485Z')
+  updated_at: DateTime.iso8601('2023-04-21T11:50:52.163Z')
 ), connection_id: '<id>')
 
 unless res.uc_fax.nil?
@@ -313,36 +313,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.uc.create_uc_recording(uc_recording: Models::Shared::UcRecording.new(
   contacts: [],
-  conversation_identifier: 'b5a94476-6d50-4dfb-a753-ef3bfaae67b5',
+  conversation_identifier: '9a23cd95-6081-4188-adb2-6c87c7d8da68',
   created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-  end_at: DateTime.iso8601('2024-05-30T20:34:36.294Z'),
-  expires_at: DateTime.iso8601('2026-06-22T23:47:20.745Z'),
-  id: 'b5a94476-6d50-4dfb-a753-ef3bfaae67b5',
+  end_at: DateTime.iso8601('2024-05-31T05:44:38.913Z'),
+  expires_at: DateTime.iso8601('2026-06-23T20:04:25.781Z'),
+  id: '9a23cd95-6081-4188-adb2-6c87c7d8da68',
   media: [
     Models::Shared::UcRecordingMedia.new(
-      end_at: DateTime.iso8601('2024-04-26T05:38:40.509Z'),
+      end_at: DateTime.iso8601('2024-04-26T14:18:03.264Z'),
       language: 'en',
       recording_download_url: 'https://parched-wasabi.com/',
-      start_at: DateTime.iso8601('2026-07-12T11:19:21.015Z'),
+      start_at: DateTime.iso8601('2026-07-13T07:53:41.271Z'),
       transcript_download_url: 'https://colossal-cuckoo.name',
       transcripts: [
         Models::Shared::UcRecordingTranscript.new(
-          end_at: DateTime.iso8601('2026-04-20T01:43:56.949Z'),
-          start_at: DateTime.iso8601('2024-06-29T08:11:04.104Z'),
+          end_at: DateTime.iso8601('2026-04-20T21:04:25.253Z'),
+          start_at: DateTime.iso8601('2024-06-29T17:47:13.519Z'),
           text: 'Turpis maiores ducimus tero speculum.'
         ),
         Models::Shared::UcRecordingTranscript.new(
-          end_at: DateTime.iso8601('2024-11-14T09:16:50.419Z'),
-          start_at: DateTime.iso8601('2026-10-03T08:44:31.848Z'),
+          end_at: DateTime.iso8601('2024-11-14T20:55:15.743Z'),
+          start_at: DateTime.iso8601('2026-10-04T06:32:17.108Z'),
           text: 'Magnam consuasor uxor tergiversatio subseco.'
         ),
       ]
     ),
   ],
   metadata: [],
-  start_at: DateTime.iso8601('2023-05-07T09:30:05.939Z'),
+  start_at: DateTime.iso8601('2023-05-07T12:55:12.119Z'),
   type: Models::Shared::UcRecordingType::OUTBOUND,
-  updated_at: DateTime.iso8601('2025-04-25T00:45:11.994Z'),
+  updated_at: DateTime.iso8601('2025-04-25T14:46:47.307Z'),
   user_phone: '(327) 242-9509',
   web_url: 'https://ignorant-tuba.biz'
 ), connection_id: '<id>')
@@ -1000,16 +1000,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchUcCallRequest.new(
   uc_call: Models::Shared::UcCall.new(
-    answer_at: DateTime.iso8601('2025-06-20T20:33:22.592Z'),
+    answer_at: DateTime.iso8601('2025-06-21T10:06:14.903Z'),
     contacts: [],
-    conversation_identifier: '96b9ebbe-e4f7-4329-b1ac-244e43b21f37',
+    conversation_identifier: 'e3333606-fb24-4022-97dc-248d8036f86e',
     cost_amount: 2.7016,
     created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
     currency: 'USD',
     disposition: 'CALLBACK',
     duration_seconds: 2132.0,
-    end_at: DateTime.iso8601('2024-06-19T13:33:05.760Z'),
-    id: '96b9ebbe-e4f7-4329-b1ac-244e43b21f37',
+    end_at: DateTime.iso8601('2024-06-19T20:49:06.018Z'),
+    id: 'e3333606-fb24-4022-97dc-248d8036f86e',
     is_private: false,
     metadata: [
       Models::Shared::UcMetadata.new(
@@ -1017,7 +1017,7 @@ req = Models::Operations::PatchUcCallRequest.new(
 
         },
         format: Models::Shared::UcMetadataFormat::TEXT,
-        id: '67bd94c6-fd11-48ad-8684-f31798057e13',
+        id: '652a9f81-a2c1-4112-aba3-3dbfa8e4b374',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'curo'
@@ -1025,7 +1025,7 @@ req = Models::Operations::PatchUcCallRequest.new(
     ],
     notes: 'Torrens est arbor audentia laboriosam.',
     queue_identifier: 'YvIYeD8s',
-    start_at: DateTime.iso8601('2023-12-29T13:07:56.561Z'),
+    start_at: DateTime.iso8601('2023-12-29T17:25:56.046Z'),
     status: Models::Shared::UcCallStatus::IN_PROGRESS,
     tags: [
       'ratione',
@@ -1035,7 +1035,7 @@ req = Models::Operations::PatchUcCallRequest.new(
       type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
     ),
     type: Models::Shared::UcCallType::INBOUND,
-    updated_at: DateTime.iso8601('2023-08-08T13:41:51.598Z'),
+    updated_at: DateTime.iso8601('2023-08-08T15:32:44.813Z'),
     user_phone: '1-894-431-7163 x39343'
   ),
   connection_id: '<id>',
@@ -1086,9 +1086,9 @@ req = Models::Operations::PatchUcCommentRequest.new(
   uc_comment: Models::Shared::UcComment.new(
     content: 'Aestivus odit ducimus nulla talis.',
     created_at: '2023-04-02T23:42:31.571Z',
-    id: 'a4ade282-f578-40ef-acb2-eb3775018f1d',
+    id: '00b05518-6934-49f8-a3fe-fd502f8c877d',
     metadata: [],
-    updated_at: '2024-02-25T10:15:11.382Z'
+    updated_at: '2024-02-25T15:48:11.827Z'
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1145,7 +1145,7 @@ req = Models::Operations::PatchUcContactRequest.new(
       ),
     ],
     first_name: 'Norval',
-    id: '60274617-bd7f-4f06-938e-86bd4cf36271',
+    id: 'c1e78f8b-fb26-475d-af87-e40f9a8841a8',
     last_name: 'Brekke',
     metadata: [],
     name: 'Norval Brekke',
@@ -1164,7 +1164,7 @@ req = Models::Operations::PatchUcContactRequest.new(
       ),
     ],
     title: 'Internal Creative Director',
-    updated_at: DateTime.iso8601('2024-01-15T14:59:17.138Z')
+    updated_at: DateTime.iso8601('2024-01-16T04:32:44.828Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1213,36 +1213,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchUcRecordingRequest.new(
   uc_recording: Models::Shared::UcRecording.new(
     contacts: [],
-    conversation_identifier: 'c33cf114-97c1-47e4-9260-2d1511077af4',
+    conversation_identifier: 'eeb6f0b8-1f10-449e-ba9b-a9bfff7e8daa',
     created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-    end_at: DateTime.iso8601('2024-05-30T20:34:36.299Z'),
-    expires_at: DateTime.iso8601('2026-06-22T23:47:20.754Z'),
-    id: 'c33cf114-97c1-47e4-9260-2d1511077af4',
+    end_at: DateTime.iso8601('2024-05-31T05:44:38.917Z'),
+    expires_at: DateTime.iso8601('2026-06-23T20:04:25.790Z'),
+    id: 'eeb6f0b8-1f10-449e-ba9b-a9bfff7e8daa',
     media: [
       Models::Shared::UcRecordingMedia.new(
-        end_at: DateTime.iso8601('2024-04-26T05:38:40.513Z'),
+        end_at: DateTime.iso8601('2024-04-26T14:18:03.269Z'),
         language: 'en',
         recording_download_url: 'https://parched-wasabi.com/',
-        start_at: DateTime.iso8601('2026-07-12T11:19:21.025Z'),
+        start_at: DateTime.iso8601('2026-07-13T07:53:41.280Z'),
         transcript_download_url: 'https://colossal-cuckoo.name',
         transcripts: [
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2026-04-20T01:43:56.959Z'),
-            start_at: DateTime.iso8601('2024-06-29T08:11:04.109Z'),
+            end_at: DateTime.iso8601('2026-04-20T21:04:25.262Z'),
+            start_at: DateTime.iso8601('2024-06-29T17:47:13.523Z'),
             text: 'Turpis maiores ducimus tero speculum.'
           ),
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2024-11-14T09:16:50.425Z'),
-            start_at: DateTime.iso8601('2026-10-03T08:44:31.859Z'),
+            end_at: DateTime.iso8601('2024-11-14T20:55:15.749Z'),
+            start_at: DateTime.iso8601('2026-10-04T06:32:17.118Z'),
             text: 'Magnam consuasor uxor tergiversatio subseco.'
           ),
         ]
       ),
     ],
     metadata: [],
-    start_at: DateTime.iso8601('2023-05-07T09:30:05.941Z'),
+    start_at: DateTime.iso8601('2023-05-07T12:55:12.120Z'),
     type: Models::Shared::UcRecordingType::OUTBOUND,
-    updated_at: DateTime.iso8601('2025-04-25T00:45:12.001Z'),
+    updated_at: DateTime.iso8601('2025-04-25T14:46:47.314Z'),
     user_phone: '(327) 242-9509',
     web_url: 'https://ignorant-tuba.biz'
   ),
@@ -1460,16 +1460,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateUcCallRequest.new(
   uc_call: Models::Shared::UcCall.new(
-    answer_at: DateTime.iso8601('2025-06-20T20:33:22.592Z'),
+    answer_at: DateTime.iso8601('2025-06-21T10:06:14.903Z'),
     contacts: [],
-    conversation_identifier: '96b9ebbe-e4f7-4329-b1ac-244e43b21f37',
+    conversation_identifier: 'e3333606-fb24-4022-97dc-248d8036f86e',
     cost_amount: 2.7016,
     created_at: DateTime.iso8601('2023-04-22T19:05:34.882Z'),
     currency: 'USD',
     disposition: 'CALLBACK',
     duration_seconds: 2132.0,
-    end_at: DateTime.iso8601('2024-06-19T13:33:05.760Z'),
-    id: '96b9ebbe-e4f7-4329-b1ac-244e43b21f37',
+    end_at: DateTime.iso8601('2024-06-19T20:49:06.018Z'),
+    id: 'e3333606-fb24-4022-97dc-248d8036f86e',
     is_private: false,
     metadata: [
       Models::Shared::UcMetadata.new(
@@ -1477,7 +1477,7 @@ req = Models::Operations::UpdateUcCallRequest.new(
 
         },
         format: Models::Shared::UcMetadataFormat::TEXT,
-        id: '67bd94c6-fd11-48ad-8684-f31798057e13',
+        id: '652a9f81-a2c1-4112-aba3-3dbfa8e4b374',
         namespace: 'custom',
         slug: 'custom_field',
         value: 'curo'
@@ -1485,7 +1485,7 @@ req = Models::Operations::UpdateUcCallRequest.new(
     ],
     notes: 'Torrens est arbor audentia laboriosam.',
     queue_identifier: 'YvIYeD8s',
-    start_at: DateTime.iso8601('2023-12-29T13:07:56.561Z'),
+    start_at: DateTime.iso8601('2023-12-29T17:25:56.046Z'),
     status: Models::Shared::UcCallStatus::IN_PROGRESS,
     tags: [
       'ratione',
@@ -1495,7 +1495,7 @@ req = Models::Operations::UpdateUcCallRequest.new(
       type: Models::Shared::PropertyUcCallTelephoneType::MOBILE
     ),
     type: Models::Shared::UcCallType::INBOUND,
-    updated_at: DateTime.iso8601('2023-08-08T13:41:51.598Z'),
+    updated_at: DateTime.iso8601('2023-08-08T15:32:44.813Z'),
     user_phone: '1-894-431-7163 x39343'
   ),
   connection_id: '<id>',
@@ -1546,9 +1546,9 @@ req = Models::Operations::UpdateUcCommentRequest.new(
   uc_comment: Models::Shared::UcComment.new(
     content: 'Aestivus odit ducimus nulla talis.',
     created_at: '2023-04-02T23:42:31.571Z',
-    id: 'a4ade282-f578-40ef-acb2-eb3775018f1d',
+    id: '00b05518-6934-49f8-a3fe-fd502f8c877d',
     metadata: [],
-    updated_at: '2024-02-25T10:15:11.382Z'
+    updated_at: '2024-02-25T15:48:11.827Z'
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1605,7 +1605,7 @@ req = Models::Operations::UpdateUcContactRequest.new(
       ),
     ],
     first_name: 'Norval',
-    id: '60274617-bd7f-4f06-938e-86bd4cf36271',
+    id: 'c1e78f8b-fb26-475d-af87-e40f9a8841a8',
     last_name: 'Brekke',
     metadata: [],
     name: 'Norval Brekke',
@@ -1624,7 +1624,7 @@ req = Models::Operations::UpdateUcContactRequest.new(
       ),
     ],
     title: 'Internal Creative Director',
-    updated_at: DateTime.iso8601('2024-01-15T14:59:17.138Z')
+    updated_at: DateTime.iso8601('2024-01-16T04:32:44.828Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1673,36 +1673,36 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateUcRecordingRequest.new(
   uc_recording: Models::Shared::UcRecording.new(
     contacts: [],
-    conversation_identifier: 'c33cf114-97c1-47e4-9260-2d1511077af4',
+    conversation_identifier: 'eeb6f0b8-1f10-449e-ba9b-a9bfff7e8daa',
     created_at: DateTime.iso8601('2022-09-17T19:41:46.956Z'),
-    end_at: DateTime.iso8601('2024-05-30T20:34:36.299Z'),
-    expires_at: DateTime.iso8601('2026-06-22T23:47:20.754Z'),
-    id: 'c33cf114-97c1-47e4-9260-2d1511077af4',
+    end_at: DateTime.iso8601('2024-05-31T05:44:38.917Z'),
+    expires_at: DateTime.iso8601('2026-06-23T20:04:25.790Z'),
+    id: 'eeb6f0b8-1f10-449e-ba9b-a9bfff7e8daa',
     media: [
       Models::Shared::UcRecordingMedia.new(
-        end_at: DateTime.iso8601('2024-04-26T05:38:40.513Z'),
+        end_at: DateTime.iso8601('2024-04-26T14:18:03.269Z'),
         language: 'en',
         recording_download_url: 'https://parched-wasabi.com/',
-        start_at: DateTime.iso8601('2026-07-12T11:19:21.025Z'),
+        start_at: DateTime.iso8601('2026-07-13T07:53:41.280Z'),
         transcript_download_url: 'https://colossal-cuckoo.name',
         transcripts: [
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2026-04-20T01:43:56.959Z'),
-            start_at: DateTime.iso8601('2024-06-29T08:11:04.109Z'),
+            end_at: DateTime.iso8601('2026-04-20T21:04:25.262Z'),
+            start_at: DateTime.iso8601('2024-06-29T17:47:13.523Z'),
             text: 'Turpis maiores ducimus tero speculum.'
           ),
           Models::Shared::UcRecordingTranscript.new(
-            end_at: DateTime.iso8601('2024-11-14T09:16:50.425Z'),
-            start_at: DateTime.iso8601('2026-10-03T08:44:31.859Z'),
+            end_at: DateTime.iso8601('2024-11-14T20:55:15.749Z'),
+            start_at: DateTime.iso8601('2026-10-04T06:32:17.118Z'),
             text: 'Magnam consuasor uxor tergiversatio subseco.'
           ),
         ]
       ),
     ],
     metadata: [],
-    start_at: DateTime.iso8601('2023-05-07T09:30:05.941Z'),
+    start_at: DateTime.iso8601('2023-05-07T12:55:12.120Z'),
     type: Models::Shared::UcRecordingType::OUTBOUND,
-    updated_at: DateTime.iso8601('2025-04-25T00:45:12.001Z'),
+    updated_at: DateTime.iso8601('2025-04-25T14:46:47.314Z'),
     user_phone: '(327) 242-9509',
     web_url: 'https://ignorant-tuba.biz'
   ),
