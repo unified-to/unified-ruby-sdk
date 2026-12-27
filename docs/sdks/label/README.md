@@ -29,17 +29,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.label.create_shipping_label(shipping_label: Models::Shared::ShippingLabel.new(
   created_at: DateTime.iso8601('2022-11-18T16:45:38.067Z'),
-  id: 'd6381ce1-e344-4090-b7b2-5283f4eeb1e3',
+  id: '8ce34685-39c5-41d9-9a34-5a3a319ed067',
   is_voided: false,
   label_cost: 40.83_653_403_213_248,
   label_cost_currency: 'USD',
   label_format: Models::Shared::LabelFormat::PNG,
-  label_url: 'https://labels.example.com/d6381ce1-e344-4090-b7b2-5283f4eeb1e3.pdf',
+  label_url: 'https://labels.example.com/8ce34685-39c5-41d9-9a34-5a3a319ed067.pdf',
   metadata: [],
   service_code: 'GIz',
   status: Models::Shared::ShippingLabelStatus::EXCEPTION,
   tracking_number: '0FOIBUJ6DZYJ',
-  updated_at: DateTime.iso8601('2024-05-23T03:53:45.844Z')
+  updated_at: DateTime.iso8601('2024-05-23T11:16:12.213Z')
 ), connection_id: '<id>')
 
 unless res.shipping_label.nil?
@@ -174,17 +174,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchShippingLabelRequest.new(
   shipping_label: Models::Shared::ShippingLabel.new(
     created_at: DateTime.iso8601('2022-11-18T16:45:38.067Z'),
-    id: '5de354a4-adc3-4bd9-be97-8b28ac532acb',
+    id: 'e47c8335-13bf-40aa-9a89-6f27a785a3dd',
     is_voided: false,
     label_cost: 40.83_653_403_213_248,
     label_cost_currency: 'USD',
     label_format: Models::Shared::LabelFormat::PNG,
-    label_url: 'https://labels.example.com/5de354a4-adc3-4bd9-be97-8b28ac532acb.pdf',
+    label_url: 'https://labels.example.com/e47c8335-13bf-40aa-9a89-6f27a785a3dd.pdf',
     metadata: [],
     service_code: 'GIz',
     status: Models::Shared::ShippingLabelStatus::EXCEPTION,
     tracking_number: '0FOIBUJ6DZYJ',
-    updated_at: DateTime.iso8601('2024-05-23T03:53:45.846Z')
+    updated_at: DateTime.iso8601('2024-05-23T11:16:12.215Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -275,17 +275,17 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateShippingLabelRequest.new(
   shipping_label: Models::Shared::ShippingLabel.new(
     created_at: DateTime.iso8601('2022-11-18T16:45:38.067Z'),
-    id: '5de354a4-adc3-4bd9-be97-8b28ac532acb',
+    id: 'e47c8335-13bf-40aa-9a89-6f27a785a3dd',
     is_voided: false,
     label_cost: 40.83_653_403_213_248,
     label_cost_currency: 'USD',
     label_format: Models::Shared::LabelFormat::PNG,
-    label_url: 'https://labels.example.com/5de354a4-adc3-4bd9-be97-8b28ac532acb.pdf',
+    label_url: 'https://labels.example.com/e47c8335-13bf-40aa-9a89-6f27a785a3dd.pdf',
     metadata: [],
     service_code: 'GIz',
     status: Models::Shared::ShippingLabelStatus::EXCEPTION,
     tracking_number: '0FOIBUJ6DZYJ',
-    updated_at: DateTime.iso8601('2024-05-23T03:53:45.846Z')
+    updated_at: DateTime.iso8601('2024-05-23T11:16:12.215Z')
   ),
   connection_id: '<id>',
   id: '<id>'

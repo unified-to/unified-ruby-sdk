@@ -36,7 +36,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.collection.create_commerce_collection(commerce_collection: Models::Shared::CommerceCollection.new(
   created_at: DateTime.iso8601('2023-07-14T00:42:54.742Z'),
   description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-  id: '141c0f99-5dfd-405e-9e9a-faeb2aa2cf20',
+  id: '26a30406-d24f-47cb-a0b6-6610c411f43b',
   is_active: true,
   is_featured: false,
   is_visible: false,
@@ -45,10 +45,10 @@ res = s.collection.create_commerce_collection(commerce_collection: Models::Share
     Models::Shared::CommerceItemMedia.new(
       alt: 'Armarium amiculum amet defendo.',
       height: 759.0,
-      id: '51102c60-db2f-4192-b8d9-2e2052e51ff0',
+      id: 'e8db59b1-c0f7-497d-a035-f2bd1162de12',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: 'ebc43b14-1618-4274-8162-d83397eaa8d6',
+          id: 'b7d48198-4dbe-469f-a785-5b4a477e3fd4',
           slug: 'cernuus',
           value: 'torrens'
         ),
@@ -61,7 +61,7 @@ res = s.collection.create_commerce_collection(commerce_collection: Models::Share
   ],
   metadata: [
     Models::Shared::CommerceMetadata.new(
-      id: '209b0b11-a940-460b-a90e-492c870742e5',
+      id: 'eb441128-c623-463c-915e-b50943270e25',
       slug: 'velit',
       value: 'aureus'
     ),
@@ -75,7 +75,7 @@ res = s.collection.create_commerce_collection(commerce_collection: Models::Share
     'comparo',
   ],
   type: Models::Shared::CommerceCollectionType::COLLECTION,
-  updated_at: DateTime.iso8601('2025-04-17T16:28:04.752Z')
+  updated_at: DateTime.iso8601('2025-04-18T02:41:41.260Z')
 ), connection_id: '<id>')
 
 unless res.commerce_collection.nil?
@@ -122,7 +122,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.collection.create_lms_collection(lms_collection: Models::Shared::LmsCollection.new(
   created_at: DateTime.iso8601('2019-08-19T14:40:29.227Z'),
   description: 'Defluo.',
-  id: '1e701975-e01a-4e9a-94a7-d33bbe213cbe',
+  id: 'fb6fdeea-fca8-4db9-8922-3b686bbe0ca2',
   is_active: true,
   media: [
     Models::Shared::LmsMedia.new(
@@ -139,7 +139,7 @@ res = s.collection.create_lms_collection(lms_collection: Models::Shared::LmsColl
   ],
   metadata: [],
   name: 'spargo',
-  updated_at: DateTime.iso8601('2026-10-02T02:17:24.666Z')
+  updated_at: DateTime.iso8601('2026-10-02T21:41:26.677Z')
 ), connection_id: '<id>')
 
 unless res.lms_collection.nil?
@@ -362,7 +362,7 @@ req = Models::Operations::PatchCommerceCollectionRequest.new(
   commerce_collection: Models::Shared::CommerceCollection.new(
     created_at: DateTime.iso8601('2023-07-14T00:42:54.742Z'),
     description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-    id: '69244849-2229-45a9-9c3c-47b1adaf7e9d',
+    id: '4c66eb4b-93c1-4d1f-952c-4106c157420c',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -371,10 +371,10 @@ req = Models::Operations::PatchCommerceCollectionRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Armarium amiculum amet defendo.',
         height: 759.0,
-        id: 'e586f204-f8fd-40a7-b801-2ba335221ecd',
+        id: '0fc81c82-8770-457e-a3c6-20e0e78623f0',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'a73f9050-a5eb-4e65-a469-4016ffba90fe',
+            id: '51e2e5a6-3af3-4cec-b39b-3b74f939b404',
             slug: 'cernuus',
             value: 'torrens'
           ),
@@ -387,7 +387,7 @@ req = Models::Operations::PatchCommerceCollectionRequest.new(
     ],
     metadata: [
       Models::Shared::CommerceMetadata.new(
-        id: 'deea8a28-e550-4edb-ac75-58477e34b61e',
+        id: 'c26b64dd-2dd6-40ed-8504-a730d7862631',
         slug: 'velit',
         value: 'aureus'
       ),
@@ -401,7 +401,7 @@ req = Models::Operations::PatchCommerceCollectionRequest.new(
       'comparo',
     ],
     type: Models::Shared::CommerceCollectionType::COLLECTION,
-    updated_at: DateTime.iso8601('2025-04-17T16:28:04.757Z')
+    updated_at: DateTime.iso8601('2025-04-18T02:41:41.266Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -451,7 +451,7 @@ req = Models::Operations::PatchLmsCollectionRequest.new(
   lms_collection: Models::Shared::LmsCollection.new(
     created_at: DateTime.iso8601('2019-08-19T14:40:29.227Z'),
     description: 'Defluo.',
-    id: 'b795cfea-4a85-42a4-b140-12b2b922065d',
+    id: 'c96a18a8-59ec-47b5-8741-03d733f3bc3b',
     is_active: true,
     media: [
       Models::Shared::LmsMedia.new(
@@ -468,7 +468,7 @@ req = Models::Operations::PatchLmsCollectionRequest.new(
     ],
     metadata: [],
     name: 'spargo',
-    updated_at: DateTime.iso8601('2026-10-02T02:17:24.674Z')
+    updated_at: DateTime.iso8601('2026-10-02T21:41:26.683Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -602,7 +602,7 @@ req = Models::Operations::UpdateCommerceCollectionRequest.new(
   commerce_collection: Models::Shared::CommerceCollection.new(
     created_at: DateTime.iso8601('2023-07-14T00:42:54.742Z'),
     description: 'Ward - Hudson\'s most advanced Computer technology increases graceful capabilities',
-    id: '69244849-2229-45a9-9c3c-47b1adaf7e9d',
+    id: '4c66eb4b-93c1-4d1f-952c-4106c157420c',
     is_active: true,
     is_featured: false,
     is_visible: false,
@@ -611,10 +611,10 @@ req = Models::Operations::UpdateCommerceCollectionRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Armarium amiculum amet defendo.',
         height: 759.0,
-        id: 'e586f204-f8fd-40a7-b801-2ba335221ecd',
+        id: '0fc81c82-8770-457e-a3c6-20e0e78623f0',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: 'a73f9050-a5eb-4e65-a469-4016ffba90fe',
+            id: '51e2e5a6-3af3-4cec-b39b-3b74f939b404',
             slug: 'cernuus',
             value: 'torrens'
           ),
@@ -627,7 +627,7 @@ req = Models::Operations::UpdateCommerceCollectionRequest.new(
     ],
     metadata: [
       Models::Shared::CommerceMetadata.new(
-        id: 'deea8a28-e550-4edb-ac75-58477e34b61e',
+        id: 'c26b64dd-2dd6-40ed-8504-a730d7862631',
         slug: 'velit',
         value: 'aureus'
       ),
@@ -641,7 +641,7 @@ req = Models::Operations::UpdateCommerceCollectionRequest.new(
       'comparo',
     ],
     type: Models::Shared::CommerceCollectionType::COLLECTION,
-    updated_at: DateTime.iso8601('2025-04-17T16:28:04.757Z')
+    updated_at: DateTime.iso8601('2025-04-18T02:41:41.266Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -691,7 +691,7 @@ req = Models::Operations::UpdateLmsCollectionRequest.new(
   lms_collection: Models::Shared::LmsCollection.new(
     created_at: DateTime.iso8601('2019-08-19T14:40:29.227Z'),
     description: 'Defluo.',
-    id: 'b795cfea-4a85-42a4-b140-12b2b922065d',
+    id: 'c96a18a8-59ec-47b5-8741-03d733f3bc3b',
     is_active: true,
     media: [
       Models::Shared::LmsMedia.new(
@@ -708,7 +708,7 @@ req = Models::Operations::UpdateLmsCollectionRequest.new(
     ],
     metadata: [],
     name: 'spargo',
-    updated_at: DateTime.iso8601('2026-10-02T02:17:24.674Z')
+    updated_at: DateTime.iso8601('2026-10-02T21:41:26.683Z')
   ),
   connection_id: '<id>',
   id: '<id>'

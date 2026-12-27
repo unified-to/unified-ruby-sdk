@@ -30,13 +30,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.database.create_datastore_database(datastore_database: Models::Shared::DatastoreDatabase.new(
   created_at: DateTime.iso8601('2019-03-05T14:31:00.223Z'),
   description: 'Coerceo amet vito vorago subseco natus tonsor eius.',
-  id: 'fd9e5a57-0c43-4c3d-9bd8-11fac83007b3',
+  id: '17d71709-855c-4d28-8308-55c8205e8197',
   is_active: true,
   metadata: [],
   name: 'Aufderhar - Wiza',
   password: 'hYwOHm0NLDvI_ch',
   region: 'Greece',
-  updated_at: DateTime.iso8601('2023-08-07T03:22:04.593Z'),
+  updated_at: DateTime.iso8601('2023-08-07T14:42:53.042Z'),
   web_url: 'https://dependable-government.org/'
 ), connection_id: '<id>')
 
@@ -173,13 +173,13 @@ req = Models::Operations::PatchDatastoreDatabaseRequest.new(
   datastore_database: Models::Shared::DatastoreDatabase.new(
     created_at: DateTime.iso8601('2019-03-05T14:31:00.223Z'),
     description: 'Coerceo amet vito vorago subseco natus tonsor eius.',
-    id: 'dd113e40-44f4-4901-bbd9-090d640a0ac3',
+    id: '3c94393f-0169-4c27-90f1-2b0b2a7536ee',
     is_active: true,
     metadata: [],
     name: 'Aufderhar - Wiza',
     password: 'hYwOHm0NLDvI_ch',
     region: 'Greece',
-    updated_at: DateTime.iso8601('2023-08-07T03:22:04.597Z'),
+    updated_at: DateTime.iso8601('2023-08-07T14:42:53.045Z'),
     web_url: 'https://dependable-government.org/'
   ),
   connection_id: '<id>',
@@ -272,13 +272,13 @@ req = Models::Operations::UpdateDatastoreDatabaseRequest.new(
   datastore_database: Models::Shared::DatastoreDatabase.new(
     created_at: DateTime.iso8601('2019-03-05T14:31:00.223Z'),
     description: 'Coerceo amet vito vorago subseco natus tonsor eius.',
-    id: 'dd113e40-44f4-4901-bbd9-090d640a0ac3',
+    id: '3c94393f-0169-4c27-90f1-2b0b2a7536ee',
     is_active: true,
     metadata: [],
     name: 'Aufderhar - Wiza',
     password: 'hYwOHm0NLDvI_ch',
     region: 'Greece',
-    updated_at: DateTime.iso8601('2023-08-07T03:22:04.597Z'),
+    updated_at: DateTime.iso8601('2023-08-07T14:42:53.045Z'),
     web_url: 'https://dependable-government.org/'
   ),
   connection_id: '<id>',

@@ -32,7 +32,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.scorecard.create_ats_scorecard(ats_scorecard: Models::Shared::AtsScorecard.new(
   comment: 'Aliquam.',
   created_at: DateTime.iso8601('2022-02-20T17:09:45.498Z'),
-  id: '777ac59a-c6c9-402b-ba92-bf69f073657b',
+  id: '0fd07879-aa89-477b-8683-c23146e78fcc',
   metadata: [],
   questions: [
     Models::Shared::AtsScorecardQuestion.new(
@@ -46,7 +46,7 @@ res = s.scorecard.create_ats_scorecard(ats_scorecard: Models::Shared::AtsScoreca
     ),
   ],
   recommendation: Models::Shared::Recommendation::STRONG_YES,
-  updated_at: DateTime.iso8601('2023-06-23T17:49:37.681Z')
+  updated_at: DateTime.iso8601('2023-06-23T23:21:11.862Z')
 ), connection_id: '<id>')
 
 unless res.ats_scorecard.nil?
@@ -269,7 +269,7 @@ req = Models::Operations::PatchAtsScorecardRequest.new(
   ats_scorecard: Models::Shared::AtsScorecard.new(
     comment: 'Aliquam.',
     created_at: DateTime.iso8601('2022-02-20T17:09:45.498Z'),
-    id: 'b9554ef3-6b11-4040-9ec8-01aff1d20dbd',
+    id: 'e51cf0ff-82bb-46e5-b8cc-d8bb6975fb5f',
     metadata: [],
     questions: [
       Models::Shared::AtsScorecardQuestion.new(
@@ -283,7 +283,7 @@ req = Models::Operations::PatchAtsScorecardRequest.new(
       ),
     ],
     recommendation: Models::Shared::Recommendation::STRONG_YES,
-    updated_at: DateTime.iso8601('2023-06-23T17:49:37.682Z')
+    updated_at: DateTime.iso8601('2023-06-23T23:21:11.864Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -375,7 +375,7 @@ req = Models::Operations::UpdateAtsScorecardRequest.new(
   ats_scorecard: Models::Shared::AtsScorecard.new(
     comment: 'Aliquam.',
     created_at: DateTime.iso8601('2022-02-20T17:09:45.498Z'),
-    id: 'b9554ef3-6b11-4040-9ec8-01aff1d20dbd',
+    id: 'e51cf0ff-82bb-46e5-b8cc-d8bb6975fb5f',
     metadata: [],
     questions: [
       Models::Shared::AtsScorecardQuestion.new(
@@ -389,7 +389,7 @@ req = Models::Operations::UpdateAtsScorecardRequest.new(
       ),
     ],
     recommendation: Models::Shared::Recommendation::STRONG_YES,
-    updated_at: DateTime.iso8601('2023-06-23T17:49:37.682Z')
+    updated_at: DateTime.iso8601('2023-06-23T23:21:11.864Z')
   ),
   connection_id: '<id>',
   id: '<id>'

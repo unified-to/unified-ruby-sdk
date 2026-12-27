@@ -30,13 +30,13 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 res = s.interview.create_ats_interview(ats_interview: Models::Shared::AtsInterview.new(
   created_at: DateTime.iso8601('2021-11-28T03:14:47.774Z'),
   end_at: DateTime.iso8601('2021-12-08T06:33:19.583Z'),
-  id: 'ba544ff0-f419-47b9-b9ed-34e93b5946ba',
+  id: '2a58aa14-8064-4d6a-8d35-59c44b2ab349',
   location: '9604 S Pine Street',
   meeting_url: 'https://gummy-battle.name/',
   metadata: [],
   start_at: DateTime.iso8601('2021-12-08T06:03:19.583Z'),
   status: Models::Shared::AtsInterviewStatus::SCHEDULED,
-  updated_at: DateTime.iso8601('2023-10-18T04:22:09.558Z')
+  updated_at: DateTime.iso8601('2023-10-18T11:48:56.577Z')
 ), connection_id: '<id>')
 
 unless res.ats_interview.nil?
@@ -172,13 +172,13 @@ req = Models::Operations::PatchAtsInterviewRequest.new(
   ats_interview: Models::Shared::AtsInterview.new(
     created_at: DateTime.iso8601('2021-11-28T03:14:47.774Z'),
     end_at: DateTime.iso8601('2021-12-08T06:33:19.583Z'),
-    id: 'b4bcac16-61ce-4e18-978b-c82baa27018e',
+    id: '02a8480f-0616-4d31-93e7-5e0e326ddbfc',
     location: '9604 S Pine Street',
     meeting_url: 'https://gummy-battle.name/',
     metadata: [],
     start_at: DateTime.iso8601('2021-12-08T06:03:19.583Z'),
     status: Models::Shared::AtsInterviewStatus::SCHEDULED,
-    updated_at: DateTime.iso8601('2023-10-18T04:22:09.560Z')
+    updated_at: DateTime.iso8601('2023-10-18T11:48:56.580Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -270,13 +270,13 @@ req = Models::Operations::UpdateAtsInterviewRequest.new(
   ats_interview: Models::Shared::AtsInterview.new(
     created_at: DateTime.iso8601('2021-11-28T03:14:47.774Z'),
     end_at: DateTime.iso8601('2021-12-08T06:33:19.583Z'),
-    id: 'b4bcac16-61ce-4e18-978b-c82baa27018e',
+    id: '02a8480f-0616-4d31-93e7-5e0e326ddbfc',
     location: '9604 S Pine Street',
     meeting_url: 'https://gummy-battle.name/',
     metadata: [],
     start_at: DateTime.iso8601('2021-12-08T06:03:19.583Z'),
     status: Models::Shared::AtsInterviewStatus::SCHEDULED,
-    updated_at: DateTime.iso8601('2023-10-18T04:22:09.560Z')
+    updated_at: DateTime.iso8601('2023-10-18T11:48:56.580Z')
   ),
   connection_id: '<id>',
   id: '<id>'

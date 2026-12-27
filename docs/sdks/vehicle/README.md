@@ -35,7 +35,7 @@ res = s.vehicle.create_dms_vehicle(dms_vehicle: Models::Shared::DmsVehicle.new(
   description: '2023 Citroën Silverado',
   exterior_color: 'lavender',
   fuel_type: Models::Shared::FuelType::LPG,
-  id: 'e93c37b1-b854-48c4-aeb0-9a53a94175f5',
+  id: '0ce6d9ea-4c0e-43d7-82d2-04a6e740fe82',
   image_urls: [
     'https://picsum.photos/seed/ltdtOU/497/577',
   ],
@@ -67,7 +67,7 @@ res = s.vehicle.create_dms_vehicle(dms_vehicle: Models::Shared::DmsVehicle.new(
   stock_number: 'N12500',
   transmission: 'Automatic',
   type: Models::Shared::DmsVehicleType::TRUCK,
-  updated_at: DateTime.iso8601('2023-01-21T20:38:41.242Z'),
+  updated_at: DateTime.iso8601('2023-01-22T03:19:32.550Z'),
   vin: 'C29ZDU474DDR70955',
   vin_decoded: Models::Shared::PropertyDmsVehicleVinDecoded.new(
     body_style: 'Pickup',
@@ -221,7 +221,7 @@ req = Models::Operations::PatchDmsVehicleRequest.new(
     description: '2023 Citroën Silverado',
     exterior_color: 'lavender',
     fuel_type: Models::Shared::FuelType::LPG,
-    id: '954f86ea-0fa9-4a60-a96d-dc1fc9198cd1',
+    id: '889fb9fe-c6b3-4a59-90ec-be5e7a2e576a',
     image_urls: [
       'https://picsum.photos/seed/ltdtOU/497/577',
     ],
@@ -253,7 +253,7 @@ req = Models::Operations::PatchDmsVehicleRequest.new(
     stock_number: 'N12500',
     transmission: 'Automatic',
     type: Models::Shared::DmsVehicleType::TRUCK,
-    updated_at: DateTime.iso8601('2023-01-21T20:38:41.248Z'),
+    updated_at: DateTime.iso8601('2023-01-22T03:19:32.557Z'),
     vin: 'C29ZDU474DDR70955',
     vin_decoded: Models::Shared::PropertyDmsVehicleVinDecoded.new(
       body_style: 'Pickup',
@@ -321,7 +321,7 @@ req = Models::Operations::UpdateDmsVehicleRequest.new(
     description: '2023 Citroën Silverado',
     exterior_color: 'lavender',
     fuel_type: Models::Shared::FuelType::LPG,
-    id: '954f86ea-0fa9-4a60-a96d-dc1fc9198cd1',
+    id: '889fb9fe-c6b3-4a59-90ec-be5e7a2e576a',
     image_urls: [
       'https://picsum.photos/seed/ltdtOU/497/577',
     ],
@@ -353,7 +353,7 @@ req = Models::Operations::UpdateDmsVehicleRequest.new(
     stock_number: 'N12500',
     transmission: 'Automatic',
     type: Models::Shared::DmsVehicleType::TRUCK,
-    updated_at: DateTime.iso8601('2023-01-21T20:38:41.248Z'),
+    updated_at: DateTime.iso8601('2023-01-22T03:19:32.557Z'),
     vin: 'C29ZDU474DDR70955',
     vin_decoded: Models::Shared::PropertyDmsVehicleVinDecoded.new(
       body_style: 'Pickup',

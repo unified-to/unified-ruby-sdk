@@ -39,7 +39,7 @@ res = s.unit.create_property_unit(property_unit: Models::Shared::PropertyUnit.ne
   currency: 'USD',
   description: 'Conqueror optio vix fuga voveo.',
   floor: '2',
-  id: '78e886ff-4291-49f1-b209-0f5d51028826',
+  id: '4acb442b-1c87-4a6f-9175-cb934b04eb21',
   image_urls: [],
   is_available: false,
   market_rent_amount: 3829.0,
@@ -47,7 +47,7 @@ res = s.unit.create_property_unit(property_unit: Models::Shared::PropertyUnit.ne
   name: '1946',
   square_feet: 598.0,
   status: Models::Shared::PropertyUnitStatus::UNAVAILABLE,
-  updated_at: DateTime.iso8601('2026-04-29T11:39:27.216Z')
+  updated_at: DateTime.iso8601('2026-04-30T04:48:24.691Z')
 ), connection_id: '<id>')
 
 unless res.property_unit.nil?
@@ -192,7 +192,7 @@ req = Models::Operations::PatchPropertyUnitRequest.new(
     currency: 'USD',
     description: 'Conqueror optio vix fuga voveo.',
     floor: '2',
-    id: '7cd27031-0132-4b03-9cbf-58fd7d4b8cf0',
+    id: '2aa2030e-8142-42bb-86d0-b2a52a8ff36a',
     image_urls: [],
     is_available: false,
     market_rent_amount: 3829.0,
@@ -200,7 +200,7 @@ req = Models::Operations::PatchPropertyUnitRequest.new(
     name: '1946',
     square_feet: 598.0,
     status: Models::Shared::PropertyUnitStatus::UNAVAILABLE,
-    updated_at: DateTime.iso8601('2026-04-29T11:39:27.225Z')
+    updated_at: DateTime.iso8601('2026-04-30T04:48:24.701Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -301,7 +301,7 @@ req = Models::Operations::UpdatePropertyUnitRequest.new(
     currency: 'USD',
     description: 'Conqueror optio vix fuga voveo.',
     floor: '2',
-    id: '7cd27031-0132-4b03-9cbf-58fd7d4b8cf0',
+    id: '2aa2030e-8142-42bb-86d0-b2a52a8ff36a',
     image_urls: [],
     is_available: false,
     market_rent_amount: 3829.0,
@@ -309,7 +309,7 @@ req = Models::Operations::UpdatePropertyUnitRequest.new(
     name: '1946',
     square_feet: 598.0,
     status: Models::Shared::PropertyUnitStatus::UNAVAILABLE,
-    updated_at: DateTime.iso8601('2026-04-29T11:39:27.225Z')
+    updated_at: DateTime.iso8601('2026-04-30T04:48:24.701Z')
   ),
   connection_id: '<id>',
   id: '<id>'

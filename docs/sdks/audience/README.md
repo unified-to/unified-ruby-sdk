@@ -29,7 +29,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 )
 res = s.audience.create_ads_audience(ads_audience: Models::Shared::AdsAudience.new(
   created_at: DateTime.iso8601('2023-11-10T10:18:59.315Z'),
-  id: 'ad3a35cb-5488-4051-aaec-d93ee7850a64',
+  id: 'fc16aae0-333e-42a7-84a6-b3cb866ea2ff',
   is_read_only: false,
   match_rate_percent: 32.0,
   membership_duration_days: 30.0,
@@ -38,7 +38,7 @@ res = s.audience.create_ads_audience(ads_audience: Models::Shared::AdsAudience.n
   size: 352_652.0,
   status: Models::Shared::AdsAudienceStatus::ACTIVE,
   type: Models::Shared::AdsAudienceType::LOOKALIKE,
-  updated_at: DateTime.iso8601('2024-09-22T19:38:20.332Z')
+  updated_at: DateTime.iso8601('2024-09-23T01:12:33.692Z')
 ), connection_id: '<id>')
 
 unless res.ads_audience.nil?
@@ -173,7 +173,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::PatchAdsAudienceRequest.new(
   ads_audience: Models::Shared::AdsAudience.new(
     created_at: DateTime.iso8601('2023-11-10T10:18:59.315Z'),
-    id: '30c22538-8d19-4726-8aaf-fccdb8bdc5d2',
+    id: 'efaef74a-35ee-4db2-9b6a-e1b3642cbc10',
     is_read_only: false,
     match_rate_percent: 32.0,
     membership_duration_days: 30.0,
@@ -182,7 +182,7 @@ req = Models::Operations::PatchAdsAudienceRequest.new(
     size: 352_652.0,
     status: Models::Shared::AdsAudienceStatus::ACTIVE,
     type: Models::Shared::AdsAudienceType::LOOKALIKE,
-    updated_at: DateTime.iso8601('2024-09-22T19:38:20.347Z')
+    updated_at: DateTime.iso8601('2024-09-23T01:12:33.708Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -273,7 +273,7 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 req = Models::Operations::UpdateAdsAudienceRequest.new(
   ads_audience: Models::Shared::AdsAudience.new(
     created_at: DateTime.iso8601('2023-11-10T10:18:59.315Z'),
-    id: '30c22538-8d19-4726-8aaf-fccdb8bdc5d2',
+    id: 'efaef74a-35ee-4db2-9b6a-e1b3642cbc10',
     is_read_only: false,
     match_rate_percent: 32.0,
     membership_duration_days: 30.0,
@@ -282,7 +282,7 @@ req = Models::Operations::UpdateAdsAudienceRequest.new(
     size: 352_652.0,
     status: Models::Shared::AdsAudienceStatus::ACTIVE,
     type: Models::Shared::AdsAudienceType::LOOKALIKE,
-    updated_at: DateTime.iso8601('2024-09-22T19:38:20.347Z')
+    updated_at: DateTime.iso8601('2024-09-23T01:12:33.708Z')
   ),
   connection_id: '<id>',
   id: '<id>'

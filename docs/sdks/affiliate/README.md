@@ -41,7 +41,7 @@ res = s.affiliate.create_affiliate_partner(affiliate_partner: Models::Shared::Af
   created_at: DateTime.iso8601('2020-05-07T10:20:02.883Z'),
   description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
   has_collaborated: false,
-  id: '1b063cb0-33c1-44a6-bc54-1ed7fd5cfa18',
+  id: '94ebb05f-19cd-4992-8ec8-40675ead9442',
   metadata: [],
   metrics: [
     Models::Shared::AffiliateMetric.new(
@@ -64,7 +64,7 @@ res = s.affiliate.create_affiliate_partner(affiliate_partner: Models::Shared::Af
   ],
   name: 'Harry Schumm',
   region: 'VN',
-  updated_at: DateTime.iso8601('2024-09-06T18:20:04.701Z'),
+  updated_at: DateTime.iso8601('2024-09-07T07:25:23.028Z'),
   username: 'harry.grant'
 ), connection_id: '<id>')
 
@@ -113,9 +113,9 @@ res = s.affiliate.create_affiliate_program(affiliate_program: Models::Shared::Af
   commission_rate: 23.1,
   created_at: DateTime.iso8601('2022-01-28T02:01:16.336Z'),
   description: 'Summopere acervus triumphus est necessitatibus.',
-  end_at: DateTime.iso8601('2025-04-03T02:45:18.058Z'),
+  end_at: DateTime.iso8601('2025-04-03T15:31:04.875Z'),
   has_free_sample: true,
-  id: '282b7ad0-5d8e-4c25-b2a1-6123baa9b2a4',
+  id: 'e275516a-4bbe-43a2-921e-651c860b20fd',
   item_ids: [],
   metadata: [],
   metrics: [
@@ -130,10 +130,10 @@ res = s.affiliate.create_affiliate_program(affiliate_program: Models::Shared::Af
   ],
   name: 'Handcrafted Baby collaboration',
   partner_ids: [],
-  start_at: DateTime.iso8601('2025-03-15T06:18:12.925Z'),
+  start_at: DateTime.iso8601('2025-03-15T19:03:59.742Z'),
   status: Models::Shared::AffiliateProgramStatus::ACTIVE,
   type: Models::Shared::AffiliateProgramType::OTHER,
-  updated_at: DateTime.iso8601('2026-08-05T11:32:19.565Z')
+  updated_at: DateTime.iso8601('2026-08-06T05:58:50.654Z')
 ), connection_id: '<id>')
 
 unless res.affiliate_program.nil?
@@ -489,7 +489,7 @@ req = Models::Operations::PatchAffiliatePartnerRequest.new(
     created_at: DateTime.iso8601('2020-05-07T10:20:02.883Z'),
     description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
     has_collaborated: false,
-    id: 'f1315628-2e25-41bf-8ecc-6d5e3a401a5f',
+    id: '4f350607-1872-4ecf-9753-a2e685f962f9',
     metadata: [],
     metrics: [
       Models::Shared::AffiliateMetric.new(
@@ -512,7 +512,7 @@ req = Models::Operations::PatchAffiliatePartnerRequest.new(
     ],
     name: 'Harry Schumm',
     region: 'VN',
-    updated_at: DateTime.iso8601('2024-09-06T18:20:04.707Z'),
+    updated_at: DateTime.iso8601('2024-09-07T07:25:23.032Z'),
     username: 'harry.grant'
   ),
   connection_id: '<id>',
@@ -564,9 +564,9 @@ req = Models::Operations::PatchAffiliateProgramRequest.new(
     commission_rate: 23.1,
     created_at: DateTime.iso8601('2022-01-28T02:01:16.336Z'),
     description: 'Summopere acervus triumphus est necessitatibus.',
-    end_at: DateTime.iso8601('2025-04-03T02:45:18.061Z'),
+    end_at: DateTime.iso8601('2025-04-03T15:31:04.879Z'),
     has_free_sample: true,
-    id: '6d1d25bf-1b93-4be8-9cb5-d56189f386d7',
+    id: '1b043328-8248-4ca3-aee6-22ccd823b3de',
     item_ids: [],
     metadata: [],
     metrics: [
@@ -581,10 +581,10 @@ req = Models::Operations::PatchAffiliateProgramRequest.new(
     ],
     name: 'Handcrafted Baby collaboration',
     partner_ids: [],
-    start_at: DateTime.iso8601('2025-03-15T06:18:12.928Z'),
+    start_at: DateTime.iso8601('2025-03-15T19:03:59.746Z'),
     status: Models::Shared::AffiliateProgramStatus::ACTIVE,
     type: Models::Shared::AffiliateProgramType::OTHER,
-    updated_at: DateTime.iso8601('2026-08-05T11:32:19.571Z')
+    updated_at: DateTime.iso8601('2026-08-06T05:58:50.660Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -720,7 +720,7 @@ req = Models::Operations::UpdateAffiliatePartnerRequest.new(
     created_at: DateTime.iso8601('2020-05-07T10:20:02.883Z'),
     description: 'Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.',
     has_collaborated: false,
-    id: 'f1315628-2e25-41bf-8ecc-6d5e3a401a5f',
+    id: '4f350607-1872-4ecf-9753-a2e685f962f9',
     metadata: [],
     metrics: [
       Models::Shared::AffiliateMetric.new(
@@ -743,7 +743,7 @@ req = Models::Operations::UpdateAffiliatePartnerRequest.new(
     ],
     name: 'Harry Schumm',
     region: 'VN',
-    updated_at: DateTime.iso8601('2024-09-06T18:20:04.707Z'),
+    updated_at: DateTime.iso8601('2024-09-07T07:25:23.032Z'),
     username: 'harry.grant'
   ),
   connection_id: '<id>',
@@ -795,9 +795,9 @@ req = Models::Operations::UpdateAffiliateProgramRequest.new(
     commission_rate: 23.1,
     created_at: DateTime.iso8601('2022-01-28T02:01:16.336Z'),
     description: 'Summopere acervus triumphus est necessitatibus.',
-    end_at: DateTime.iso8601('2025-04-03T02:45:18.061Z'),
+    end_at: DateTime.iso8601('2025-04-03T15:31:04.879Z'),
     has_free_sample: true,
-    id: '6d1d25bf-1b93-4be8-9cb5-d56189f386d7',
+    id: '1b043328-8248-4ca3-aee6-22ccd823b3de',
     item_ids: [],
     metadata: [],
     metrics: [
@@ -812,10 +812,10 @@ req = Models::Operations::UpdateAffiliateProgramRequest.new(
     ],
     name: 'Handcrafted Baby collaboration',
     partner_ids: [],
-    start_at: DateTime.iso8601('2025-03-15T06:18:12.928Z'),
+    start_at: DateTime.iso8601('2025-03-15T19:03:59.746Z'),
     status: Models::Shared::AffiliateProgramStatus::ACTIVE,
     type: Models::Shared::AffiliateProgramType::OTHER,
-    updated_at: DateTime.iso8601('2026-08-05T11:32:19.571Z')
+    updated_at: DateTime.iso8601('2026-08-06T05:58:50.660Z')
   ),
   connection_id: '<id>',
   id: '<id>'

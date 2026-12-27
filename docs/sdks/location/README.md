@@ -55,7 +55,7 @@ res = s.location.create_commerce_location(commerce_location: Models::Shared::Com
   created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
   currency: 'WST',
   description: 'Vulgaris cruciamentum hic numquam tutamen.',
-  id: '2da61ccb-e90b-4970-957e-de5be1f676bf',
+  id: '258a11b0-f489-4d04-847d-940b1e684b32',
   image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
   is_active: false,
   language_locale: 'cibus',
@@ -66,10 +66,10 @@ res = s.location.create_commerce_location(commerce_location: Models::Shared::Com
     Models::Shared::CommerceItemMedia.new(
       alt: 'Amoveo cinis demulceo tutamen.',
       height: 283.0,
-      id: 'd572e4e0-8df8-4e97-a7f0-5f9659e380e1',
+      id: '570de607-69f5-411e-9daa-53556cdeae07',
       metadata: [
         Models::Shared::CommerceMetadata.new(
-          id: '88bb9b48-0d4c-44ce-9346-dcdd894782b8',
+          id: '28909cd1-a395-4927-8907-589df30e5320',
           slug: 'taedium',
           value: 'censura'
         ),
@@ -95,7 +95,7 @@ res = s.location.create_commerce_location(commerce_location: Models::Shared::Com
       type: Models::Shared::CommerceTelephoneType::MOBILE
     ),
   ],
-  updated_at: DateTime.iso8601('2024-05-13T09:36:46.255Z'),
+  updated_at: DateTime.iso8601('2024-05-13T16:30:04.081Z'),
   web_url: 'https://formal-declaration.info/'
 ), connection_id: '<id>')
 
@@ -153,7 +153,7 @@ res = s.location.create_hris_location(hris_location: Models::Shared::HrisLocatio
   created_at: DateTime.iso8601('2021-07-18T10:32:01.414Z'),
   currency: 'ALL',
   description: 'Accendo sophismata verus.',
-  id: '33275f23-a82d-41f8-957c-9e41a04eb6a3',
+  id: '1ad69601-317c-4af5-9e52-41aaf9a8e6de',
   is_active: false,
   is_hq: true,
   language_locale: 'it',
@@ -174,7 +174,7 @@ res = s.location.create_hris_location(hris_location: Models::Shared::HrisLocatio
     ),
   ],
   timezone: 'America/Toronto',
-  updated_at: DateTime.iso8601('2023-07-15T04:56:21.295Z')
+  updated_at: DateTime.iso8601('2023-07-15T12:16:07.021Z')
 ), connection_id: '<id>')
 
 unless res.hris_location.nil?
@@ -797,7 +797,7 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
     created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
     currency: 'WST',
     description: 'Vulgaris cruciamentum hic numquam tutamen.',
-    id: '407e74bc-9a47-4c2d-b2c2-c78b6d3bf60c',
+    id: '2f334fda-ebd0-4d46-af21-1f8025f2bce0',
     image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
     is_active: false,
     language_locale: 'cibus',
@@ -808,10 +808,10 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Amoveo cinis demulceo tutamen.',
         height: 283.0,
-        id: 'f256d793-b745-47c1-a317-02b296d317f1',
+        id: '41508f12-0e2f-41d3-ad05-c751755362d4',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '61fce429-1476-4d63-91b5-809b1eb5e352',
+            id: '636e5dcf-5d19-481d-ae16-2a9cba89eb9c',
             slug: 'taedium',
             value: 'censura'
           ),
@@ -837,7 +837,7 @@ req = Models::Operations::PatchCommerceLocationRequest.new(
         type: Models::Shared::CommerceTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2024-05-13T09:36:46.259Z'),
+    updated_at: DateTime.iso8601('2024-05-13T16:30:04.087Z'),
     web_url: 'https://formal-declaration.info/'
   ),
   connection_id: '<id>',
@@ -898,7 +898,7 @@ req = Models::Operations::PatchHrisLocationRequest.new(
     created_at: DateTime.iso8601('2021-07-18T10:32:01.414Z'),
     currency: 'ALL',
     description: 'Accendo sophismata verus.',
-    id: 'f378e964-d220-4136-9eaa-f047afac01fd',
+    id: '4bc28297-e0d7-4de8-8f16-6f2bdce584d1',
     is_active: false,
     is_hq: true,
     language_locale: 'it',
@@ -919,7 +919,7 @@ req = Models::Operations::PatchHrisLocationRequest.new(
       ),
     ],
     timezone: 'America/Toronto',
-    updated_at: DateTime.iso8601('2023-07-15T04:56:21.297Z')
+    updated_at: DateTime.iso8601('2023-07-15T12:16:07.024Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -1063,7 +1063,7 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
     created_at: DateTime.iso8601('2022-12-29T04:15:21.195Z'),
     currency: 'WST',
     description: 'Vulgaris cruciamentum hic numquam tutamen.',
-    id: '407e74bc-9a47-4c2d-b2c2-c78b6d3bf60c',
+    id: '2f334fda-ebd0-4d46-af21-1f8025f2bce0',
     image_url: 'https://picsum.photos/seed/3ZlSMHUYq/1895/67',
     is_active: false,
     language_locale: 'cibus',
@@ -1074,10 +1074,10 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
       Models::Shared::CommerceItemMedia.new(
         alt: 'Amoveo cinis demulceo tutamen.',
         height: 283.0,
-        id: 'f256d793-b745-47c1-a317-02b296d317f1',
+        id: '41508f12-0e2f-41d3-ad05-c751755362d4',
         metadata: [
           Models::Shared::CommerceMetadata.new(
-            id: '61fce429-1476-4d63-91b5-809b1eb5e352',
+            id: '636e5dcf-5d19-481d-ae16-2a9cba89eb9c',
             slug: 'taedium',
             value: 'censura'
           ),
@@ -1103,7 +1103,7 @@ req = Models::Operations::UpdateCommerceLocationRequest.new(
         type: Models::Shared::CommerceTelephoneType::MOBILE
       ),
     ],
-    updated_at: DateTime.iso8601('2024-05-13T09:36:46.259Z'),
+    updated_at: DateTime.iso8601('2024-05-13T16:30:04.087Z'),
     web_url: 'https://formal-declaration.info/'
   ),
   connection_id: '<id>',
@@ -1164,7 +1164,7 @@ req = Models::Operations::UpdateHrisLocationRequest.new(
     created_at: DateTime.iso8601('2021-07-18T10:32:01.414Z'),
     currency: 'ALL',
     description: 'Accendo sophismata verus.',
-    id: 'f378e964-d220-4136-9eaa-f047afac01fd',
+    id: '4bc28297-e0d7-4de8-8f16-6f2bdce584d1',
     is_active: false,
     is_hq: true,
     language_locale: 'it',
@@ -1185,7 +1185,7 @@ req = Models::Operations::UpdateHrisLocationRequest.new(
       ),
     ],
     timezone: 'America/Toronto',
-    updated_at: DateTime.iso8601('2023-07-15T04:56:21.297Z')
+    updated_at: DateTime.iso8601('2023-07-15T12:16:07.024Z')
   ),
   connection_id: '<id>',
   id: '<id>'

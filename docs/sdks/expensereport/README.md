@@ -28,16 +28,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
   )
 )
 res = s.expensereport.create_accounting_expensereport(accounting_expensereport: Models::Shared::AccountingExpensereport.new(
-  approved_at: DateTime.iso8601('2021-04-28T15:44:17.511Z'),
+  approved_at: DateTime.iso8601('2021-04-28T18:31:43.662Z'),
   attachments: [],
   category_ids: [],
   created_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
   currency: 'GBP',
   external_number: 'ER-31240',
-  id: '662f409d-7f14-4c56-9d05-f0b921d45be2',
+  id: 'f29bb1a1-1930-4103-ab90-19a6a5f81184',
   lineitems: [
     Models::Shared::AccountingLineitem.new(
-      id: '81303814-aaec-488e-aaec-66b42800f1cb',
+      id: '53509059-4a4d-4e28-bc81-a6c8ac4dece8',
       item_name: 'Conference ticket',
       tax_amount: 0.0,
       total_amount: 39.9,
@@ -45,7 +45,7 @@ res = s.expensereport.create_accounting_expensereport(accounting_expensereport: 
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: '2cb2cd17-784e-4286-8e95-067ebe2ba052',
+      id: '1c3de8fa-48f2-42fb-ad09-318805280dd8',
       item_name: 'Flight',
       notes: 'Aliquam soluta omnis dolor.',
       tax_amount: 0.0,
@@ -54,7 +54,7 @@ res = s.expensereport.create_accounting_expensereport(accounting_expensereport: 
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: 'e43158d6-10be-451c-965b-6d65be81b7b4',
+      id: 'f09ecb13-55f8-4994-88e8-0a183c1cdaed',
       item_name: 'Client dinner',
       notes: 'Altus caveo capio.',
       tax_amount: 0.0,
@@ -63,7 +63,7 @@ res = s.expensereport.create_accounting_expensereport(accounting_expensereport: 
       unit_quantity: 1.0
     ),
     Models::Shared::AccountingLineitem.new(
-      id: '11434547-17b5-4bfc-bb34-7e112bd436fb',
+      id: 'c089ca0a-b082-47e2-904e-9ff8849f311b',
       item_name: 'Flight',
       tax_amount: 0.0,
       total_amount: 445.27,
@@ -75,11 +75,11 @@ res = s.expensereport.create_accounting_expensereport(accounting_expensereport: 
   name: 'Jamil Christiansen - October expenses',
   posted_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
   reimbursed_amount: 908.46,
-  reimbursed_at: DateTime.iso8601('2021-04-28T15:44:17.511Z'),
+  reimbursed_at: DateTime.iso8601('2021-04-28T18:31:43.662Z'),
   status: Models::Shared::AccountingExpensereportStatus::PAID,
   tax_amount: 0.0,
   total_amount: 908.46,
-  updated_at: DateTime.iso8601('2021-04-28T15:44:17.511Z')
+  updated_at: DateTime.iso8601('2021-04-28T18:31:43.662Z')
 ), connection_id: '<id>')
 
 unless res.accounting_expensereport.nil?
@@ -213,16 +213,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::PatchAccountingExpensereportRequest.new(
   accounting_expensereport: Models::Shared::AccountingExpensereport.new(
-    approved_at: DateTime.iso8601('2021-04-28T15:44:17.513Z'),
+    approved_at: DateTime.iso8601('2021-04-28T18:31:43.664Z'),
     attachments: [],
     category_ids: [],
     created_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     currency: 'GBP',
     external_number: 'ER-31240',
-    id: 'ae474925-3950-4082-b758-93f57f49d2ee',
+    id: 'fd10ff66-964f-4da2-8a3b-89850f566147',
     lineitems: [
       Models::Shared::AccountingLineitem.new(
-        id: 'b0ccd4d9-9f2a-4d26-b44a-9eb588157c15',
+        id: '0059d196-5a1d-491e-a066-dcca07f412e6',
         item_name: 'Conference ticket',
         tax_amount: 0.0,
         total_amount: 39.9,
@@ -230,7 +230,7 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '7701048e-f88f-4690-95dc-29621578553a',
+        id: '2c70b34c-7b8d-405b-85ee-a1af2c816eaa',
         item_name: 'Flight',
         notes: 'Aliquam soluta omnis dolor.',
         tax_amount: 0.0,
@@ -239,7 +239,7 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '48be7f32-3682-4c2c-9089-abd525d59b24',
+        id: '0f857810-14ae-446d-b908-9833c54a468d',
         item_name: 'Client dinner',
         notes: 'Altus caveo capio.',
         tax_amount: 0.0,
@@ -248,7 +248,7 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'd35262a4-f0bb-4b6e-b065-091f390ad559',
+        id: 'eff7e8ac-4ff6-4182-a057-531d10ab0ed4',
         item_name: 'Flight',
         tax_amount: 0.0,
         total_amount: 445.27,
@@ -260,11 +260,11 @@ req = Models::Operations::PatchAccountingExpensereportRequest.new(
     name: 'Jamil Christiansen - October expenses',
     posted_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     reimbursed_amount: 908.46,
-    reimbursed_at: DateTime.iso8601('2021-04-28T15:44:17.513Z'),
+    reimbursed_at: DateTime.iso8601('2021-04-28T18:31:43.664Z'),
     status: Models::Shared::AccountingExpensereportStatus::PAID,
     tax_amount: 0.0,
     total_amount: 908.46,
-    updated_at: DateTime.iso8601('2021-04-28T15:44:17.513Z')
+    updated_at: DateTime.iso8601('2021-04-28T18:31:43.664Z')
   ),
   connection_id: '<id>',
   id: '<id>'
@@ -354,16 +354,16 @@ s = ::UnifiedRubySDK::UnifiedTo.new(
 
 req = Models::Operations::UpdateAccountingExpensereportRequest.new(
   accounting_expensereport: Models::Shared::AccountingExpensereport.new(
-    approved_at: DateTime.iso8601('2021-04-28T15:44:17.513Z'),
+    approved_at: DateTime.iso8601('2021-04-28T18:31:43.664Z'),
     attachments: [],
     category_ids: [],
     created_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     currency: 'GBP',
     external_number: 'ER-31240',
-    id: 'ae474925-3950-4082-b758-93f57f49d2ee',
+    id: 'fd10ff66-964f-4da2-8a3b-89850f566147',
     lineitems: [
       Models::Shared::AccountingLineitem.new(
-        id: 'b0ccd4d9-9f2a-4d26-b44a-9eb588157c15',
+        id: '0059d196-5a1d-491e-a066-dcca07f412e6',
         item_name: 'Conference ticket',
         tax_amount: 0.0,
         total_amount: 39.9,
@@ -371,7 +371,7 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '7701048e-f88f-4690-95dc-29621578553a',
+        id: '2c70b34c-7b8d-405b-85ee-a1af2c816eaa',
         item_name: 'Flight',
         notes: 'Aliquam soluta omnis dolor.',
         tax_amount: 0.0,
@@ -380,7 +380,7 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: '48be7f32-3682-4c2c-9089-abd525d59b24',
+        id: '0f857810-14ae-446d-b908-9833c54a468d',
         item_name: 'Client dinner',
         notes: 'Altus caveo capio.',
         tax_amount: 0.0,
@@ -389,7 +389,7 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
         unit_quantity: 1.0
       ),
       Models::Shared::AccountingLineitem.new(
-        id: 'd35262a4-f0bb-4b6e-b065-091f390ad559',
+        id: 'eff7e8ac-4ff6-4182-a057-531d10ab0ed4',
         item_name: 'Flight',
         tax_amount: 0.0,
         total_amount: 445.27,
@@ -401,11 +401,11 @@ req = Models::Operations::UpdateAccountingExpensereportRequest.new(
     name: 'Jamil Christiansen - October expenses',
     posted_at: DateTime.iso8601('2020-05-29T02:04:59.078Z'),
     reimbursed_amount: 908.46,
-    reimbursed_at: DateTime.iso8601('2021-04-28T15:44:17.513Z'),
+    reimbursed_at: DateTime.iso8601('2021-04-28T18:31:43.664Z'),
     status: Models::Shared::AccountingExpensereportStatus::PAID,
     tax_amount: 0.0,
     total_amount: 908.46,
-    updated_at: DateTime.iso8601('2021-04-28T15:44:17.513Z')
+    updated_at: DateTime.iso8601('2021-04-28T18:31:43.664Z')
   ),
   connection_id: '<id>',
   id: '<id>'
